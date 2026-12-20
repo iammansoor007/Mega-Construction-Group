@@ -94,12 +94,14 @@ import { fireEscapePaintingNycPost } from "./blogs/fireEscapePaintingNyc";
 import { nycSidewalkViolationGuidePost, howToRemoveDobViolationPost, certificateOfCorrectionPost, nycViolationLookupPost, contractorVsExpediterPost, sellingWithViolationsPost, checkContractorLicensePost } from "./blogs/calendarViolations";
 import { stuccoVsEifsPost, whyBrownstoneCrumblesPost, brownstonePatchVsRefacePost, whenToRepointBrickPost, whyIsMyWallLeakingPost } from "./blogs/calendarMasonry";
 import { tpoVsEpdmPost, treeRootSidewalkPost, paversVsConcretePost } from "./blogs/calendarExterior";
+import { roofRepairVsReplacePost, flatRoofLeakCausesPost, parapetRepairVsRebuildPost, cityVsPrivateSidewalkPost, dobVsEcbPost } from "./blogs/calendarGuides2";
 
 const calendarPosts: BlogPost[] = [
   nycSidewalkViolationGuidePost, howToRemoveDobViolationPost, certificateOfCorrectionPost, nycViolationLookupPost,
   contractorVsExpediterPost, sellingWithViolationsPost, checkContractorLicensePost,
   stuccoVsEifsPost, whyBrownstoneCrumblesPost, brownstonePatchVsRefacePost, whenToRepointBrickPost, whyIsMyWallLeakingPost,
   tpoVsEpdmPost, treeRootSidewalkPost, paversVsConcretePost,
+  roofRepairVsReplacePost, flatRoofLeakCausesPost, parapetRepairVsRebuildPost, cityVsPrivateSidewalkPost, dobVsEcbPost,
 ];
 
 export const blogsData: Record<string, BlogPost> = {

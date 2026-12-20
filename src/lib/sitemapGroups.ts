@@ -3,6 +3,7 @@ import { getAllBlogPosts, clampDate } from "@/data/blogsData";
 import { locationsData } from "@/data/locationsData";
 import { hubPages } from "@/data/pageCopyHubs";
 import { audiencePages } from "@/data/pageCopyAudience";
+import { localPages, neighborhoodPages } from "@/data/pageCopyLocal";
 
 export const BASE_URL = "https://www.megacontractingnyc.com";
 
@@ -17,7 +18,8 @@ export function sitemapGroups(): Record<string, Entry[]> {
   return {
     core: ["/", "/about", "/services", "/contact", "/faq", "/licenses", "/blog", "/projects", "/locations"].map(u),
     services: Object.keys(servicesSeoMap).map(u),
-    hubs: ["/brownstone-restoration", ...Object.keys(hubPages)].map(u),
+    hubs: ["/brownstone-restoration", ...Object.keys(hubPages).filter((p) => !(p in localPages))].map(u),
+    local: [...Object.keys(localPages), ...Object.keys(neighborhoodPages)].map(u),
     audience: Object.keys(audiencePages).map(u),
     locations: Object.keys(locationsData).map((b) => u(`/locations/${b}`)),
     blog: getAllBlogPosts().map((p) => {

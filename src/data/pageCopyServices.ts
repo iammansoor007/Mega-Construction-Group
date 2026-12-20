@@ -598,3 +598,52 @@ export const servicePages: Record<string, Child> = Object.fromEntries([
     related: [L("Leak detection", "/services/waterproofing/leak-detection"), L("Water damage guide", "/blog/water-damage-restoration-bronx")],
   }),
 ]);
+
+// ─── Remaining briefs: 2 waterproofing services + 4 trade hubs ─────────────
+Object.assign(servicePages, Object.fromEntries([
+  svc("waterproofing", "foundation-waterproofing", {
+    title: "Foundation Waterproofing NYC | Exterior and Interior", h1: "Foundation Waterproofing in NYC", kw: "foundation waterproofing nyc",
+    meta: "Foundation waterproofing in NYC: exterior membranes and drainage, crack injection and interior drainage systems for stone, brick and concrete foundations.",
+    intro: "Older NYC foundations are stone, brick or block, and water finds its way through all of them. We waterproof from outside where it can be dug, and manage water inside where it cannot.",
+    blocks: [
+      { h2: "Methods", list: [{ label: "Exterior:", text: "excavate, repair, apply membrane and drainage board, add footing drains." }, { label: "Crack injection:", text: "for individual cracks in poured concrete walls." }, { label: "Interior drainage:", text: "perimeter drain and sump where outside access is not possible." }] },
+      { h2: "Attached buildings", paragraphs: ["Rowhouses share walls and have little outside access, so interior systems and front areaway work are common."] },
+    ],
+    faqs: [{ question: "Is exterior waterproofing always better?", answer: "It stops water at the wall, but needs excavation; interior systems are often the practical choice in attached buildings." }],
+    related: [L("Basement waterproofing", "/services/waterproofing/basement-waterproofing"), L("Foundation work", "/services/concrete-services/foundation-work")],
+  }),
+  svc("waterproofing", "exterior-wall-waterproofing", {
+    title: "Exterior Wall Waterproofing NYC | Masonry Leaks", h1: "Exterior Wall Waterproofing in NYC", kw: "exterior wall waterproofing nyc",
+    meta: "Exterior wall waterproofing in NYC: repointing, caulking, breathable water repellents and coatings to stop leaks through brick, stone and stucco walls.",
+    intro: "Water gets through walls at open mortar joints, cracks, failed caulking and window heads. We find the path and seal it with methods that let masonry breathe.",
+    blocks: [
+      { h2: "What we do", list: [{ text: "Repointing open joints." }, { text: "Caulking at windows, joints and dissimilar materials." }, { text: "Breathable water-repellent treatments where suitable." }, { text: "Elastomeric coatings on suitable surfaces." }] },
+      { h2: "Do not trap water", paragraphs: ["Non-breathable sealers on old masonry can trap moisture and cause spalling. Treatment is chosen for the wall."] },
+    ],
+    faqs: [{ question: "Will a sealer stop my wall leak?", answer: "Only if the wall is otherwise sound. Open joints and cracks must be repaired first." }],
+    related: [L("Why is my wall leaking?", "/blog/why-is-my-wall-leaking"), L("Window caulking", "/services/masonry-work/window-caulking")],
+  }),
+]));
+
+const hub = (path: string, d: { title: string; meta: string; h1: string; kw: string; intro: string; links: { text: string; href: string }[]; faqs: { question: string; answer: string }[] }): [string, Child] =>
+  [path, { path, parent: { name: "Services", href: "/services" }, seoTitle: d.title, metaDescription: d.meta, h1: d.h1, primaryKeyword: d.kw, intro: d.intro,
+    blocks: [{ h2: "Services", links: d.links }, { h2: "How we work", steps: [{ text: "Inspect and document the conditions." }, { text: "Written, itemized estimate and any permits or approvals." }, { text: "Work done and photographed." }] }],
+    faqs: d.faqs, related: [L("Free estimate", "/free-estimate")], checkBeforePublishing: ["Owner to confirm services offered."] }];
+
+Object.assign(servicePages, Object.fromEntries([
+  hub("/services/chimney", { title: "Chimney Repair and Relining NYC | Masonry Chimneys", h1: "Chimney Services in NYC", kw: "chimney repair nyc",
+    meta: "Chimney repair, rebuilding, caps and relining in NYC for houses and apartment buildings. Written estimate.",
+    intro: "Chimneys are exposed on every side and fail at the crown, mortar joints and flashing. We repair, rebuild, cap and reline chimneys.",
+    links: [L("Chimney repair and rebuilds", "/services/masonry-work/chimney-caps-rebuilds"), L("Chimney relining", "/services/masonry-work/chimney-relining"), L("Roof flashing repair", "/services/roofing-services/roof-flashing-repair")],
+    faqs: [{ question: "Why is my chimney leaking?", answer: "Usually a cracked crown, open joints or failed flashing where it meets the roof." }] }),
+  hub("/services/pavers-patios", { title: "Pavers and Patios NYC | Patios, Walkways, Driveways", h1: "Pavers and Patios in NYC", kw: "paver patio nyc",
+    meta: "Paver patios, walkways and driveways in NYC, plus stamped concrete, steps and drainage. Written estimate.",
+    intro: "We build paver and stone patios, walkways and driveways on properly prepared bases, with drainage planned in.",
+    links: [L("Patios", "/services/masonry-work/patios"), L("Stamped concrete", "/services/concrete-services/stamped-concrete"), L("Backyard renovation", "/services/masonry-work/backyard-renovation"), L("Yard drainage", "/services/masonry-work/yard-drainage"), L("Pavers vs concrete patio", "/blog/pavers-vs-concrete-patio")],
+    faqs: [{ question: "Pavers or concrete?", answer: "Pavers can be lifted and relaid; concrete is one slab. See our comparison guide." }] }),
+  hub("/services/exterior-renovation", { title: "Exterior Renovation NYC | Siding, Windows, Facades", h1: "Exterior Renovation in NYC", kw: "exterior renovation nyc",
+    meta: "Exterior renovation for NYC homes: siding, windows, stucco, facades, roofs, stoops and railings in one coordinated project.",
+    intro: "When a house needs several exterior trades, one contractor coordinating roof, walls, windows and entry saves time and avoids gaps between trades.",
+    links: [L("Siding", "/services/home-renovation/siding"), L("Windows", "/services/home-renovation/windows"), L("Stucco", "/services/stucco"), L("Facade restoration", "/services/masonry-work/facade-restoration"), L("Roofing", "/services/roofing-services"), L("Stoops and steps", "/services/masonry-work/steps-repair-construction"), L("Iron railings", "/services/home-renovation/iron-railings"), L("Exterior painting", "/services/painting/exterior-painting")],
+    faqs: [{ question: "Can you do the whole exterior?", answer: "Yes, we coordinate the trades in the right order." }] }),
+]));

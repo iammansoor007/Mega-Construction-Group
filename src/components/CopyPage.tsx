@@ -88,7 +88,7 @@ export default function CopyPage({ copy, crumbs, kind }: { copy: PageCopy; crumb
         )}
         <PageCopySection copy={copy} showHeader />
         {(() => {
-          const children = Object.values(hubPages).filter((p) => p.parent?.href === copy.path);
+          const children = Object.values(hubPages).filter((p) => p.parent?.href === copy.path && !("borough" in p));
           if (!children.length) return null;
           return (
             <nav aria-label="All services" className="max-w-3xl mx-auto px-4 sm:px-6 pb-12">

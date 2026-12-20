@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SectionHeader from "@/components/SectionHeader";
 import { locationsData } from "@/data/locationsData";
+import { localPages, neighborhoodPages } from "@/data/pageCopyLocal";
 import { business } from "@/config/business";
 import {
   ShieldCheck, CheckCircle2, Phone, ArrowRight,
@@ -314,6 +315,8 @@ export default async function BoroughLocationPage({ params }: Props) {
                 ["Local Law 11 repairs", "/services/violations/local-law-11"], ["Brownstone restoration", "/brownstone-restoration"],
                 ["Commercial contractor", "/services/commercial"], ["Apartment renovation", "/services/home-renovation/apartment-renovation"],
               ] },
+              { heading: `${data.boroughName} services`, links: Object.values(localPages).filter((p) => p.borough === data.slug).map((p) => [p.h1.replace(/ in .*$/, ""), p.path]) },
+              { heading: `${data.boroughName} neighborhoods`, links: Object.values(neighborhoodPages).filter((p) => p.borough === data.slug).map((p) => [p.h1.replace(/^Contractor in /, "").replace(/, [^,]+$/, ""), p.path]) },
               { heading: "For owners and managers", links: [
                 ["Property managers", "/property-managers"], ["Co-op and condo boards", "/co-op-condo-boards"],
                 ["Landlords", "/landlords"], ["Free estimate", "/free-estimate"],
