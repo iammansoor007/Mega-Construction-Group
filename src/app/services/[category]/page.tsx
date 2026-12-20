@@ -125,7 +125,12 @@ export default async function Page({ params }: Props) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
       ))}
-      <CategoryClient categoryId={categoryId} />
+      <CategoryClient
+        categoryId={categoryId}
+        moreLinks={Object.values(hubPages)
+          .filter((p) => p.parent?.href === `/services/${categoryId}`)
+          .map((p) => ({ text: p.h1.replace(/ in NYC$/, ""), href: p.path }))}
+      />
     </>
   );
 }

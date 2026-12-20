@@ -15,7 +15,7 @@ import SectionHeader from "@/components/SectionHeader";
 import { business } from "@/config/business";
 import { useRef } from "react";
 
-export default function CategoryClient({ categoryId }: { categoryId: string }) {
+export default function CategoryClient({ categoryId, moreLinks = [] }: { categoryId: string; moreLinks?: { text: string; href: string }[] }) {
   const service = resolveCategory(categoryId);
   const seo = getServiceCategorySeo(categoryId);
   const hubContent = getHubContent(categoryId);
@@ -251,6 +251,21 @@ export default function CategoryClient({ categoryId }: { categoryId: string }) {
                 </details>
               ))}
             </div>
+          </div>
+        </section>
+      )}
+
+      {moreLinks.length > 0 && (
+        <section className="py-10 bg-white border-t border-gray-100">
+          <div className="max-w-7xl mx-auto px-4 md:px-6">
+            <h2 className="text-2xl font-bold text-gray-900 mb-4">More {service.title} services</h2>
+            <ul className="grid gap-x-6 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
+              {moreLinks.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className="text-gray-700 underline underline-offset-2 hover:text-primary">{l.text}</Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       )}

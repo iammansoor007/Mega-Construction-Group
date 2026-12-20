@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { pageImages } from "@/data/pageImages";
+import { hubPages } from "@/data/pageCopyHubs";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import PageCopySection from "@/components/PageCopySection";
@@ -86,6 +87,20 @@ export default function CopyPage({ copy, crumbs, kind }: { copy: PageCopy; crumb
           </div>
         )}
         <PageCopySection copy={copy} showHeader />
+        {(() => {
+          const children = Object.values(hubPages).filter((p) => p.parent?.href === copy.path);
+          if (!children.length) return null;
+          return (
+            <nav aria-label="All services" className="max-w-3xl mx-auto px-4 sm:px-6 pb-12">
+              <h2 className="text-2xl font-bold text-gray-900 tracking-tight">All {copy.h1.replace(/ in NYC$/, "").toLowerCase()} services</h2>
+              <ul className="mt-4 grid gap-x-6 gap-y-2 sm:grid-cols-2">
+                {children.map((c) => (
+                  <li key={c.path}><Link href={c.path} className="text-blue-700 underline underline-offset-2 hover:text-blue-900">{c.h1.replace(/ in NYC$/, "")}</Link></li>
+                ))}
+              </ul>
+            </nav>
+          );
+        })()}
       </div>
       <Footer />
     </main>

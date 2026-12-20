@@ -1,4 +1,5 @@
 import type { PageCopy } from "./pageCopy";
+import { servicePages } from "./pageCopyServices";
 
 /**
  * Strategy P1 trade hubs and service pages that had no existing equivalent (briefs #17, 19, 20, 22, 23, 26, 30,
@@ -421,3 +422,5 @@ export const hubPages: Record<string, PageCopy & { hub?: boolean; parent?: { nam
     checkBeforePublishing: ["Owner to confirm services."],
   },
 };
+
+Object.assign(hubPages, servicePages);
