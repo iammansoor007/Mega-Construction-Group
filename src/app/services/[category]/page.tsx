@@ -2,6 +2,8 @@ import { Metadata } from "next";
 import { resolveCategory } from "@/lib/servicesResolver";
 import { getServiceCategorySeo } from "@/data/servicesSeoData";
 import CategoryClient from "./_components/CategoryClient";
+import CopyPage, { copyMetadata } from "@/components/CopyPage";
+import { hubPages } from "@/data/pageCopyHubs";
 import { business } from "@/config/business";
 
 type Props = {
@@ -11,6 +13,8 @@ type Props = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const resolvedParams = await params;
   const categoryId = resolvedParams.category;
+  const hub = hubPages[`/services/${categoryId}`];
+  if (hub) return copyMetadata(hub);
   const service = resolveCategory(categoryId);
   const seo = getServiceCategorySeo(categoryId);
 
@@ -52,6 +56,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Page({ params }: Props) {
   const resolvedParams = await params;
   const categoryId = resolvedParams.category;
+  const hub = hubPages[`/services/${categoryId}`];
+  if (hub) return <CopyPage copy={hub} kind="service" crumbs={[{ name: "Services", href: "/services" }]} />;
   const service = resolveCategory(categoryId);
   const seo = getServiceCategorySeo(categoryId);
 

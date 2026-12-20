@@ -35,8 +35,8 @@ const nextConfig = {
       { source: '/masonry', destination: '/services/masonry-work', permanent: true },
       { source: '/renovation', destination: '/services/home-renovation', permanent: true },
       { source: '/concrete-services', destination: '/services/concrete-services', permanent: true },
-      { source: '/waterproofing', destination: '/services/masonry-work/waterproofing', permanent: true },
-      { source: '/violations', destination: '/services/concrete-services', permanent: true },
+      { source: '/waterproofing', destination: '/services/waterproofing', permanent: true },
+      { source: '/violations', destination: '/services/violations', permanent: true },
       { source: '/roof-replacement-bronx-ny', destination: '/services/roofing-services/roof-replacement', permanent: true },
       { source: '/roof-installation-bronx', destination: '/services/roofing-services/roof-installation', permanent: true },
       { source: '/roof-leak-repair-nyc', destination: '/services/roofing-services/roof-leakage-repair', permanent: true },
@@ -92,8 +92,10 @@ const nextConfig = {
       { source: '/services/masonry-work/brick-repair', destination: '/services/masonry-work/brick-replacement', permanent: true },
       { source: '/services/masonry-work/chimney-repair', destination: '/services/masonry-work/chimney-caps-rebuilds', permanent: true },
       { source: '/services/masonry-work/retaining-wall', destination: '/services/masonry-work/retaining-walls', permanent: true },
-      { source: '/services/violation-removal', destination: '/services/concrete-services', permanent: true },
-      { source: '/services/waterproofing', destination: '/services/masonry-work/waterproofing', permanent: true },
+      { source: '/services/violation-removal', destination: '/services/violations', permanent: true },
+      { source: '/licensed-insured', destination: '/licenses', permanent: true },
+      // Strategy guides now live in the blog
+      { source: '/guides/:slug', destination: '/blog/:slug', permanent: true },
       // Legacy FAQ Broken Paths -> Targets (Task 2)
       { source: '/commercial', destination: '/projects', permanent: true },
       { source: '/historic', destination: '/projects', permanent: true },

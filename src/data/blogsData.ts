@@ -91,8 +91,19 @@ import { renovationPermitsNycPost } from "./blogs/renovationPermitsNyc";
 import { basementRenovationNycPost } from "./blogs/basementRenovationNyc";
 import { caulkingContractorsNycPost } from "./blogs/caulkingContractorsNyc";
 import { fireEscapePaintingNycPost } from "./blogs/fireEscapePaintingNyc";
+import { nycSidewalkViolationGuidePost, howToRemoveDobViolationPost, certificateOfCorrectionPost, nycViolationLookupPost, contractorVsExpediterPost, sellingWithViolationsPost, checkContractorLicensePost } from "./blogs/calendarViolations";
+import { stuccoVsEifsPost, whyBrownstoneCrumblesPost, brownstonePatchVsRefacePost, whenToRepointBrickPost, whyIsMyWallLeakingPost } from "./blogs/calendarMasonry";
+import { tpoVsEpdmPost, treeRootSidewalkPost, paversVsConcretePost } from "./blogs/calendarExterior";
+
+const calendarPosts: BlogPost[] = [
+  nycSidewalkViolationGuidePost, howToRemoveDobViolationPost, certificateOfCorrectionPost, nycViolationLookupPost,
+  contractorVsExpediterPost, sellingWithViolationsPost, checkContractorLicensePost,
+  stuccoVsEifsPost, whyBrownstoneCrumblesPost, brownstonePatchVsRefacePost, whenToRepointBrickPost, whyIsMyWallLeakingPost,
+  tpoVsEpdmPost, treeRootSidewalkPost, paversVsConcretePost,
+];
 
 export const blogsData: Record<string, BlogPost> = {
+  ...Object.fromEntries(calendarPosts.map((p) => [p.slug, p])),
   [roofReplacementBronxPost.slug]: roofReplacementBronxPost,
   [flatRoofRepairNycPost.slug]: flatRoofRepairNycPost,
   [concreteContractorBronxPost.slug]: concreteContractorBronxPost,
@@ -689,7 +700,8 @@ export const blogsData: Record<string, BlogPost> = {
   }
 };
 
-export const TODAY = "2026-11-02";
+// Build date (YYYY-MM-DD): posts dated later stay hidden until a rebuild on/after their publish date.
+export const TODAY = new Date().toISOString().slice(0, 10);
 
 export function isFutureDate(dateStr?: string): boolean {
   if (!dateStr) return false;

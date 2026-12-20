@@ -1,3 +1,5 @@
+import { pageCopy } from "./pageCopy";
+
 export interface ServiceSeoEntry {
   path: string; // e.g. "/services/roofing-services" or "/services/roofing-services/roof-replacement"
   category: string;
@@ -520,8 +522,12 @@ export function getServiceCategorySeo(categoryId: string): ServiceSeoEntry {
 
 export function getServiceDetailSeo(categoryId: string, slug: string): ServiceSeoEntry {
   const path = `/services/${categoryId}/${slug}`;
+  const copy = pageCopy[path];
   if (servicesSeoMap[path]) {
-    return servicesSeoMap[path];
+    // Strategy batch-1 copy (NYC-wide targeting) overrides the older borough-targeted metadata.
+    return copy
+      ? { ...servicesSeoMap[path], primaryKeyword: copy.primaryKeyword, seoTitle: copy.seoTitle, metaDescription: copy.metaDescription, h1: copy.h1 }
+      : servicesSeoMap[path];
   }
   return {
     path,

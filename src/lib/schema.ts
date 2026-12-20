@@ -17,6 +17,14 @@ export const localBusinessSchema = {
       "jobTitle": "Managing Principal & Founder"
     }
   } : {}),
+  ...(business.dcwpLicense ? {
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "license",
+      "name": `NYC DCWP Home Improvement Contractor License #${business.dcwpLicense}`,
+      "recognizedBy": { "@type": "GovernmentOrganization", "name": "NYC Department of Consumer and Worker Protection" }
+    }
+  } : {}),
   ...(business.licenseLines.length > 0 ? {
     "license": `${business.licenseLines[0].label} ${business.licenseLines[0].number}`
   } : {}),

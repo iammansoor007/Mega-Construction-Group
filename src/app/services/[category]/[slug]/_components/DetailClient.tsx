@@ -24,6 +24,8 @@ import ServiceCTA from "@/components/ServiceCTA";
 import MarqueeSection from "@/components/MarqueeSection";
 import SectionHeader from "@/components/SectionHeader";
 import { business } from "@/config/business";
+import { getPageCopy } from "@/data/pageCopy";
+import PageCopySection from "@/components/PageCopySection";
 import { useState, useRef, useEffect, memo } from "react";
 import { useInView } from "framer-motion";
 
@@ -55,6 +57,7 @@ const Counter = memo(({ value, suffix = "" }: { value: number; suffix: string })
 Counter.displayName = "Counter";
 
 export default function DetailClient({ categoryId, slug }: { categoryId: string; slug: string }) {
+  const copy = getPageCopy(`/services/${categoryId}/${slug}`);
   const service = resolveCategory(categoryId);
   const subCategory = resolveSubcategory(service, slug);
   const seo = getServiceDetailSeo(categoryId, slug);
@@ -687,6 +690,13 @@ export default function DetailClient({ categoryId, slug }: { categoryId: string;
               ))}
             </div>
           </div>
+        </section>
+      )}
+
+      {/* SEO STRATEGY PAGE COPY (batch 1) */}
+      {copy && (
+        <section className="bg-white border-t border-gray-100">
+          <PageCopySection copy={copy} estimateHref={`/contact?service=${categoryId}/${slug}`} />
         </section>
       )}
 

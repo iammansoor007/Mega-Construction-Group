@@ -2,6 +2,8 @@ import { MetadataRoute } from "next";
 import { servicesSeoMap } from "@/data/servicesSeoData";
 import { getAllBlogPosts, clampDate } from "@/data/blogsData";
 import { locationsData } from "@/data/locationsData";
+import { hubPages } from "@/data/pageCopyHubs";
+import { audiencePages } from "@/data/pageCopyAudience";
 
 const BASE_URL = "https://www.megacontractingnyc.com";
 
@@ -50,5 +52,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     url: `${BASE_URL}/locations/${borough}`,
   }));
 
-  return [...corePages, ...servicePages, ...blogPages, ...locationPages];
+  // SEO strategy batch 1: new trade hub (calendar guides are blog posts)
+  const strategyPages: MetadataRoute.Sitemap = [
+    { url: `${BASE_URL}/brownstone-restoration` },
+    ...Object.keys(hubPages).map((path) => ({ url: `${BASE_URL}${path}` })),
+    ...Object.keys(audiencePages).map((path) => ({ url: `${BASE_URL}${path}` })),
+  ];
+
+  return [...corePages, ...servicePages, ...strategyPages, ...blogPages, ...locationPages];
 }

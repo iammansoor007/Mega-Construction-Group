@@ -1519,7 +1519,21 @@
           "label": "Interior Remodeling",
           "href": "/services/home-renovation/interior-remodeling",
           "icon": "Addition"
-        }
+        },
+        {
+          "label": "Brownstone Restoration",
+          "href": "/brownstone-restoration",
+          "icon": "Building"
+        },
+        { "label": "Sidewalk Contractor", "href": "/services/sidewalk", "icon": "Truck" },
+        { "label": "Waterproofing", "href": "/services/waterproofing", "icon": "Shield" },
+        { "label": "Painting", "href": "/services/painting", "icon": "Home" },
+        { "label": "Violation Removal", "href": "/services/violations", "icon": "Shield" },
+        { "label": "Commercial Contractor", "href": "/services/commercial", "icon": "Building" },
+        { "label": "For Property Managers", "href": "/property-managers", "icon": "Building" },
+        { "label": "For Co-op & Condo Boards", "href": "/co-op-condo-boards", "icon": "Building" },
+        { "label": "For Landlords", "href": "/landlords", "icon": "Home" },
+        { "label": "Free Estimate", "href": "/free-estimate", "icon": "Home" }
       ],
       "materials": {
         "title": "Service Areas",

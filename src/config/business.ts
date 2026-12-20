@@ -35,6 +35,8 @@ export interface BusinessConfig {
   insuranceStatement: string | null;
   warrantyStatement: string | null;
   licenseLines: LicenseLine[];
+  /** NYC DCWP Home Improvement Contractor license number. DCWP requires it on advertising. Owner to supply; shown site-wide once set. */
+  dcwpLicense: string | null;
 }
 
 export const business: BusinessConfig = {
@@ -62,6 +64,7 @@ export const business: BusinessConfig = {
   founderStatement: null,
   insuranceStatement: null,
   warrantyStatement: null,
+  dcwpLicense: null, // owner to supply DCWP license number
   licenseLines: [
     {
       label: "NYC Department of Buildings General Contractor",
