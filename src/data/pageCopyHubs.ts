@@ -394,7 +394,7 @@ export const hubPages: Record<string, PageCopy & { hub?: boolean; parent?: { nam
     metaDescription: "Local Law 11 (FISP) facade repairs in NYC: we carry out the repairs your QEWI report requires, from SWARMP items to unsafe conditions.",
     h1: "Local Law 11 Facade Repairs in NYC",
     primaryKeyword: "local law 11 contractor nyc",
-    intro: "Under the Facade Inspection Safety Program (FISP), buildings taller than six stories must have their exterior walls inspected every five years. We are the contractor that carries out the repairs the inspection report calls for.",
+    intro: "Under the Facade Inspection Safety Program (FISP), buildings taller than six stories must have their exterior walls inspected periodically by a QEWI. FISP has run on five-year cycles; Local Law 49 of 2025 lets DOB set a 6- to 12-year inspection interval by rule from October 1, 2026, so check DOB for your building's current cycle. We are the contractor that carries out the repairs the inspection report calls for.",
     blocks: [
       { h2: "Who does what", paragraphs: ["The inspection and report are done by a Qualified Exterior Wall Inspector (QEWI), a licensed architect or engineer. The contractor carries out the repairs the QEWI specifies, and the QEWI confirms them."], links: [L("Contractor, expediter or engineer?", "/blog/contractor-vs-expediter-vs-engineer")] },
       { h2: "Report categories", list: [{ label: "Safe:", text: "no action needed." }, { label: "SWARMP:", text: "safe with a repair and maintenance program; repairs due before the next cycle." }, { label: "Unsafe:", text: "requires immediate public protection, such as a sidewalk shed, and prompt repair." }] },

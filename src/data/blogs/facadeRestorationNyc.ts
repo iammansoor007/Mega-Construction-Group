@@ -45,7 +45,7 @@ export const facadeRestorationNycPost: BlogPost = {
     },
     {
       label: "Local Law 11 Link",
-      text: "Buildings over six stories require hands-on QEWI inspections every five years; identified defects must be corrected under Alteration Type 2 permits."
+      text: "Buildings over six stories require hands-on QEWI inspections on a periodic cycle (historically five years; Local Law 49 of 2025 allows 6 to 12 years set by DOB rule); identified defects must be corrected under Alteration Type 2 permits."
     },
     {
       label: "LPC Historic Protection",

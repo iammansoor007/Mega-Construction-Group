@@ -71,7 +71,7 @@ export default function Home() {
     // ── 1. LocalBusiness / GeneralContractor ──────────────────────
     {
       "@context": "https://schema.org",
-      "@type": ["GeneralContractor", "LocalBusiness", "HomeAndConstructionBusiness"],
+      "@type": "GeneralContractor",
       "@id": `${BASE_URL}/#business`,
       "name": business.name,
       ...(business.legalName ? { "legalName": business.legalName } : {}),

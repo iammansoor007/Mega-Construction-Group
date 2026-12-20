@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   const contactSchema = {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": "GeneralContractor",
     "name": business.name,
     "image": "https://www.megacontractingnyc.com/assets/Mega-Contracting-Logo.png",
     "telephone": business.phoneE164,

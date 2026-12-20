@@ -99,7 +99,7 @@ export default async function BronxSeoPage({ params }: Props) {
       "url": `${BASE_URL}/${page.slug}`,
       "image": `${BASE_URL}${page.image}`,
       "provider": {
-        "@type": "LocalBusiness",
+        "@type": "GeneralContractor",
         "name": business.name,
         "url": BASE_URL,
         "telephone": business.phoneE164,
@@ -127,7 +127,7 @@ export default async function BronxSeoPage({ params }: Props) {
     },
     {
       "@context": "https://schema.org",
-      "@type": ["GeneralContractor", "LocalBusiness"],
+      "@type": "GeneralContractor",
       "name": business.name,
       "url": `${BASE_URL}/${page.slug}`,
       "logo": `${BASE_URL}/assets/Mega-Contracting-Logo.png`,

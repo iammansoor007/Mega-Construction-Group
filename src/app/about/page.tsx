@@ -51,7 +51,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   const businessSchema = {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": "GeneralContractor",
     "name": business.name,
     ...(business.legalName ? { "legalName": business.legalName } : {}),
     "image": "https://www.megacontractingnyc.com/assets/megaabout.png",

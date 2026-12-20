@@ -128,7 +128,7 @@ export default async function Page({ params }: Props) {
       <CategoryClient
         categoryId={categoryId}
         moreLinks={Object.values(hubPages)
-          .filter((p) => p.parent?.href === `/services/${categoryId}` && !("borough" in p))
+          .filter((p) => p.parent?.href === `/services/${categoryId}`)
           .map((p) => ({ text: p.h1.replace(/ in NYC$/, ""), href: p.path }))}
       />
     </>

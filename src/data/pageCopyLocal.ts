@@ -155,7 +155,7 @@ const TRADES: Trade[] = [
     boroughs: ["manhattan", "brooklyn", "bronx"],
     services: ["Repairs for unsafe and SWARMP conditions", "Brick, terra cotta and stone facade repair", "Parapet and cornice repair", "Coordination with your QEWI and sidewalk sheds"],
     links: [L("Local Law 11 repairs", `${S}/violations/local-law-11`), L("Local Law 11 guide", "/blog/local-law-11-nyc-fisp-guide"), L("Sidewalk sheds", `${S}/violations/sidewalk-sheds`)],
-    faq: (b) => [{ question: `Which ${b.name} buildings fall under Local Law 11?`, answer: "Buildings taller than six stories must have facades inspected by a QEWI every five years under FISP." }, { question: "Do you do the inspection?", answer: "The inspection is done by a QEWI (licensed architect or engineer). We carry out the repairs." }] },
+    faq: (b) => [{ question: `Which ${b.name} buildings fall under Local Law 11?`, answer: "Buildings taller than six stories must have facades inspected periodically by a QEWI under FISP. Local Law 49 of 2025 lets DOB set a 6- to 12-year inspection interval by rule from October 1, 2026, so check DOB for your building's current cycle." }, { question: "Do you do the inspection?", answer: "The inspection is done by a QEWI (licensed architect or engineer). We carry out the repairs." }] },
 ];
 
 const localPages: Record<string, LocalPage> = {};
@@ -243,3 +243,16 @@ export const neighborhoodPages: Record<string, LocalPage> = Object.fromEntries(N
     checkBeforePublishing: [`Owner: add a real job in ${name} (photos, scope) and confirm the neighborhood is served.`],
   } as LocalPage];
 }));
+
+// Cross-links (strategy: trade-in-borough pages link across to the same trade elsewhere; neighborhoods to neighbors).
+for (const t of TRADES) {
+  const paths = t.boroughs.map((bs) => `${S}/${t.cat}/${t.slug(bs)}`);
+  for (const p of paths) {
+    const others = paths.filter((x) => x !== p).map((x) => L(localPages[x].h1, x));
+    localPages[p].blocks.push({ h2: `${t.label} in other boroughs`, links: others });
+  }
+}
+for (const p of Object.values(neighborhoodPages)) {
+  const near = Object.values(neighborhoodPages).filter((x) => x.borough === p.borough && x.path !== p.path).map((x) => L(x.h1.replace(/^Contractor in /, ""), x.path));
+  if (near.length) p.blocks.push({ h2: "Nearby neighborhoods", links: near });
+}

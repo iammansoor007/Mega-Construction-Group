@@ -515,7 +515,7 @@ export const servicePages: Record<string, Child> = Object.fromEntries([
       { h2: "What we look for", list: [{ text: "Leaning or bulging walls." }, { text: "Cracked or loose copings." }, { text: "Open joints and missing mortar." }, { text: "Failed flashing at the roof side." }] },
       { h2: "Repairs", paragraphs: ["Repointing, coping replacement, partial and full rebuilds, and bracing."], links: [L("Parapet wall repair", "/services/masonry-work/parapet-wall"), L("Parapet repair guide", "/blog/parapet-wall-repair-nyc-guide")] },
     ],
-    faqs: [{ question: "Which buildings need parapet observations?", answer: "Check DOB's current rule for your building type and frontage." }],
+    faqs: [{ question: "Which buildings need parapet observations?", answer: "Since January 1, 2024, DOB requires an annual observation of parapets that front a public right-of-way, at any building height. Detached one- and two-family homes are exempt, and a mason or bricklayer may do the observation. Check DOB's parapet page for current rules." }],
     related: [L("Local Law 11 repairs", "/services/violations/local-law-11"), L("Sidewalk sheds", "/services/violations/sidewalk-sheds")],
     check: "Parapet observation rule (LL126 of 2021 / 1 RCNY 103-15): confirm scope with NYC DOB.",
   }),

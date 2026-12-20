@@ -108,7 +108,7 @@ export const localLaw11Post: BlogPost = {
       id: "fisp-cycles-deadlines",
       title: "FISP Cycles and Filing Deadlines",
       paragraphs: [
-        "The Department of Buildings enforces FISP inspections on rolling five-year cycles. Compliance windows are divided into three distinct sub-cycles governed by the final digit of the property's NYC tax block number.",
+        "The Department of Buildings has enforced FISP inspections on rolling five-year cycles. Local Law 49 of 2025 lets DOB set a 6- to 12-year inspection interval by rule from October 1, 2026, so check DOB for your building's current cycle. Compliance windows are divided into three distinct sub-cycles governed by the final digit of the property's NYC tax block number.",
         "During the active cycle 10 facade inspection window, owners must ensure field evaluations and technical reports are uploaded to the DOB NOW: Safety portal before their sub-cycle deadline expires:",
         "Sub-Cycle A covers blocks ending in 4, 5, 6, and 9. Sub-Cycle B covers blocks ending in 0, 7, and 8. Sub-Cycle C covers blocks ending in 1, 2, and 3. Failure to file within your designated window triggers automatic municipal late penalties and exposes ownership to DOB summonses."
       ]
