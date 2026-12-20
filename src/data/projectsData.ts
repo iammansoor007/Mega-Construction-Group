@@ -245,10 +245,10 @@ export const projectsData: Record<string, CaseStudyData> = {
       { title: "Kitchen Renovation", href: "/services/home-renovation/kitchen-renovation" },
       { title: "Bathroom Renovation", href: "/services/home-renovation/bathroom-renovation" }
     ],
-    image: "/assets/commercialmega.jpg",
+    image: "/assets/updatedservicesassets/megafullhousereal (2).jpeg",
     photos: [
       {
-        src: "/assets/commercialmega.jpg",
+        src: "/assets/updatedservicesassets/megafullhousereal (2).jpeg",
         alt: "Finished pre-war apartment interior renovation with herringbone white oak floors and architectural lighting in Manhattan"
       }
     ]
@@ -378,10 +378,10 @@ export const projectsData: Record<string, CaseStudyData> = {
       { title: "Kitchen Renovation Bronx & Queens", href: "/services/home-renovation/kitchen-renovation" },
       { title: "Complete Home Renovation", href: "/services/home-renovation" }
     ],
-    image: "/assets/megafullhouserenovation.jpg",
+    image: "/assets/updatedservicesassets/megafullhousereal (3).jpeg",
     photos: [
       {
-        src: "/assets/megafullhouserenovation.jpg",
+        src: "/assets/updatedservicesassets/megafullhousereal (3).jpeg",
         alt: "Modern kitchen renovation with quartz waterfall island, custom maple cabinetry, and structural steel support in Queens residence"
       }
     ]

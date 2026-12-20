@@ -197,7 +197,7 @@ export const locationsData: Record<string, BoroughData> = {
         answer: "Yes. We coordinate engineered scaffolding drawings, DOT street permits, and DOB filing for all supported scaffold and sidewalk shed installations."
       }
     ],
-    image: "/assets/commercialmega.jpg"
+    image: "/assets/ernie-journeys-r5WU0B6OUws-unsplash.jpg"
   },
 
   "queens": {

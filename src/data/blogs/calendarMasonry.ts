@@ -97,7 +97,7 @@ export const whyBrownstoneCrumblesPost: BlogPost = {
   readTime: "7 min read",
   primaryKeyword: "why is my brownstone crumbling",
   supportingKeywords: ["brownstone spalling", "brownstone flaking", "brownstone repair brooklyn", "brownstone restoration nyc", "brownstone stoop crumbling"],
-  featuredImage: "/assets/megahistoricrestoreation.jpg",
+  featuredImage: "/assets/stairs-background-brick-wall-streets-old-city-idea-screensaver-article-about-travel-comfortable-urban-environment-free-space.jpg",
   imageAlt: "Weathered brownstone facade with flaking stone on a Brooklyn rowhouse",
   excerpt: "Brownstone is a soft sandstone. Water, freeze-thaw cycles and old cement patches make it flake and crumble. Here is what is happening and how it is fixed.",
   keyTakeaways: [
