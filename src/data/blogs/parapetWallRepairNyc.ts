@@ -3,7 +3,7 @@ import { BlogPost } from "../blogsData";
 export const parapetWallRepairNycPost: BlogPost = {
   slug: "parapet-wall-repair-nyc-guide",
   title: "Parapet Wall Repair and Restoration in NYC",
-  seoTitle: "Parapet Wall Repair NYC: Signs, Costs & Inspections",
+  seoTitle: "Parapet Wall Repair NYC: Signs, Rules & Hiring a Contractor",
   metaDescription:
     "Parapet wall repair in NYC: warning signs, coping and flashing fixes, inspection basics, typical costs and how to hire a contractor.",
   publishDate: "2026-10-25",

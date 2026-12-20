@@ -3,9 +3,9 @@ import { BlogPost } from "../blogsData";
 export const renovationPermitsNycPost: BlogPost = {
   slug: "renovation-permits-nyc-dob",
   title: "Renovation Permits in NYC: When You Need a DOB Permit",
-  seoTitle: "Renovation Permits NYC: When You Need a DOB Permit",
+  seoTitle: "Renovation Permits NYC: Do You Need a DOB Permit? (2026)",
   metaDescription:
-    "Which NYC renovations need a DOB permit? Learn who can file, typical timelines and the risks of unpermitted work.",
+    "Does your NYC renovation need a DOB permit? See which jobs need one, who files it, how long approval takes and what unpermitted work costs you later.",
   publishDate: "2026-10-25",
   editDate: "2026-10-25",
   formattedDate: "October 25, 2026",

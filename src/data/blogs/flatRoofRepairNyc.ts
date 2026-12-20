@@ -5,7 +5,7 @@ export const flatRoofRepairNycPost: BlogPost = {
   title: "Flat Roof Repair in NYC: When to Patch and When to Replace",
   seoTitle: "Flat Roof Repair NYC: Repair vs Replace, Costs & Causes",
   metaDescription:
-    "Flat roof leaking in NYC? Learn common failure points, when repair is enough, when to replace, typical costs and how to hire.",
+    "Flat roof leaking in NYC? Find the usual failure points, when a repair is enough, when to replace, and how to pick a flat roof repair contractor.",
   publishDate: "2026-10-25",
   editDate: "2026-10-25",
   formattedDate: "October 25, 2026",

@@ -3,9 +3,9 @@ import { BlogPost } from "../blogsData";
 export const foundationRepairNycPost: BlogPost = {
   slug: "structural-foundation-repair-new-york",
   title: "Structural Foundation Repair in New York: Signs, Methods and Costs",
-  seoTitle: "Structural Foundation Repair NY: Signs, Methods, Costs",
+  seoTitle: "Structural Foundation Repair New York: Underpinning Guide",
   metaDescription:
-    "Cracks, sloping floors, sticking doors? Learn warning signs, repair methods from crack injection to underpinning, permits and costs in NYC.",
+    "Structural foundation repair in New York: warning signs, concrete underpinning, crack repair, engineer and DOB permit steps, and what drives the cost.",
   publishDate: "2026-10-16",
   editDate: "2026-10-16",
   formattedDate: "October 16, 2026",
