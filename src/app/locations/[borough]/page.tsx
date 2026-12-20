@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: data.metaDesc,
       url: canonicalUrl,
       siteName: "Mega Contracting NY Group",
-      images: [{ url: "https://www.megacontractingnyc.com/assets/Mega-Contracting-Logo.png", width: 1200, height: 630 }],
+      images: [{ url: `https://www.megacontractingnyc.com${data.image}`, width: 1200, height: 630, alt: data.h1 }],
     },
     twitter: {
       card: "summary_large_image",
@@ -303,6 +303,38 @@ export default async function BoroughLocationPage({ params }: Props) {
             </div>
           </section>
         )}
+
+        {/* ── MORE SERVICES + GUIDES (strategy hubs, audience pages) ─────── */}
+        <section className="py-12 bg-white border-t border-gray-200">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-left grid gap-8 md:grid-cols-3">
+            {[
+              { heading: `More services in ${data.boroughName}`, links: [
+                ["Sidewalk contractor", "/services/sidewalk"], ["Waterproofing", "/services/waterproofing"],
+                ["Painting", "/services/painting"], ["Violation removal", "/services/violations"],
+                ["Local Law 11 repairs", "/services/violations/local-law-11"], ["Brownstone restoration", "/brownstone-restoration"],
+                ["Commercial contractor", "/services/commercial"], ["Apartment renovation", "/services/home-renovation/apartment-renovation"],
+              ] },
+              { heading: "For owners and managers", links: [
+                ["Property managers", "/property-managers"], ["Co-op and condo boards", "/co-op-condo-boards"],
+                ["Landlords", "/landlords"], ["Free estimate", "/free-estimate"],
+              ] },
+              { heading: "Guides", links: [
+                ["NYC sidewalk violation guide", "/blog/nyc-sidewalk-violation-guide"], ["How to remove a DOB violation", "/blog/how-to-remove-a-dob-violation"],
+                ["How to look up violations", "/blog/nyc-violation-lookup"], ["Why is my wall leaking?", "/blog/why-is-my-wall-leaking"],
+                ["How to check a contractor's license", "/blog/how-to-check-a-contractor-license-nyc"],
+              ] },
+            ].map((col) => (
+              <div key={col.heading}>
+                <h2 className="text-lg font-bold text-gray-900 mb-3">{col.heading}</h2>
+                <ul className="space-y-2">
+                  {col.links.map(([text, href]) => (
+                    <li key={href}><Link href={href} className="text-gray-700 underline underline-offset-2 hover:text-primary">{text}</Link></li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
 
         {/* ── BOROUGH FAQS (Visible in HTML) ─────────────────────────────── */}
         <section className="py-16 md:py-20 bg-white border-t border-gray-200">

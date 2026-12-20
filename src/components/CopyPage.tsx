@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
+import { pageImages } from "@/data/pageImages";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import PageCopySection from "@/components/PageCopySection";
@@ -10,11 +12,14 @@ const BASE_URL = "https://www.megacontractingnyc.com";
 
 export function copyMetadata(copy: PageCopy, type: "website" | "article" = "website"): Metadata {
   const url = `${BASE_URL}${copy.path}`;
+  const img = pageImages[copy.path];
+  const images = img ? [{ url: `${BASE_URL}${encodeURI(img.src)}`, width: 1200, height: 630, alt: img.alt }] : undefined;
   return {
     title: { absolute: copy.seoTitle },
     description: copy.metaDescription,
     alternates: { canonical: url },
-    openGraph: { title: copy.seoTitle, description: copy.metaDescription, url, siteName: business.name, locale: "en_US", type },
+    openGraph: { title: copy.seoTitle, description: copy.metaDescription, url, siteName: business.name, locale: "en_US", type, ...(images ? { images } : {}) },
+    ...(images ? { twitter: { card: "summary_large_image", title: copy.seoTitle, description: copy.metaDescription, images: images.map((i) => i.url) } } : {}),
   };
 }
 
@@ -67,6 +72,19 @@ export default function CopyPage({ copy, crumbs, kind }: { copy: PageCopy; crumb
             ))}
           </ol>
         </nav>
+        {pageImages[copy.path] && (
+          <div className="max-w-3xl mx-auto px-4 sm:px-6 mt-6">
+            <Image
+              src={pageImages[copy.path].src}
+              alt={pageImages[copy.path].alt}
+              width={1200}
+              height={675}
+              priority
+              sizes="(max-width: 768px) 100vw, 768px"
+              className="w-full h-auto max-h-[420px] object-cover rounded-lg"
+            />
+          </div>
+        )}
         <PageCopySection copy={copy} showHeader />
       </div>
       <Footer />
