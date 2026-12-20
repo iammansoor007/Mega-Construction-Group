@@ -22,7 +22,7 @@ export const bathroomRenovationBronxPost: BlogPost = {
     "bathroom gut renovation",
     "waterproofing bronx"
   ],
-  featuredImage: "/assets/megabathroom.jpeg",
+  featuredImage: "/assets/stock/blog-bathroom-renovation-bronx-guide.jpg",
   imageAlt: "Luxury bathroom renovation and custom tile installation in Bronx NY",
   excerpt:
     "Planning a bathroom renovation bronx ny requires navigating DOB plumbing permits, co-op alteration agreements, old pre-war cast iron pipe replacements, and multi-layer waterproof membrane installations. Explore costs, timelines, and expert remodeling tips.",
@@ -30,7 +30,7 @@ export const bathroomRenovationBronxPost: BlogPost = {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
     license: "NYC DOB GC #NYC-2005-8942",
-    avatar: "https://images.unsplash.com/photo-1541888946425-d81bb1930060?q=60&w=150&auto=format&fit=crop"
+    avatar: "/android-chrome-192x192.png"
   },
   keyTakeaways: [
     {

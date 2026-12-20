@@ -23,7 +23,7 @@ export const brickPointingCostNycPost: BlogPost = {
     "chimney repair bronx",
     "brick repair bronx"
   ],
-  featuredImage: "/assets/brickpointingmega.jpg",
+  featuredImage: "/assets/stock/blog-brick-pointing-cost-nyc.jpg",
   imageAlt: "Master mason executing precision brick pointing and mortar joint raking in NYC",
   excerpt:
     "Understanding brick pointing cost nyc requires comparing true repointing versus cosmetic tuckpointing, analyzing scaffolding and access expenses, and selecting vapor-permeable lime mortars tailored to historic New York brownstone and pre-war brick facades.",
@@ -31,7 +31,7 @@ export const brickPointingCostNycPost: BlogPost = {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
     license: "NYC DOB GC #NYC-2005-8942",
-    avatar: "https://images.unsplash.com/photo-1541888946425-d81bb1930060?q=60&w=150&auto=format&fit=crop"
+    avatar: "/android-chrome-192x192.png"
   },
   keyTakeaways: [
     {

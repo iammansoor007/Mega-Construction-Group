@@ -28,7 +28,7 @@ export const stuccoVsEifsPost: BlogPost = {
   readTime: "7 min read",
   primaryKeyword: "stucco vs eifs",
   supportingKeywords: ["stucco vs dryvit", "eifs repair nyc", "how to tell stucco from eifs", "synthetic stucco", "stucco repair nyc"],
-  featuredImage: "/assets/eifsstucco.jpg",
+  featuredImage: "/assets/stock/blog-stucco-vs-eifs.jpg",
   imageAlt: "Close-up of an EIFS wall section beside traditional cement stucco on an NYC home",
   excerpt: "They look alike from the sidewalk, but traditional stucco and EIFS are built differently, fail differently and are repaired differently. Here is how to tell them apart.",
   keyTakeaways: [
@@ -158,7 +158,7 @@ export const brownstonePatchVsRefacePost: BlogPost = {
   readTime: "6 min read",
   primaryKeyword: "brownstone patch vs full reface",
   supportingKeywords: ["brownstone refacing", "brownstone resurfacing", "brownstone patching", "brownstone facade repair"],
-  featuredImage: "/assets/facaderestoreation.jpg",
+  featuredImage: "/assets/stock/blog-brownstone-patch-vs-reface.jpg",
   imageAlt: "Mason refacing a brownstone facade on an NYC rowhouse",
   excerpt: "Patching fixes isolated damage. Refacing rebuilds the whole face when failure is widespread. Here is how the choice is made.",
   keyTakeaways: [
@@ -217,7 +217,7 @@ export const whenToRepointBrickPost: BlogPost = {
   readTime: "6 min read",
   primaryKeyword: "signs brick needs pointing",
   supportingKeywords: ["when to repoint brick", "brick pointing nyc", "mortar crumbling", "best time to repoint", "tuckpointing signs"],
-  featuredImage: "/assets/brickpointingmega.jpg",
+  featuredImage: "/assets/stock/blog-when-to-repoint-brick.jpg",
   imageAlt: "Eroded mortar joints on an NYC brick wall that need repointing",
   excerpt: "Mortar is meant to wear out before the brick does. Here is how to tell when yours has, and when in the year to fix it.",
   keyTakeaways: [
@@ -275,7 +275,7 @@ export const whyIsMyWallLeakingPost: BlogPost = {
   readTime: "7 min read",
   primaryKeyword: "why is my wall leaking",
   supportingKeywords: ["water coming through brick wall", "wall leak when it rains", "exterior wall waterproofing nyc", "leak detection nyc", "masonry leak"],
-  featuredImage: "/assets/waterproofingmega.jpg",
+  featuredImage: "/assets/stock/blog-why-is-my-wall-leaking.jpg",
   imageAlt: "Water stain on an interior wall below a window in an NYC apartment",
   excerpt: "Water rarely comes in where the stain appears. Here are the most common sources of wall leaks in NYC buildings and how to find the real one.",
   keyTakeaways: [

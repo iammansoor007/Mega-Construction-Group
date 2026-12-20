@@ -24,7 +24,7 @@ export const caulkingContractorsNycPost: BlogPost = {
     "expansion joint sealant",
     "window leak repair"
   ],
-  featuredImage: "/assets/facaderestoreation.jpg",
+  featuredImage: "/assets/stock/blog-caulking-contractors-nyc-guide.jpg",
   imageAlt: "Commercial high-rise window and facade caulking replacement in New York City",
   excerpt:
     "Partnering with experienced caulking contractors new york ny protects commercial and residential buildings from water infiltration, drafts, and energy loss by replacing failed window perimeter seals, masonry expansion joints, and precast panel sealants with high-performance elastomeric silicones.",
@@ -32,7 +32,7 @@ export const caulkingContractorsNycPost: BlogPost = {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
     license: "NYC DOB GC #NYC-2005-8942",
-    avatar: "https://images.unsplash.com/photo-1541888946425-d81bb1930060?q=60&w=150&auto=format&fit=crop"
+    avatar: "/android-chrome-192x192.png"
   },
   keyTakeaways: [
     {

@@ -23,7 +23,7 @@ export const basementRenovationNycPost: BlogPost = {
     "basement waterproofing contractors nyc",
     "legal basement apartment"
   ],
-  featuredImage: "/assets/basementrenovation.webp",
+  featuredImage: "/assets/stock/blog-basement-renovation-nyc-guide.jpg",
   imageAlt: "Finished modern basement renovation and family recreation room in New York City",
   excerpt:
     "Executing a successful basement renovation nyc requires property owners to resolve subgrade groundwater moisture first, understand the crucial legal distinction between a basement and an unrentable cellar under NYC Housing Maintenance Code, ensure minimum ceiling heights, and select mold-resistant finishes.",
@@ -31,7 +31,7 @@ export const basementRenovationNycPost: BlogPost = {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
     license: "NYC DOB GC #NYC-2005-8942",
-    avatar: "https://images.unsplash.com/photo-1541888946425-d81bb1930060?q=60&w=150&auto=format&fit=crop"
+    avatar: "/android-chrome-192x192.png"
   },
   keyTakeaways: [
     {

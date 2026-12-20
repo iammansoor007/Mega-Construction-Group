@@ -25,7 +25,7 @@ export const localLaw11Post: BlogPost = {
     "parapet wall repair bronx",
     "brick pointing bronx"
   ],
-  featuredImage: "/assets/facaderestoreation.jpg",
+  featuredImage: "/assets/stock/blog-local-law-11-nyc-fisp-guide.jpg",
   imageAlt: "Suspended scaffold rigging for local law 11 nyc facade inspection on multi-story building",
   excerpt:
     "Under local law 11 nyc, officially known as the Facade Inspection & Safety Program (FISP), owners of buildings taller than six stories must hire a Qualified Exterior Wall Inspector (QEWI) every five years to inspect exterior walls, submit a technical safety report to the Department of Buildings, and complete necessary structural repairs promptly.",
@@ -33,7 +33,7 @@ export const localLaw11Post: BlogPost = {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
     license: "NYC DOB GC #NYC-2005-8942",
-    avatar: "https://images.unsplash.com/photo-1541888946425-d81bb1930060?q=60&w=150&auto=format&fit=crop"
+    avatar: "/android-chrome-192x192.png"
   },
   keyTakeaways: [
     {

@@ -149,14 +149,14 @@ export const blogsData: Record<string, BlogPost> = {
       "brownstone renovation brooklyn",
       "home renovation costs nyc"
     ],
-    featuredImage: "/assets/updatedservicesassets/megafullhouserenovation1.jpeg",
+    featuredImage: "/assets/stock/blog-nyc-home-renovation-contractor-guide.jpg",
     imageAlt: "NYC home renovation contractor executing full brownstone structural remodel and luxury renovation",
     excerpt: "Hiring a home renovation contractor in NYC is not the same as hiring a handyman. From mandatory DOB Alteration permits and structural foundation underpinning to smart home MEP integration and luxury co-op board vetting, here is the complete 2026 guide to renovating in New York City.",
     author: {
       name: "Mega Contracting NY Group",
       role: "Licensed NYC General Contractor",
       license: "NYC DOB GC #NYC-2005-8942",
-      avatar: "https://images.unsplash.com/photo-1541888946425-d81bb1930060?q=60&w=150&auto=format&fit=crop"
+      avatar: "/android-chrome-192x192.png"
     },
     keyTakeaways: [
       {
@@ -521,14 +521,14 @@ export const blogsData: Record<string, BlogPost> = {
       "NYC roofing cost per square foot",
       "emergency roof leak repair New York"
     ],
-    featuredImage: "/assets/updatedservicesassets/megaflatroofreal1.jpeg",
+    featuredImage: "/assets/stock/blog-nyc-roof-replacement-dob-code-local-law-97-guide.jpg",
     imageAlt: "Commercial flat roof replacement and TPO membrane installation in New York City by Mega Contracting NY Group",
     excerpt: "Replacing a roof in New York City is unlike roofing anywhere else. From navigating NYC Department of Buildings (DOB) work permits to complying with Local Law 97 continuous insulation mandates, here is what property owners and managers need to know before executing a complete roof replacement.",
     author: {
       name: "Mega Contracting NY Group",
       role: "Licensed General Contractor Team",
       license: "NYC General Contractor #NYC-2005-8942",
-      avatar: "https://images.unsplash.com/photo-1541888946425-d81bb1930060?q=60&w=150&auto=format&fit=crop"
+      avatar: "/android-chrome-192x192.png"
     },
     tableOfContents: [
       { id: "dob-permits", title: "1. When Is a DOB Permit Required for NYC Roof Replacement?" },

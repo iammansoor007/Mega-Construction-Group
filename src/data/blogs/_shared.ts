@@ -7,7 +7,7 @@ export const blogAuthor = {
   license: business.dcwpLicense
     ? `NYC DCWP License #${business.dcwpLicense}`
     : `NYC DOB ${business.licenseLines[0]?.number ?? ""}`.trim(),
-  avatar: "https://images.unsplash.com/photo-1541888946425-d81bb1930060?q=60&w=150&auto=format&fit=crop",
+  avatar: "/android-chrome-192x192.png",
 };
 
 /** Inline link in the same style the existing posts use inside paragraphs. */

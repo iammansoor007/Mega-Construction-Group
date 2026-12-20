@@ -22,7 +22,7 @@ export const fireEscapePaintingNycPost: BlogPost = {
     "fire escape contractor",
     "fire escape restoration"
   ],
-  featuredImage: "/assets/fireexitmega.jpg",
+  featuredImage: "/assets/stock/blog-fire-escape-painting-nyc-guide.jpg",
   imageAlt: "Restored black enamel steel fire escape with new drop ladder and cantilever brackets in NYC",
   excerpt:
     "Professional fire escape painting nyc requires thorough mechanical wire-brush scraping, chemical rust converter treatment, structural bolt inspection, rust-inhibitive primer application, and heavy-duty enamel coating to satisfy NYC Department of Buildings and Housing Maintenance safety mandates.",
@@ -30,7 +30,7 @@ export const fireEscapePaintingNycPost: BlogPost = {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
     license: "NYC DOB GC #NYC-2005-8942",
-    avatar: "https://images.unsplash.com/photo-1541888946425-d81bb1930060?q=60&w=150&auto=format&fit=crop"
+    avatar: "/android-chrome-192x192.png"
   },
   keyTakeaways: [
     {

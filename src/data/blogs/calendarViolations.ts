@@ -24,7 +24,7 @@ export const nycSidewalkViolationGuidePost: BlogPost = {
   readTime: "7 min read",
   primaryKeyword: "who is responsible for sidewalk repair in nyc",
   supportingKeywords: ["nyc sidewalk violation", "dot sidewalk violation", "sidewalk violation fine nyc", "how to dismiss sidewalk violation", "sidewalk repair permit nyc"],
-  featuredImage: "/assets/sidewalkviolationremoval.jpg",
+  featuredImage: "/assets/stock/blog-nyc-sidewalk-violation-guide.jpg",
   imageAlt: "Replaced concrete sidewalk flags in front of an NYC home after a DOT violation",
   excerpt: "In New York City the property owner pays to repair the sidewalk next to their property. A DOT violation carries no fine, but after 75 days the City can do the work and bill you. Here is how to clear it.",
   keyTakeaways: [
@@ -424,7 +424,7 @@ export const checkContractorLicensePost: BlogPost = {
   readTime: "6 min read",
   primaryKeyword: "how to check a contractor license nyc",
   supportingKeywords: ["dcwp home improvement license lookup", "nyc contractor license check", "dob general contractor registration", "licensed and insured contractor nyc"],
-  featuredImage: "/assets/general-contracting.jpg",
+  featuredImage: "/assets/stock/blog-how-to-check-a-contractor-license-nyc.jpg",
   imageAlt: "Homeowner verifying a contractor's license before signing in NYC",
   excerpt: "In NYC, most home improvement contractors must hold a DCWP license, and some work also needs DOB registration or a licensed trade. Here is how to check before you sign.",
   keyTakeaways: [

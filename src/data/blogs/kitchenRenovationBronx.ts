@@ -22,7 +22,7 @@ export const kitchenRenovationBronxPost: BlogPost = {
     "co-op kitchen renovation",
     "bathroom renovation bronx"
   ],
-  featuredImage: "/assets/kitchen-bath.jpg",
+  featuredImage: "/assets/stock/blog-kitchen-renovation-bronx-guide.jpg",
   imageAlt: "High-end luxury kitchen renovation with custom shaker cabinets and quartz countertops in Bronx NY",
   excerpt:
     "A successful kitchen renovation bronx ny requires balancing DOB work permits, co-op board approvals, 200-amp electrical panel upgrades, gas-to-induction conversions, and custom cabinetry lead times. Plan your budget, layout, and timeline with confidence.",
@@ -30,7 +30,7 @@ export const kitchenRenovationBronxPost: BlogPost = {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
     license: "NYC DOB GC #NYC-2005-8942",
-    avatar: "https://images.unsplash.com/photo-1541888946425-d81bb1930060?q=60&w=150&auto=format&fit=crop"
+    avatar: "/android-chrome-192x192.png"
   },
   keyTakeaways: [
     {

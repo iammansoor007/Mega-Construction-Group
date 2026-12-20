@@ -88,7 +88,7 @@ export const treeRootSidewalkPost: BlogPost = {
   readTime: "5 min read",
   primaryKeyword: "nyc sidewalk repair due to tree roots",
   supportingKeywords: ["trees and sidewalks program nyc", "tree root sidewalk damage", "who fixes sidewalk tree roots nyc", "sidewalk violation tree"],
-  featuredImage: "/assets/sidewalkrepairreal.jpg",
+  featuredImage: "/assets/stock/blog-tree-root-sidewalk-damage-nyc.jpg",
   imageAlt: "Sidewalk flags lifted by street tree roots in front of an NYC house",
   excerpt: "If a City street tree lifted your sidewalk, you may not have to pay. Here is when the City covers it and what to do if your notice includes other defects.",
   keyTakeaways: [
@@ -146,7 +146,7 @@ export const paversVsConcretePost: BlogPost = {
   readTime: "6 min read",
   primaryKeyword: "pavers vs concrete patio",
   supportingKeywords: ["paver patio nyc", "concrete patio nyc", "bluestone patio", "backyard patio queens", "patio installation nyc"],
-  featuredImage: "/assets/megapaversinstallation.jpg",
+  featuredImage: "/assets/stock/blog-pavers-vs-concrete-patio.jpg",
   imageAlt: "Paver patio next to a poured concrete slab in an NYC backyard",
   excerpt: "Pavers cost more up front but can be lifted and relaid. Concrete costs less but cracks are harder to hide. Here is how to choose for an NYC yard.",
   keyTakeaways: [

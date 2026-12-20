@@ -23,7 +23,7 @@ export const foundationRepairNycPost: BlogPost = {
     "waterproofing bronx",
     "basement renovation bronx"
   ],
-  featuredImage: "/assets/foundationwork.jpg",
+  featuredImage: "/assets/stock/blog-structural-foundation-repair-new-york.jpg",
   imageAlt: "Structural foundation repair, underpinning pit excavation, and basement wall reinforcement in New York",
   excerpt:
     "Recognizing when your building needs structural foundation repair new york is critical to preventing progressive wall failure, differential settlement, and severe building code violations. Learn diagnostic signs, underpinning methods, DOB permit requirements, and typical repair costs.",
@@ -31,7 +31,7 @@ export const foundationRepairNycPost: BlogPost = {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
     license: "NYC DOB GC #NYC-2005-8942",
-    avatar: "https://images.unsplash.com/photo-1541888946425-d81bb1930060?q=60&w=150&auto=format&fit=crop"
+    avatar: "/android-chrome-192x192.png"
   },
   keyTakeaways: [
     {

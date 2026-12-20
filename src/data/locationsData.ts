@@ -90,7 +90,7 @@ export const locationsData: Record<string, BoroughData> = {
         answer: "We typically pull required NYC DOT permits within 24 to 48 hours, complete the concrete demo and re-pour in 1 to 2 days, and submit dismissal paperwork for official inspection sign-off."
       }
     ],
-    image: "/assets/updatedservicesassets/megashingleroofingsupereal1.jpeg"
+    image: "/assets/stock/loc-bronx.jpg"
   },
 
   "brooklyn": {
@@ -144,7 +144,7 @@ export const locationsData: Record<string, BoroughData> = {
         answer: "A complete structural stoop restoration typically requires 2 to 3 weeks, including demo of spalled layers, structural concrete patching, mesh reinforcement, and multi-layer brownstone finish application."
       }
     ],
-    image: "/assets/updatedservicesassets/megabrickworkgridningpoiting.jpeg"
+    image: "/assets/stock/loc-brooklyn.jpg"
   },
 
   "manhattan": {
@@ -197,7 +197,7 @@ export const locationsData: Record<string, BoroughData> = {
         answer: "Yes. We coordinate engineered scaffolding drawings, DOT street permits, and DOB filing for all supported scaffold and sidewalk shed installations."
       }
     ],
-    image: "/assets/ernie-journeys-r5WU0B6OUws-unsplash.jpg"
+    image: "/assets/stock/loc-manhattan.jpg"
   },
 
   "queens": {
@@ -250,7 +250,7 @@ export const locationsData: Record<string, BoroughData> = {
         answer: "Yes. We handle the entire DOT sidewalk violation dismissal process from street opening permits to official sign-off inspection."
       }
     ],
-    image: "/assets/megastuccorestoreation1.jpg"
+    image: "/assets/stock/loc-queens.jpg"
   },
 
   "staten-island": {
@@ -303,6 +303,6 @@ export const locationsData: Record<string, BoroughData> = {
         answer: "Yes. We pour reinforced concrete and install engineered structural block retaining walls with integrated gravel backfill and drainage weeping."
       }
     ],
-    image: "/assets/updatedservicesassets/megafullhouserenovation1.jpeg"
+    image: "/assets/stock/loc-staten-island.jpg"
   }
 };

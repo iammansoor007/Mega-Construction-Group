@@ -74,7 +74,7 @@ export default function DetailClient({ categoryId, slug }: { categoryId: string;
     : fallbackGallery;
 
   const portfolioAvatars = subCategory.portfolioAvatars || [
-    "https://images.unsplash.com/photo-1541888946425-d81bb1930060?q=60&w=100&auto=format&fit=crop",
+    "/android-chrome-192x192.png",
     "https://images.unsplash.com/photo-1590644365607-1c5a519a7a37?q=60&w=100&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1581094288338-2314dddb7ecc?q=60&w=100&auto=format&fit=crop"
   ];

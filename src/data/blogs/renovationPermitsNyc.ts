@@ -22,7 +22,7 @@ export const renovationPermitsNycPost: BlogPost = {
     "alteration permit",
     "who can file a DOB permit"
   ],
-  featuredImage: "/assets/dobviolationremoval.jpg",
+  featuredImage: "/assets/stock/blog-renovation-permits-nyc-dob.jpg",
   imageAlt: "NYC Department of Buildings renovation work permit documentation and architectural plans",
   excerpt:
     "Navigating renovation permits nyc requires property owners to understand which construction scopes mandate Department of Buildings approval, distinguish minor cosmetic repairs from structural alterations, and partner with licensed, DOB-compliant contractors to avoid Stop Work Orders.",
@@ -30,7 +30,7 @@ export const renovationPermitsNycPost: BlogPost = {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
     license: "NYC DOB GC #NYC-2005-8942",
-    avatar: "https://images.unsplash.com/photo-1541888946425-d81bb1930060?q=60&w=150&auto=format&fit=crop"
+    avatar: "/android-chrome-192x192.png"
   },
   keyTakeaways: [
     {

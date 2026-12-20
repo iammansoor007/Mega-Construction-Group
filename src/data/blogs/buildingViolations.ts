@@ -24,7 +24,7 @@ export const buildingViolationsPost: BlogPost = {
     "sidewalk violation bronx",
     "dot violation removal nyc"
   ],
-  featuredImage: "/assets/dobviolationremoval.jpg",
+  featuredImage: "/assets/stock/blog-nyc-building-violations-dob-removal.jpg",
   imageAlt: "NYC Department of Buildings violation removal inspection and certificate of correction process",
   excerpt:
     "Resolving nyc building violations requires property owners to understand whether they face a DOB administrative notice, an ECB summons, or a DOT sidewalk order, perform physical corrective work through licensed contractors, and file a formal Certificate of Correction with the NYC Department of Buildings.",
@@ -32,7 +32,7 @@ export const buildingViolationsPost: BlogPost = {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
     license: "NYC DOB GC #NYC-2005-8942",
-    avatar: "https://images.unsplash.com/photo-1541888946425-d81bb1930060?q=60&w=150&auto=format&fit=crop"
+    avatar: "/android-chrome-192x192.png"
   },
   keyTakeaways: [
     {

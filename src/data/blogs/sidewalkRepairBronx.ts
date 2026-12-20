@@ -23,7 +23,7 @@ export const sidewalkRepairBronxPost: BlogPost = {
     "sidewalk replacement bronx",
     "dot violation removal nyc"
   ],
-  featuredImage: "/assets/sidewalkrepairreal.jpg",
+  featuredImage: "/assets/stock/blog-sidewalk-repair-bronx-who-pays.jpg",
   imageAlt: "Concrete sidewalk repair and NYC DOT violation removal crew in the Bronx",
   excerpt:
     "Under NYC Administrative Code § 7-210, property owners are legally liable for maintaining adjacent sidewalks. Learn who pays for sidewalk repair bronx ny, how DOT violation orders function, and how to clear municipal flags with licensed concrete replacement.",
@@ -31,7 +31,7 @@ export const sidewalkRepairBronxPost: BlogPost = {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
     license: "NYC DOB GC #NYC-2005-8942",
-    avatar: "https://images.unsplash.com/photo-1541888946425-d81bb1930060?q=60&w=150&auto=format&fit=crop"
+    avatar: "/android-chrome-192x192.png"
   },
   keyTakeaways: [
     {
