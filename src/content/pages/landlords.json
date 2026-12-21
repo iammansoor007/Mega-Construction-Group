@@ -1,0 +1,321 @@
+{
+  "path": "/landlords",
+  "seoTitle": "Landlord Contractor NYC | Repairs, Turnovers, Violations",
+  "metaDescription": "An NYC contractor for landlords: unit turnovers, leaks, roofs, sidewalks and violation corrections, with written prices and documentation.",
+  "h1": "A Contractor for NYC Landlords",
+  "primaryKeyword": "landlord contractor nyc",
+  "intro": "Small and mid-size landlords need repairs done right the first time and violations closed before they cost money. We handle the building work, from turnovers to roofs and sidewalks, with written prices and photo records.",
+  "blocks": [
+    {
+      "h2": "What landlords need from a contractor",
+      "paragraphs": [
+        "Quick turnarounds between tenants, leaks fixed at the source, violations corrected and documented, and prices in writing before work starts."
+      ]
+    },
+    {
+      "h2": "Services requested most",
+      "links": [
+        {
+          "text": "Apartment painting",
+          "href": "/services/painting/apartment-painting"
+        },
+        {
+          "text": "Plaster repair",
+          "href": "/services/painting/plaster-repair"
+        },
+        {
+          "text": "Leak detection",
+          "href": "/services/waterproofing/leak-detection"
+        },
+        {
+          "text": "Roof leak repair",
+          "href": "/services/roofing-services/roof-leakage-repair"
+        },
+        {
+          "text": "Sidewalk violation removal",
+          "href": "/services/concrete-services/sidewalk-violation-removal"
+        },
+        {
+          "text": "DOB violation removal",
+          "href": "/services/concrete-services/dob-violation-removal"
+        }
+      ]
+    },
+    {
+      "h2": "Rules that affect rental work",
+      "list": [
+        {
+          "label": "Lead paint:",
+          "text": "NYC Local Law 1 and the EPA's RRP rule set lead-safe requirements for work disturbing paint in many older rental buildings."
+        },
+        {
+          "label": "HPD:",
+          "text": "housing maintenance violations such as leaks and mold are issued by HPD and recorded separately from DOB."
+        },
+        {
+          "label": "Sidewalks:",
+          "text": "the owner is responsible, with a 75-day window after a DOT violation."
+        }
+      ],
+      "links": [
+        {
+          "text": "How to look up violations",
+          "href": "/blog/nyc-violation-lookup"
+        }
+      ]
+    },
+    {
+      "h2": "Request a price",
+      "links": [
+        {
+          "text": "Request a price",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "h2": "Turnover checklist we work through",
+      "list": [
+        {
+          "text": "Patch and paint walls and ceilings, with lead-safe work in older buildings."
+        },
+        {
+          "text": "Check windows open, lock and accept window guards."
+        },
+        {
+          "text": "Fix doors, locks and smoke and CO detector mounting points."
+        },
+        {
+          "text": "Look for leaks under sinks and around tubs."
+        },
+        {
+          "text": "Refinish or replace worn floors."
+        }
+      ]
+    },
+    {
+      "h2": "Small buildings, big obligations",
+      "paragraphs": [
+        "A three- or six-family building in Bushwick, Sunset Park or the Bronx carries many of the same obligations as a large one: HPD maintenance, lead paint rules, window guards, the sidewalk out front, and the roof. Owners who self-manage often learn about these one violation at a time. We help by fixing conditions properly and keeping records you can show an inspector or a tenant's lawyer."
+      ]
+    },
+    {
+      "h2": "When a violation arrives",
+      "steps": [
+        {
+          "text": "Send us the notice."
+        },
+        {
+          "text": "We inspect and explain what the condition is."
+        },
+        {
+          "text": "Repair with any permit needed."
+        },
+        {
+          "text": "You get photos and invoices for certification."
+        }
+      ]
+    },
+    {
+      "h2": "Leaks between units",
+      "paragraphs": [
+        "A leak from one apartment to another is often a failed tub seal, a toilet wax ring, or a roof or facade issue. Finding the actual source stops the repeat calls and the repeat ceiling repairs."
+      ]
+    },
+    {
+      "h2": "Keeping repairs ahead of complaints",
+      "paragraphs": [
+        "Most HPD complaints start with something small that a tenant asked about twice. A dripping ceiling or a door that will not latch becomes a violation once a tenant calls 311. A short walk through the common areas every few months, plus a reliable way for tenants to report problems, prevents most of that. We can do those walks and give you a list priced by item."
+      ]
+    },
+    {
+      "h2": "Annual items worth scheduling",
+      "list": [
+        {
+          "label": "Roof and drains",
+          "text": "Clear drains and check flashing before fall leaves and winter storms."
+        },
+        {
+          "label": "Smoke and carbon monoxide detectors",
+          "text": "Check every unit; replace as required by law."
+        },
+        {
+          "label": "Window guards",
+          "text": "Check and install where tenants with young children require them."
+        },
+        {
+          "label": "Self-closing doors",
+          "text": "Apartment entry doors and stair doors must close and latch on their own."
+        },
+        {
+          "label": "Sidewalk and stoop",
+          "text": "Trip hazards in front of the building are the owner's responsibility."
+        }
+      ]
+    },
+    {
+      "h2": "Pricing for small buildings",
+      "paragraphs": [
+        "Owners of three- to twenty-unit buildings often get passed over by large contractors. We price small jobs, and we bundle them: one visit for a stair tread, a window lock and a ceiling patch costs less than three separate trips. Ask for a bundled price when you have a list."
+      ]
+    },
+    {
+      "h2": "After a tenant moves out",
+      "steps": [
+        {
+          "label": "Walk-through",
+          "text": "Photos of every room on the day of move-out."
+        },
+        {
+          "label": "List and price",
+          "text": "Paint, flooring, fixtures and anything needed by code."
+        },
+        {
+          "label": "Lead check",
+          "text": "Older buildings: required lead-safe turnover work where applicable."
+        },
+        {
+          "label": "Work",
+          "text": "Usually finished in a defined number of days agreed in the price."
+        },
+        {
+          "label": "Final photos",
+          "text": "So you have records for the next tenant."
+        }
+      ]
+    },
+    {
+      "h2": "Records that protect you",
+      "paragraphs": [
+        "Keep dated photos and invoices for every repair in each apartment. If a tenant disputes a repair, or HPD asks when a condition was fixed, a folder by unit answers the question in minutes. We send our closeout photos in a format you can file by apartment number."
+      ]
+    },
+    {
+      "h2": "Emergency repairs at rental buildings",
+      "paragraphs": [
+        "Some conditions cannot wait for a written price: a leak through a light fixture, a collapsed ceiling or a broken entrance door. We stop the immediate problem, take photos, and send a price for the permanent repair the next day. You keep records for the tenant file and, if needed, the insurer."
+      ]
+    },
+    {
+      "h2": "What tenants tend to report first",
+      "list": [
+        {
+          "label": "Water",
+          "text": "Stains, drips and wet floors."
+        },
+        {
+          "label": "Doors and locks",
+          "text": "Front door, mailbox and apartment locks."
+        },
+        {
+          "label": "Heat",
+          "text": "Cold radiators, which go straight to your heating contractor."
+        },
+        {
+          "label": "Pests",
+          "text": "Gaps around pipes that let mice in."
+        }
+      ]
+    },
+    {
+      "h2": "Two- to four-family houses",
+      "paragraphs": [
+        "Owners who live in one unit and rent the others have a foot on each side. They hear about every leak and also pay for every repair. For these buildings we often combine work into one visit a season and keep the cost per trip down. We also flag anything an HPD inspector would note if a tenant complained, so you can fix it on your schedule rather than theirs."
+      ]
+    },
+    {
+      "h2": "Getting ready for an HPD inspection",
+      "paragraphs": [
+        "If you know an inspector is coming, walk the apartments and public areas with the complaint list in hand. Fix what you can beforehand and keep proof. An inspector who finds the condition already corrected may not write it up. We can do that pre-inspection walk with you and repair what can be done in the time available."
+      ]
+    },
+    {
+      "h2": "Records to keep for each apartment",
+      "list": [
+        {
+          "label": "Lease and move-in photos",
+          "text": "Condition at the start."
+        },
+        {
+          "label": "Repairs",
+          "text": "Dated invoices and photos."
+        },
+        {
+          "label": "Notices",
+          "text": "Any access letters and responses."
+        },
+        {
+          "label": "Lead and window guard forms",
+          "text": "Annual notices where required."
+        }
+      ]
+    },
+    {
+      "h2": "Winter checklist for small rental buildings",
+      "paragraphs": [
+        "Before the first freeze, check that hose bibs are shut off and drained, roof drains are clear, basement windows are closed and pipes in unheated areas are insulated. Frozen pipes are among the costliest calls a landlord gets in January, and almost all of them could have been avoided in November.",
+        "Snow and ice on the sidewalk are the owner's responsibility under city rules. Line up who clears it before the first storm, and keep salt on site."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you work between tenants on short notice?",
+      "answer": "Tell us the move-out and move-in dates and we will say what fits."
+    },
+    {
+      "question": "Do you handle HPD violations?",
+      "answer": "We correct the physical conditions behind them and document the work."
+    },
+    {
+      "question": "Can you work while a tenant is in place?",
+      "answer": "Yes, with notice and access arranged."
+    },
+    {
+      "question": "Do you fix lead-paint violations?",
+      "answer": "We do lead-safe repair work with certified workers."
+    },
+    {
+      "question": "Can you price yearly roof checks?",
+      "answer": "Yes."
+    },
+    {
+      "question": "Do you install window guards?",
+      "answer": "Ask us; some landlords use specialist installers."
+    },
+    {
+      "question": "Can you handle a single apartment repair?",
+      "answer": "Yes. We take small jobs, and they are often how a longer working relationship starts."
+    },
+    {
+      "question": "Do you work in rent-stabilized buildings?",
+      "answer": "Yes. If you are planning improvements that may affect rents, talk to your attorney about the rules; we provide the invoices and records."
+    },
+    {
+      "question": "Can you meet a tenant at the apartment if I am not available?",
+      "answer": "Yes, with your written permission and the tenant's agreement on the time."
+    },
+    {
+      "question": "Will you deal with my tenants directly?",
+      "answer": "If you want us to, yes. Many landlords prefer we schedule access through them; either works."
+    },
+    {
+      "question": "Do you repair stoops and front steps on rental buildings?",
+      "answer": "Yes. Loose treads, cracked brownstone and wobbly railings at the entrance are common tenant complaints, and we price them as their own line so you can schedule them separately."
+    }
+  ],
+  "related": [
+    {
+      "text": "Property managers",
+      "href": "/property-managers"
+    },
+    {
+      "text": "Co-op and condo boards",
+      "href": "/co-op-condo-boards"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Lead statements: NYC LL1 of 2004 / EPA RRP. HPD statements: NYC HPD.",
+    "Window guard and smoke/CO detector landlord duties: confirm with DOHMH/HPD."
+  ]
+}

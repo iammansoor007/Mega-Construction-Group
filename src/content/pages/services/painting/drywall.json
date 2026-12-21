@@ -1,0 +1,223 @@
+{
+  "path": "/services/painting/drywall",
+  "parent": {
+    "name": "Painting",
+    "href": "/services/painting"
+  },
+  "seoTitle": "Drywall Installation and Repair NYC | Taping, Finishing",
+  "metaDescription": "Drywall installation, repair, taping and finishing in NYC apartments and homes: new walls, water-damage patches and fire-rated assemblies, ready for paint.",
+  "h1": "Drywall Installation and Repair in NYC",
+  "primaryKeyword": "drywall installation nyc",
+  "intro": "We hang, tape and finish drywall for renovations and repair holes, cracks and water damage so walls are ready for paint.",
+  "blocks": [
+    {
+      "h2": "Services",
+      "list": [
+        {
+          "text": "New walls and ceilings."
+        },
+        {
+          "text": "Patch and hole repair."
+        },
+        {
+          "text": "Water-damage replacement after the leak is fixed."
+        },
+        {
+          "text": "Fire-rated assemblies where required."
+        }
+      ]
+    },
+    {
+      "h2": "Drywall problems we fix",
+      "list": [
+        {
+          "text": "Ceiling patches sagging after a leak from upstairs."
+        },
+        {
+          "text": "Cracked tape joints at corners and ceilings."
+        },
+        {
+          "text": "Nail pops in newer walls."
+        },
+        {
+          "text": "Holes from plumbing or electrical access."
+        },
+        {
+          "text": "Walls that show every joint under raking light."
+        }
+      ]
+    },
+    {
+      "h2": "Board types",
+      "paragraphs": [
+        "Regular gypsum board goes on most walls and ceilings. Moisture-resistant board is used near kitchens and laundry; cement board or a waterproofed board goes behind tile in showers. Type X fire-rated board builds rated assemblies, such as walls between apartments, around boiler rooms and in corridors, where the code calls for them. Sound walls between units may add resilient channel and insulation."
+      ]
+    },
+    {
+      "h2": "Finish levels",
+      "paragraphs": [
+        "Drywall is taped and finished to different levels. A wall that will get flat paint under normal light can be a standard level. Walls with glossy paint, critical lighting or window glare need a skim coat over the whole surface so joints do not show."
+      ]
+    },
+    {
+      "h2": "Hanging and finishing",
+      "steps": [
+        {
+          "text": "Frame or check studs and blocking."
+        },
+        {
+          "text": "Hang board with staggered joints and correct fasteners."
+        },
+        {
+          "text": "Tape, then apply two or three coats of compound."
+        },
+        {
+          "text": "Sand, check under light, and prime."
+        }
+      ]
+    },
+    {
+      "h2": "Drywall cost factors",
+      "paragraphs": [
+        "Area, ceiling height, fire-rated or sound requirements, finish level, and whether old plaster has to come down first."
+      ]
+    },
+    {
+      "h2": "Interior finish pages",
+      "links": [
+        {
+          "text": "Painting services",
+          "href": "/services/painting"
+        },
+        {
+          "text": "Wallpaper installation",
+          "href": "/services/painting/wallpaper-installation"
+        },
+        {
+          "text": "Water damage repair",
+          "href": "/services/emergency-service/water-damage-restoration"
+        }
+      ]
+    },
+    {
+      "h2": "Small holes, medium holes, big holes",
+      "paragraphs": [
+        "A nail hole takes a swipe of compound. A doorknob hole needs a patch, either a self-adhesive mesh or a piece of board on backing strips, then three thin coats feathered wide. Bigger damage, like a section cut out for a plumber, gets the opening squared up, wood blocking screwed in behind, a new piece of board, and tape on every seam.",
+        "The mistake we see most is one thick coat of compound. It shrinks, cracks, and leaves a bump. Thin coats with drying time between them take longer and look right."
+      ]
+    },
+    {
+      "h2": "Drywall in prewar apartments",
+      "paragraphs": [
+        "Renovations in old buildings often mix new drywall with old plaster. A new wall against plaster rarely lines up flat because plaster walls are thicker, often by a quarter inch or more. Shimming the studs or choosing a thicker board brings the faces even so the transition does not show. At the joint where board meets plaster, we use setting compound and mesh because the two materials move differently.",
+        "Ceilings are another prewar issue. Some owners cover cracked plaster ceilings with thin board screwed through into the joists. That can work, but the screws need to find framing, not just lath, and fixtures and smoke detectors have to be extended to the new surface."
+      ]
+    },
+    {
+      "h2": "Corners, edges and beads",
+      "list": [
+        {
+          "label": "Outside corners.",
+          "text": "Metal or paper-faced bead protects corners from impact. Paper-faced bead resists cracking better in our experience."
+        },
+        {
+          "label": "Inside corners.",
+          "text": "Paper tape folded in the corner, one side finished at a time."
+        },
+        {
+          "label": "Where board meets tile or a tub.",
+          "text": "A small gap and flexible caulk instead of compound, so movement does not crack the joint."
+        },
+        {
+          "label": "Soffits and boxes around pipes.",
+          "text": "Framed square first. A crooked box looks crooked no matter how well it is taped."
+        }
+      ]
+    },
+    {
+      "h2": "Mold and wet board",
+      "paragraphs": [
+        "Wet gypsum loses strength and grows mold on its paper face. After a leak, we cut board back past the stained area and check the studs and insulation behind. If they are wet, they dry before anything closes up. Larger mold areas in NYC buildings can fall under Local Law 55 and its assessment and remediation rules in some rentals, which is something owners should confirm before work is scheduled. Small, clean replacements of wet board are part of a normal repair."
+      ]
+    },
+    {
+      "h2": "Sanding without coating the apartment",
+      "paragraphs": [
+        "Joint compound dust is fine and drifts everywhere. We close off the room with plastic and zipper doors, cover returns and vents, and sand with tools connected to a HEPA vacuum where we can. Wet sponging works for light touch-ups. At the end, surfaces get vacuumed and wiped, not just swept, because sweeping lifts the dust back into the air."
+      ]
+    },
+    {
+      "h2": "Soundproofing a shared wall",
+      "paragraphs": [
+        "Neighbor noise is one of the most common reasons apartment owners call about drywall. A single layer of board on studs passes voices easily. Adding mass helps: a second layer of board, sometimes with a damping compound between the layers, or a new wall on resilient channel or sound clips so the board is not screwed straight to the old framing. Insulation in the cavity absorbs some of the sound that does get in.",
+        "Leaks matter more than people think. Gaps at the floor, back-to-back outlets and openings around pipes let sound through regardless of how heavy the wall is. Sealing the perimeter with acoustic caulk and using putty pads behind outlet boxes closes those paths.",
+        "Results depend on where the noise comes from. Footsteps from upstairs travel through the structure, not the wall, and are much harder to fix. In co-ops and condos, any work on a shared wall usually goes through the building's alteration process, so check with your managing agent before planning a wall upgrade."
+      ]
+    },
+    {
+      "h2": "Access panels and future repairs",
+      "paragraphs": [
+        "Plumbing valves, cleanouts and junction boxes need to stay reachable after a wall closes. Instead of burying them, we frame and set a flush access panel that can be painted to match. It is far cheaper than cutting open a finished wall later. In bathrooms, a panel on the back side of a tub wall, often inside a closet, lets a plumber reach the valve without touching tile. Mark the location on your plans or photos before the board goes up."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Drywall or plaster repair?",
+      "answer": "In prewar buildings, sound plaster is usually repaired rather than replaced."
+    },
+    {
+      "question": "How long does drywall take to finish?",
+      "answer": "Compound needs drying time between coats, so taping and finishing take several days."
+    },
+    {
+      "question": "Can you patch a ceiling after a leak?",
+      "answer": "Yes, once the leak is fixed and the area is dry."
+    },
+    {
+      "question": "Do apartment walls need fire-rated board?",
+      "answer": "Walls between apartments and corridors are often rated. Requirements depend on the building."
+    },
+    {
+      "question": "Is drywall dust a problem?",
+      "answer": "We use dust control and clean daily."
+    },
+    {
+      "question": "Can drywall go over old plaster?",
+      "answer": "Sometimes, as a quicker alternative to removing cracked plaster."
+    },
+    {
+      "question": "Why does my new wall not line up with the old plaster?",
+      "answer": "Plaster walls are usually thicker than standard drywall. The framing gets shimmed or a thicker board used so the faces meet flat."
+    },
+    {
+      "question": "Can you just patch a small water-stained spot?",
+      "answer": "If the board is dry and firm, it can be sealed with a stain-blocking primer and painted. Soft or moldy board is cut out and replaced."
+    },
+    {
+      "question": "Do you texture ceilings?",
+      "answer": "We can match existing textures on repairs, though most NYC apartments have smooth ceilings and we usually keep them that way."
+    },
+    {
+      "question": "Will an extra layer of drywall stop my neighbor's noise?",
+      "answer": "It helps with airborne sound like voices and TV. Footstep noise from above travels through the structure and needs a different fix."
+    },
+    {
+      "question": "Can you add an access panel to an existing wall?",
+      "answer": "Yes. The opening is cut, framed and fitted with a flush panel that is painted to blend with the wall."
+    }
+  ],
+  "related": [
+    {
+      "text": "Plaster repair",
+      "href": "/services/painting/plaster-repair"
+    },
+    {
+      "text": "Interior painting",
+      "href": "/services/painting/interior-painting"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works."
+  ]
+}

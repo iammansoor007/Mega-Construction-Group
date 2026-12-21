@@ -1,0 +1,317 @@
+{
+  "path": "/services/emergency-service/fire-damage-restoration",
+  "parent": {
+    "name": "Emergency Services",
+    "href": "/services/emergency-service"
+  },
+  "seoTitle": "Fire Damage Restoration NYC | Repair and Rebuild",
+  "metaDescription": "Fire damage repair in NYC: securing the building, structural repairs and rebuilding after a fire, with documentation for insurance.",
+  "h1": "Fire Damage Restoration in NYC",
+  "primaryKeyword": "fire damage repair contractor nyc",
+  "intro": "After a fire, the building has to be made safe, then rebuilt. We board up and secure, remove damaged materials, carry out structural repairs and rebuild, with photos and scopes for your insurer.",
+  "blocks": [
+    {
+      "h2": "What happens first",
+      "steps": [
+        {
+          "text": "Secure the building: board-up and roof protection."
+        },
+        {
+          "text": "Document damage with photos for insurance."
+        },
+        {
+          "text": "Remove burned and water-damaged materials."
+        }
+      ]
+    },
+    {
+      "h2": "Rebuilding",
+      "paragraphs": [
+        "Structural repairs are designed by an engineer where needed, and DOB permits are filed before rebuilding. Smoke and soot cleaning specialists may be brought in for contents and odor."
+      ]
+    },
+    {
+      "h2": "Vacate orders",
+      "paragraphs": [
+        "If the City issued a vacate order, the required repairs must be completed before it can be lifted."
+      ]
+    },
+    {
+      "h2": "Fire damage beyond what burned",
+      "paragraphs": [
+        "Even a small kitchen fire spreads soot through the apartment and up stairwells. The water used to put it out soaks floors and ceilings below, sometimes through several stories in a walk-up. Heat can weaken joists and melt wiring in walls far from visible scorch marks. A full scope looks at all of this, not just the burned room."
+      ]
+    },
+    {
+      "h2": "What the rebuild often includes",
+      "list": [
+        {
+          "text": "Joists, rafters or studs sistered or replaced where charred."
+        },
+        {
+          "text": "Electrical rewiring by a licensed electrician."
+        },
+        {
+          "text": "New drywall or plaster, insulation and ceilings."
+        },
+        {
+          "text": "Floors, kitchens and bathrooms replaced."
+        },
+        {
+          "text": "Smoke sealing primers on surfaces that stay."
+        },
+        {
+          "text": "Roof repair where firefighters vented through it."
+        }
+      ]
+    },
+    {
+      "h2": "Insurance and paperwork",
+      "paragraphs": [
+        "Your adjuster writes their own estimate. We provide a line-item scope and photos, which the adjuster can compare to theirs. Differences in scope are common, and documentation helps resolve them. If the building got a DOB or HPD vacate order, the City needs to see the repairs before people move back."
+      ]
+    },
+    {
+      "h2": "After the fire department leaves",
+      "steps": [
+        {
+          "text": "Board up windows and doors and tarp the roof."
+        },
+        {
+          "text": "Photograph everything before anything is removed."
+        },
+        {
+          "text": "Remove debris and wet materials, and start drying."
+        },
+        {
+          "text": "Engineer inspects structure where heat or fire reached framing."
+        },
+        {
+          "text": "Permits filed for structural and electrical work."
+        },
+        {
+          "text": "Rebuild and close out inspections."
+        }
+      ]
+    },
+    {
+      "h2": "Emergency and rebuild pages",
+      "links": [
+        {
+          "text": "Water damage repair",
+          "href": "/services/emergency-service/water-damage-restoration"
+        },
+        {
+          "text": "Structural repairs",
+          "href": "/services/home-renovation/structural-repairs"
+        },
+        {
+          "text": "Demolition",
+          "href": "/services/home-renovation/demolition"
+        }
+      ]
+    },
+    {
+      "h2": "After the fire: securing the building",
+      "paragraphs": [
+        "Once the fire department releases the building, the first job is to make it safe and weather-tight. That can mean boarding windows, tarping the roof, shoring damaged structure and shutting off utilities. Water from firefighting can be as damaging as the fire, so drying starts early."
+      ]
+    },
+    {
+      "h2": "Typical fire repair items",
+      "list": [
+        {
+          "label": "Structure",
+          "text": "Charred joists and beams."
+        },
+        {
+          "label": "Roof",
+          "text": "Burned or vented roof sections."
+        },
+        {
+          "label": "Walls",
+          "text": "Smoke-damaged plaster and drywall."
+        },
+        {
+          "label": "Systems",
+          "text": "Wiring and plumbing."
+        },
+        {
+          "label": "Finishes",
+          "text": "Floors, doors and trim."
+        }
+      ]
+    },
+    {
+      "h2": "Documenting for the claim",
+      "paragraphs": [
+        "We photograph damage before removing it and keep records for the adjuster. Removing damaged material before the adjuster has seen it can complicate a claim, so we coordinate timing."
+      ]
+    },
+    {
+      "h2": "Smoke, soot and the rest of the building",
+      "paragraphs": [
+        "Smoke moves through ducts, shafts and the gaps around pipes. Apartments floors away from the fire can end up with soot on walls and inside closets. Soot needs the right cleaning method; a wet rag just smears it. Porous materials such as ceiling tile and insulation are usually replaced rather than cleaned."
+      ]
+    },
+    {
+      "h2": "Steps after a fire",
+      "list": [
+        {
+          "label": "Secure",
+          "text": "Board up, tarp, shore."
+        },
+        {
+          "label": "Assess",
+          "text": "Engineer reviews the structure where needed."
+        },
+        {
+          "label": "Document",
+          "text": "Photos for the insurer."
+        },
+        {
+          "label": "Clean out",
+          "text": "Remove damaged material."
+        },
+        {
+          "label": "Rebuild",
+          "text": "Structure, systems, finishes."
+        },
+        {
+          "label": "Sign off",
+          "text": "Inspections done, permits closed."
+        }
+      ]
+    },
+    {
+      "h2": "Structure after a fire",
+      "paragraphs": [
+        "Fire weakens wood and steel. Charred joists may need sistering or replacement, and steel that got very hot can lose strength. An engineer evaluates and specifies the fix."
+      ]
+    },
+    {
+      "h2": "Working with insurers and adjusters",
+      "paragraphs": [
+        "We prepare estimates in the detail adjusters expect, record hidden damage as walls open, and send updates. Some owners hire a public adjuster; we work with them as well."
+      ]
+    },
+    {
+      "h2": "Odors",
+      "paragraphs": [
+        "Smoke smell can hang on. Cleaning, sealing surfaces with an odor-blocking primer, and replacing the worst materials usually take care of it. Contents cleaning goes to specialty companies."
+      ]
+    },
+    {
+      "h2": "Apartments next to the fire",
+      "paragraphs": [
+        "In a multifamily building, the unit that burned is only part of the job. Units above get smoke and heat; units below get water from the hoses. Hallways need cleaning and sometimes new finishes. Each affected owner or tenant may have a separate insurer, which slows things down. We keep a clear record for each unit so the costs are assigned correctly."
+      ]
+    },
+    {
+      "h2": "Electrical and gas after a fire",
+      "paragraphs": [
+        "Utilities are usually shut off by the fire department or utility after a fire. Restoring them needs a licensed electrician and plumber, and for gas, the utility and often a DOB inspection. Wiring exposed to heat is usually replaced, not tested and reused."
+      ]
+    },
+    {
+      "h2": "What owners should do in the first days",
+      "list": [
+        {
+          "label": "Call the insurer",
+          "text": "Report the claim and get an adjuster assigned."
+        },
+        {
+          "label": "Secure the property",
+          "text": "Board-up and tarps to prevent more damage."
+        },
+        {
+          "label": "Document",
+          "text": "Photos before anything is moved."
+        },
+        {
+          "label": "Keep receipts",
+          "text": "For hotels, meals and emergency work."
+        }
+      ]
+    },
+    {
+      "h2": "Salvage versus replacement",
+      "paragraphs": [
+        "Not everything in a burned apartment is lost. Masonry walls, steel beams and some wood framing can often be cleaned and sealed. Plaster with light smoke staining can sometimes be cleaned and painted with a sealing primer. Materials that absorbed smoke or heat, like insulation, carpet and some ceilings, generally get replaced. Wood floors that got wet from firefighting may cup; whether they can be saved depends on how quickly they were dried. The adjuster and the contractor go through the space together to agree on what stays."
+      ]
+    },
+    {
+      "h2": "Temporary repairs",
+      "paragraphs": [
+        "Between the fire and the rebuild there can be weeks or months. Temporary roofs, boarded windows and shored floors need to hold up that long. We check temporary work after storms and keep the building secured against weather and trespassers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you work with my insurance adjuster?",
+      "answer": "We provide scopes and photos your adjuster can use."
+    },
+    {
+      "question": "Do you do smoke and odor cleaning?",
+      "answer": "We focus on the building repairs and coordinate specialists for cleaning."
+    },
+    {
+      "question": "How soon can rebuilding start?",
+      "answer": "After the insurer inspects and the structure is assessed. Securing the building happens right away."
+    },
+    {
+      "question": "Does smoke damage mean replacing everything?",
+      "answer": "No. Many surfaces are cleaned and sealed. Porous materials with heavy soot are often replaced."
+    },
+    {
+      "question": "Who lifts a vacate order?",
+      "answer": "The agency that issued it, after the required repairs and inspections."
+    },
+    {
+      "question": "Can I stay in my unit if the fire was next door?",
+      "answer": "It depends on smoke, water and utility damage. Your building and the agencies decide."
+    },
+    {
+      "question": "Can smoke smell be removed?",
+      "answer": "Often, through cleaning and sealing. Some materials need to be replaced."
+    },
+    {
+      "question": "Do you board up after fires?",
+      "answer": "Yes, as part of securing the property."
+    },
+    {
+      "question": "Will the building need inspections after a fire?",
+      "answer": "Often, yes, depending on the extent of damage and any permits needed for repairs."
+    },
+    {
+      "question": "Can I go back in after a fire?",
+      "answer": "Only once the fire department and, where needed, DOB say it is safe. Any vacate order has to be lifted first."
+    },
+    {
+      "question": "Do you replace windows after a fire?",
+      "answer": "Yes, as part of the rebuild."
+    },
+    {
+      "question": "Do I need a permit to rebuild after a fire?",
+      "answer": "Usually, for structural, electrical and plumbing work. An architect or engineer files the work with DOB. Cosmetic repairs may not need a permit."
+    },
+    {
+      "question": "Can the rebuild include upgrades the insurance does not cover?",
+      "answer": "Yes. Owners often use the rebuild to change a layout or upgrade finishes. We separate the insured scope from the owner's upgrades on paper, so the adjuster sees only what the claim covers and you see what you are paying for directly."
+    }
+  ],
+  "related": [
+    {
+      "text": "Board-up service",
+      "href": "/services/emergency-service/board-up-service"
+    },
+    {
+      "text": "Water damage restoration",
+      "href": "/services/emergency-service/water-damage-restoration"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm fire restoration scope and any partners used."
+  ]
+}

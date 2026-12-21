@@ -1,0 +1,277 @@
+{
+  "parent": {
+    "name": "Home Renovation",
+    "href": "/services/home-renovation"
+  },
+  "path": "/services/home-renovation/apartment-renovation",
+  "seoTitle": "Apartment Renovation NYC | Kitchens, Baths, Full Remodels",
+  "metaDescription": "Apartment renovation in NYC: kitchens, bathrooms and full remodels, with board approvals, DOB permits and building rules planned from the start.",
+  "h1": "Apartment Renovation in NYC",
+  "primaryKeyword": "apartment renovation nyc",
+  "intro": "Renovating an NYC apartment is as much about approvals and logistics as construction. We plan the board package, permits and building rules alongside the design, so the work starts on time.",
+  "blocks": [
+    {
+      "h2": "What we renovate",
+      "links": [
+        {
+          "text": "Kitchen renovation",
+          "href": "/services/home-renovation/kitchen-renovation"
+        },
+        {
+          "text": "Bathroom renovation",
+          "href": "/services/home-renovation/bathroom-renovation"
+        },
+        {
+          "text": "Gut renovation",
+          "href": "/services/home-renovation/gut-renovation"
+        },
+        {
+          "text": "Co-op and condo renovation",
+          "href": "/services/home-renovation/co-op-condo-renovation"
+        }
+      ]
+    },
+    {
+      "h2": "Permits",
+      "paragraphs": [
+        "Cosmetic work often needs no DOB permit, but moving plumbing, changing walls or electrical work usually does, along with licensed plumbers and electricians. Many projects need drawings by a registered architect or engineer."
+      ],
+      "links": [
+        {
+          "text": "Renovation permits in NYC",
+          "href": "/blog/renovation-permits-nyc-dob"
+        }
+      ]
+    },
+    {
+      "h2": "How a project runs",
+      "steps": [
+        {
+          "text": "Scope and budget."
+        },
+        {
+          "text": "Drawings and board submission, if required."
+        },
+        {
+          "text": "Permits."
+        },
+        {
+          "text": "Construction under the building's rules."
+        },
+        {
+          "text": "Inspections, sign-offs and board close-out."
+        }
+      ]
+    },
+    {
+      "h2": "Plan the approvals before the design is final",
+      "paragraphs": [
+        "In a co-op, the board will review your plans, often with its own architect, and the alteration agreement sets what can change. Moving a kitchen or bathroom over a neighbor's bedroom is restricted in many buildings because of the risk of leaks. Condos have similar rules through their bylaws. Learning these limits early avoids redesigning after the board says no."
+      ]
+    },
+    {
+      "h2": "Common apartment projects",
+      "list": [
+        {
+          "text": "Kitchen updates with new cabinets, counters and appliances."
+        },
+        {
+          "text": "Bathroom rebuilds down to the subfloor."
+        },
+        {
+          "text": "Opening a wall between kitchen and living room."
+        },
+        {
+          "text": "Combining two apartments."
+        },
+        {
+          "text": "New floors and lighting throughout."
+        }
+      ]
+    },
+    {
+      "h2": "Living with the work",
+      "paragraphs": [
+        "A bathroom or kitchen can often be done while you live in the apartment, with temporary arrangements. A full renovation usually means moving out. Dust walls and daily cleanup keep the rest of the building happy."
+      ]
+    },
+    {
+      "h2": "What changes the price",
+      "paragraphs": [
+        "Size, layout changes, plumbing moves, finishes, building rules and how long work hours are each day."
+      ]
+    },
+    {
+      "h2": "Apartment renovation pages",
+      "links": [
+        {
+          "text": "Co-op and condo renovation",
+          "href": "/services/home-renovation/co-op-condo-renovation"
+        },
+        {
+          "text": "Gut renovation",
+          "href": "/services/home-renovation/gut-renovation"
+        },
+        {
+          "text": "Flooring",
+          "href": "/services/home-renovation/flooring"
+        },
+        {
+          "text": "Tile installation",
+          "href": "/services/home-renovation/tile-installation"
+        },
+        {
+          "text": "Kitchen renovation guide",
+          "href": "/blog/kitchen-renovation-bronx-guide"
+        }
+      ]
+    },
+    {
+      "h2": "What an apartment renovation looks like week by week",
+      "paragraphs": [
+        "The first week in an apartment is usually protection and demolition: floors covered, doors sealed, debris down in the freight elevator during allowed hours. Then comes rough work, plumbing and electrical inside open walls, and any framing changes. Inspections, if the work was filed, happen before walls close. After that, drywall or plaster, then tile and cabinets, then paint and finish carpentry, then fixtures.",
+        "Delays usually come from three places: board or landlord approvals, materials that arrive late or damaged, and surprises inside walls. We plan the order of trades so one trade's delay does not stop everyone, but some steps simply cannot happen out of sequence."
+      ]
+    },
+    {
+      "h2": "What co-op and condo buildings usually require before you start",
+      "list": [
+        {
+          "label": "Insurance certificates",
+          "text": "Contractors provide certificates naming the building and managing agent as additional insured, in the amounts the building sets."
+        },
+        {
+          "label": "Plans and scope",
+          "text": "Drawings and a description of the work, often reviewed by the building's architect or engineer."
+        },
+        {
+          "label": "Deposits",
+          "text": "A refundable security deposit against damage to common areas."
+        },
+        {
+          "label": "Contractor information",
+          "text": "Licenses, references and proof that the contractor is properly registered."
+        },
+        {
+          "label": "Schedule",
+          "text": "Work hours, freight elevator bookings and a timeline."
+        }
+      ]
+    },
+    {
+      "h2": "Rental apartments and landlord work",
+      "paragraphs": [
+        "For rental apartments, the landlord owns the space, and most leases require written approval for any alterations. Rent-stabilized apartments have their own rules about improvements and what the landlord can charge for them. We work with owners renovating between tenants and with tenants who have the landlord's written permission. Either way, the building's rules on hours, insurance and elevator use still apply."
+      ]
+    },
+    {
+      "h2": "Kitchens and baths in a prewar layout",
+      "paragraphs": [
+        "Where risers and waste stacks run decides how far a kitchen or bathroom can move. A sink can usually slide a few feet along a wall. A toilet moved well away from the stack needs enough pitch on its waste line, and that can mean raising the floor. Plenty of co-ops refuse to let a kitchen or bath sit over a neighbor's bedroom. We check those limits with the architect before anyone falls in love with a layout.",
+        "Ventilation is the quieter constraint. Kitchens in older buildings often have no duct to the outside, so a recirculating hood is the only practical choice unless the building permits a new penetration. Bathroom exhaust usually ties into an existing shaft that may need cleaning or a stronger fan."
+      ]
+    },
+    {
+      "h2": "Choices that set the budget",
+      "list": [
+        {
+          "label": "Layout",
+          "text": "Leaving plumbing where it is saves more than any finish decision."
+        },
+        {
+          "label": "Walls",
+          "text": "Patching old plaster versus stripping to studs and hanging drywall."
+        },
+        {
+          "label": "Electrical",
+          "text": "New circuits for appliances and air conditioners."
+        },
+        {
+          "label": "Finishes",
+          "text": "Cabinets, counters, tile and fixtures cover an enormous price range."
+        },
+        {
+          "label": "Windows",
+          "text": "Swapping them during the job avoids nicking new finishes later."
+        }
+      ]
+    },
+    {
+      "h2": "Keeping the apartment livable",
+      "paragraphs": [
+        "Some owners stay through smaller jobs. A working toilet and somewhere to cook are the minimum, so we order the work to keep one of each going as long as we can. During a kitchen job, a utility sink and a microwave set up in another room help a lot. Zipper doors in plastic dust walls separate the work area, and the crew sweeps and vacuums before leaving every day."
+      ]
+    },
+    {
+      "h2": "Sign-off and the building's close-out",
+      "paragraphs": [
+        "When the work is done, the building wants proof: DOB sign-offs if the job was filed, plumbing and electrical paperwork, and sometimes a walkthrough by its own architect. The security deposit comes back after that. We collect the documents as we go so the close-out does not stretch on for months."
+      ]
+    },
+    {
+      "h2": "Air conditioning in an older apartment",
+      "paragraphs": [
+        "Through-wall sleeves, window units and ductless splits are the usual choices. A new sleeve means cutting masonry and needs building approval, and sometimes a permit. Ductless systems need a spot for the outdoor unit, which many co-ops restrict to the roof or a specific wall, and a line set run back to the apartment. Electrical capacity often decides how many units the apartment can run at once."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How long does an apartment renovation take?",
+      "answer": "Board approval and permits often take as long as construction. Plan for both."
+    },
+    {
+      "question": "Can I move my kitchen?",
+      "answer": "Often, but many buildings restrict wet areas over living spaces below."
+    },
+    {
+      "question": "Do I need an architect?",
+      "answer": "For work needing permits, usually."
+    },
+    {
+      "question": "Can we live there during work?",
+      "answer": "For smaller projects, often."
+    },
+    {
+      "question": "What about noise rules?",
+      "answer": "The building sets hours; DEP noise rules also apply."
+    },
+    {
+      "question": "Will my neighbors be told about the renovation?",
+      "answer": "In many co-ops and condos, management notifies neighbors before work starts. We also introduce ourselves to the immediate neighbors on large jobs."
+    },
+    {
+      "question": "Can I order my own materials?",
+      "answer": "Yes. We need product information early to plan layouts and confirm lead times. We check items when delivered so damage is caught before install day."
+    },
+    {
+      "question": "What happens if work runs past the end date in the alteration agreement?",
+      "answer": "Some buildings charge fees or require extensions. We track the deadline and raise any risk early so you can request more time."
+    },
+    {
+      "question": "Can I renovate one room now and the rest later?",
+      "answer": "Yes. Phased work is common, but each phase goes back through the building's approval process, and later work may disturb rooms already finished. Planning wiring and plumbing for the whole apartment at the start helps."
+    },
+    {
+      "question": "What should I do before the crew arrives on day one?",
+      "answer": "Clear out the rooms being worked on, pack fragile items in rooms nearby, and confirm with the super that the freight elevator and hallway protection are booked. Take photos of the hallway and your neighbors' doors as a baseline."
+    },
+    {
+      "question": "Who talks to the super during the job?",
+      "answer": "Our site supervisor does, every day. You should not have to relay messages about elevator times, water shutoffs or deliveries; that is part of running the job."
+    }
+  ],
+  "related": [
+    {
+      "text": "Home renovation",
+      "href": "/services/home-renovation"
+    },
+    {
+      "text": "Interior remodeling",
+      "href": "/services/home-renovation/interior-remodeling"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Permit statements: NYC DOB."
+  ]
+}

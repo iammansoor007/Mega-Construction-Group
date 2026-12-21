@@ -1,0 +1,229 @@
+{
+  "path": "/services/waterproofing/exterior-wall-waterproofing",
+  "parent": {
+    "name": "Waterproofing",
+    "href": "/services/waterproofing"
+  },
+  "seoTitle": "Exterior Wall Waterproofing NYC | Masonry Leaks",
+  "metaDescription": "Exterior wall waterproofing in NYC: repointing, caulking, breathable water repellents and coatings to stop leaks through brick, stone and stucco walls.",
+  "h1": "Exterior Wall Waterproofing in NYC",
+  "primaryKeyword": "exterior wall waterproofing nyc",
+  "intro": "Water gets through walls at open mortar joints, cracks, failed caulking and window heads. We find the path and seal it with methods that let masonry breathe.",
+  "blocks": [
+    {
+      "h2": "What we do",
+      "list": [
+        {
+          "text": "Repointing open joints."
+        },
+        {
+          "text": "Caulking at windows, joints and dissimilar materials."
+        },
+        {
+          "text": "Breathable water-repellent treatments where suitable."
+        },
+        {
+          "text": "Elastomeric coatings on suitable surfaces."
+        }
+      ]
+    },
+    {
+      "h2": "Do not trap water",
+      "paragraphs": [
+        "Non-breathable sealers on old masonry can trap moisture and cause spalling. Treatment is chosen for the wall."
+      ]
+    },
+    {
+      "h2": "Signs a wall is taking on water",
+      "list": [
+        {
+          "text": "Damp or crumbling plaster on the inside of an exterior wall after rain."
+        },
+        {
+          "text": "Stains spreading from the corners of window heads."
+        },
+        {
+          "text": "White salts and green growth on the brick outside."
+        },
+        {
+          "text": "Brick faces popping off in winter."
+        },
+        {
+          "text": "Paint peeling on the inside face of a party wall above the neighbor's roof."
+        }
+      ]
+    },
+    {
+      "h2": "Tracing the water",
+      "paragraphs": [
+        "Water can travel inside a masonry wall a long way before it appears. A stain over a third-floor window may start at a cracked coping or open parapet joints above it. On party walls that rise above a neighbor's shorter roof, the exposed brick is often unpointed and soaks up rain. We use a spray rack to test parts of the wall in sequence, starting low and moving up, so the repair targets the actual entry point."
+      ]
+    },
+    {
+      "h2": "Choosing a treatment",
+      "paragraphs": [
+        "Silane and siloxane water repellents penetrate brick and stone and keep liquid water out while letting vapor escape. They suit sound masonry with good joints and need renewing every several years. Elastomeric coatings stretch over hairline cracks on stucco and concrete, but on old brick they hold water in and cause spalling. Exposed party walls are sometimes covered with stucco or metal siding after repair."
+      ]
+    },
+    {
+      "h2": "Wall waterproofing sequence",
+      "steps": [
+        {
+          "text": "Inspect from the street, the roof and inside."
+        },
+        {
+          "text": "Spray test sections to find the entry point."
+        },
+        {
+          "text": "Repoint open joints, rebuild cracked areas and reset copings."
+        },
+        {
+          "text": "Caulk window perimeters and joints between different materials."
+        },
+        {
+          "text": "Apply a repellent or coating suited to the surface once repairs cure."
+        }
+      ]
+    },
+    {
+      "h2": "Wall and masonry pages",
+      "links": [
+        {
+          "text": "Waterproofing services",
+          "href": "/services/waterproofing"
+        },
+        {
+          "text": "When to repoint brick",
+          "href": "/blog/when-to-repoint-brick"
+        },
+        {
+          "text": "Brick pointing cost",
+          "href": "/blog/brick-pointing-cost-nyc"
+        },
+        {
+          "text": "Stucco vs EIFS",
+          "href": "/blog/stucco-vs-eifs"
+        }
+      ]
+    },
+    {
+      "h2": "Parapets, copings and the top of the wall",
+      "paragraphs": [
+        "Water that enters at the top of a wall can travel down a story or more before it shows inside. Parapets take rain from both sides and from above. Coping stones with open joints, cracked coping caps, and parapets with no through-wall flashing under the coping all send water down into the masonry. Fixing the top of the wall is often what finally stops a stain on the top-floor ceiling or the wall below."
+      ]
+    },
+    {
+      "h2": "Windows, lintels and sills",
+      "paragraphs": [
+        "In brick buildings, the steel lintels over windows rust and swell, cracking the brick around them and letting water in. Stone sills crack or lose their drip groove, so water runs back toward the wall instead of falling clear. Caulk joints between window frames and masonry dry out and split. Each of these is a specific repair: lintel replacement with flashing, sill patching or replacement, and new sealant joints with backer rod."
+      ]
+    },
+    {
+      "h2": "Stucco and brick veneer on frame houses",
+      "paragraphs": [
+        "Frame houses in Queens and Staten Island often have brick veneer or stucco over wood. Behind the veneer there should be a drainage gap and weep holes at the bottom; behind stucco, a weather barrier. When those details are missing or blocked, water reaches the sheathing and rots it, often with no sign outside. Soft spots, bulges or stains at the bottom of a wall are reasons to open a small test area."
+      ]
+    },
+    {
+      "h2": "Painted brick and trapped moisture",
+      "paragraphs": [
+        "Paint or elastomeric coatings over old soft brick can trap water inside. The face of the brick then spalls off in winter as trapped moisture freezes. On buildings that have been painted many times, stripping is sometimes the answer, and sometimes a breathable mineral paint is a better choice for the next coat. We test a small area before recommending one or the other."
+      ]
+    },
+    {
+      "h2": "A typical day on a wall job",
+      "paragraphs": [
+        "Wall work depends on access. Low walls go from ladders; higher work needs a scaffold, a pipe scaffold with netting, or a hanging scaffold, and the street side may need a sidewalk shed with permits."
+      ],
+      "list": [
+        {
+          "label": "Morning",
+          "text": "Set up access and protection, cover windows and plants."
+        },
+        {
+          "label": "Prep",
+          "text": "Cut out failed sealant, rake joints, clean surfaces."
+        },
+        {
+          "label": "Repair",
+          "text": "Point, patch, replace lintels or sills as scoped."
+        },
+        {
+          "label": "Treatment",
+          "text": "Apply repellent or coating once repairs cure, in dry weather."
+        }
+      ]
+    },
+    {
+      "h2": "Through-wall flashing and weep holes",
+      "paragraphs": [
+        "Masonry walls need a way to drain water that gets in. In cavity walls, through-wall flashing at floor lines, over windows and at the base sends water back out through weep holes. On many buildings those weeps were mortared shut or never built. When we open a wall at a lintel or a shelf angle, we install flashing with end dams and leave open weeps, so water that gets past the face has a way out."
+      ]
+    },
+    {
+      "h2": "Wind-driven rain on exposed walls",
+      "paragraphs": [
+        "Walls facing open lots, rail cuts, parks or the water take far more rain than walls in a row. A side wall exposed after a neighboring building was demolished is a classic case: it was never built to be an exterior wall, and it starts leaking within a season. Those walls often need repointing, a breathable coating or even a cladding system, and the choice depends on the brick and how much water hits it."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will a sealer stop my wall leak?",
+      "answer": "Only if the wall is otherwise sound. Open joints and cracks must be repaired first."
+    },
+    {
+      "question": "How long does a water repellent last?",
+      "answer": "Several years depending on product and exposure. It is reapplied rather than replaced."
+    },
+    {
+      "question": "Can repellents go on brownstone?",
+      "answer": "Only certain products, tested first. Brownstone is sensitive to treatments that trap moisture."
+    },
+    {
+      "question": "Is repointing the same as waterproofing?",
+      "answer": "On brick walls it is the biggest part of it. Repellents only work on walls with sound joints."
+    },
+    {
+      "question": "Why does my party wall leak?",
+      "answer": "The part above the neighbor's roof is often exposed, unpointed and unflashed."
+    },
+    {
+      "question": "Can a leak on the top floor come from the parapet?",
+      "answer": "Often. Open coping joints and missing flashing under the coping let water into the wall, and it can run down before it shows inside."
+    },
+    {
+      "question": "Why is brick cracking above my window?",
+      "answer": "The steel lintel above many windows rusts and expands, cracking the brick. Replacing the lintel with new flashing is the usual fix."
+    },
+    {
+      "question": "Is painting brick bad for it?",
+      "answer": "Some coatings trap moisture in soft brick, which can cause spalling in freezing weather. Breathable products or stripping may be better options."
+    },
+    {
+      "question": "Why did my side wall start leaking after the building next door came down?",
+      "answer": "That wall was built as a party wall, not an exterior face. Exposed to weather for the first time, it often needs pointing and a protective treatment."
+    },
+    {
+      "question": "How do I know if water is coming through brick or mortar?",
+      "answer": "Spray a section of wall with a hose and watch inside. Wet mortar joints darken faster and dry slower than sound brick. A test patch tells us whether pointing or a treatment is the right step."
+    },
+    {
+      "question": "Can you work on walls from a neighbor's yard?",
+      "answer": "Only with the neighbor's permission. If access is refused, city rules provide a process for license to enter, usually arranged by the owner or their attorney."
+    }
+  ],
+  "related": [
+    {
+      "text": "Why is my wall leaking?",
+      "href": "/blog/why-is-my-wall-leaking"
+    },
+    {
+      "text": "Window caulking",
+      "href": "/services/masonry-work/window-caulking"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works."
+  ]
+}

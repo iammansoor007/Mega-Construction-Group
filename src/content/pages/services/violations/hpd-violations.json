@@ -1,0 +1,256 @@
+{
+  "path": "/services/violations/hpd-violations",
+  "parent": {
+    "name": "Violations",
+    "href": "/services/violations"
+  },
+  "seoTitle": "HPD Violation Removal NYC | Housing Repairs",
+  "metaDescription": "HPD violation removal for NYC landlords: we correct leaks, mold, plaster, paint and other housing conditions and document the work.",
+  "h1": "HPD Violation Removal in NYC",
+  "primaryKeyword": "hpd violation removal",
+  "intro": "HPD issues housing maintenance violations for conditions like leaks, mold, broken plaster and peeling paint. We make the repairs and give you documentation to certify them.",
+  "blocks": [
+    {
+      "h2": "Common conditions",
+      "list": [
+        {
+          "text": "Leaks and water damage."
+        },
+        {
+          "text": "Mold."
+        },
+        {
+          "text": "Broken plaster and peeling paint, including lead-paint conditions."
+        },
+        {
+          "text": "Defective windows and doors."
+        }
+      ]
+    },
+    {
+      "h2": "Certification",
+      "paragraphs": [
+        "Owners certify corrections to HPD by the deadline on the notice, and HPD may reinspect. Check the current process on HPD's site."
+      ]
+    },
+    {
+      "h2": "Classes and deadlines",
+      "paragraphs": [
+        "HPD violations are classed A (non-hazardous), B (hazardous) and C (immediately hazardous). Each class has its own correction period, with C violations the shortest. The notice of violation lists the date by which the owner must correct and certify. Missing it can lead to penalties, HPD emergency repairs billed to the owner, and housing court action."
+      ]
+    },
+    {
+      "h2": "Repairs we make for HPD notices",
+      "list": [
+        {
+          "text": "Leaks from roofs, facades and plumbing."
+        },
+        {
+          "text": "Mold, with the moisture source fixed."
+        },
+        {
+          "text": "Broken plaster and peeling paint."
+        },
+        {
+          "text": "Lead-based paint hazards in units with young children."
+        },
+        {
+          "text": "Defective windows, doors and locks."
+        }
+      ]
+    },
+    {
+      "h2": "Lead and mold rules",
+      "paragraphs": [
+        "In older multiple dwellings, NYC Local Law 1 of 2004 sets lead-safe work practices and requires landlords to address lead hazards where young children live. Local Law 55 of 2018 requires landlords to investigate and fix indoor allergen hazards like mold, and mold work above certain sizes in larger buildings must be done by licensed assessors and remediators."
+      ]
+    },
+    {
+      "h2": "How we close an HPD repair",
+      "steps": [
+        {
+          "text": "Read the violation and inspect the unit."
+        },
+        {
+          "text": "Fix the cause first, then the finish."
+        },
+        {
+          "text": "Use lead-safe practices where required."
+        },
+        {
+          "text": "Provide photos and invoices for certification."
+        }
+      ]
+    },
+    {
+      "h2": "Violation pages",
+      "links": [
+        {
+          "text": "Violations services",
+          "href": "/services/violations"
+        },
+        {
+          "text": "Landlords",
+          "href": "/landlords"
+        },
+        {
+          "text": "ECB violations",
+          "href": "/services/violations/ecb-oath-violations"
+        },
+        {
+          "text": "NYC building violations guide",
+          "href": "/blog/nyc-building-violations-dob-removal"
+        }
+      ]
+    },
+    {
+      "h2": "How HPD notices reach you",
+      "paragraphs": [
+        "HPD inspections usually follow a tenant complaint to 311, so the first sign is often a notice in the mail listing conditions by apartment. Each item carries a class: A for non-hazardous, B for hazardous, C for immediately hazardous. The class drives the deadline, and the deadlines for C items are short.",
+        "We read the list by apartment and by trade. A typical walk-up notice might include a broken window lock in 2R, peeling paint in 3F, a missing smoke detector in 4R and a ceiling leak in the hall. That is four trades in one afternoon if it is planned well."
+      ]
+    },
+    {
+      "h2": "Conditions we fix most often on HPD lists",
+      "list": [
+        {
+          "label": "Plaster and paint",
+          "text": "Cracked or bulging ceilings, peeling paint, and the patching after a leak has been stopped."
+        },
+        {
+          "label": "Leaks",
+          "text": "Finding the source above, whether a roof, a riser or a neighbor's tub, before closing the ceiling."
+        },
+        {
+          "label": "Doors and windows",
+          "text": "Self-closing apartment doors, broken sash, missing locks, and window guards where required."
+        },
+        {
+          "label": "Mold",
+          "text": "Removing the damaged material and fixing the moisture source; larger areas may need a licensed mold assessor and remediator."
+        },
+        {
+          "label": "Pests and holes",
+          "text": "Sealing gaps around pipes and baseboards so the exterminator's work lasts."
+        }
+      ]
+    },
+    {
+      "h2": "Getting into the apartments",
+      "paragraphs": [
+        "Access causes more missed deadlines than any repair. We give you a schedule by unit and the notice language you need so tenants know when we are coming and why. If a tenant refuses access, keep a record of your attempts; HPD has procedures for that situation and your records matter.",
+        "Our crews carry drop cloths and move furniture back. Tenants are more likely to open the door the second time if the first visit went well."
+      ]
+    },
+    {
+      "h2": "Certifying the work",
+      "paragraphs": [
+        "After repairs, the owner certifies correction to HPD within the period on the notice. False certification is a serious matter, so we only give you a completion record for work we actually performed, item by item. If something on the list was outside our scope, such as a boiler or an elevator, the record says so plainly."
+      ]
+    },
+    {
+      "h2": "Lead paint in older apartments",
+      "paragraphs": [
+        "In pre-1960 buildings, and some built through 1978, peeling paint in a unit with a young child is handled under the city's lead rules. Disturbing that paint requires lead-safe work practices by certified workers and, depending on the size of the job, dust clearance testing. We will tell you at the walk-through whether an item looks like it falls under those rules so it is not priced like a simple paint touch-up."
+      ]
+    },
+    {
+      "h2": "Building-wide items versus apartment items",
+      "paragraphs": [
+        "Some HPD items sit in public areas: a missing stair light, a broken lobby door lock, peeling paint in the hallway. These are easy to schedule because no tenant access is needed. We usually handle them on the first day so part of the list moves quickly while we arrange apartment visits.",
+        "Heat and hot water complaints are a different matter. Those go to your boiler or plumbing contractor right away; HPD treats them seriously and the heating season rules are strict."
+      ]
+    },
+    {
+      "h2": "What we write on each completion record",
+      "list": [
+        {
+          "label": "Violation number",
+          "text": "Copied exactly from the HPD list."
+        },
+        {
+          "label": "Apartment and room",
+          "text": "So nobody has to guess which ceiling was patched."
+        },
+        {
+          "label": "Date finished",
+          "text": "The actual completion date, not the invoice date."
+        },
+        {
+          "label": "Photo reference",
+          "text": "File names of the before and after images."
+        }
+      ]
+    },
+    {
+      "h2": "Old items that outlive the tenant who complained",
+      "paragraphs": [
+        "It is common to find HPD violations from ten or fifteen years ago still open on a building, often for conditions that were repaired long ago and never certified. HPD has a process for dismissing or re-inspecting older items, and an owner or managing agent can request it. We walk the apartments listed, note which conditions are gone and which remain, and give you a short report to support the request. Where the condition still exists, we price the repair along with the rest."
+      ]
+    },
+    {
+      "h2": "Where HPD and DOB overlap",
+      "paragraphs": [
+        "A cracked facade or a broken fire escape can draw a DOB summons and an HPD item at the same building. Fixing the condition once can satisfy both, but each agency needs its own proof filed its own way. We note both numbers on one repair record so you are not paying twice for the same work.",
+        "Window guard and smoke detector items are another place owners trip. The hardware is cheap; the annual notices to tenants and the records of installation are what HPD looks for when a complaint comes in."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Are HPD and DOB violations the same?",
+      "answer": "No. They are issued by different agencies and closed differently."
+    },
+    {
+      "question": "What is a C violation?",
+      "answer": "An immediately hazardous condition, such as no heat or lead paint with a young child."
+    },
+    {
+      "question": "Can HPD fix it and bill me?",
+      "answer": "Yes, through its emergency repair program."
+    },
+    {
+      "question": "Who certifies the correction?",
+      "answer": "The owner, by the deadline on the notice."
+    },
+    {
+      "question": "Does HPD re-inspect?",
+      "answer": "It may, and tenants can dispute a certification."
+    },
+    {
+      "question": "Do you handle lead abatement?",
+      "answer": "Lead-safe repair work, with abatement by certified firms where required."
+    },
+    {
+      "question": "How do I find all open HPD items for my building?",
+      "answer": "HPD Online lists violations by address. We review that list with you before we price, since it often holds old items the current notice does not mention."
+    },
+    {
+      "question": "Can repairs be done while tenants are home?",
+      "answer": "Yes, nearly always. We schedule by unit and keep work areas closed off and cleaned each day."
+    },
+    {
+      "question": "What if the leak comes from a neighboring building?",
+      "answer": "We document the source and fix what is on your side. The neighbor's side needs their cooperation, and we can describe what we found for your letters."
+    },
+    {
+      "question": "Can you work on weekends to meet a C-class deadline?",
+      "answer": "Often yes, subject to building rules and tenant agreement. Tell us the deadline on the first call."
+    }
+  ],
+  "related": [
+    {
+      "text": "Landlords",
+      "href": "/landlords"
+    },
+    {
+      "text": "Plaster repair",
+      "href": "/services/painting/plaster-repair"
+    }
+  ],
+  "checkBeforePublishing": [
+    "HPD certification process: NYC HPD.",
+    "HPD class A/B/C correction periods, Local Law 55 of 2018 mold rules and licensing thresholds: confirm with HPD.",
+    "Lead rules: EPA RRP (pre-1978) and NYC Local Law 1 of 2004 (multiple dwellings): confirm wording with HPD/EPA."
+  ]
+}

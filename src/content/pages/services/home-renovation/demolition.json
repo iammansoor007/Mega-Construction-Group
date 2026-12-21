@@ -1,0 +1,237 @@
+{
+  "path": "/services/home-renovation/demolition",
+  "parent": {
+    "name": "Home Renovation",
+    "href": "/services/home-renovation"
+  },
+  "seoTitle": "Interior Demolition NYC | Selective and Gut Demo",
+  "metaDescription": "Interior and selective demolition in NYC apartments and houses: asbestos survey, permits, protection and debris removal.",
+  "h1": "Interior Demolition in NYC",
+  "primaryKeyword": "demolition contractor nyc",
+  "intro": "We handle interior and selective demolition, from a single kitchen to a full gut, with the surveys, protection and debris removal NYC buildings require.",
+  "blocks": [
+    {
+      "h2": "Before demolition",
+      "paragraphs": [
+        "NYC requires an asbestos investigation before most demolition and alteration permits. Older buildings also need lead-safe practices."
+      ]
+    },
+    {
+      "h2": "Protection",
+      "paragraphs": [
+        "Hallways, elevators and neighbors are protected, and debris is removed under the building's rules."
+      ]
+    },
+    {
+      "h2": "What we demolish",
+      "list": [
+        {
+          "text": "Kitchens and bathrooms down to studs."
+        },
+        {
+          "text": "Non-bearing partitions between rooms."
+        },
+        {
+          "text": "Drop ceilings and old soffits."
+        },
+        {
+          "text": "Finishes in basements after flooding."
+        },
+        {
+          "text": "Full gut of an apartment or house interior."
+        }
+      ]
+    },
+    {
+      "h2": "Planning before the first swing",
+      "paragraphs": [
+        "Before demolition, utilities are shut and capped by licensed trades, bearing walls are identified, and asbestos results are in hand. In apartment buildings, the alteration agreement sets work hours, elevator padding and debris routes. Neighbors on shared walls are told about noise and vibration."
+      ]
+    },
+    {
+      "h2": "Debris and dust",
+      "paragraphs": [
+        "Dust walls with zip doors and negative air keep dust inside the work area. Debris goes out in bags or carts to a container or truck. In NYC, a container on the street needs a DOT permit, and construction debris is hauled by a licensed waste carrier."
+      ]
+    },
+    {
+      "h2": "Demolition steps",
+      "steps": [
+        {
+          "text": "Survey for asbestos and lead."
+        },
+        {
+          "text": "Disconnect utilities."
+        },
+        {
+          "text": "Set protection and dust control."
+        },
+        {
+          "text": "Remove finishes, fixtures and partitions."
+        },
+        {
+          "text": "Clean and inspect what is exposed."
+        }
+      ]
+    },
+    {
+      "h2": "Cost factors",
+      "paragraphs": [
+        "Size, materials, hauling distance, elevator access and asbestos or lead work."
+      ]
+    },
+    {
+      "h2": "Renovation pages",
+      "links": [
+        {
+          "text": "Home renovation",
+          "href": "/services/home-renovation"
+        },
+        {
+          "text": "Structural repairs",
+          "href": "/services/home-renovation/structural-repairs"
+        },
+        {
+          "text": "Renovation permits in NYC",
+          "href": "/blog/renovation-permits-nyc-dob"
+        }
+      ]
+    },
+    {
+      "h2": "Selective demolition",
+      "paragraphs": [
+        "Not every job is a gut. Taking out one wall between kitchen and dining room, removing a bathroom down to the joists, or pulling a dropped ceiling to recover height are selective jobs. They need the same care at the edges: cutting plaster cleanly at the line so adjacent walls are not cracked, protecting floors that stay, and supporting anything that was resting on the removed element."
+      ]
+    },
+    {
+      "h2": "What we find behind walls",
+      "paragraphs": [
+        "Opening prewar walls reveals knob-and-tube wiring, abandoned gas lines, steel or wood lintels, old chimney flues and sometimes fire damage. Some of these change the plan. Live wiring and gas are made safe by licensed trades. Structural surprises go to the engineer. Owners get photos so decisions are made with the same information we have."
+      ]
+    },
+    {
+      "h2": "Noise and neighbors",
+      "paragraphs": [
+        "NYC's noise code limits construction hours and requires noise mitigation plans for many jobs. Co-op and condo buildings usually set tighter hours. Hammering and chipping are the loudest parts of most renovations, so they are scheduled within the permitted window and neighbors are told when the loud days are."
+      ]
+    },
+    {
+      "h2": "Recycling and debris",
+      "paragraphs": [
+        "Metal, clean wood and concrete can often be separated for recycling. Debris from apartments goes down the freight elevator in bags or carts; from houses, through a chute to a container where space allows."
+      ]
+    },
+    {
+      "h2": "Demolition inside a building full of neighbors",
+      "paragraphs": [
+        "Pulling out a kitchen in a ten-story co-op is a different job from clearing a vacant house. Debris goes down in the freight elevator, during the hours the building allows, in bags or carts small enough for the car. We book the elevator ahead with the super or the managing agent, pad the cab, and cover the hallway floor from the apartment door to the elevator. Most buildings set weekday work hours in the alteration agreement, and loud work like chipping tile or cutting masonry is often restricted to a narrower window inside those hours.",
+        "Dust control matters as much as noise. We seal the apartment door with a zipper wall or plastic and tape, cover return air grilles, and run a negative-air machine with a HEPA filter where the scope calls for it. In a building with central air or a shared exhaust shaft, a bathroom fan left running during demolition can push dust into other apartments."
+      ]
+    },
+    {
+      "h2": "Things we shut off or confirm before demolition starts",
+      "list": [
+        {
+          "label": "Gas",
+          "text": "If a stove or a gas pipe is coming out, the line is capped by a licensed plumber. In many buildings that involves the super and sometimes the utility."
+        },
+        {
+          "label": "Electrical circuits",
+          "text": "Circuits feeding the work area are turned off and tested. Old apartments may have circuits that run through several rooms, so testing matters."
+        },
+        {
+          "label": "Water",
+          "text": "Risers and branch valves are closed and tested before pipes are cut. Old valves sometimes do not hold, which is worth knowing early."
+        },
+        {
+          "label": "Sprinklers and alarms",
+          "text": "In buildings with sprinklers or a fire alarm system, the building's fire safety contact is told before any work near heads or detectors."
+        },
+        {
+          "label": "Lead and asbestos",
+          "text": "Older paint and some flooring, plaster or pipe insulation get tested first if they will be disturbed."
+        }
+      ]
+    },
+    {
+      "h2": "Hauling it out of the city",
+      "paragraphs": [
+        "Debris has to leave in something. In a house with a driveway or a front yard, a container may fit on private property. On the street, a container usually needs a DOT permit, and the carting company normally handles that. Where a container will not fit, we use smaller trucks that load from the curb and leave the same day.",
+        "We separate metal from the rest where we can, since scrap yards take it. Wood, drywall and plaster go together in most cases. Anything that tested positive for asbestos is not ours to remove; that work goes to a licensed abatement contractor with its own filings and air monitoring."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need a permit for demolition?",
+      "answer": "Interior demolition that is part of an alteration usually falls under that permit. We confirm."
+    },
+    {
+      "question": "Can demolition start before permits?",
+      "answer": "Not if it is part of permitted work. Permits come first."
+    },
+    {
+      "question": "How do you protect the building?",
+      "answer": "With floor protection, padded elevators and dust walls."
+    },
+    {
+      "question": "Do you remove debris?",
+      "answer": "Yes, to a container or truck."
+    },
+    {
+      "question": "What if you find something unexpected?",
+      "answer": "We stop and report it."
+    },
+    {
+      "question": "Can bearing walls be removed?",
+      "answer": "Only with an engineer's design and a permit."
+    },
+    {
+      "question": "How many days does demolition take?",
+      "answer": "A bathroom may take a day or two; a full apartment longer, depending on access and materials."
+    },
+    {
+      "question": "Can you demolish a garage or shed?",
+      "answer": "Detached structures may need a DOB demolition permit and utility cut-offs; we check first."
+    },
+    {
+      "question": "Do you remove asbestos?",
+      "answer": "Asbestos is removed by licensed abatement contractors before we demolish."
+    },
+    {
+      "question": "Can demolition happen on weekends?",
+      "answer": "In most apartment buildings, no. Alteration agreements and building rules typically limit work to weekdays. In a private house, city noise rules still apply. We plan the schedule around the strictest rule that applies."
+    },
+    {
+      "question": "Will demolition crack the plaster in my neighbor's apartment?",
+      "answer": "Careful demolition rarely does, but old plaster can be fragile. We cut instead of hammering where walls are shared, and we document neighboring conditions before starting when the risk is real."
+    },
+    {
+      "question": "Do you need a container on the street?",
+      "answer": "Not always. Small jobs leave in bags by truck. Larger ones use a container, which on a public street typically needs a permit, usually obtained by the carting company."
+    },
+    {
+      "question": "Do you take down walls before the architect has finished drawings?",
+      "answer": "Only walls already shown as non-bearing and approved for removal. If a wall's role is uncertain, it stays until the engineer has looked. A small inspection hole cut first is a cheap way to answer the question."
+    },
+    {
+      "question": "What do you leave behind when demolition ends?",
+      "answer": "A broom-clean shell with services capped and labeled, protection still in place, and photos of what we found inside the walls. Those photos help the architect and the trades who come next."
+    }
+  ],
+  "related": [
+    {
+      "text": "Gut renovation",
+      "href": "/services/home-renovation/gut-renovation"
+    },
+    {
+      "text": "Structural repairs",
+      "href": "/services/home-renovation/structural-repairs"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Asbestos (DEP) and DOB permit statements.",
+    "DOT container permit and BIC-licensed construction waste haulers: confirm.",
+    "NYC noise code construction hours and noise mitigation plan rules (DEP): confirm."
+  ]
+}

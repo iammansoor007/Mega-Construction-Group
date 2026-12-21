@@ -1,0 +1,255 @@
+{
+  "path": "/services/masonry-work/decks",
+  "parent": {
+    "name": "Masonry",
+    "href": "/services/masonry-work"
+  },
+  "seoTitle": "Deck Builder NYC | Wood and Composite Decks",
+  "metaDescription": "Deck building in NYC: wood and composite backyard decks with railings and stairs, permits checked first. Written estimate.",
+  "h1": "Deck Building in NYC",
+  "primaryKeyword": "deck builder nyc",
+  "intro": "We build wood and composite decks for NYC backyards, with railings, stairs and footings sized for the job.",
+  "blocks": [
+    {
+      "h2": "Materials",
+      "list": [
+        {
+          "label": "Pressure-treated wood:",
+          "text": "lower cost, needs regular sealing."
+        },
+        {
+          "label": "Composite:",
+          "text": "higher cost, low maintenance."
+        }
+      ]
+    },
+    {
+      "h2": "Permits",
+      "paragraphs": [
+        "Many decks need a DOB permit, especially raised decks or those attached to the house. We confirm before building."
+      ]
+    },
+    {
+      "h2": "When an old deck needs attention",
+      "list": [
+        {
+          "text": "Soft boards or ones that flex underfoot."
+        },
+        {
+          "text": "The ledger board, where the deck attaches to the house, stained or pulling away."
+        },
+        {
+          "text": "Posts sitting directly on soil and rotting at the base."
+        },
+        {
+          "text": "Loose or wobbly railings."
+        },
+        {
+          "text": "Rusted joist hangers and nails."
+        }
+      ]
+    },
+    {
+      "h2": "Framing and footings",
+      "paragraphs": [
+        "Most deck failures start below the boards. The ledger needs proper bolts into the house framing and flashing above it so water does not rot the rim joist. Posts sit on concrete footings below frost depth. On attached houses with brick rear walls, a free-standing deck on its own posts is sometimes easier than attaching to masonry.",
+        "In small rear yards, deck height also decides how much light reaches a garden-level apartment, and how much you look into the neighbor's yard."
+      ]
+    },
+    {
+      "h2": "Building a new deck",
+      "steps": [
+        {
+          "text": "Survey the yard and confirm permit and zoning needs."
+        },
+        {
+          "text": "Dig and pour footings, then set posts."
+        },
+        {
+          "text": "Install ledger or beams, joists and blocking."
+        },
+        {
+          "text": "Lay decking with hidden or face fasteners."
+        },
+        {
+          "text": "Build stairs and railings to code."
+        }
+      ]
+    },
+    {
+      "h2": "Deck cost factors",
+      "paragraphs": [
+        "Size, height off the ground, decking material, railing style, stairs, demolition of an old deck and any permit drawings."
+      ]
+    },
+    {
+      "h2": "Outdoor pages",
+      "links": [
+        {
+          "text": "Pergolas",
+          "href": "/services/masonry-work/pergolas"
+        },
+        {
+          "text": "Fences",
+          "href": "/services/masonry-work/fences"
+        },
+        {
+          "text": "Pavers and patios",
+          "href": "/services/pavers-patios"
+        },
+        {
+          "text": "Renovation permits in NYC",
+          "href": "/blog/renovation-permits-nyc-dob"
+        }
+      ]
+    },
+    {
+      "h2": "Decks behind attached houses",
+      "paragraphs": [
+        "Most decks we build in the city sit off a parlor-floor or kitchen door on the back of a rowhouse or semi-attached house. The yard is narrow, the neighbors' windows look straight down, and the only way to bring lumber in is often through the basement or along a shared alley. Those facts shape the design as much as the owner's wish list.",
+        "A deck at kitchen height also shades the yard under it. Some owners like the covered space for bikes or a grill; others are surprised by how dark and damp it gets. We talk about what happens under the deck, including drainage and whether the ground should be paved or graveled first."
+      ]
+    },
+    {
+      "h2": "Choices that change how a deck lives",
+      "list": [
+        {
+          "label": "Board direction",
+          "text": "Boards run across the joists. Diagonal patterns look sharp but take more cutting and closer joist spacing."
+        },
+        {
+          "label": "Stair placement",
+          "text": "Stairs eat yard space. Turning them along the house wall can save several feet of patio."
+        },
+        {
+          "label": "Privacy screens",
+          "text": "Slatted panels on one side block a neighbor's view without fully closing the air off."
+        },
+        {
+          "label": "Built-in benches and planters",
+          "text": "Handy, but every built-in adds weight and places for water to sit. We detail them to drain."
+        },
+        {
+          "label": "Lighting",
+          "text": "Low-voltage stair and post lights are the usual choice; wiring goes to a licensed electrician."
+        }
+      ]
+    },
+    {
+      "h2": "Flashing the ledger",
+      "paragraphs": [
+        "The board bolted to the house is the most important part of an attached deck and the most often done wrong. Without metal or membrane flashing over it, rain runs down the wall, gets behind the ledger and rots both the board and the house framing or sill behind it. On masonry walls the ledger is anchored into solid brick or block, never into a veneer, stucco skin or loose mortar.",
+        "When we tear off an old deck, this is where we look first. More than once the deck was fine but the house wall behind it needed repair before a new one could go up."
+      ]
+    },
+    {
+      "h2": "Living with wood versus composite",
+      "paragraphs": [
+        "Pressure-treated lumber is cheaper up front and easy to repair board by board, but it checks, splinters and needs cleaning and sealing on a regular cycle. Composite costs more and gets hot in full sun, especially darker colors, but it does not need staining. Either way, the framing underneath is usually treated lumber, so the structure still needs to be kept dry and ventilated."
+      ]
+    },
+    {
+      "h2": "Footings in city soil",
+      "paragraphs": [
+        "Deck posts carry the whole load down to a small pad of concrete in the ground, so what is under that pad matters. In older yards we often dig through fill, old brick and ash before hitting firm soil. Footings go below the frost line, and if we hit an old foundation or pipe, we adjust the post spacing instead of perching the footing on top of something unknown."
+      ]
+    },
+    {
+      "h2": "Upkeep through the year",
+      "list": [
+        {
+          "label": "Spring",
+          "text": "Sweep out leaves from between boards and check stair treads for looseness."
+        },
+        {
+          "label": "Summer",
+          "text": "Move planters around now and then so water does not sit under them."
+        },
+        {
+          "label": "Fall",
+          "text": "Clean the surface and re-coat wood if water no longer beads."
+        },
+        {
+          "label": "Winter",
+          "text": "Use a plastic shovel. Avoid rock salt on wood and some composites."
+        }
+      ]
+    },
+    {
+      "h2": "Roof decks are a separate job",
+      "paragraphs": [
+        "Decks on flat roofs sit on pedestals or sleepers over the roofing, not on posts in the ground. Load on the roof structure, the condition of the membrane, and access for future roof repairs all have to be worked out first. That often involves an engineer and a permit, and the roofing should be in good shape before anything is built on it."
+      ]
+    },
+    {
+      "h2": "Railings and guards",
+      "paragraphs": [
+        "Railings on a raised deck take a sideways push from anyone who leans on them, so posts are bolted through the framing rather than nailed. Balusters are spaced closely enough that a child cannot slip through. Cable and glass infills look open and clean but need careful tensioning or framing. We confirm current code requirements for each deck before choosing a design."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need a permit for a deck in NYC?",
+      "answer": "Often, depending on height, size and attachment. We check for your property."
+    },
+    {
+      "question": "Wood or composite for a shady yard?",
+      "answer": "Composite resists rot and mildew better in shade, though it can still get slippery. Wood dries slower under trees."
+    },
+    {
+      "question": "How long does a pressure-treated deck last?",
+      "answer": "It depends on upkeep. Regular cleaning and sealing extends its life a lot."
+    },
+    {
+      "question": "Can a deck be built over a concrete patio?",
+      "answer": "Yes, on low sleepers, if the patio drains well."
+    },
+    {
+      "question": "What railing height is required?",
+      "answer": "Code sets minimum guard heights based on how high the deck is above grade. We build to the current code."
+    },
+    {
+      "question": "Can my old deck be resurfaced?",
+      "answer": "If the framing is sound, new boards and railings can go on the old frame."
+    },
+    {
+      "question": "Can a deck be built over a basement entrance?",
+      "answer": "Often, with an opening or hatch left for access. We plan framing around it so the stair below stays usable."
+    },
+    {
+      "question": "How much clearance is needed under a deck?",
+      "answer": "Enough to keep framing off the soil and allow air to move. Ground-level decks need special lumber rated for ground contact."
+    },
+    {
+      "question": "Can you rebuild only the stairs?",
+      "answer": "Yes. Stairs usually wear out first. We check the landing and footings at the bottom before rebuilding them."
+    },
+    {
+      "question": "What wood do you use for framing?",
+      "answer": "Pressure-treated lumber rated for exterior use, with galvanized or stainless connectors suited to the treatment."
+    },
+    {
+      "question": "Can a deck connect to a patio below?",
+      "answer": "Yes. Stairs can land on the patio, with a footing under the bottom so the stairs do not settle separately from the deck."
+    },
+    {
+      "question": "Why do deck boards cup?",
+      "answer": "Boards that dry faster on top than underneath can curl at the edges. Good airflow under the deck and proper fastening reduce it."
+    }
+  ],
+  "related": [
+    {
+      "text": "Backyard renovation",
+      "href": "/services/masonry-work/backyard-renovation"
+    },
+    {
+      "text": "Roof deck",
+      "href": "/services/roofing-services/roof-deck"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "NYC code deck permit triggers and guard heights: confirm before quoting numbers."
+  ]
+}

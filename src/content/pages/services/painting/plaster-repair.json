@@ -1,0 +1,236 @@
+{
+  "parent": {
+    "name": "Painting",
+    "href": "/services/painting"
+  },
+  "path": "/services/painting/plaster-repair",
+  "seoTitle": "Plaster Repair NYC | Cracks, Ceilings and Prewar Walls",
+  "metaDescription": "Plaster repair in NYC: cracked and sagging ceilings, water-damaged walls and prewar plaster on lath, repaired and skim-coated ready for paint.",
+  "h1": "Plaster Repair in NYC",
+  "primaryKeyword": "plaster repair nyc",
+  "intro": "Prewar NYC apartments and houses are full of plaster: walls, ceilings and moldings. We repair cracks, re-secure loose plaster, patch water damage and skim-coat walls smooth for paint.",
+  "blocks": [
+    {
+      "h2": "What we repair",
+      "list": [
+        {
+          "label": "Cracks",
+          "text": "that keep coming back."
+        },
+        {
+          "label": "Sagging ceilings",
+          "text": "where plaster has come loose from the lath."
+        },
+        {
+          "label": "Water damage",
+          "text": "after the leak has been fixed."
+        },
+        {
+          "label": "Skim coating",
+          "text": "to smooth uneven or heavily patched walls."
+        }
+      ]
+    },
+    {
+      "h2": "Fix the leak first",
+      "paragraphs": [
+        "Plaster damaged by water fails again if the water is still getting in. We check whether the source has been fixed before repairing."
+      ],
+      "links": [
+        {
+          "text": "Leak detection",
+          "href": "/services/waterproofing/leak-detection"
+        }
+      ]
+    },
+    {
+      "h2": "Safety",
+      "paragraphs": [
+        "Bulging or sagging ceiling plaster can fall. If a ceiling is sagging, keep people out from under it and have it checked."
+      ]
+    },
+    {
+      "h2": "How plaster walls are built",
+      "paragraphs": [
+        "Most prewar NYC walls are three coats of plaster over wood lath on wood or metal studs, or plaster applied directly to brick or terra cotta block on exterior and partition walls. The first coat pushes through the gaps in the lath and forms keys that hold it on. When those keys break, from vibration, water or age, the plaster separates from the lath and sags, even if the surface looks intact."
+      ]
+    },
+    {
+      "h2": "Repair methods",
+      "list": [
+        {
+          "text": "Plaster washers and adhesive injected to reattach loose plaster to the lath."
+        },
+        {
+          "text": "Cutting out failed areas and rebuilding with base coat and finish plaster."
+        },
+        {
+          "text": "Mesh tape and setting compound on cracks so they do not reopen."
+        },
+        {
+          "text": "Skim coating whole walls for a smooth surface."
+        },
+        {
+          "text": "Running new cornice moldings in place with a profile knife."
+        }
+      ]
+    },
+    {
+      "h2": "Repairing a water-damaged ceiling",
+      "steps": [
+        {
+          "text": "Confirm the leak is fixed and the plaster is dry."
+        },
+        {
+          "text": "Cut back loose and soft material to sound edges."
+        },
+        {
+          "text": "Reattach edges, then fill with base and finish coats."
+        },
+        {
+          "text": "Prime and paint the whole ceiling to blend."
+        }
+      ]
+    },
+    {
+      "h2": "Plaster dust and lead",
+      "paragraphs": [
+        "Old plaster often has lead paint on its surface. Demolition and sanding use containment, HEPA vacuums and wet methods."
+      ]
+    },
+    {
+      "h2": "Plaster and painting pages",
+      "links": [
+        {
+          "text": "Painting services",
+          "href": "/services/painting"
+        },
+        {
+          "text": "Drywall",
+          "href": "/services/painting/drywall"
+        },
+        {
+          "text": "HPD violations",
+          "href": "/services/violations/hpd-violations"
+        }
+      ]
+    },
+    {
+      "h2": "Reading a cracked wall",
+      "paragraphs": [
+        "Cracks tell you something if you look at their shape. A fine web across a ceiling, like a dry riverbed, is usually the finish coat crazing and is mostly cosmetic. A long straight crack along a ceiling often follows a lath joint or a beam below. A diagonal crack leaving the top corner of a door frame shows the wall has moved at some point, often long ago.",
+        "Press near the crack with a flat palm. If the plaster flexes or you hear a hollow, crunchy sound, the keys behind it have let go. Filling that crack without reattaching the plaster guarantees it comes back."
+      ]
+    },
+    {
+      "h2": "Materials, and why they are not interchangeable",
+      "list": [
+        {
+          "label": "Setting-type compound.",
+          "text": "Sold by working time, often 20, 45 or 90 minutes. It hardens chemically, shrinks little, and is our base for most repairs."
+        },
+        {
+          "label": "Premixed joint compound.",
+          "text": "Easy to sand and fine for final skim passes, but too soft and shrinky for deep fills."
+        },
+        {
+          "label": "Gypsum base coat plaster.",
+          "text": "Used to rebuild larger areas to the original thickness before a finish coat."
+        },
+        {
+          "label": "Lime putty and finish plaster.",
+          "text": "For ornamental work and for matching the hard, smooth surface of old walls."
+        },
+        {
+          "label": "Bonding agent.",
+          "text": "Brushed on old surfaces so fresh material grips instead of curling off at the edges."
+        }
+      ]
+    },
+    {
+      "h2": "Plaster against brick",
+      "paragraphs": [
+        "Exterior walls in row houses and walk-ups are often plaster laid straight onto brick, no lath. Those walls rarely sag. Their problem is water. When pointing outside fails or a parapet leaks, moisture carries salts through the brick, and the plaster blisters, powders and loses its paint. You can patch it beautifully and it will bubble again by the next spring.",
+        "We look outside before quoting that kind of repair. If the masonry needs work, the honest advice is to fix it first, let the wall dry over a season if possible, then rebuild the plaster with materials that tolerate a little moisture."
+      ]
+    },
+    {
+      "h2": "Moldings, medallions and cornices",
+      "paragraphs": [
+        "Brownstone parlor floors and old West Side apartments carry plaster details that would be costly to buy today. A damaged run of cornice can be repaired in place: a sheet-metal knife is cut to the profile, and new plaster is run along the wall with it until the shape matches. Missing pieces of a ceiling medallion can be cast from a mold taken off the surviving part.",
+        "Paint buildup is the other enemy of these details. Fifty years of coats soften every sharp edge. Careful stripping before repainting brings the profile back, and in older buildings that stripping is done with lead-safe methods."
+      ]
+    },
+    {
+      "h2": "What a repaired wall should look like",
+      "paragraphs": [
+        "Under paint, a good repair disappears. Hold a flashlight flat to the wall and the patch should not show as a halo or ridge. The edges should be feathered wide, sometimes two feet past the damage, so light passes over without a step. It should feel as hard as the plaster beside it. Primer goes on before finish paint because patches absorb paint differently from the old wall."
+      ]
+    },
+    {
+      "h2": "Skim coating a whole room",
+      "paragraphs": [
+        "Sometimes a room has so many patches, old wallpaper ghosts and ridges that fixing spots one at a time would never look even. A full skim gives the walls a new face. Our crew rolls on a thin coat of compound, pulls it tight with a wide knife or trowel, and repeats once it sets, usually two or three passes. Each layer is a fraction of an eighth of an inch.",
+        "The room is unusable for the days that takes, and the sanding at the end is the dustiest part, so containment goes up before the first coat. After that, a primer made for new compound seals the surface so the finish paint goes on evenly. The result looks close to new drywall while keeping the hard plaster behind it, along with the sound control old walls give between apartments."
+      ]
+    },
+    {
+      "h2": "Patching after electrical work",
+      "paragraphs": [
+        "Rewiring an old apartment leaves channels and holes across plaster walls. Electricians cut what they need; filling it neatly is a different skill. We back larger openings, fill in layers with setting compound and finish to match the surrounding texture."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Repair plaster or replace with drywall?",
+      "answer": "Sound plaster is usually worth repairing. Large failed areas may be replaced."
+    },
+    {
+      "question": "Why do my plaster cracks keep coming back?",
+      "answer": "They were filled without reinforcing tape or the plaster around them is loose."
+    },
+    {
+      "question": "Can sagging ceilings be saved?",
+      "answer": "Often, by reattaching them with plaster washers if the plaster is sound."
+    },
+    {
+      "question": "Is plaster better than drywall?",
+      "answer": "Plaster is harder and quieter; drywall is faster to install."
+    },
+    {
+      "question": "Can you match decorative moldings?",
+      "answer": "Yes, by running new moldings or casting pieces."
+    },
+    {
+      "question": "My wall is bubbling near a window. Is that plaster or paint?",
+      "answer": "Often both, caused by water. Check the window caulk and the brick outside. Repairing the plaster before the leak is fixed is wasted money."
+    },
+    {
+      "question": "Can you save a ceiling medallion?",
+      "answer": "Usually. Cracked or missing parts can be repaired or cast from the original, and built-up paint removed so the detail shows again."
+    },
+    {
+      "question": "How dusty is plaster repair?",
+      "answer": "Cutting out loose plaster makes dust. We use plastic containment, HEPA vacuums and wet cleanup, especially where old paint may contain lead."
+    },
+    {
+      "question": "How long does a full skim coat take?",
+      "answer": "Several days for a room, since each coat has to set or dry before the next and the last one is sanded."
+    }
+  ],
+  "related": [
+    {
+      "text": "Interior painting",
+      "href": "/services/painting/interior-painting"
+    },
+    {
+      "text": "Interior remodeling",
+      "href": "/services/home-renovation/interior-remodeling"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm plaster work offered.",
+    "Lead-safe practices on plaster: EPA RRP / NYC LL1."
+  ]
+}

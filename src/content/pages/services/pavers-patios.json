@@ -1,0 +1,253 @@
+{
+  "path": "/services/pavers-patios",
+  "parent": {
+    "name": "Services",
+    "href": "/services"
+  },
+  "seoTitle": "Pavers and Patios NYC | Patios, Walkways, Driveways",
+  "metaDescription": "Paver patios, walkways and driveways in NYC on compacted bases with drainage planned in, plus stamped concrete, steps and yard drains. Written estimate.",
+  "h1": "Pavers and Patios in NYC",
+  "primaryKeyword": "paver patio nyc",
+  "intro": "We build paver and stone patios, walkways and driveways on properly prepared bases, with drainage planned in.",
+  "blocks": [
+    {
+      "h2": "Services",
+      "links": [
+        {
+          "text": "Patios",
+          "href": "/services/masonry-work/patios"
+        },
+        {
+          "text": "Stamped concrete",
+          "href": "/services/concrete-services/stamped-concrete"
+        },
+        {
+          "text": "Backyard renovation",
+          "href": "/services/masonry-work/backyard-renovation"
+        },
+        {
+          "text": "Yard drainage",
+          "href": "/services/masonry-work/yard-drainage"
+        },
+        {
+          "text": "Pavers vs concrete patio",
+          "href": "/blog/pavers-vs-concrete-patio"
+        }
+      ]
+    },
+    {
+      "h2": "Concrete pavers, natural stone or brick",
+      "paragraphs": [
+        "Concrete pavers come in many shapes and colors, interlock well, and are made for driveways as well as patios. Bluestone and granite give a classic look that fits brownstone gardens and older houses; they cost more and need careful setting because each piece varies in thickness. Clay brick pavers last a long time and hold color, though they can chip on edges. Permeable pavers let water drain through gaps into a stone bed, which helps small yards with no drain."
+      ]
+    },
+    {
+      "h2": "What decides whether a patio lasts",
+      "list": [
+        {
+          "text": "Base depth and compaction under the pavers."
+        },
+        {
+          "text": "Pitch away from the house and toward a drain or lawn."
+        },
+        {
+          "text": "Edge restraint so pavers do not spread."
+        },
+        {
+          "text": "Joint sand or polymeric sand kept topped up."
+        },
+        {
+          "text": "Leaders and roof water routed so they do not wash out the base."
+        }
+      ]
+    },
+    {
+      "h2": "Building a paver patio",
+      "steps": [
+        {
+          "text": "Remove the old surface and excavate to depth."
+        },
+        {
+          "text": "Lay geotextile where the soil is soft, then crushed stone in compacted lifts."
+        },
+        {
+          "text": "Screed a bedding layer of sand or stone dust."
+        },
+        {
+          "text": "Lay pavers, cut edges, set edge restraints."
+        },
+        {
+          "text": "Sweep in joint sand and compact."
+        }
+      ]
+    },
+    {
+      "h2": "What affects a patio quote",
+      "paragraphs": [
+        "Area, demolition of concrete, base depth, paver type, pattern, steps or seating walls, and drainage."
+      ]
+    },
+    {
+      "h2": "Why patios sink and how we stop it",
+      "paragraphs": [
+        "Most sunken patios we lift were built on too little base or on soft soil that was never compacted. Water then washes the fines out from under the pavers and they drop in a bowl shape, usually right where the downspout empties. Fixing it means digging below the problem, not just adding sand under the low pavers.",
+        "We excavate to firm ground, lay fabric where the soil is soft, and build up the base in layers, compacting each one. The bedding layer on top is kept thin and even. It is not glamorous work and nobody sees it when the job is done, but it decides how the patio looks in five years."
+      ]
+    },
+    {
+      "h2": "Where pavers work in city yards and fronts",
+      "list": [
+        {
+          "label": "Rear patios",
+          "text": "The most common use. Room for a table, grill and planters."
+        },
+        {
+          "label": "Front yards and areaways",
+          "text": "Replacing cracked concrete in front of rowhouses with brick-look or stone-look pavers."
+        },
+        {
+          "label": "Garden paths",
+          "text": "Narrow walks from the back door to the gate or trash area."
+        },
+        {
+          "label": "Pool and spa surrounds",
+          "text": "Textured pavers give grip and can be lifted for repairs to plumbing below."
+        },
+        {
+          "label": "Driveways",
+          "text": "Thicker units over a heavier compacted base sized for car weight."
+        }
+      ]
+    },
+    {
+      "h2": "Edges keep everything in place",
+      "paragraphs": [
+        "Pavers lock together only if their outer edge is held. Without a restraint, the outside row creeps outward, joints open up and the whole field starts to loosen. We use concrete edging, plastic or metal restraint spiked into the base, or a solid border course set in concrete. Where a patio meets a lawn or planting bed, a firm edge also keeps soil from washing onto the pavers."
+      ]
+    },
+    {
+      "h2": "Joint sand and sealing",
+      "paragraphs": [
+        "Joints are filled with sand to lock the pavers together. Polymeric sand, which hardens when wetted, resists washing out and weeds better than plain sand, but it must be swept clean off the surface before watering or it leaves a haze. Sealing pavers is optional. It can deepen color and resist stains, though it needs renewing every few years and can make some surfaces slicker."
+      ]
+    },
+    {
+      "h2": "Steps, walls and patio levels",
+      "paragraphs": [
+        "Small yards often have a change in height between the back door and the yard, or between the house and a raised rear section. Paver steps, segmental block walls and seat walls handle these changes and keep the same materials throughout. Every step needs a solid footing and consistent riser height. Walls that hold back soil need a drained gravel backfill so water does not push them over."
+      ]
+    },
+    {
+      "h2": "Paver shapes and patterns",
+      "list": [
+        {
+          "label": "Rectangle in running bond",
+          "text": "Simple and classic. Easy to cut and repair."
+        },
+        {
+          "label": "Herringbone",
+          "text": "Strongest interlock. Good for driveways and areas with heavy loads."
+        },
+        {
+          "label": "Basketweave",
+          "text": "Traditional look, pairs with brick houses."
+        },
+        {
+          "label": "Large-format slab",
+          "text": "Modern, fewer joints. Needs a flat, well-built base."
+        },
+        {
+          "label": "Mixed-size ashlar",
+          "text": "Looks like natural stone. Hides small color differences."
+        }
+      ]
+    },
+    {
+      "h2": "Permeable pavers and city stormwater",
+      "paragraphs": [
+        "Permeable systems leave open joints packed with fine chip stone so rain soaks down through a deep, open-graded base instead of running off. They take more excavation and need joints vacuumed or refreshed over time. In yards where water has no other place to go, they can be a good answer, provided the soil below can take the water."
+      ]
+    },
+    {
+      "h2": "Cleaning and seasonal care",
+      "paragraphs": [
+        "Sweep the surface, pull weeds early and refill joints that wash out. Stains can be lifted with cleaners made for pavers. In winter, metal shovels and blades can chip edges, and some de-icers can leave marks on certain pavers, so check what the manufacturer recommends."
+      ]
+    },
+    {
+      "h2": "Laying pavers over old concrete",
+      "paragraphs": [
+        "If an old slab is sound and pitched the right way, pavers can sometimes go on top, set in a thin bed with drainage holes cored through the slab. This saves demolition but raises the surface, which can bring the patio too close to a door threshold. Cracked or sunken slabs are better removed."
+      ]
+    },
+    {
+      "h2": "Choosing a contractor's base depth",
+      "paragraphs": [
+        "Ask how deep the base will be and what it is made of. Patios for foot traffic need less than driveways, and soft or wet soil needs more. A quote that skips this detail is hard to compare with one that spells it out."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Pavers or concrete?",
+      "answer": "Pavers can be lifted and relaid; concrete is one slab. See our comparison guide."
+    },
+    {
+      "question": "Do pavers sink over time?",
+      "answer": "If the base was thin or not compacted, yes. A proper base prevents most settling."
+    },
+    {
+      "question": "How do I stop weeds between pavers?",
+      "answer": "Polymeric sand in the joints and periodic topping up."
+    },
+    {
+      "question": "Can pavers go over my old concrete patio?",
+      "answer": "It can work when the slab is solid and sheds water. The added height at the door sills usually decides it."
+    },
+    {
+      "question": "Are permeable pavers worth it?",
+      "answer": "In yards with no place for water to go, they help a lot."
+    },
+    {
+      "question": "Can pavers be used for a driveway?",
+      "answer": "Yes, with a thicker base and pavers rated for vehicles."
+    },
+    {
+      "question": "Can pavers be lifted to fix a pipe underneath?",
+      "answer": "Yes. That is one of their main advantages. Pavers are numbered or stacked in order and relaid after the repair."
+    },
+    {
+      "question": "Do pavers get hot in summer?",
+      "answer": "Darker colors do. Lighter colors and natural stone with a lighter tone stay cooler underfoot."
+    },
+    {
+      "question": "Can I mix pavers with grass or gravel?",
+      "answer": "Yes. Stepping pavers in gravel or grass joints let water soak in and soften the look."
+    },
+    {
+      "question": "How long does a paver patio take?",
+      "answer": "Digging out and building the base eat up most of the days. Laying the pavers themselves tends to go quickly after that."
+    },
+    {
+      "question": "Can pavers handle a hot tub?",
+      "answer": "Usually, if the base is built for the weight. We set a thicker base under the tub area and check the maker's requirements."
+    },
+    {
+      "question": "What color joint sand should I use?",
+      "answer": "Sand comes in gray, tan and darker shades. Pick one close to the paver color so the joints blend."
+    },
+    {
+      "question": "Will pavers fade?",
+      "answer": "Some fading in strong sun is normal over the years. Sealing can slow it, and higher-quality pavers hold color better."
+    }
+  ],
+  "related": [
+    {
+      "text": "Free estimate",
+      "href": "/free-estimate"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm services offered."
+  ]
+}

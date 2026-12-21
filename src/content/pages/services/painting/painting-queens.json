@@ -1,0 +1,163 @@
+{
+  "path": "/services/painting/painting-queens",
+  "borough": "queens",
+  "parent": {
+    "name": "Painting",
+    "href": "/services/painting"
+  },
+  "seoTitle": "Painting Contractor Queens NY | Mega Contracting",
+  "metaDescription": "Queens house painters for stucco and brick-front homes, Tudor trim, porches and railings, plus Forest Hills and Jackson Heights co-op apartments.",
+  "h1": "Painting Contractor in Queens",
+  "primaryKeyword": "painting contractor queens",
+  "intro": "Queens painting splits roughly in half. Outside, there are thousands of detached and semi-attached homes with stucco walls, wood trim, porches and iron railings. Inside, there are co-op and rental apartments in Forest Hills, Rego Park, Kew Gardens, Jackson Heights and Bayside. Both kinds of job come through our door every season, and the prep for each looks nothing alike.",
+  "blocks": [
+    {
+      "h2": "Stucco walls",
+      "paragraphs": [
+        "Painted stucco needs a coating that can stretch a bit and still let moisture out. We clean the wall, rout and fill cracks with a flexible patch, prime chalky or patched areas, and finish with a masonry or elastomeric paint suited to the surface. Stucco that sounds hollow when tapped is loose from the wall and needs repair before painting, otherwise the new coat comes off with it.",
+        "Color matters on stucco too. Dark colors absorb heat and can make hairline cracks open and close more with the seasons. If you want a deep color, we suggest a coating rated for it and accept that touch-ups show more."
+      ]
+    },
+    {
+      "h2": "Tudor half-timbering",
+      "paragraphs": [
+        "Forest Hills Gardens, Jackson Heights and parts of Kew Gardens have Tudor and Tudor-revival homes with dark-stained or painted wood boards against stucco. The wood checks and splits in the sun. We fill splits, replace rotted boards with matching stock where needed, and keep the line between timber and stucco crisp. Forest Hills Gardens is a private community with its own rules on exteriors, so owners there should check with the corporation before changing colors."
+      ]
+    },
+    {
+      "h2": "Brick-front attached houses",
+      "paragraphs": [
+        "Ridgewood, Middle Village, Glendale and Woodhaven have long rows of brick houses with painted window trim, cornices and front doors. Bare brick should generally stay unpainted, since paint on brick traps moisture and peels. Trim on these houses is mostly metal-wrapped or wood, and we prep each correctly: degloss and prime aluminum wrap, scrape and prime wood.",
+        "Painted brick already exists on some Queens rows. Where it is peeling badly, the choices are to strip it, which is slow and can damage soft brick, or to repaint with a breathable masonry paint after scraping loose material. We go through both options on site with prices, since the right answer depends on how the brick underneath looks."
+      ]
+    },
+    {
+      "h2": "Porches, railings and steps",
+      "paragraphs": [
+        "Front porches and wrought-iron railings are everywhere in Queens. Porch floors need a floor-rated enamel, not wall paint. Railings get rust removed at the joints, a rust-inhibitive primer and an exterior enamel. Concrete steps can be painted with a porch and floor coating if the owner wants color, though bare concrete is easier to maintain.",
+        "Porch ceilings in older Queens houses are often beadboard, and traditionally painted pale colors. Those boards gather mildew in shaded spots and need washing before paint."
+      ]
+    },
+    {
+      "h2": "Co-op apartments",
+      "paragraphs": [
+        "Forest Hills, Rego Park, Kew Gardens and Jackson Heights garden co-ops and elevator buildings have their own house rules, insurance requirements and work hours. We provide the certificate and paperwork, book the elevator, and paint room by room while you live there. Older units often have plaster in good shape with drywall repairs that need blending.",
+        "Radiator covers and window sills, which take the most wear in these units, get a harder enamel than the walls."
+      ]
+    },
+    {
+      "h2": "Lead-safe work on older homes",
+      "paragraphs": [
+        "Houses and apartments built before 1978 may have lead paint under newer layers. Disturbing those surfaces calls for lead-safe practices under the EPA RRP rule: plastic sheeting, controlled scraping, HEPA vacuuming and careful cleanup. Outdoors we lay ground covers and stop dry scraping in wind.",
+        "Inside, that means rooms closed off with plastic, furniture moved out or wrapped, and a final cleaning check before we hand the room back."
+      ]
+    },
+    {
+      "h2": "Aluminum and vinyl siding",
+      "paragraphs": [
+        "Some Queens houses have aluminum siding that has oxidized and chalks onto your hand. It can be cleaned, primed and painted with a coating rated for metal. Vinyl can be painted too, with a paint formulated for vinyl in a color no darker than the manufacturer allows, since dark colors can warp it. We tell you when replacement would make more sense than paint."
+      ]
+    },
+    {
+      "h2": "Basements and dampness",
+      "paragraphs": [
+        "Basement walls in block or concrete are often painted with waterproofing paint that later blisters. That usually means water is pushing through the wall from outside. We scrape the loose material, but we also recommend dealing with the water before recoating, or the new paint follows the old."
+      ]
+    },
+    {
+      "h2": "Timing outdoor work",
+      "paragraphs": [
+        "Exterior paint needs dry surfaces and temperatures above the label minimum through the drying period. Spring and fall suit Queens well. We avoid painting stucco in direct afternoon summer sun on west walls, when the surface can be too hot for the paint to level."
+      ]
+    },
+    {
+      "h2": "Estimates",
+      "paragraphs": [
+        "We look at the whole exterior, tap stucco for loose areas, check trim for rot, note railings and porch floors separately, and write prices by area so you can split work over seasons.",
+        "If you are selling, we can also price a lighter scope: trim, front door, railings and the most visible walls, enough to make the house show well without a full repaint. And for houses that share a wall or driveway, we tell you up front if we need the neighbor's permission to set a ladder on their side."
+      ]
+    },
+    {
+      "h2": "Garden co-op interiors",
+      "paragraphs": [
+        "Jackson Heights garden apartments from the 1920s and Forest Hills prewar buildings have plaster walls, arched openings and built-in cabinets. Arches are tricky to tape and roll cleanly, and built-ins often hide years of paint in the hinges and corners. We take doors off where it makes sense, scrape built-up edges so cabinets close again, and keep brush marks off curved surfaces. Postwar units in Bayside, Fresh Meadows and Rego Park are more often drywall with patched seams that need sanding flat before paint."
+      ]
+    },
+    {
+      "h2": "Painting Contractor in other boroughs",
+      "links": [
+        {
+          "text": "The Bronx",
+          "href": "/services/painting/painting-bronx"
+        },
+        {
+          "text": "Brooklyn",
+          "href": "/services/painting/painting-brooklyn"
+        },
+        {
+          "text": "Staten Island",
+          "href": "/services/painting/painting-staten-island"
+        },
+        {
+          "text": "Manhattan",
+          "href": "/services/painting/painting-manhattan"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I paint my brick house?",
+      "answer": "We usually advise against painting bare brick. It holds moisture under the paint and becomes a maintenance job forever. Trim, doors and railings are different."
+    },
+    {
+      "question": "What paint works on stucco?",
+      "answer": "A masonry or elastomeric coating suited to the surface, after cracks are filled and chalky areas primed."
+    },
+    {
+      "question": "Can you paint my aluminum siding?",
+      "answer": "Yes, after cleaning off oxidation and priming. If dents or loose panels are widespread, we may recommend replacement instead."
+    },
+    {
+      "question": "Do you paint inside co-op apartments in Forest Hills?",
+      "answer": "Yes, with the insurance certificate and paperwork your building requires."
+    },
+    {
+      "question": "My porch paint peels every year. Why?",
+      "answer": "Often the wrong paint for floors, or moisture coming up from below the boards. A floor-rated enamel over properly prepped wood lasts much longer."
+    },
+    {
+      "question": "Do I need permission to repaint my house in Forest Hills Gardens?",
+      "answer": "The Gardens has its own private rules on exteriors. Check with the Forest Hills Gardens Corporation before changing colors."
+    },
+    {
+      "question": "Do I have to move out while you paint my house exterior?",
+      "answer": "No. Exterior painting happens outside, though windows near the work get kept closed while we scrape or spray and we may need access to a few rooms for window sashes."
+    },
+    {
+      "question": "Can you paint my basement walls?",
+      "answer": "Yes, once loose paint is removed. If the old coating blistered from water coming through the wall, we suggest fixing the water first or the new paint will fail the same way."
+    }
+  ],
+  "related": [
+    {
+      "text": "Painting hub",
+      "href": "/services/painting"
+    },
+    {
+      "text": "Interior painting",
+      "href": "/services/painting/interior-painting"
+    },
+    {
+      "text": "Apartment painting",
+      "href": "/services/painting/apartment-painting"
+    },
+    {
+      "text": "All services in Queens",
+      "href": "/locations/queens"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner: add a real painting contractor project in Queens with photos."
+  ]
+}

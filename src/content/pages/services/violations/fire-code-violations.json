@@ -1,0 +1,260 @@
+{
+  "path": "/services/violations/fire-code-violations",
+  "parent": {
+    "name": "Violations",
+    "href": "/services/violations"
+  },
+  "seoTitle": "FDNY Violation Repairs NYC | Fire Code Fixes",
+  "metaDescription": "FDNY and fire code violations in NYC: we do the construction repairs behind the violation, like fire doors, rated walls and exits, so it can be cured.",
+  "h1": "Fire Code Violation Repairs in NYC",
+  "primaryKeyword": "fdny violation removal nyc",
+  "intro": "Fire code violation repairs fix the conditions the FDNY or DOB cited, such as damaged fire doors, holes in rated walls, blocked exits and missing firestopping, so the owner can certify the correction.",
+  "blocks": [
+    {
+      "h2": "Which agency wrote it",
+      "paragraphs": [
+        "The FDNY enforces the Fire Code through inspections and can issue violation orders and summonses heard at OATH. DOB enforces fire-related Building Code items such as rated construction. HPD cites residential conditions like doors that no longer self-close. Each has its own cure and certification process, so step one is reading exactly who issued it and what it asks for."
+      ]
+    },
+    {
+      "h2": "Construction fixes we handle",
+      "list": [
+        {
+          "text": "Rated doors and frames repaired or replaced, with closers."
+        },
+        {
+          "text": "Holes and penetrations in rated walls and ceilings patched and firestopped."
+        },
+        {
+          "text": "Rated enclosures rebuilt around stairs, boiler rooms and shafts."
+        },
+        {
+          "text": "Exit paths cleared and rebuilt, including stairs and handrails."
+        },
+        {
+          "text": "Fire escapes repaired and cleared."
+        }
+      ]
+    },
+    {
+      "h2": "Outside our scope",
+      "paragraphs": [
+        "Some items need other licensed trades:"
+      ],
+      "list": [
+        {
+          "text": "Sprinklers, standpipes and alarms, which licensed suppression and alarm contractors install."
+        },
+        {
+          "text": "Filing certificates of correction without the owner's authorization."
+        },
+        {
+          "text": "FDNY certificates of fitness for building staff."
+        }
+      ]
+    },
+    {
+      "h2": "Rated means every part",
+      "paragraphs": [
+        "A rated assembly works only if each piece is rated: door, frame, hardware and glass, or the wall's board layers, studs and joint treatment. Penetrations get tested firestop systems chosen for the wall and for what passes through it. Patching a rated wall with ordinary materials is a classic reason violations bounce back. Labels and product listings go to the owner for records."
+      ]
+    },
+    {
+      "h2": "Curing the violation",
+      "steps": [
+        {
+          "label": "Read it.",
+          "text": "Agency, condition, deadline."
+        },
+        {
+          "label": "Visit.",
+          "text": "Confirm scope and any other trades needed."
+        },
+        {
+          "label": "Fix.",
+          "text": "Rated products and tested systems, photos before and after."
+        },
+        {
+          "label": "Paper.",
+          "text": "Documents for the owner's certification."
+        },
+        {
+          "label": "Follow-up.",
+          "text": "The owner or representative books re-inspection or attends the hearing."
+        }
+      ]
+    },
+    {
+      "h2": "Deadlines and penalties",
+      "paragraphs": [
+        "FDNY, DOB, HPD and OATH may all be involved. Deadlines and penalties vary, and missing a hearing or cure date can raise fines. Some cures need a design professional or a permit, such as rebuilding a rated stair enclosure. Look up open items on the agency portals and confirm what each requires."
+      ]
+    },
+    {
+      "h2": "Fire doors in apartment buildings",
+      "paragraphs": [
+        "A large share of fire-related items in multiple dwellings involve doors. Apartment entrance doors in many buildings must be self-closing, and stair doors in rated enclosures must close and latch on their own. Closers wear out, hinges sag, and residents prop doors open. Replacing a closer is simple; replacing a door means matching the rating, size, hardware and labels. Doors with painted-over or missing labels, or swapped for non-rated wood doors, are common findings. Each replacement door and frame comes with documentation the owner keeps.",
+        "Frames are often the harder part. Steel frames set in masonry may need cutting out and new frames grouted in, which disturbs plaster and paint; in older buildings that brings lead-safe practices into play."
+      ]
+    },
+    {
+      "h2": "Typical penetrations that need firestopping",
+      "list": [
+        {
+          "text": "Cable bundles for internet and TV run through corridor walls."
+        },
+        {
+          "text": "Plumbing pipes through floors in risers."
+        },
+        {
+          "text": "Abandoned openings from old ductwork."
+        },
+        {
+          "text": "Gaps around new electrical panels."
+        }
+      ]
+    },
+    {
+      "h2": "Stair enclosures and exits",
+      "paragraphs": [
+        "In older multiple dwellings, the stair is the main exit path, and its enclosure must resist fire long enough for people to get out. Over the years, walls are opened for pipes and cables, doors are replaced with the wrong type, and transom windows get broken. Repair restores the enclosure: patching walls with rated assemblies, sealing penetrations, replacing doors with rated ones, and fixing transoms with approved glazing or panels. Larger changes may need a DOB filing and a design professional."
+      ]
+    },
+    {
+      "h2": "Documentation for certification",
+      "paragraphs": [
+        "Many violations are cleared by certifying that the condition was corrected. Agencies may ask for photos, invoices, and product information. We provide dated before and after photos, product data for rated doors and firestop systems, and invoices that describe the work, so the owner or their representative can certify accurately. Certifying a correction that was not made is a serious matter, so documentation should be honest and complete."
+      ]
+    },
+    {
+      "h2": "Fire safety items for owners to check regularly",
+      "list": [
+        {
+          "text": "Self-closing doors close and latch."
+        },
+        {
+          "text": "Exit signs and emergency lights work, where required."
+        },
+        {
+          "text": "Stairs and halls clear of storage."
+        },
+        {
+          "text": "Fire escapes clear and window gates approved."
+        },
+        {
+          "text": "No new holes in rated walls after cable or plumbing work."
+        }
+      ]
+    },
+    {
+      "h2": "Coordinating with other trades",
+      "paragraphs": [
+        "When a violation involves sprinklers, alarms or electrical equipment, we coordinate schedules with licensed trades so walls are opened and closed once."
+      ]
+    },
+    {
+      "h2": "Commercial spaces and FDNY inspections",
+      "paragraphs": [
+        "Restaurants, stores and offices get FDNY inspections too. Common construction-related findings there include blocked exits, missing exit signs, damaged rated ceilings in kitchens, and openings in walls between tenants. Fixing those means rated drywall patches, firestopping, door repairs and sometimes rebuilding walls to separate occupancies. Kitchen hoods and suppression systems are handled by licensed specialists. We work around business hours where we can, often early mornings or after closing.",
+        "Before a new tenant opens, a walk-through for fire separation issues can catch problems before an inspector does."
+      ]
+    },
+    {
+      "h2": "Cellar and boiler room separations",
+      "paragraphs": [
+        "Boiler rooms in older apartment buildings often have walls and ceilings that were opened for new pipes and never closed properly. Fire-rated ceilings over boilers, rated doors and sealed penetrations are common correction items. Work is scheduled with the heating contractor so the boiler stays in service during the heating season."
+      ]
+    },
+    {
+      "h2": "Common misunderstandings",
+      "paragraphs": [
+        "Owners sometimes assume painting a door red or adding a closer makes it a fire door. A fire door is a tested, labeled assembly with a matching frame and hardware. Others think spray foam seals rated penetrations; ordinary foam is not a firestop. Using the right listed products the first time is the fastest way to clear a violation."
+      ]
+    },
+    {
+      "h2": "Fire violation cost factors",
+      "paragraphs": [
+        "Item count, door and frame types, size of wall repairs, access to occupied units, other trades, and any permit work."
+      ]
+    },
+    {
+      "h2": "Stopping repeat violations",
+      "paragraphs": [
+        "Propped-open self-closing doors and holes cut for cable runs are behind many repeat citations. Routine walk-throughs catch them."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you remove an FDNY violation?",
+      "answer": "We do the repairs. Clearing it runs through the issuing agency's process, handled by the owner or a representative."
+    },
+    {
+      "question": "What is firestopping?",
+      "answer": "Sealing gaps around pipes and cables in rated walls with tested materials so fire and smoke can't pass."
+    },
+    {
+      "question": "Do you install sprinklers?",
+      "answer": "No; licensed fire suppression contractors do."
+    },
+    {
+      "question": "Can a fire door be repaired?",
+      "answer": "Closers and some hardware, yes. Damaged doors and frames usually need rated replacements."
+    },
+    {
+      "question": "How quickly must it be fixed?",
+      "answer": "Check the deadline printed on the order."
+    },
+    {
+      "question": "Will it come back?",
+      "answer": "Not if rated materials are used and doors stay closed and clear."
+    },
+    {
+      "question": "Do you work in occupied apartments?",
+      "answer": "Yes, with access scheduled through management."
+    },
+    {
+      "question": "Can you provide photos for certification?",
+      "answer": "Yes, dated before and after photos with product information."
+    },
+    {
+      "question": "Do rated walls need special drywall?",
+      "answer": "Yes, the type and layers in the rated design."
+    },
+    {
+      "question": "Is caulk acceptable for sealing gaps in a fire-rated wall?",
+      "answer": "Only a firestop sealant listed for that wall type, gap size and penetrating item. Ordinary acrylic or silicone caulk is not a firestop and will not satisfy an inspector."
+    },
+    {
+      "question": "Do transom windows over apartment doors matter?",
+      "answer": "In many older buildings, yes. Broken or open transoms in rated corridors are frequently cited and get fixed with approved glazing or rated panels."
+    }
+  ],
+  "related": [
+    {
+      "text": "ECB/OATH violations",
+      "href": "/services/violations/ecb-oath-violations"
+    },
+    {
+      "text": "HPD violations",
+      "href": "/services/violations/hpd-violations"
+    },
+    {
+      "text": "DOB violation removal",
+      "href": "/services/concrete-services/dob-violation-removal"
+    },
+    {
+      "text": "DOB vs ECB/OATH violations",
+      "href": "/blog/dob-vs-ecb-oath-violations"
+    },
+    {
+      "text": "NYC violation lookup",
+      "href": "/blog/nyc-violation-lookup"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "Agency roles for fire violations (FDNY, DOB, HPD, OATH) and certification processes.",
+    "Confirm firestop products/installers used."
+  ]
+}

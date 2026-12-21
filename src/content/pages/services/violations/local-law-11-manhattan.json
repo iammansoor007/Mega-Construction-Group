@@ -1,0 +1,154 @@
+{
+  "path": "/services/violations/local-law-11-manhattan",
+  "borough": "manhattan",
+  "parent": {
+    "name": "Violations",
+    "href": "/services/violations"
+  },
+  "seoTitle": "Local Law 11 Repairs Manhattan NY | Mega Contracting",
+  "metaDescription": "Local Law 11 facade repair in Manhattan: terra cotta, cornices, parapets, shelf angles and balconies on co-ops, condos and rentals, working with your QEWI.",
+  "h1": "Local Law 11 Repairs in Manhattan",
+  "primaryKeyword": "local law 11 manhattan",
+  "intro": "No borough has more buildings over six stories than Manhattan, so this is where most FISP repair work lands. Owners here meet FISP from two sides: the inspection and filing done by their Qualified Exterior Wall Inspector, and the repairs that follow. We are the second part. We repair what the QEWI reports, in the order the report and DOB timelines require, and coordinate with the sidewalk shed, the board and the residents along the way.",
+  "blocks": [
+    {
+      "h2": "Who does what",
+      "paragraphs": [
+        "A QEWI is a licensed architect or engineer with the required experience who inspects the facade and files the report. The report classes each condition as Safe, Safe With a Repair and Maintenance Program (SWARMP), or Unsafe. We do not inspect or file; we price and perform the repairs, and the QEWI verifies them. Our longer write-up of how the program works is the Local Law 11 guide in the related links below."
+      ]
+    },
+    {
+      "h2": "Inspection cycles are changing",
+      "paragraphs": [
+        "Starting October 1, 2026, Local Law 49 of 2025 allows DOB to set the inspection interval by rule anywhere from six to twelve years. Older cycles were fixed at five years. Check DOB's current rule and your building's assigned cycle with your QEWI rather than relying on dates from past filings.",
+        "Filing late or not at all can bring DOB penalties, so the calendar is worth watching even when the facade looks fine."
+      ]
+    },
+    {
+      "h2": "Terra cotta",
+      "paragraphs": [
+        "Prewar Manhattan is full of glazed terra cotta: cornices, window surrounds, belt courses and whole facades. Water gets into cracked glaze, rusts the iron anchors inside, and the swelling steel cracks the units further. Repairs range from patching and crack injection to pinning loose pieces and, where units are lost, replacing them with new terra cotta or an approved substitute. Matching color and profile takes time, so replacement units can have long lead times."
+      ]
+    },
+    {
+      "h2": "Cornices and parapets",
+      "paragraphs": [
+        "Sheet-metal and stone cornices hang over the sidewalk, which is why they get so much attention in reports. Rusted supports, open seams and loose stone sections can fail. Parapets crack from frost and from roof movement, and coping stones shift. Repairs include rebuilding parapet sections, resetting coping with new flashing, and repairing or, with approvals, replacing cornices.",
+        "Some owners ask about removing a cornice instead of repairing it. On non-landmarked buildings that can be an option, though it changes the look of the building and still requires a permitted scope and a finished parapet. On landmarked buildings removal is generally not approved, and replicas in lighter materials are the usual route when the original cannot be saved."
+      ]
+    },
+    {
+      "h2": "Brick, lintels and shelf angles",
+      "paragraphs": [
+        "Steel lintels over windows rust and push the brick above them. Postwar buildings often have steel shelf angles at each floor that corroded or were built without soft joints, causing bulging brick lines. The fix means removing brick, cleaning or replacing the steel, adding flashing and a proper expansion joint, and relaying. Repointing failed mortar joints across larger areas is often part of the same scope."
+      ]
+    },
+    {
+      "h2": "Balconies and railings",
+      "paragraphs": [
+        "Balconies and their railings are part of the facade inspection. Concrete slabs spall at the edges as reinforcing steel rusts; railing posts loosen in their sockets. We repair concrete, treat or replace steel, reset posts and confirm railing heights and strength meet what the QEWI calls for.",
+        "Where railings are too low or too weak by current standards, the QEWI may call for modifications, and we fabricate or adapt them to the approved design."
+      ]
+    },
+    {
+      "h2": "Unsafe conditions and sheds",
+      "paragraphs": [
+        "When a condition is reported Unsafe, the owner must protect the public right away, usually with a sidewalk shed, and repair on DOB's timeline. A licensed shed company puts it up with its own permit, and we line up the timing. Every month the shed stays up is a cost, so we push to finish Unsafe repairs, get the QEWI back for an amended filing and let the shed come down."
+      ]
+    },
+    {
+      "h2": "Landmarked buildings",
+      "paragraphs": [
+        "Manhattan has more designated buildings and historic districts than anywhere else in the city. Facade repairs there usually need LPC approval for materials, colors and methods, and replacement terra cotta or cast stone must match. That approval usually runs through the owner's architect, and we price and schedule to the approved scope."
+      ]
+    },
+    {
+      "h2": "Working with boards and residents",
+      "paragraphs": [
+        "Co-op and condo boards approve budgets and need schedules they can share. Repairs affect windows, air conditioners and terraces. We plan the work by elevation and drop, give notice through the managing agent, and keep a daily log the board and QEWI can read.",
+        "Residents mostly want to know three things: when the work reaches their windows, whether their air conditioner has to come out, and how loud it will be. We give the agent a simple floor-by-floor schedule that answers those, and update it weekly."
+      ]
+    },
+    {
+      "h2": "SWARMP items",
+      "paragraphs": [
+        "A SWARMP item poses no immediate danger, yet left alone until the following report it can come back classed Unsafe. That gives owners time to plan and bid them. Smart boards bundle SWARMP work with the scaffold or rig already in place for Unsafe repairs.",
+        "We list SWARMP items by drop, beside the Unsafe ones."
+      ]
+    },
+    {
+      "h2": "Access equipment",
+      "paragraphs": [
+        "How we reach a condition drives cost as much as the repair itself. Low-rise elevations can be done from pipe scaffold. Tall street facades usually call for a suspended scaffold or a mast climber, and rear courtyards sometimes need a hanging rig from the roof with outrigger beams. Each setup has its own permits, its own engineered drawings in some cases, and its own neighbor issues when a rig sits over an adjoining roof. We pick the access method per elevation, price it as a separate line, and coordinate neighbor access agreements through the owner's team when we need to land equipment next door."
+      ]
+    },
+    {
+      "h2": "Local Law 11 Repairs in other boroughs",
+      "links": [
+        {
+          "text": "Brooklyn",
+          "href": "/services/violations/local-law-11-brooklyn"
+        },
+        {
+          "text": "The Bronx",
+          "href": "/services/violations/local-law-11-bronx"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is my building covered by Local Law 11?",
+      "answer": "Anything over six stories is in the program. DOB's online building records and your inspector will show the filing history."
+    },
+    {
+      "question": "Do you perform the FISP inspection?",
+      "answer": "No. A QEWI inspects and files. We carry out the repairs and work with the QEWI on verification."
+    },
+    {
+      "question": "How long will the sidewalk shed stay up?",
+      "answer": "Until Unsafe conditions are repaired and the QEWI files the update DOB requires. Fast repair is the way to shorten it."
+    },
+    {
+      "question": "What changed with Local Law 49 of 2025?",
+      "answer": "From October 1, 2026, DOB can set the inspection interval by rule within a six- to twelve-year range. Confirm your building's cycle with DOB."
+    },
+    {
+      "question": "Can damaged terra cotta be repaired, or must it be replaced?",
+      "answer": "Many units can be patched, pinned or injected. Units that are badly broken or lost are replaced with matching new pieces or an approved substitute."
+    },
+    {
+      "question": "Do repairs on landmarked buildings take longer?",
+      "answer": "Usually, because LPC approval and matching materials add time. Plan for that in the schedule."
+    },
+    {
+      "question": "Can SWARMP repairs wait?",
+      "answer": "They can be scheduled, but they must be completed before the next inspection cycle. It often makes sense to do them while scaffolding is already up."
+    },
+    {
+      "question": "Will facade work block our windows?",
+      "answer": "Some. Netting and scaffold reduce light, and windows near repair areas may be closed for days at a time. We phase work by drop so each apartment is affected for as short a stretch as possible."
+    }
+  ],
+  "related": [
+    {
+      "text": "Local Law 11 repairs",
+      "href": "/services/violations/local-law-11"
+    },
+    {
+      "text": "Local Law 11 guide",
+      "href": "/blog/local-law-11-nyc-fisp-guide"
+    },
+    {
+      "text": "Sidewalk sheds",
+      "href": "/services/violations/sidewalk-sheds"
+    },
+    {
+      "text": "All services in Manhattan",
+      "href": "/locations/manhattan"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner: add a real local law 11 repairs project in Manhattan with photos."
+  ]
+}

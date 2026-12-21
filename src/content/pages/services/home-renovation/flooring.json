@@ -1,0 +1,217 @@
+{
+  "path": "/services/home-renovation/flooring",
+  "parent": {
+    "name": "Home Renovation",
+    "href": "/services/home-renovation"
+  },
+  "seoTitle": "Flooring Installation NYC | Wood, Tile, Vinyl",
+  "metaDescription": "Flooring installation in NYC apartments and homes: hardwood, engineered wood, vinyl plank and tile, with subfloor leveling.",
+  "h1": "Flooring Installation in NYC",
+  "primaryKeyword": "flooring installation nyc",
+  "intro": "We install hardwood, engineered wood, vinyl plank and tile, starting with a flat, sound subfloor.",
+  "blocks": [
+    {
+      "h2": "Apartments",
+      "paragraphs": [
+        "Many co-ops and condos require sound-reducing underlayment under hard floors. We check the building's rules first."
+      ]
+    },
+    {
+      "h2": "What moves the price",
+      "paragraphs": [
+        "Material, room size, subfloor repairs and removal of old flooring. Every estimate is written and itemized."
+      ]
+    },
+    {
+      "h2": "Floor problems in older NYC homes",
+      "list": [
+        {
+          "text": "Strip oak floors worn through the finish in hallways."
+        },
+        {
+          "text": "Subfloors that dip toward the middle of the building."
+        },
+        {
+          "text": "Squeaks from loose boards over undersized joists."
+        },
+        {
+          "text": "Old vinyl tiles that may contain asbestos."
+        },
+        {
+          "text": "Uneven transitions between rooms renovated at different times."
+        }
+      ]
+    },
+    {
+      "h2": "Choosing a floor",
+      "paragraphs": [
+        "Solid hardwood can be sanded many times and suits prewar apartments and brownstones that already have it. Engineered wood is more stable over radiant heat and on concrete, and works well in condos with strict sound rules when paired with the right underlayment. Luxury vinyl plank handles water in basements and kitchens and costs less, but it cannot be refinished. Porcelain tile is durable in baths, entries and kitchens.",
+        "Old 9-inch floor tiles and black mastic often contain asbestos. They are tested before removal, and if positive, abated by a licensed contractor or covered over where allowed."
+      ]
+    },
+    {
+      "h2": "Installation steps",
+      "steps": [
+        {
+          "text": "Check moisture and level of the subfloor."
+        },
+        {
+          "text": "Remove old flooring and fix squeaks and loose boards."
+        },
+        {
+          "text": "Level dips with patching compound or sistered joists."
+        },
+        {
+          "text": "Lay underlayment required by the building."
+        },
+        {
+          "text": "Install flooring, transitions and baseboard."
+        }
+      ]
+    },
+    {
+      "h2": "Related pages",
+      "links": [
+        {
+          "text": "Home renovation",
+          "href": "/services/home-renovation"
+        },
+        {
+          "text": "Carpentry",
+          "href": "/services/home-renovation/carpentry"
+        },
+        {
+          "text": "Co-op and condo renovation",
+          "href": "/services/home-renovation/co-op-condo-renovation"
+        },
+        {
+          "text": "Basement renovation guide",
+          "href": "/blog/basement-renovation-nyc-guide"
+        }
+      ]
+    },
+    {
+      "h2": "Floors in prewar apartments",
+      "paragraphs": [
+        "Many prewar apartments have narrow oak strip floors with borders of darker wood around the room. They have been sanded several times, and in places the tongue is close to showing. Before deciding to sand again, we pull a floor register or threshold to check how much wood is left. Where boards are too thin, damaged sections are replaced with salvaged oak of the same width and the border is pieced back."
+      ]
+    },
+    {
+      "h2": "Floors in houses and basements",
+      "paragraphs": [
+        "Two-family houses in Queens and the Bronx often have a mix: hardwood upstairs, tile or vinyl in kitchens and baths, and concrete or old tile in the basement. Basement floors need a moisture test before flooring; vinyl plank on a vapor barrier or tile is the safest choice there."
+      ]
+    },
+    {
+      "h2": "Sound rules in apartments",
+      "paragraphs": [
+        "Many co-op and condo boards require hard floors to have an underlayment meeting a specified sound rating, and some require 80 percent of a floor to be covered by rugs. Boards may ask for product data before approving. Floating floors over cork or rubber underlayment are common."
+      ]
+    },
+    {
+      "h2": "Refinishing",
+      "paragraphs": [
+        "Sanding removes old finish and some wood; stain is applied if desired, then coats of polyurethane or oil finish. Water-based finishes dry faster with less odor; oil-based finishes amber and are more traditional. Ventilation and keeping the space clear while it cures matters."
+      ]
+    },
+    {
+      "h2": "Reading the subfloor before anything gets ordered",
+      "paragraphs": [
+        "Pull up a corner of carpet in a 1920s apartment and you might find strip oak nailed over diagonal plank sheathing, or a layer of linoleum glued to a skim of leveling compound somebody poured in the seventies. Each one changes the plan. Diagonal sheathing in decent shape can take new hardwood after we renail the loose boards and sand the high seams. Old sheet goods with black mastic underneath get sampled first, since some of those adhesives contained asbestos and nobody should be grinding them before a lab says otherwise.",
+        "We check flatness with a long straightedge, not by eye. Most wood and click-vinyl makers publish a flatness tolerance over a set distance, and if the floor dips more than that, the warranty on the product can be at risk. Fixing a dip might mean feather-finishing with patch, sistering a sagging joist from below, or in a frame house, planing down a crowned joist. That work is invisible later, which is why it gets skipped by crews in a hurry."
+      ]
+    },
+    {
+      "h2": "Moisture, radiators and the long Manhattan winter",
+      "paragraphs": [
+        "Steam heat dries out apartments hard from November to March, and solid hardwood shrinks with it. Gaps that show up in February and close again in August are normal seasonal movement, not a bad install. We let wood acclimate in the room where it will live, and we take moisture readings of both the boards and the subfloor before nailing. On concrete, such as a basement slab or a newer condo deck, a moisture test tells us whether we need a vapor barrier or whether engineered or vinyl plank makes more sense than solid wood.",
+        "Floors that run under radiators need attention too. Pipes come up through the floor, and new boards have to be notched and fitted around them with room for the pipe to move as it heats. Escutcheon plates cover the cut. If a radiator has to come off for the floor to go under it, that is a plumber's disconnect, and in a co-op the building's super usually has to drain the riser or at least know the date."
+      ]
+    },
+    {
+      "h2": "Floor transitions people forget to plan",
+      "list": [
+        {
+          "label": "Bathroom saddles",
+          "text": "A tile floor often sits higher than the wood next to it, so the saddle height is decided before either floor goes in."
+        },
+        {
+          "label": "Kitchen to living room",
+          "text": "When one room gets new plank and the next keeps old oak, the joint needs a reducer or a deliberate border, not a raw seam."
+        },
+        {
+          "label": "Entry doors",
+          "text": "Raising a floor even a quarter inch can make an apartment door drag; we check the swing and trim the door bottom if needed."
+        },
+        {
+          "label": "Closets",
+          "text": "Running the new floor into closets costs more material but avoids a patchwork line the next time furniture moves."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can new floors go over old ones?",
+      "answer": "Sometimes, if the old floor is flat and sound and door heights allow."
+    },
+    {
+      "question": "Can old oak floors be refinished?",
+      "answer": "Usually, if there is enough wood above the tongue."
+    },
+    {
+      "question": "Is vinyl plank good for basements?",
+      "answer": "Yes, it tolerates moisture better than wood."
+    },
+    {
+      "question": "What underlayment do co-ops require?",
+      "answer": "It varies; many require a specified sound rating."
+    },
+    {
+      "question": "How long do I stay out after refinishing?",
+      "answer": "Until the finish cures enough to walk on, usually a day or more."
+    },
+    {
+      "question": "Do you test old tiles for asbestos?",
+      "answer": "Yes, before removal where suspected."
+    },
+    {
+      "question": "Can you match a stain color to the rest of the apartment?",
+      "answer": "Samples are applied on the floor so you can choose."
+    },
+    {
+      "question": "Should floors go in before or after painting?",
+      "answer": "Usually paint first, then floors, then touch-up trim."
+    },
+    {
+      "question": "How do I protect new floors?",
+      "answer": "Felt pads, rugs at entries, and no wet mopping on wood."
+    },
+    {
+      "question": "Can you install flooring while the kitchen cabinets stay in place?",
+      "answer": "Usually yes. Most floating and nail-down floors can be run up to the cabinet toe kick and finished with a shoe molding. If you plan to replace cabinets in a year or two, it is better to floor the whole room first so the new cabinets sit on the finished floor."
+    },
+    {
+      "question": "Why do my new wood floors have small gaps in winter?",
+      "answer": "Radiator and forced-air heat pull moisture out of the wood, and boards shrink across their width. Small seasonal gaps that close again in humid months are normal for solid wood. A humidifier in the heating season reduces the movement."
+    },
+    {
+      "question": "Do you remove the old floor or go over it?",
+      "answer": "It depends on height, condition and what the old layer is made of. We look at door clearances, transitions and any suspect adhesives before deciding. Going over an old floor saves demolition but adds height and can hide problems."
+    }
+  ],
+  "related": [
+    {
+      "text": "Tile installation",
+      "href": "/services/home-renovation/tile-installation"
+    },
+    {
+      "text": "Apartment renovation",
+      "href": "/services/home-renovation/apartment-renovation"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "Asbestos testing / abatement (DEP) for old floor tiles: confirm wording."
+  ]
+}

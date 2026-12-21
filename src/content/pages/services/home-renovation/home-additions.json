@@ -1,0 +1,222 @@
+{
+  "path": "/services/home-renovation/home-additions",
+  "parent": {
+    "name": "Home Renovation",
+    "href": "/services/home-renovation"
+  },
+  "seoTitle": "Home Additions NYC | Rear Extensions and Dormers",
+  "metaDescription": "Home additions in NYC: rear extensions, dormers and vertical additions, built with an architect's filed plans and DOB permits.",
+  "h1": "Home Additions in NYC",
+  "primaryKeyword": "home addition nyc",
+  "intro": "Adding space to an NYC house means zoning, structural design and DOB approval. We build additions from your architect's approved plans.",
+  "blocks": [
+    {
+      "h2": "Approvals",
+      "paragraphs": [
+        "Additions need drawings filed with DOB by a registered architect or engineer, and must fit zoning limits. In historic districts, the LPC must approve too."
+      ]
+    },
+    {
+      "h2": "Types",
+      "list": [
+        {
+          "text": "Rear extensions."
+        },
+        {
+          "text": "Dormers and attic conversions."
+        },
+        {
+          "text": "Vertical additions where zoning allows."
+        }
+      ]
+    },
+    {
+      "h2": "Zoning sets the ceiling",
+      "paragraphs": [
+        "Every lot has limits on floor area, height, yard depths and coverage. Detached houses in parts of Queens, Staten Island and the north Bronx often have room to grow; many brownstones in Brooklyn and Manhattan are already built to their limit or close to it. An architect runs the zoning numbers before any design work, and that answer decides whether an addition is possible at all."
+      ]
+    },
+    {
+      "h2": "Additions that come up most often",
+      "list": [
+        {
+          "text": "Rear extensions on attached houses, often to enlarge a kitchen."
+        },
+        {
+          "text": "A second story over a one-story house or garage."
+        },
+        {
+          "text": "Dormers that turn an attic with a low roof into usable rooms."
+        },
+        {
+          "text": "Enclosed porches and sunrooms over existing decks."
+        },
+        {
+          "text": "Rooftop additions on rowhouses where zoning and landmark rules allow."
+        }
+      ]
+    },
+    {
+      "h2": "Neighbors on both sides",
+      "paragraphs": [
+        "Attached houses share walls, so excavation and new construction can affect the neighbors' foundations, roofs and flashing. The Building Code requires the person doing the work to protect adjoining property, give notice before excavation and monitor where required. Access to a neighbor's roof or yard for flashing or protection is usually set out in a written license agreement."
+      ]
+    },
+    {
+      "h2": "Path from idea to finished room",
+      "steps": [
+        {
+          "text": "Zoning analysis and concept design with an architect."
+        },
+        {
+          "text": "Engineering for foundations and framing."
+        },
+        {
+          "text": "DOB filing and approval, plus LPC review in historic districts."
+        },
+        {
+          "text": "Excavation, foundations and framing, with adjoining property protected."
+        },
+        {
+          "text": "Roofing, windows, insulation, and mechanical, plumbing and electrical rough-in."
+        },
+        {
+          "text": "Interior finishes, final inspections and an updated certificate of occupancy where needed."
+        }
+      ]
+    },
+    {
+      "h2": "What drives an addition's cost",
+      "paragraphs": [
+        "Square footage, foundation type, how materials reach the back of an attached house, the structural tie-in to the existing building, finish level, and design and filing fees."
+      ]
+    },
+    {
+      "h2": "Planning resources",
+      "links": [
+        {
+          "text": "Home renovation",
+          "href": "/services/home-renovation"
+        },
+        {
+          "text": "Structural repairs",
+          "href": "/services/home-renovation/structural-repairs"
+        },
+        {
+          "text": "Renovation permits in NYC",
+          "href": "/blog/renovation-permits-nyc-dob"
+        },
+        {
+          "text": "Hiring a general contractor",
+          "href": "/blog/hire-general-contractor-bronx"
+        }
+      ]
+    },
+    {
+      "h2": "Foundations for an addition on a city lot",
+      "paragraphs": [
+        "An addition is mostly a foundation problem before it is anything else. The new footings have to reach suitable soil and sit next to an old foundation that might be rubble stone or brick. The engineer looks at what is under the existing house, sometimes with a test pit, before deciding on footing depth and whether the new and old structures tie together or stay separate with a joint.",
+        "On a tight lot, the excavator may be working within a few feet of a neighbor's wall. Underpinning or protection of the adjoining property may be required, and that brings in its own filings, inspections and often a license agreement with the neighbor. These are the parts of the job that take the longest to arrange, not the framing."
+      ]
+    },
+    {
+      "h2": "Decisions an owner makes early that change the whole addition",
+      "list": [
+        {
+          "label": "Up or out",
+          "text": "Building over an existing footprint saves the yard but means the existing walls and foundation must carry the new load, which an engineer has to confirm."
+        },
+        {
+          "label": "Mechanical systems",
+          "text": "A new room needs heat and cooling. Extending an old steam or hot-water system may not work, and a separate system is common."
+        },
+        {
+          "label": "Roof drainage",
+          "text": "A rear extension changes where rain goes. Drains and leaders must be planned so water does not land on the neighbor or against the old wall."
+        },
+        {
+          "label": "Matching or contrasting",
+          "text": "Matching old brick or siding exactly is hard. Some owners choose a contrasting material on purpose."
+        },
+        {
+          "label": "Phasing",
+          "text": "Owners staying in the house during construction need the old rear wall kept weather-tight until the new space is enclosed."
+        }
+      ]
+    },
+    {
+      "h2": "Where an addition connects to the old house",
+      "paragraphs": [
+        "The joint between old and new is where leaks and cracks show up first. Flashing has to lap correctly where the new roof meets the old wall, and the old wall often needs repointing or rebuilding where the new structure bears on it. We open that wall late in the job, after the new structure is weather-tight, to keep the existing house closed to the weather as long as possible.",
+        "Inside, floors rarely line up perfectly. The old floor may have settled an inch over a century while the new one is level. A small ramp or a step at the opening is sometimes the honest answer; reframing the old floor to meet the new one is possible but costs more."
+      ]
+    },
+    {
+      "h2": "Utility work that hides inside an addition budget",
+      "paragraphs": [
+        "A rear extension often lands right on top of the house sewer, a yard drain or the gas service. Rerouting a sewer line around a new footing is plumbing work that may need its own filing, and nobody knows its exact path until the yard is dug. Electrical demand climbs too. A new kitchen or a heat pump can push an old 60- or 100-amp service past its limit, and a service upgrade runs on the utility's calendar, not ours.",
+        "We ask the architect to show these items on the drawings early so the price carries them instead of surfacing later as change orders."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How long do approvals take?",
+      "answer": "Often longer than construction. Start with your architect early."
+    },
+    {
+      "question": "Can I add a second floor to my house?",
+      "answer": "Only if zoning allows the extra floor area and height and the existing foundation can carry it, or can be strengthened."
+    },
+    {
+      "question": "Do my neighbors have to agree?",
+      "answer": "Usually their consent is not required for the addition itself, but protection of their property and access agreements must be handled."
+    },
+    {
+      "question": "Can we live in the house during an addition?",
+      "answer": "Often, if the work is at the rear or above and utilities stay on. Some phases may be disruptive."
+    },
+    {
+      "question": "Who designs the addition?",
+      "answer": "A registered architect or professional engineer, who also files with DOB."
+    },
+    {
+      "question": "Will an addition change my property taxes?",
+      "answer": "Additions can raise the assessed value. Ask the Department of Finance or your tax advisor."
+    },
+    {
+      "question": "Do I need a survey for an addition?",
+      "answer": "Almost always. The architect needs an accurate survey of the lot and the house to check zoning limits such as yards, height and floor area. An old survey may not be accepted."
+    },
+    {
+      "question": "Can an addition be built in winter?",
+      "answer": "Foundation work in freezing weather needs care: concrete has to be protected while it cures and footings cannot go on frozen soil. Many owners plan to start excavation in spring, but winter work is possible with the right precautions."
+    },
+    {
+      "question": "What happens to my yard during an addition?",
+      "answer": "Expect it to be a work area. Materials, equipment and sometimes the excavated soil sit there. Plantings near the work usually do not survive; anything you want to keep should be moved or protected before we start."
+    },
+    {
+      "question": "Will the addition need its own heating?",
+      "answer": "Often. Stretching an old steam system into a new room rarely works well, so many owners add a ductless heat pump or a separate hot-water zone. The mechanical engineer or HVAC contractor sizes it."
+    },
+    {
+      "question": "Is a rear yard extension easier than going up a floor?",
+      "answer": "Not always. Going back uses yard area that zoning may protect, while going up puts more load on old walls. The architect's zoning analysis and the engineer's look at the foundation usually decide it."
+    }
+  ],
+  "related": [
+    {
+      "text": "Brownstone renovation",
+      "href": "/services/home-renovation/brownstone-renovation"
+    },
+    {
+      "text": "Design-build",
+      "href": "/services/custom-home-building/design-build"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "Adjoining property protection (NYC BC 3309) wording: confirm."
+  ]
+}

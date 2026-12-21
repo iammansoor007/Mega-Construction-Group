@@ -1,0 +1,294 @@
+{
+  "hub": true,
+  "path": "/services/waterproofing",
+  "seoTitle": "Waterproofing Contractor NYC | Roofs, Walls, Basements",
+  "metaDescription": "NYC waterproofing contractor: we trace leaks and waterproof basements, foundations, facades, windows, roofs and terraces. Written estimate.",
+  "h1": "Waterproofing Contractor in NYC",
+  "primaryKeyword": "waterproofing contractor nyc",
+  "intro": "Water gets into NYC buildings through the roof, the walls and the ground. We find where it is getting in and fix the source, from the roof and parapet down to the basement.",
+  "blocks": [
+    {
+      "h2": "Where we waterproof",
+      "list": [
+        {
+          "label": "Basements and foundations:",
+          "text": "cracks, wall seepage and groundwater."
+        },
+        {
+          "label": "Exterior walls:",
+          "text": "mortar joints, stucco, brownstone and breathable water repellents."
+        },
+        {
+          "label": "Windows and lintels:",
+          "text": "perimeter caulking, sills and failed steel lintels."
+        },
+        {
+          "label": "Roofs and parapets:",
+          "text": "flashing, copings and membranes."
+        }
+      ],
+      "links": [
+        {
+          "text": "Basement waterproofing",
+          "href": "/services/waterproofing/basement-waterproofing"
+        },
+        {
+          "text": "Leak detection",
+          "href": "/services/waterproofing/leak-detection"
+        },
+        {
+          "text": "Facade waterproofing",
+          "href": "/services/masonry-work/waterproofing"
+        },
+        {
+          "text": "Roof waterproofing",
+          "href": "/services/roofing-services/roof-waterproofing"
+        },
+        {
+          "text": "Window caulking",
+          "href": "/services/masonry-work/window-caulking"
+        }
+      ]
+    },
+    {
+      "h2": "Find the source first",
+      "paragraphs": [
+        "Water travels inside walls, so a stain is rarely under the leak. We trace the path from outside in before pricing a fix. Sealing the inside of a wall or painting over a stain does not stop the water."
+      ],
+      "links": [
+        {
+          "text": "Why is my wall leaking?",
+          "href": "/blog/why-is-my-wall-leaking"
+        }
+      ]
+    },
+    {
+      "h2": "Breathable materials on old masonry",
+      "paragraphs": [
+        "Older brick and brownstone need to dry out. Coatings that seal the surface completely can trap moisture and cause spalling, so we choose materials that let the wall breathe."
+      ]
+    },
+    {
+      "h2": "Areas served",
+      "links": [
+        {
+          "text": "Brooklyn",
+          "href": "/locations/brooklyn"
+        },
+        {
+          "text": "Queens",
+          "href": "/locations/queens"
+        },
+        {
+          "text": "The Bronx",
+          "href": "/locations/bronx"
+        },
+        {
+          "text": "Manhattan",
+          "href": "/locations/manhattan"
+        },
+        {
+          "text": "Staten Island",
+          "href": "/locations/staten-island"
+        }
+      ]
+    },
+    {
+      "h2": "Leak patterns and their usual causes",
+      "list": [
+        {
+          "text": "Only in wind-driven storms: open mortar joints, parapets, window perimeters."
+        },
+        {
+          "text": "After every rain, near the top floor: roof flashing, drains, coping joints."
+        },
+        {
+          "text": "In the basement after heavy rain: grading, leaders, foundation joints."
+        },
+        {
+          "text": "Constantly, rain or not: plumbing, usually a supply or drain line."
+        },
+        {
+          "text": "Around a door or window only: sill pans, caulking, failed lintel."
+        }
+      ]
+    },
+    {
+      "h2": "Which buildings leak where",
+      "paragraphs": [
+        "Brownstones take in water through crumbling stone faces and stoop joints. Brick walk-ups leak at parapets and failed steel lintels over windows. Stucco-covered frame houses in Queens leak where cracks let water behind the stucco. Postwar apartment buildings with exposed concrete slab edges leak at the floor lines. Knowing the building type narrows down where to look."
+      ]
+    },
+    {
+      "h2": "How a waterproofing job is scoped",
+      "steps": [
+        {
+          "text": "Map the leak: location, timing and weather."
+        },
+        {
+          "text": "Inspect outside, from the roof down."
+        },
+        {
+          "text": "Water test suspect areas one at a time where needed."
+        },
+        {
+          "text": "Write the repair scope for the source, not the stain."
+        },
+        {
+          "text": "Repair, then retest or watch through the next storms."
+        }
+      ]
+    },
+    {
+      "h2": "What affects waterproofing cost",
+      "paragraphs": [
+        "Access (roof, scaffold, excavation), the size of the area, the system used, and how much masonry or roofing has to be repaired before any waterproofing goes on."
+      ]
+    },
+    {
+      "h2": "Waterproofing pages",
+      "links": [
+        {
+          "text": "Terrace waterproofing",
+          "href": "/services/waterproofing/terrace-balcony-waterproofing"
+        },
+        {
+          "text": "Foundation waterproofing",
+          "href": "/services/waterproofing/foundation-waterproofing"
+        },
+        {
+          "text": "Exterior wall waterproofing",
+          "href": "/services/waterproofing/exterior-wall-waterproofing"
+        },
+        {
+          "text": "Why is my wall leaking?",
+          "href": "/blog/why-is-my-wall-leaking"
+        }
+      ]
+    },
+    {
+      "h2": "Positive side, negative side",
+      "paragraphs": [
+        "Waterproofers talk about the positive side, where the water comes from, and the negative side, where you live. A membrane on the positive side keeps water out of the wall or slab altogether. A coating on the negative side holds water inside the masonry and tries to keep it from reaching the room. Positive-side work lasts longer and protects the structure, but on attached buildings with no yard, the outside of a foundation wall can be under a neighbor's house or a city sidewalk. That is why interior systems are so common in the city, and why we always explain which side a proposal is working from."
+      ]
+    },
+    {
+      "h2": "Hydrostatic pressure and why it matters",
+      "paragraphs": [
+        "Groundwater pushes. When the water table rises after weeks of rain, it presses against the cellar floor and the lower part of the walls. A thin coating painted on the inside cannot resist that pressure for long, and it peels or bubbles. The answers are to relieve the pressure with drainage, to block it with a membrane on the outside, or to use a cement-based system built to bond into the masonry. Which applies depends on where the water stands and how high it gets."
+      ]
+    },
+    {
+      "h2": "Waterproofing during a gut renovation",
+      "paragraphs": [
+        "The cheapest time to waterproof is when walls are open. During a renovation, the plaster is already off, the floors may be up, and the cellar slab may be getting replaced. Interior drainage can go in under a new slab, the foundation walls can be treated before the new finish, and exterior areaways can be dug while the yard is torn up. Waiting until the drywall is painted means cutting it back out.",
+        "If you are planning work with an architect, raise waterproofing in the first meeting. It affects the cellar ceiling height, the slab detail and sometimes the plumbing layout."
+      ]
+    },
+    {
+      "h2": "Products we commonly use",
+      "paragraphs": [
+        "Materials depend on the surface and where the water is coming from. A short list of the families we work with most."
+      ],
+      "list": [
+        {
+          "label": "Crystalline coatings",
+          "text": "Cement-based products that react with moisture in concrete; used on the inside of concrete walls and slabs."
+        },
+        {
+          "label": "Sheet membranes",
+          "text": "Self-adhered or torch-applied sheets for foundations, decks and roofs."
+        },
+        {
+          "label": "Liquid membranes",
+          "text": "Fluid-applied coatings for terraces, planters and irregular details."
+        },
+        {
+          "label": "Breathable repellents",
+          "text": "Penetrating treatments for masonry facades that shed rain but let vapor out."
+        },
+        {
+          "label": "Hydraulic cement",
+          "text": "Fast-setting plugs for active leaks at cracks and pipe entries."
+        }
+      ]
+    },
+    {
+      "h2": "Moisture readings and documentation",
+      "paragraphs": [
+        "We take moisture meter readings at the problem area and at a dry reference spot before and after work, and photograph the meter display in place. On a slab we may tape a plastic sheet down for a day or two to see whether moisture is coming up from below or condensing from the air. That record is useful if the leak returns or the building is sold, because it shows what was found and what was done."
+      ]
+    },
+    {
+      "h2": "Building managers and multiple leaks",
+      "paragraphs": [
+        "In apartment buildings, leaks show up in several units at once and in different forms. A stain in 4B, mold in a closet in 2A, wet plaster in the lobby. We start by mapping every report on one floor plan. Patterns appear quickly: stains in a vertical stack usually point to one wall or one riser, while scattered stains on the top floor point to the roof. That map tells us where to test first."
+      ]
+    },
+    {
+      "h2": "Seasons and timing",
+      "paragraphs": [
+        "Most exterior sealers and liquid membranes need dry surfaces and temperatures above a product's stated minimum. Interior crack injection and drainage can go on all year. We sequence jobs so outside work lands in spring through fall and interior work fills the cold months."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a leak be fixed from inside?",
+      "answer": "Interior work can manage water in a basement, but leaks through walls and roofs are fixed where the water enters."
+    },
+    {
+      "question": "Do I need waterproofing or repointing?",
+      "answer": "Often both. Failed mortar is a common entry point and is repaired before any repellent is applied."
+    },
+    {
+      "question": "Why did my leak come back after a repair?",
+      "answer": "The repair was likely made where the stain was rather than where water entered."
+    },
+    {
+      "question": "Does waterproofing need a permit?",
+      "answer": "Most repairs do not; scaffolding over sidewalks and structural work do."
+    },
+    {
+      "question": "Should I waterproof before a renovation?",
+      "answer": "Yes. Fix leaks before finishes go in."
+    },
+    {
+      "question": "Can you work in winter?",
+      "answer": "Some work can; many sealants and mortars need warmer weather."
+    },
+    {
+      "question": "What is the difference between positive-side and negative-side waterproofing?",
+      "answer": "Positive-side work goes on the face where water arrives, like the outside of a foundation. Negative-side work goes on the interior face. Positive side is usually better but not always reachable on attached city buildings."
+    },
+    {
+      "question": "Can waterproofing be done during my renovation?",
+      "answer": "That is the best time. Open walls and floors make drainage and coatings easier and avoid tearing out finished work later."
+    },
+    {
+      "question": "Do you take moisture readings?",
+      "answer": "Yes. We record readings at the wet area and a dry reference spot before and after the work, with photos."
+    },
+    {
+      "question": "Which trades handle which leak?",
+      "answer": "Roof and flashing leaks go to a roofer, wall leaks to a mason or waterproofer, and supply or drain leaks to a licensed plumber. We do the envelope work and say plainly when the source belongs to someone else."
+    }
+  ],
+  "related": [
+    {
+      "text": "Brick pointing",
+      "href": "/services/masonry-work/brick-grinding-pointing"
+    },
+    {
+      "text": "Parapet wall repair",
+      "href": "/services/masonry-work/parapet-wall"
+    },
+    {
+      "text": "Flat roofing",
+      "href": "/services/roofing-services/flat-roofing"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Lead mason / waterproofing lead to review technical statements."
+  ]
+}

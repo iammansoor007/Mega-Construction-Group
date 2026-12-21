@@ -1,0 +1,276 @@
+{
+  "hub": true,
+  "path": "/services/painting",
+  "seoTitle": "Painting Contractor NYC | Interior, Apartment, Plaster",
+  "metaDescription": "NYC painting contractor for apartments, homes and buildings: surface prep, plaster repair, interior and exterior painting. Written estimate.",
+  "h1": "Painting Contractor in NYC",
+  "primaryKeyword": "painting contractor nyc",
+  "intro": "A paint job is only as good as the walls under it. We repair plaster and drywall, prepare surfaces properly and paint apartments, houses and building common areas across NYC.",
+  "blocks": [
+    {
+      "h2": "Painting services",
+      "links": [
+        {
+          "text": "Interior painting",
+          "href": "/services/painting/interior-painting"
+        },
+        {
+          "text": "Apartment painting",
+          "href": "/services/painting/apartment-painting"
+        },
+        {
+          "text": "Plaster repair",
+          "href": "/services/painting/plaster-repair"
+        },
+        {
+          "text": "Fire escape painting",
+          "href": "/services/masonry-work/fire-escape-painting"
+        }
+      ]
+    },
+    {
+      "h2": "Preparation does most of the work",
+      "paragraphs": [
+        "Cracks are opened and filled, loose paint is scraped, patches are sanded and primed, and floors and furniture are protected before any finish coat goes on."
+      ]
+    },
+    {
+      "h2": "Lead paint in older buildings",
+      "paragraphs": [
+        "Much of NYC's housing was built before lead paint was banned. Disturbing paint in pre-1978 homes requires lead-safe work practices under the EPA's Renovation, Repair and Painting rule, and NYC Local Law 1 adds requirements in many rental buildings. We plan prep work accordingly."
+      ]
+    },
+    {
+      "h2": "Areas served",
+      "links": [
+        {
+          "text": "Brooklyn",
+          "href": "/locations/brooklyn"
+        },
+        {
+          "text": "Queens",
+          "href": "/locations/queens"
+        },
+        {
+          "text": "The Bronx",
+          "href": "/locations/bronx"
+        },
+        {
+          "text": "Manhattan",
+          "href": "/locations/manhattan"
+        },
+        {
+          "text": "Staten Island",
+          "href": "/locations/staten-island"
+        }
+      ]
+    },
+    {
+      "h2": "Painting work we take on",
+      "list": [
+        {
+          "text": "Whole apartments between tenants or before a move-in."
+        },
+        {
+          "text": "Single rooms with plaster cracks that keep coming back."
+        },
+        {
+          "text": "Building lobbies, halls and stairwells."
+        },
+        {
+          "text": "Exterior trim, siding and railings on houses."
+        },
+        {
+          "text": "Fire escapes on walk-ups and mid-rise buildings."
+        }
+      ]
+    },
+    {
+      "h2": "Paint in prewar buildings",
+      "paragraphs": [
+        "Walls in prewar co-ops and brownstones are often three-coat plaster with decades of paint layers, some of them oil and some of them lead. Latex over old oil can peel without the right primer. Calcimine on old ceilings flakes under new paint unless washed off or sealed. We check what is on the wall before choosing products."
+      ]
+    },
+    {
+      "h2": "Sheen and where it goes",
+      "paragraphs": [
+        "Flat or matte hides wall flaws and suits ceilings and living rooms. Eggshell is washable enough for most walls. Satin and semi-gloss go on trim, doors, kitchens and baths where they get wiped. The more sheen, the more every wall flaw shows, which is why prep matters more with glossy finishes."
+      ]
+    },
+    {
+      "h2": "How a painting job runs",
+      "steps": [
+        {
+          "text": "Walk-through and written scope by room."
+        },
+        {
+          "text": "Protect floors, furniture and fixtures."
+        },
+        {
+          "text": "Repair, sand and prime."
+        },
+        {
+          "text": "Cut in and roll finish coats."
+        },
+        {
+          "text": "Walk the rooms with you and touch up."
+        }
+      ]
+    },
+    {
+      "h2": "Painting pages",
+      "links": [
+        {
+          "text": "Exterior painting",
+          "href": "/services/painting/exterior-painting"
+        },
+        {
+          "text": "Commercial painting",
+          "href": "/services/painting/commercial-painting"
+        },
+        {
+          "text": "Cabinet painting",
+          "href": "/services/painting/cabinet-painting"
+        },
+        {
+          "text": "Drywall",
+          "href": "/services/painting/drywall"
+        },
+        {
+          "text": "Wallpaper",
+          "href": "/services/painting/wallpaper-installation"
+        },
+        {
+          "text": "Power washing",
+          "href": "/services/painting/power-washing"
+        }
+      ]
+    },
+    {
+      "h2": "Picking the right painting page for your job",
+      "paragraphs": [
+        "Most calls start with a vague request: the place needs paint. Walk around and the job usually turns out to be three or four trades sharing one schedule. A bedroom ceiling with a brown ring is a plaster job first. A kitchen with tired oak doors is a cabinet job. A building lobby is a commercial job with a managing agent, a super and a notice taped to the mailroom wall.",
+        "Sorting that out early saves a second visit. Tell us what bothers you about the space, send a few phone photos taken in daylight, and say whether you own, rent, or manage the building. That last part changes the paperwork more than the paint."
+      ]
+    },
+    {
+      "h2": "Walls we see over and over in New York",
+      "list": [
+        {
+          "label": "The airshaft bedroom.",
+          "text": "North light, cool shadows, old calcimine overhead. Usually needs the ceiling washed or sealed before anything new will stick."
+        },
+        {
+          "label": "The rental that was painted every lease.",
+          "text": "Ten coats of builder flat, drips on the outlet covers, doors that no longer close because the edges are thick with paint."
+        },
+        {
+          "label": "The renovated brownstone floor.",
+          "text": "Fresh drywall next to century-old plaster. The two surfaces take primer differently and show it at every joint."
+        },
+        {
+          "label": "The co-op hallway door.",
+          "text": "Owned by the building on one side, by you on the other. Color on the corridor face is usually the board's call."
+        }
+      ]
+    },
+    {
+      "h2": "Paint chemistry in plain terms",
+      "paragraphs": [
+        "Latex, which painters also call acrylic or waterborne, dries fast, stays flexible and cleans up with water. Alkyd, the modern replacement for oil, levels out smoother and grabs better on glossy trim, but it yellows over time in dark rooms and smells while it cures. On a typical apartment we use acrylic on walls and ceilings and choose between a waterborne enamel or an alkyd for doors and trim depending on what is already there.",
+        "A quick test tells us what we are painting over. Rub a cotton ball with denatured alcohol on a hidden spot of trim. If color comes off, the old coat is latex. If nothing happens, it is oil, and it gets a scuff sand and a bonding primer before a waterborne finish goes on."
+      ]
+    },
+    {
+      "h2": "Before the crew shows up",
+      "steps": [
+        {
+          "label": "Clear the small stuff.",
+          "text": "Pictures, lamps, books on wall shelves. We handle the heavy furniture if it is in the scope."
+        },
+        {
+          "label": "Pick colors with samples on the wall.",
+          "text": "A chip under store lighting looks nothing like the same color on a shaded wall in January."
+        },
+        {
+          "label": "Tell the super.",
+          "text": "In most buildings the super wants to know when contractors are coming and where materials will sit."
+        },
+        {
+          "label": "Plan for pets and kids.",
+          "text": "Wet trim and open cans do not mix with curious dogs. A closed room for the day solves most of it."
+        }
+      ]
+    },
+    {
+      "h2": "Questions that shape the estimate",
+      "paragraphs": [
+        "Ceiling height matters more than square footage in prewar rooms, where ten-foot ceilings and deep crown moldings add ladder time and cutting. Color changes matter: going from deep red to off-white can take a primer and two finish coats. Doors are counted separately because each one has two faces, edges, a frame and often a stack of old paint to cut down.",
+        "We price what we can see. Hidden problems, like plaster that turns out to be loose once the scraper is under it, get pointed out and discussed before extra work starts, not tacked onto the final bill."
+      ]
+    },
+    {
+      "h2": "What a finished job leaves behind",
+      "paragraphs": [
+        "Clean switch plates, straight cut lines at the ceiling, no paint on the hinges, and a labeled quart of every color left in your closet. That last part sounds minor until a mover gouges the hallway two years later and the touch-up takes five minutes instead of a trip to the store with a chip in an envelope."
+      ]
+    },
+    {
+      "h2": "Who does the work",
+      "paragraphs": [
+        "Painting crews here are usually two or three people. One cuts in while another rolls, and on big prep days a third handles patching. We keep the same crew on a job from start to finish when we can, so nobody has to relearn which outlets are dead or which closet holds the leftover paint."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do you move furniture and protect floors?",
+      "answer": "Rooms are protected before work starts; ask us to include furniture moving in your estimate."
+    },
+    {
+      "question": "Can you paint an occupied apartment?",
+      "answer": "Yes. Work is planned room by room so you can keep living there."
+    },
+    {
+      "question": "How many coats do walls need?",
+      "answer": "Usually two finish coats after repairs are primed. Dark color changes may need more."
+    },
+    {
+      "question": "What paint do you use?",
+      "answer": "Products from major manufacturers chosen for the surface; you can specify brand and color."
+    },
+    {
+      "question": "Do you paint radiators?",
+      "answer": "Yes, with heat-resistant paint."
+    },
+    {
+      "question": "Can you paint over wallpaper?",
+      "answer": "It is better to remove it; painting over can cause bubbling."
+    },
+    {
+      "question": "Do you paint the inside of closets?",
+      "answer": "If you want them done. Closets are often skipped to save money, but in a rental turnover they usually get a coat along with the room."
+    },
+    {
+      "question": "Can you match a color from an old wall?",
+      "answer": "Yes. A small chip cut from a hidden spot can be scanned at most paint stores, then we compare a brushed sample on the wall before rolling it out."
+    },
+    {
+      "question": "What if I only want touch-ups?",
+      "answer": "Touch-ups on flat paint blend fairly well. On eggshell or satin, spot repairs often flash, so we may suggest repainting the full wall corner to corner."
+    }
+  ],
+  "related": [
+    {
+      "text": "Interior remodeling",
+      "href": "/services/home-renovation/interior-remodeling"
+    },
+    {
+      "text": "Apartment renovation",
+      "href": "/services/home-renovation/apartment-renovation"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm painting is offered; lead-safe statements: EPA RRP, NYC LL1 of 2004."
+  ]
+}

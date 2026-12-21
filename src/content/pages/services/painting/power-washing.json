@@ -1,0 +1,240 @@
+{
+  "path": "/services/painting/power-washing",
+  "parent": {
+    "name": "Painting",
+    "href": "/services/painting"
+  },
+  "seoTitle": "Power Washing NYC | Sidewalks, Patios, Building Walls",
+  "metaDescription": "Power washing in NYC for sidewalks, patios, decks, fences and suitable building walls, with pressure and cleaners matched to each surface.",
+  "h1": "Power Washing in NYC",
+  "primaryKeyword": "power washing nyc",
+  "intro": "We clean sidewalks, patios, decks and suitable building surfaces, adjusting pressure and method to the material so it is not damaged.",
+  "blocks": [
+    {
+      "h2": "Masonry caution",
+      "paragraphs": [
+        "High pressure can erode mortar, brownstone and soft brick. Historic masonry is cleaned with gentle, tested methods instead."
+      ]
+    },
+    {
+      "h2": "Surfaces we clean",
+      "list": [
+        {
+          "text": "Concrete sidewalks and driveways stained by oil and gum."
+        },
+        {
+          "text": "Paver patios with moss and weeds in the joints."
+        },
+        {
+          "text": "Wood and composite decks before sealing."
+        },
+        {
+          "text": "Vinyl siding with green algae on the north side."
+        },
+        {
+          "text": "Storefront sidewalks and entries."
+        }
+      ]
+    },
+    {
+      "h2": "Pressure is not one size",
+      "paragraphs": [
+        "Concrete takes high pressure with a surface cleaner that keeps the stripes out. Wood decks need low pressure and a fan tip, or the grain gets furred and gouged. Vinyl siding is cleaned with low pressure and a cleaner, never by blasting upward under the laps. Brick, brownstone and limestone are washed at low pressure with masonry cleaners tested on a small spot first, and only on sound mortar."
+      ]
+    },
+    {
+      "h2": "Runoff and the city",
+      "paragraphs": [
+        "Wash water with detergents, oil or paint chips should not run into storm drains. On commercial sites we capture or direct runoff, and on older painted surfaces we avoid stripping lead paint with water."
+      ]
+    },
+    {
+      "h2": "A typical wash",
+      "steps": [
+        {
+          "text": "Protect plants, windows and electrical fixtures."
+        },
+        {
+          "text": "Pre-treat stains with the right cleaner."
+        },
+        {
+          "text": "Wash with pressure set to the surface."
+        },
+        {
+          "text": "Rinse and check for missed spots."
+        }
+      ]
+    },
+    {
+      "h2": "What changes the cost",
+      "paragraphs": [
+        "Area, staining, access to water, height of walls and whether runoff must be collected."
+      ]
+    },
+    {
+      "h2": "Related pages",
+      "links": [
+        {
+          "text": "Painting services",
+          "href": "/services/painting"
+        },
+        {
+          "text": "Exterior painting",
+          "href": "/services/painting/exterior-painting"
+        },
+        {
+          "text": "Pavers and patios",
+          "href": "/services/pavers-patios"
+        }
+      ]
+    },
+    {
+      "h2": "Sidewalks in front of stores",
+      "paragraphs": [
+        "Commercial sidewalks collect gum, spilled drinks, grease near restaurants and rust marks from planters and newsboxes. A rotary surface cleaner on a hot-water unit lifts most of it evenly. Gum needs steam or targeted heat. Oil stains get a degreaser and dwell time before washing. Business owners are responsible for keeping the sidewalk clean, so many book regular cleaning."
+      ]
+    },
+    {
+      "h2": "Decks and fences before staining",
+      "paragraphs": [
+        "Weathered wood turns gray as the surface fibers break down. A wood cleaner or brightener followed by a low-pressure rinse removes the gray layer without furring the grain. The wood must dry fully before stain goes on. Composite decks get a cleaner made for composites to remove mold spots."
+      ]
+    },
+    {
+      "h2": "Brick and stone with care",
+      "paragraphs": [
+        "High pressure cuts into soft brick, erodes lime mortar and can drive water into walls. Historic masonry is cleaned with the gentlest method that works, starting with low-pressure water and a masonry cleaner tested on a small area. Some stains, like old paint or carbon crust, need chemical poultices or specialist cleaning."
+      ]
+    },
+    {
+      "h2": "Before you book",
+      "paragraphs": [
+        "Have an outdoor faucet available, move cars and furniture, and close windows. We check for loose mortar, failing caulk and cracked siding before washing so water does not get in."
+      ]
+    },
+    {
+      "h2": "Pressure, flow and heat",
+      "paragraphs": [
+        "Machines are sold by PSI, but flow in gallons per minute does more of the cleaning. More water at moderate pressure rinses dirt away instead of carving into the surface. Heat matters too. Hot water breaks down oil and gum far faster than cold, which is why commercial sidewalk work is often done with a heated unit while a backyard deck never needs one.",
+        "Nozzle choice is the last piece. A narrow zero-degree tip can cut wood and etch concrete. Wider fan tips and rotary surface cleaners spread the force out. Most of our work happens at the gentle end of what the machine can do."
+      ]
+    },
+    {
+      "h2": "Soft washing for siding and painted surfaces",
+      "paragraphs": [
+        "Soft washing applies a cleaning solution at low pressure, lets it work for a few minutes, then rinses. It suits vinyl siding, painted wood, stucco and roofs where force would do harm. Green algae on the shady side of a house usually comes off this way without the paint lifting. Windows are rinsed afterward so solution does not dry and spot the glass.",
+        "If a painted surface is chalky or peeling, washing will remove some loose paint. On older buildings that paint may contain lead, and blasting it into the yard or the street is exactly what lead-safe rules aim to avoid. In those cases the washing is gentler, paint chips are collected, and repainting is planned as its own lead-safe job."
+      ]
+    },
+    {
+      "h2": "Graffiti",
+      "paragraphs": [
+        "Graffiti on smooth painted metal often comes off with a solvent and a light rinse. Spray paint on porous brick soaks in, so it takes a graffiti remover matched to the paint, dwell time, and a careful rinse, sometimes in several passes. Some shadow can remain on soft stone. Where removal would damage the surface, painting over in a matched color is the realistic answer. Anti-graffiti coatings can make the next cleanup faster, though they change how some masonry breathes, so they need a careful choice."
+      ]
+    },
+    {
+      "h2": "Seasonal timing",
+      "list": [
+        {
+          "label": "Early spring.",
+          "text": "Clearing winter salt from stoops and walks once nights stay above freezing."
+        },
+        {
+          "label": "Late spring.",
+          "text": "Decks and fences, so wood can dry before staining in warm, dry weeks."
+        },
+        {
+          "label": "Summer.",
+          "text": "Storefront and restaurant sidewalks, when spills and gum build up fastest."
+        },
+        {
+          "label": "Fall.",
+          "text": "Siding and patios before leaves and cold weather, and prep for any exterior paint work next season."
+        }
+      ],
+      "paragraphs": [
+        "We do not wash when freezing temperatures are expected, since water left in joints and on walks can turn to ice."
+      ]
+    },
+    {
+      "h2": "Sealing after the wash",
+      "paragraphs": [
+        "Clean concrete and pavers absorb oil and water more readily than dirty ones. A penetrating sealer applied after a full drying day helps spills bead up and slows staining on driveways and restaurant fronts. Paver joints that lost sand during washing get re-sanded, sometimes with polymeric sand that hardens and resists weeds. Wood decks get a stain or sealer once moisture readings say they are ready. Skipping this step means the surface starts going gray again within a season."
+      ]
+    },
+    {
+      "h2": "Dumpster pads and trash areas",
+      "paragraphs": [
+        "Restaurant and building trash areas build up grease and odor fast. Hot water, a degreaser and regular scheduling keep them under control, with wash water directed away from storm drains."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you power wash brick?",
+      "answer": "Sound modern brick, carefully. Historic and soft masonry needs gentler cleaning."
+    },
+    {
+      "question": "Will power washing remove graffiti?",
+      "answer": "Often, with the right cleaner. Some paints need chemical removal."
+    },
+    {
+      "question": "Can power washing damage pavers?",
+      "answer": "High pressure can blow out joint sand; it is re-sanded after."
+    },
+    {
+      "question": "How often should a deck be washed?",
+      "answer": "Yearly, before resealing."
+    },
+    {
+      "question": "Do you use chemicals?",
+      "answer": "Mild cleaners suited to the surface, applied and rinsed."
+    },
+    {
+      "question": "Can you clean a storefront sidewalk regularly?",
+      "answer": "Ask about a schedule."
+    },
+    {
+      "question": "Can you remove rust stains from concrete?",
+      "answer": "Often, with a rust remover applied before washing."
+    },
+    {
+      "question": "Is hot water better?",
+      "answer": "For grease and gum, yes."
+    },
+    {
+      "question": "Will washing harm my plants?",
+      "answer": "We wet them first and use plant-safe cleaners where possible."
+    },
+    {
+      "question": "Is soft washing safe for my plants?",
+      "answer": "Plants are wet down before and rinsed after, and solutions are diluted for the surface. Sensitive beds can be covered."
+    },
+    {
+      "question": "Can you clean a stoop?",
+      "answer": "Concrete and cast stone stoops, yes. Brownstone stoops get a gentle, low-pressure approach because the stone is soft."
+    },
+    {
+      "question": "How often should a restaurant sidewalk be washed?",
+      "answer": "It depends on traffic and spills. Busy food businesses often book weekly or biweekly, while quieter storefronts may need it monthly."
+    },
+    {
+      "question": "Do you seal pavers after washing?",
+      "answer": "We can, once they are fully dry and the joints are re-sanded."
+    }
+  ],
+  "related": [
+    {
+      "text": "Exterior painting",
+      "href": "/services/painting/exterior-painting"
+    },
+    {
+      "text": "Decks",
+      "href": "/services/masonry-work/decks"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "DEP rules on wash water discharge to storm drains: confirm."
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "path": "/services/masonry-work/stone-work",
+  "parent": {
+    "name": "Masonry",
+    "href": "/services/masonry-work"
+  },
+  "seoTitle": "Stone Work NYC | Stone Walls, Veneer and Steps",
+  "metaDescription": "Stone masonry in NYC: natural stone walls, veneer, steps and repairs, set with mortar matched to the stone. Written estimate.",
+  "h1": "Stone Work in NYC",
+  "primaryKeyword": "stone work nyc",
+  "intro": "We build and repair natural stone walls, veneer, steps and copings, matching stone, joints and mortar to what is already on the property.",
+  "blocks": [
+    {
+      "h2": "Services",
+      "list": [
+        {
+          "text": "Stone retaining and garden walls."
+        },
+        {
+          "text": "Stone veneer on facades and foundations."
+        },
+        {
+          "text": "Stone steps, treads and copings."
+        },
+        {
+          "text": "Repointing and resetting loose stone."
+        }
+      ]
+    },
+    {
+      "h2": "What moves the price",
+      "paragraphs": [
+        "Stone type, wall height and thickness, foundation work and access. Every estimate is written and itemized."
+      ]
+    },
+    {
+      "h2": "Stone problems that bring owners to us",
+      "list": [
+        {
+          "text": "Garden walls in Riverdale or Staten Island leaning as the soil behind them pushes out."
+        },
+        {
+          "text": "Veneer pieces popping off a foundation because water got behind them and froze."
+        },
+        {
+          "text": "Stone steps rocking on a washed-out base."
+        },
+        {
+          "text": "Copings with open joints letting rain straight into the wall core."
+        },
+        {
+          "text": "Old repairs done in hard gray cement that cracked the softer stone beside them."
+        }
+      ]
+    },
+    {
+      "h2": "Dry-laid, mortared and veneer",
+      "paragraphs": [
+        "A dry-laid wall relies on the weight and fit of each stone and drains freely through its joints, which suits low garden walls. Mortared walls can be taller and neater but need weep holes and a drainage layer behind them, or water pressure builds. Veneer is a thin stone face anchored to a block or concrete backup wall; it looks like solid stone at a fraction of the weight, and its weak point is the anchoring and flashing behind it.",
+        "Mortar matters as much as stone. Granite and bluestone tolerate a harder mix; schist, sandstone and older fieldstone walls want a softer, lime-rich mortar so the joint gives before the stone does."
+      ]
+    },
+    {
+      "h2": "How a stone wall rebuild runs",
+      "steps": [
+        {
+          "text": "Photograph and number stones in the section being taken down so the face can be relaid in a similar pattern."
+        },
+        {
+          "text": "Dig out to firm soil and set a footing or compacted base below frost depth where the wall is structural."
+        },
+        {
+          "text": "Lay drainage stone and pipe behind retaining sections, with weeps through the face."
+        },
+        {
+          "text": "Rebuild course by course, keeping long stones as tie-throughs."
+        },
+        {
+          "text": "Point joints, cap with copings and clean the face once the mortar has set."
+        }
+      ]
+    },
+    {
+      "h2": "Permits for taller walls",
+      "paragraphs": [
+        "Retaining walls above a certain height, and any wall holding up a neighbor's yard or the public sidewalk, can need an engineer's design and a DOB permit. Walls along the street are also subject to DOB's retaining wall inspection rules for certain properties. We flag this before any digging starts."
+      ]
+    },
+    {
+      "h2": "Related masonry pages",
+      "links": [
+        {
+          "text": "Masonry services",
+          "href": "/services/masonry-work"
+        },
+        {
+          "text": "Limestone restoration",
+          "href": "/services/masonry-work/limestone-restoration"
+        },
+        {
+          "text": "Pavers and patios",
+          "href": "/services/pavers-patios"
+        },
+        {
+          "text": "Pavers vs concrete patio",
+          "href": "/blog/pavers-vs-concrete-patio"
+        }
+      ]
+    },
+    {
+      "h2": "Reading a stone wall before anyone touches it",
+      "paragraphs": [
+        "We start at the base. A wall that kicks out at the bottom course usually has a footing or water problem; one that bellies halfway up is often being pushed by saturated soil behind it. Those are different repairs, and guessing wrong means rebuilding the same section twice.",
+        "Next we look at the joints. Fresh-looking gray cement smeared over old lime joints tells us someone has patched it before, and that patch may be trapping water inside the wall. Hairline cracks that step diagonally through the mortar point to settlement. A crack that runs straight through the stones themselves is rarer and more worrying.",
+        "Then we check what sits above and behind: a driveway, a neighbor's shed, a big tree, a downspout dumping onto the soil. Half the stone walls we rebuild in the outer boroughs failed because of water arriving from somewhere nobody thought about."
+      ]
+    },
+    {
+      "h2": "Stone we commonly work with in the city",
+      "list": [
+        {
+          "label": "Fieldstone and rubble",
+          "text": "The irregular gray and brown stone behind older houses in Riverdale, Staten Island and parts of Queens. Hard to match exactly; salvage from the same wall is the best source."
+        },
+        {
+          "label": "Granite",
+          "text": "Used for curbs, steps and heavy walls. Very durable, heavy to handle, and cut pieces often need a saw rather than a hammer."
+        },
+        {
+          "label": "Bluestone",
+          "text": "Flat-splitting sandstone used for treads, caps and paving. Good for steps and wall copings."
+        },
+        {
+          "label": "Brownstone and limestone",
+          "text": "Mostly facade stone on rowhouses. Covered on our limestone and brownstone pages, since the repair methods differ from garden walls."
+        },
+        {
+          "label": "Manufactured veneer",
+          "text": "Cast concrete shaped like stone, glued to a wall over lath or a scratch coat. Lighter and cheaper; it ages differently from the real thing."
+        }
+      ]
+    },
+    {
+      "h2": "Mortar choice matters more than people think",
+      "paragraphs": [
+        "Old stone walls were laid in lime mortar that stays slightly soft. When a wall like that is repointed with hard modern cement, the joint becomes stronger than the stone, and the stone starts cracking or spalling at its edges instead of the joint taking the movement. On older work we use a lime-based or low-strength mix and keep the joints recessed slightly so water sheds off the face.",
+        "New freestanding walls built today with cut stone can take a standard masonry mortar. The point is to match the mortar to the wall, not to pick the strongest bag at the supply yard."
+      ]
+    },
+    {
+      "h2": "Caps, weep holes and the top of the wall",
+      "paragraphs": [
+        "Water gets into a stone wall mostly from the top. A flat cap stone with a small overhang and a drip edge keeps rain off the joints below. On retaining walls, weep openings near the bottom let water behind the wall escape before it builds pressure. If a wall has no drainage at all, we tell you, because resetting the face alone will not hold."
+      ]
+    },
+    {
+      "h2": "Stone steps that rock or sink",
+      "paragraphs": [
+        "A loose stone tread is usually sitting on a bed that has washed away or on a riser that has shifted. We lift the tread, rebuild the setting bed, check that every riser is the same height, and reset the stone with a slight pitch so rain runs off the front instead of pooling against the house."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you match existing stone?",
+      "answer": "Usually, by sourcing a similar stone and matching the joint style."
+    },
+    {
+      "question": "Why is my stone wall bulging?",
+      "answer": "Usually water pressure or frost behind a wall with no drainage. The fix is rebuilding the bulged section with drainage behind it."
+    },
+    {
+      "question": "Can new stone be blended with old?",
+      "answer": "Yes, though new stone looks cleaner for a few seasons until it weathers."
+    },
+    {
+      "question": "Is cultured stone the same as natural veneer?",
+      "answer": "No. Cultured stone is cast concrete made to look like stone. It is lighter and cheaper, and it weathers differently."
+    },
+    {
+      "question": "What season is best for stone work?",
+      "answer": "Mortar needs temperatures above freezing to cure, so heavy stone work is planned from spring to late fall."
+    },
+    {
+      "question": "Do you build stone fireplaces or interiors?",
+      "answer": "Ask us about the project. Interior stone often involves fire-code clearances and other trades."
+    },
+    {
+      "question": "Can a leaning stone wall be pushed back into place?",
+      "answer": "Rarely. Stone walls do not bend back. The usual fix is taking down the leaning section, correcting the base and drainage, and relaying the same stones."
+    },
+    {
+      "question": "Do you work with stone I already bought?",
+      "answer": "Yes, if it suits the job. We will look at it first and tell you if there is not enough or if some pieces are too thin or soft for where you want them."
+    },
+    {
+      "question": "Is it worth saving the original stones?",
+      "answer": "Usually. Old stone has weathered color that new stone takes years to reach, and reusing it keeps the wall looking like one piece."
+    },
+    {
+      "question": "Can you cut stone on site?",
+      "answer": "Yes, with wet saws and hand tools. Dust is controlled with water, and cutting is kept away from open windows where we can."
+    }
+  ],
+  "related": [
+    {
+      "text": "Retaining walls",
+      "href": "/services/masonry-work/retaining-walls"
+    },
+    {
+      "text": "Steps",
+      "href": "/services/masonry-work/steps-repair-construction"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "DOB retaining wall permit thresholds and Local Law 37 of 2008 inspection rules: confirm applicability before stating."
+  ]
+}

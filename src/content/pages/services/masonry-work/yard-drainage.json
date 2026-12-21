@@ -1,0 +1,253 @@
+{
+  "path": "/services/masonry-work/yard-drainage",
+  "parent": {
+    "name": "Masonry",
+    "href": "/services/masonry-work"
+  },
+  "seoTitle": "Yard Drainage NYC | Drains, Grading and Dry Wells",
+  "metaDescription": "Yard drainage solutions in NYC: regrading, area drains, channel drains and leader connections to stop ponding and basement leaks.",
+  "h1": "Yard Drainage in NYC",
+  "primaryKeyword": "yard drainage nyc",
+  "intro": "Water that pools in your yard or runs toward the house ends up in the basement. We regrade and install drains to send it away.",
+  "blocks": [
+    {
+      "h2": "Solutions",
+      "list": [
+        {
+          "text": "Regrading so the yard slopes away from the house."
+        },
+        {
+          "text": "Area and channel drains."
+        },
+        {
+          "text": "Extending and connecting leaders."
+        }
+      ]
+    },
+    {
+      "h2": "Neighbors",
+      "paragraphs": [
+        "Water cannot simply be redirected onto a neighbor's property. Drainage is planned to discharge legally."
+      ]
+    },
+    {
+      "h2": "Signs a yard is draining toward the house",
+      "list": [
+        {
+          "text": "Puddles that stand next to the foundation after rain."
+        },
+        {
+          "text": "Water stains on the lower basement wall on the yard side."
+        },
+        {
+          "text": "A patio or walk that tilts back toward the building."
+        },
+        {
+          "text": "Mud washed across paths after storms."
+        },
+        {
+          "text": "Leaders discharging onto ground that slopes back to the house."
+        }
+      ]
+    },
+    {
+      "h2": "Options and trade-offs",
+      "paragraphs": [
+        "Regrading is the simplest fix where there is room for the ground to fall away from the house. In tight rear yards of attached houses there often is not, so an area drain at the low point collects water in a pipe. Channel (trench) drains along a patio edge catch surface water across a wide area. Dry wells store water underground to soak away, which works in sandy soil in parts of Queens and Staten Island and poorly in clay or high groundwater.",
+        "Many older yards have a drain that was tied into the house sewer decades ago. Whether it can be reused depends on its condition and on DEP and plumbing code rules, and that connection is a licensed plumber's work."
+      ]
+    },
+    {
+      "h2": "Fixing a wet yard",
+      "steps": [
+        {
+          "text": "Watch where water goes in a rain or run a hose test."
+        },
+        {
+          "text": "Shoot grades to see where the low points are."
+        },
+        {
+          "text": "Plan drains, pipe slope and the discharge point."
+        },
+        {
+          "text": "Install drains and pipe, then restore pavers or lawn."
+        }
+      ]
+    },
+    {
+      "h2": "Drainage cost factors",
+      "paragraphs": [
+        "Length of pipe, number of drains, depth, breaking through concrete or pavers, and where water can legally discharge."
+      ]
+    },
+    {
+      "h2": "Water control pages",
+      "links": [
+        {
+          "text": "Gutters and leaders",
+          "href": "/services/roofing-services/gutters"
+        },
+        {
+          "text": "Foundation waterproofing",
+          "href": "/services/waterproofing/foundation-waterproofing"
+        },
+        {
+          "text": "Pavers and patios",
+          "href": "/services/pavers-patios"
+        },
+        {
+          "text": "Why is my wall leaking?",
+          "href": "/blog/why-is-my-wall-leaking"
+        }
+      ]
+    },
+    {
+      "h2": "Where the water comes from",
+      "paragraphs": [
+        "Before designing anything, we trace the water. On city lots the biggest source is usually the roof: a whole rear roof drains into one leader, and that leader often empties right at the foundation or into a buried pipe that collapsed years ago. Neighboring yards that sit higher can push water across the line. Patios poured flat or pitched toward the house collect rain and feed it straight to the back wall.",
+        "Fixing the yard without fixing the leader is like mopping under a dripping faucet. So the first step is often simple: find out where the downspouts actually go, and whether that pipe still carries water anywhere."
+      ]
+    },
+    {
+      "h2": "Drainage parts and what each does",
+      "list": [
+        {
+          "label": "Area drain",
+          "text": "A grated inlet at a low spot, piped to a safe outlet. Good for patios and areaways."
+        },
+        {
+          "label": "Trench or channel drain",
+          "text": "A long, narrow grate across a walkway or in front of a door. Catches sheet flow."
+        },
+        {
+          "label": "Perforated pipe in stone",
+          "text": "Collects water seeping through soil and carries it away. Wrapped in fabric to slow silting."
+        },
+        {
+          "label": "Dry well",
+          "text": "A buried chamber or stone pit that lets water soak in slowly. Needs soil that drains and space away from foundations."
+        },
+        {
+          "label": "Leader extension",
+          "text": "Moves roof water away from the house. Cheap, and often the single most useful change."
+        }
+      ]
+    },
+    {
+      "h2": "Areaways and basement stairs",
+      "paragraphs": [
+        "Rear basement stairs and front areaways sit below grade, so every drop of rain that lands in them has to go somewhere. Most have a small drain at the bottom. When that drain clogs with leaves or the pipe beyond it collapses, the stairwell floods and water comes under the basement door.",
+        "We clean and camera these drains where we can, and if the line is broken, we replace it. Adding a curb or raised lip at the top of the stairs and pitching the surrounding paving away from the opening cuts down how much water reaches the drain in the first place."
+      ]
+    },
+    {
+      "h2": "When the soil will not take water",
+      "paragraphs": [
+        "Much of the city sits on clay, fill or old construction debris, and that ground drains slowly. A dry well in tight soil fills up and stays full. We may dig a test hole and watch how fast water drops before committing to one. Where the ground will not absorb water, the answer is collecting it and piping it to an approved outlet instead of hoping the soil soaks it up."
+      ]
+    },
+    {
+      "h2": "Patios that pitch the wrong way",
+      "paragraphs": [
+        "A lot of wet basements trace back to a concrete patio that has settled toward the house. The fix is sometimes lifting and repouring part of the slab, sometimes adding a trench drain along the wall, and sometimes cutting the patio back and planting a strip that can absorb some water. We compare these on cost and on how much water is involved."
+      ]
+    },
+    {
+      "h2": "Maintenance that keeps drains working",
+      "list": [
+        {
+          "label": "Clear grates",
+          "text": "Leaves and mulch block area drains faster than anything else."
+        },
+        {
+          "label": "Flush the lines",
+          "text": "A hose run into the inlet once or twice a year shows whether water flows."
+        },
+        {
+          "label": "Check leader connections",
+          "text": "Joints between downspouts and buried pipe come apart and leak at the foundation."
+        },
+        {
+          "label": "Watch after heavy storms",
+          "text": "Standing water a day later means something has changed."
+        }
+      ]
+    },
+    {
+      "h2": "Cleanouts for later",
+      "paragraphs": [
+        "Every buried line should have a way in for cleaning. We add cleanouts at turns and at the ends of long runs, with caps at grade where you can find them. Years from now, when a root works into a joint, that cleanout saves digging up the yard."
+      ]
+    },
+    {
+      "h2": "Drainage around new patios and decks",
+      "paragraphs": [
+        "Any time a yard is paved, water that used to soak in has to be dealt with. We set paving pitch, add an area drain or a gravel strip at the low edge, and size pipes for the extra runoff. Building drainage into the design costs far less than retrofitting it after the first wet spring."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will drainage fix my wet basement?",
+      "answer": "It often helps a lot; some basements also need waterproofing."
+    },
+    {
+      "question": "Can I send yard water into the street?",
+      "answer": "Discharging onto the sidewalk can create ice and violations. Plan a legal discharge instead."
+    },
+    {
+      "question": "Do French drains work in NYC soil?",
+      "answer": "They can where soil drains. In clay they need an outlet."
+    },
+    {
+      "question": "How do I keep drains working?",
+      "answer": "Clean the grates and basins each season."
+    },
+    {
+      "question": "Will a dry well overflow?",
+      "answer": "In heavy storms or tight soil, yes. Sizing matters."
+    },
+    {
+      "question": "Is drainage worth it before a patio?",
+      "answer": "Yes, it is cheaper to install before paving than after."
+    },
+    {
+      "question": "Can you find a buried drain line?",
+      "answer": "Often, by running a camera or a locating line through it from a cleanout or inlet. Some old lines turn out to be broken or blocked."
+    },
+    {
+      "question": "Should my downspouts tie into the sewer?",
+      "answer": "Some houses were built that way. Whether you can keep or add a connection depends on City rules and your property's plumbing."
+    },
+    {
+      "question": "Will grading take away yard space?",
+      "answer": "Usually only a little. Slopes for drainage can be gentle, and most yards keep their usable area."
+    },
+    {
+      "question": "How deep do yard drain pipes go?",
+      "answer": "Deep enough to keep the right slope and stay below where shovels and frost reach, which depends on the yard."
+    },
+    {
+      "question": "Can a drain run under my patio?",
+      "answer": "Yes. Pipes can pass under paving, ideally laid before the patio is built so nothing has to be torn up later."
+    },
+    {
+      "question": "What does a dry well look like once finished?",
+      "answer": "Usually nothing more than a small grate or cap in the lawn or gravel. The chamber is buried below."
+    }
+  ],
+  "related": [
+    {
+      "text": "Basement waterproofing",
+      "href": "/services/waterproofing/basement-waterproofing"
+    },
+    {
+      "text": "Backyard renovation",
+      "href": "/services/masonry-work/backyard-renovation"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "Storm drainage connections to sewer: DEP rules; licensed plumber required."
+  ]
+}

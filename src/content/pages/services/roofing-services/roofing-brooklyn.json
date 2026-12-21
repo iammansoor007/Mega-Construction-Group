@@ -1,0 +1,143 @@
+{
+  "path": "/services/roofing-services/roofing-brooklyn",
+  "borough": "brooklyn",
+  "parent": {
+    "name": "Roofing",
+    "href": "/services/roofing-services"
+  },
+  "seoTitle": "Roofing Contractor Brooklyn NY | Mega Contracting",
+  "metaDescription": "Brooklyn roof repair and replacement on rowhouse flat roofs, parapet flashing, scuttles, skylights and shingle roofs from Ditmas Park to Mill Basin.",
+  "h1": "Roofing Contractor in Brooklyn",
+  "primaryKeyword": "roofing contractor brooklyn",
+  "intro": "Picture a Bed-Stuy brownstone: three stories of stone out front, and up top a nearly flat roof about twenty feet wide, boxed in by brick on every side. That roof drains to one spot at the back, shares a wall with a neighbor on each side, and has probably been covered over at least twice since the Second World War. This is the roof we climb onto most often in Brooklyn, and almost everything below follows from its shape.",
+  "blocks": [
+    {
+      "h2": "Why the edges leak before the middle",
+      "paragraphs": [
+        "On a rowhouse the field of the roof is rarely the problem. Trouble lives at the perimeter: the base flashing that climbs the parapet, the coping stones on top of that parapet, the curb of the roof hatch, the frame of a stair skylight from 1905. Each of those joints moves a little every season. Brick expands in August and shrinks in January, wood framing settles, and a membrane glued tight against masonry eventually tears along that line.",
+        "So the first hour of any visit goes to the edges. We pull back loose counterflashing, tap copings for rocking stones, and look at the mortar on the inside face of the parapet, which is often in worse shape than the street side because nobody sees it."
+      ]
+    },
+    {
+      "h2": "Layers, weight and what is under them",
+      "paragraphs": [
+        "Plenty of Crown Heights and Prospect Heights houses carry a sandwich of old roofs: tar and gravel at the bottom, then rolled roofing, then a silver-coated modified layer on top. Each one traps a bit of water. When we cut a test core and find wet felt between layers, recovering again is throwing money at a sponge. Stripping to the plank deck lets us see rot at the rear wall, where slow drainage has soaked the joist ends for decades, and replace those boards before anything new is fastened down."
+      ]
+    },
+    {
+      "h2": "Membranes we install on Brooklyn rowhouses",
+      "paragraphs": [
+        "Two-ply modified bitumen is still the workhorse here. It tolerates foot traffic from people servicing the boiler flue or the satellite dish, and a roofer with an FDNY certificate of fitness can torch it with a fire watch standing by afterward. Where the house has a wooden cornice or a frame rear extension, many owners would rather skip open flame, so we also install self-adhered modified sheets and white TPO. TPO is light, reflective and welded with hot air instead of fire.",
+        "The city expects a reflective surface on most low-slope replacements. A white cap sheet or coating handles that, and we can tell you whether any exception applies before the work is priced."
+      ]
+    },
+    {
+      "h2": "Drains, scuppers and the rear gutter",
+      "paragraphs": [
+        "Water on these roofs runs toward the yard. It leaves through an interior drain, a scupper through the rear parapet, or a half-round gutter hung at the back edge. Leaves from the London planes and honey locusts along the block end up in all three. A drain bowl that sits proud of the roof leaves a pond around it every storm. During a tear-off we add tapered insulation or a cricket so the low point is actually the outlet, which matters more to the life of the roof than which brand of membrane goes down."
+      ]
+    },
+    {
+      "h2": "Party walls and the house next door",
+      "paragraphs": [
+        "Your roof stops at the centerline of each shared wall. We carry new flashing over the top of your side and stop there unless the neighbor wants their edge done in the same visit, and sometimes that is the cheapest moment for both owners. Material goes up through your stair hall, up an exterior ladder or by hoist from the sidewalk, so a neighbor refusing access rarely stops a job. If we need to step onto their roof to flash a shared coping, we ask first and photograph conditions before and after."
+      ]
+    },
+    {
+      "h2": "Frame houses and steep roofs in Flatbush",
+      "paragraphs": [
+        "South of Prospect Park the housing changes. Ditmas Park, Prospect Park South and Fiske Terrace are full of freestanding Victorian and Colonial Revival frame houses with steep slopes, cross gables, turrets and built-in box gutters. Those roofs take asphalt shingles, cedar or slate, and the work is slower: valleys get woven or lined in metal, step flashing is replaced piece by piece against the siding, and rotted gutter boxes are rebuilt in wood before a new liner goes in."
+      ]
+    },
+    {
+      "h2": "Postwar houses near Jamaica Bay",
+      "paragraphs": [
+        "Marine Park, Bergen Beach, Mill Basin and Canarsie were built out mostly after the war with attached and semi-detached brick houses. A common pattern is a flat main roof with a small sloped roof over the front entry or a garage, plus a rear extension added later at a slightly different height. The step between those two roof levels is the spot we check first, followed by leaders that freeze solid because they run down the cold north wall."
+      ]
+    },
+    {
+      "h2": "Landmark districts and visible rooftop work",
+      "paragraphs": [
+        "Park Slope, Brooklyn Heights, Cobble Hill, Fort Greene, Clinton Hill and large parts of Bed-Stuy are historic districts. Replacing a membrane that nobody can see from the street normally needs nothing from the Landmarks Preservation Commission. A new bulkhead, a roof deck, railings or mechanical units that show from a public sidewalk are another matter, and we flag those early so the application does not hold up the job."
+      ]
+    },
+    {
+      "h2": "What a Brooklyn roof estimate from us contains",
+      "paragraphs": [
+        "You get a written scope that lists tear-off depth, deck repair as a unit price, the membrane system, flashing details at each wall, drain work, coping repairs and any carpentry. Items that can wait a few years are shown separately from items that cannot. Photos from the visit go with it, so you can see the soft spot or the split seam yourself rather than taking our word for it."
+      ]
+    },
+    {
+      "h2": "Roofing Contractor in other boroughs",
+      "links": [
+        {
+          "text": "Queens",
+          "href": "/services/roofing-services/roofing-queens"
+        },
+        {
+          "text": "Manhattan",
+          "href": "/services/roofing-services/roofing-manhattan"
+        },
+        {
+          "text": "The Bronx",
+          "href": "/services/roofing-services/roofing-bronx"
+        },
+        {
+          "text": "Staten Island",
+          "href": "/services/roofing-services/roofing-staten-island"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "The leak only shows up during storms with an east wind. Roof or wall?",
+      "answer": "Frequently the wall. Wind drives rain into open joints in the front parapet or cornice, and it travels down inside the brick before showing on the ceiling. We water-test the parapet and flashing separately so you are not sold a roof you do not need."
+    },
+    {
+      "question": "Can you just coat my old silver roof?",
+      "answer": "If the membrane underneath is dry, well adhered and flashed properly, a coating can buy several years. Over wet layers or open seams it only hides the failure, so we core-test first."
+    },
+    {
+      "question": "How long does a rowhouse tear-off take?",
+      "answer": "On a typical twenty-foot-wide house, a crew usually strips and dries in the roof the same day and finishes the system over the following days, depending on deck repairs and weather."
+    },
+    {
+      "question": "Does my skylight have to be replaced with the roof?",
+      "answer": "Not always. If the frame is sound we reflash it into the new membrane. If the curb is rotted or the glass is cracked, replacing it during the tear-off avoids cutting into a new roof later."
+    },
+    {
+      "question": "Do you need a permit for a roof replacement in Brooklyn?",
+      "answer": "Ordinary membrane replacement on a rowhouse often falls under minor work, but structural deck changes, new bulkheads or landmark-visible items can need DOB or LPC filings. We confirm what your particular job requires before we start."
+    },
+    {
+      "question": "Will you work on a roof in January?",
+      "answer": "Emergency repairs, yes. Many membranes and adhesives have minimum application temperatures, so full replacements in deep cold are scheduled around milder days."
+    },
+    {
+      "question": "My neighbor's roof is failing and water comes across the wall. What can you do?",
+      "answer": "We can flash your side so their water stays on their roof, and give them a separate price if they want their half addressed too."
+    }
+  ],
+  "related": [
+    {
+      "text": "Flat roofing",
+      "href": "/services/roofing-services/flat-roofing"
+    },
+    {
+      "text": "Roof leak repair",
+      "href": "/services/roofing-services/roof-leakage-repair"
+    },
+    {
+      "text": "Emergency roof repair",
+      "href": "/services/roofing-services/emergency-roof-repair"
+    },
+    {
+      "text": "All services in Brooklyn",
+      "href": "/locations/brooklyn"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner: add a real roofing contractor project in Brooklyn with photos."
+  ]
+}

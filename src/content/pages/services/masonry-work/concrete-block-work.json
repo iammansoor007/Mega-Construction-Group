@@ -1,0 +1,220 @@
+{
+  "path": "/services/masonry-work/concrete-block-work",
+  "parent": {
+    "name": "Masonry",
+    "href": "/services/masonry-work"
+  },
+  "seoTitle": "Concrete Block Contractor NYC | CMU Walls and Repairs",
+  "metaDescription": "Concrete block (CMU) walls in NYC: garden walls, garage and backyard walls, block repairs, grouted and reinforced cores. Itemized written estimate.",
+  "h1": "Concrete Block Work in NYC",
+  "primaryKeyword": "concrete block contractor nyc",
+  "intro": "Concrete block work is building and repairing walls of concrete masonry units (CMU), from backyard and garage walls to cellar partitions and the backup wythe behind a brick face.",
+  "blocks": [
+    {
+      "h2": "Block is everywhere once you look",
+      "paragraphs": [
+        "The back of a Queens garage, the yard wall between two attached houses in Canarsie, a cellar partition, the stair shaft of a 1980s apartment house: all likely CMU. It goes up fast, accepts rebar and grout, and runs cheaper than brick for walls that will be stuccoed, painted or hidden behind something else."
+      ]
+    },
+    {
+      "h2": "Jobs we take on",
+      "list": [
+        {
+          "text": "Freestanding and property-line walls in yards and along driveways."
+        },
+        {
+          "text": "Garage and shed walls, with lintels over the openings."
+        },
+        {
+          "text": "Rebuilding cracked or leaning runs of older block."
+        },
+        {
+          "text": "Closing up unused windows and doors."
+        },
+        {
+          "text": "Block foundations and knee walls for porches or additions, where an engineer calls for them."
+        }
+      ]
+    },
+    {
+      "h2": "Trouble in existing CMU",
+      "list": [
+        {
+          "text": "Stair-step cracks through the bed joints after settlement or frost heave."
+        },
+        {
+          "text": "Horizontal cracking and bowing where soil leans on a below-grade wall."
+        },
+        {
+          "text": "Water passing straight through hollow units, since plain CMU is porous."
+        },
+        {
+          "text": "Spalled faces and rusted bars where water has sat inside the cores."
+        }
+      ]
+    },
+    {
+      "h2": "Choosing units and reinforcement",
+      "paragraphs": [
+        "Hollow block suits most walls. Solid or fully grouted units come in where strength or fire separation matters. Split-face and ground-face block give a finished look with no stucco. Taller or soil-holding walls get vertical bars grouted into cores plus ladder reinforcing every few courses; bar size and spacing come from a design, not from guessing.",
+        "Because block drinks water, an exterior wall needs a finish plan from day one: stucco, a masonry coating, damp-proofing on the soil side, or ground-face units with a sealer."
+      ]
+    },
+    {
+      "h2": "From footing to cap",
+      "steps": [
+        {
+          "label": "Site check.",
+          "text": "Measure, look at soil and drainage, confirm the lot line and height."
+        },
+        {
+          "label": "Footing.",
+          "text": "Dig below frost depth and pour concrete where a new wall needs one."
+        },
+        {
+          "label": "Lay up.",
+          "text": "Set units on a mortar bed, keep courses level and plumb, add steel per design."
+        },
+        {
+          "label": "Grout and cap.",
+          "text": "Fill the specified cores and cap the top so rain stays out."
+        },
+        {
+          "label": "Finish.",
+          "text": "Stucco, coating or sealer, then backfill with drainage stone if the wall holds earth."
+        }
+      ]
+    },
+    {
+      "h2": "When DOB gets involved",
+      "paragraphs": [
+        "A new wall retaining soil above a set height, a wall that is part of a building, or a new garage generally needs DOB approval with drawings from a licensed engineer or architect. Low garden walls are often simpler, though height, location and zoning all play in. Street-visible work in a historic district may also go to LPC."
+      ]
+    },
+    {
+      "h2": "Drainage behind a block wall that holds soil",
+      "paragraphs": [
+        "Most block retaining walls that fail in the outer boroughs were not overloaded by soil alone; they were overloaded by water. Rain soaks the backfill, the soil gets heavy, winter freezes it, and the wall gets pushed from behind. A wall built to last has free-draining crushed stone behind it, a perforated pipe at the footing leading somewhere useful, filter fabric to keep fines out of the stone, and weep openings near the bottom of the face. The soil side gets a damp-proof coating so water does not wick through and stain the face. On a tight lot where the pipe cannot daylight, it may tie to a drywell, which itself has rules, so it is planned before the footing is dug."
+      ]
+    },
+    {
+      "h2": "Block walls along a property line",
+      "paragraphs": [
+        "A big share of block work in Queens, Staten Island and the east Bronx is a wall on or near a lot line, either a garden wall or the back wall of a garage. Before anyone digs, the line itself has to be clear. Old fences rarely sit on the true line, and a wall built a foot onto a neighbor's lot becomes a long argument. A survey, or at least the neighbor's written agreement, is worth having first. Footings also spread wider than the wall, so a footing poured right at the line can cross under the neighbor's yard unless it is designed as an offset footing.",
+        "Drainage from a new wall can't be pushed onto the adjoining lot. If the yard is being raised behind the wall, that water has to be collected and sent somewhere legal."
+      ]
+    },
+    {
+      "h2": "Fire separation and interior block",
+      "paragraphs": [
+        "Inside buildings, block is often chosen because a fully grouted or properly specified CMU wall can achieve a fire-resistance rating that would need several layers of board in a framed wall. Boiler rooms, trash rooms and stair enclosures in apartment buildings are common places for it. The rating depends on unit thickness, the type of aggregate, grout, and how openings and penetrations are treated, so the wall is built to the architect's rated design and penetrations are sealed with listed firestop products. Rated doors and frames must also match."
+      ]
+    },
+    {
+      "h2": "Problems we see on old block yard walls",
+      "list": [
+        {
+          "text": "Caps missing for years, letting rain run straight down the cores."
+        },
+        {
+          "text": "Rusted fence posts set in the top course, splitting the units."
+        },
+        {
+          "text": "Tree roots lifting one end of the wall."
+        },
+        {
+          "text": "Ivy pulling at joints and holding moisture."
+        },
+        {
+          "text": "Previous patching with hard cement that has since popped loose."
+        }
+      ]
+    },
+    {
+      "h2": "Tying new block to old structures",
+      "paragraphs": [
+        "When a new block wall meets an existing house or garage, the joint between them is a weak point. Some designs tie the new wall into the old with anchors; others leave a deliberate movement joint with sealant so the two can move independently. Which is right depends on footings and loads, and we follow the engineer's call on anything structural."
+      ]
+    },
+    {
+      "h2": "What changes a block wall quote",
+      "paragraphs": [
+        "Length and height, footing work, rebar and grout, unit type, how far materials must be carried through a narrow side yard, tearing out an old wall, and the finish. Engineering and filing fees are shown on their own lines."
+      ]
+    },
+    {
+      "h2": "Block, brick, or both",
+      "paragraphs": [
+        "Block is the practical pick when the wall will be covered, the budget is tight, or height calls for grouted steel. Brick wins where people see the wall up close or it must match the neighbors. Plenty of walls combine the two: CMU for strength, brick or stone veneer on the face."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a block wall need a footing?",
+      "answer": "Any wall of real height does, poured below frost depth. Block stacked on bare soil or old paving cracks within a few winters."
+    },
+    {
+      "question": "Can cracked CMU be repaired?",
+      "answer": "Joint cracks can be repointed. A bowing or leaning wall usually needs that section rebuilt with steel."
+    },
+    {
+      "question": "Is CMU waterproof?",
+      "answer": "Not at all. Plain block soaks up rain, so the outside needs stucco, a coating or damp-proofing."
+    },
+    {
+      "question": "Can stone or stucco go over block?",
+      "answer": "Yes, block makes a good base for both, and for thin brick too."
+    },
+    {
+      "question": "Does a block retaining wall need an engineer?",
+      "answer": "Above modest heights, yes. DOB generally wants a design for retaining walls past certain limits."
+    },
+    {
+      "question": "How long does a wall take?",
+      "answer": "Mostly a function of length, height and footing cure time, since block cannot go on green concrete."
+    },
+    {
+      "question": "What is the difference between CMU and cinder block?",
+      "answer": "Old cinder block used coal ash as aggregate. Today's units are concrete block, which is stronger and more uniform; the names get used interchangeably."
+    },
+    {
+      "question": "Can a block wall be painted?",
+      "answer": "Yes, with a masonry primer and breathable paint, ideally after a block filler on rough units."
+    },
+    {
+      "question": "Can block be laid in winter?",
+      "answer": "With cold-weather precautions such as heated materials and covered, warmed work areas. Mortar must not freeze before it gains strength."
+    },
+    {
+      "question": "Can you match the look of split-face block on an old wall?",
+      "answer": "Close matches are often possible, though new units look brighter until they weather."
+    }
+  ],
+  "related": [
+    {
+      "text": "Retaining walls",
+      "href": "/services/masonry-work/retaining-walls"
+    },
+    {
+      "text": "Foundation work",
+      "href": "/services/concrete-services/foundation-work"
+    },
+    {
+      "text": "Stucco repair",
+      "href": "/services/stucco/stucco-repair"
+    },
+    {
+      "text": "Backyard concrete",
+      "href": "/services/concrete-services/backyard-concrete"
+    },
+    {
+      "text": "Concrete contractor guide",
+      "href": "/blog/concrete-contractor-bronx-guide"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "DOB permit thresholds for retaining and freestanding walls."
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "path": "/services/masonry-work/fire-escape-repair",
+  "parent": {
+    "name": "Masonry",
+    "href": "/services/masonry-work"
+  },
+  "seoTitle": "Fire Escape Repair NYC | Steel, Stairs and Anchors",
+  "metaDescription": "Fire escape repair in NYC: rusted platforms, stairs, ladders, brackets and wall anchors repaired so they pass inspection and stay safe to use.",
+  "h1": "Fire Escape Repair in NYC",
+  "primaryKeyword": "fire escape repair nyc",
+  "intro": "Fire escape repair fixes rusted or damaged steel on an exterior fire escape: platforms, stairs, drop ladders, railings, brackets and the anchors holding it to the wall.",
+  "blocks": [
+    {
+      "h2": "Old steel, little use",
+      "paragraphs": [
+        "Most fire escapes in the city are decades old, iron or steel, and soaked by rain, snow and salt. Paint wears thin, rust starts at joints and where steel enters brick, and anchors corrode in the wall. Since nobody uses them day to day, damage goes unnoticed until an inspection, an HPD violation, or a failure. Where a fire escape is a required exit, it has to work every day."
+      ]
+    },
+    {
+      "h2": "Damage we repair",
+      "list": [
+        {
+          "text": "Rusted or holed platform slats and stair treads."
+        },
+        {
+          "text": "Loose railings and corroded connections."
+        },
+        {
+          "text": "Drop ladders and counterweights that stick or are missing parts."
+        },
+        {
+          "text": "Brackets and anchors pulling out of cracked brick."
+        },
+        {
+          "text": "Rust-stained, cracked masonry at anchor points."
+        }
+      ]
+    },
+    {
+      "h2": "How the repairs are done",
+      "paragraphs": [
+        "Bad pieces are cut out and replaced with new steel, bolted or welded to match the original. Brackets and anchors are reset in sound masonry and the surrounding brick rebuilt. Afterward the steel is scraped, primed and painted. If a design professional finds the structure unsafe, load testing or repairs to drawings may follow. Welding on site needs fire precautions and properly certified workers."
+      ]
+    },
+    {
+      "h2": "Repair sequence",
+      "steps": [
+        {
+          "label": "Inspect.",
+          "text": "Every level, connection and anchor, with photos."
+        },
+        {
+          "label": "Scope.",
+          "text": "A design professional reviews and specifies where needed."
+        },
+        {
+          "label": "File.",
+          "text": "Permits before structural work."
+        },
+        {
+          "label": "Repair.",
+          "text": "New steel members, reset anchors, masonry rebuilt."
+        },
+        {
+          "label": "Paint.",
+          "text": "Prep and coat, then any re-inspection."
+        }
+      ]
+    },
+    {
+      "h2": "FISP, HPD, DOB and FDNY",
+      "paragraphs": [
+        "On buildings over six stories, fire escapes are examined during the Local Law 11 facade cycle. HPD can write violations for defective or blocked fire escapes in residential buildings. Structural repairs typically need a DOB permit through a design professional. Hot work on site needs FDNY-certified workers and a fire watch where required."
+      ]
+    },
+    {
+      "h2": "What a fire escape repair costs depends on",
+      "paragraphs": [
+        "Floors and levels, extent of rust, repair versus replacement of parts, anchor and masonry work, access and protection below, painting and engineering."
+      ]
+    },
+    {
+      "h2": "Parts that fail first",
+      "paragraphs": [
+        "On the fire escapes we inspect, the same few components go first. Platform slats rust where they cross the supporting angles, because water collects at each crossing. Stair stringers rust at their feet on each landing. Bracket ends rust where they enter the wall, hidden by a ring of caulk or mortar, so a bracket can look fine while its embedded end has thinned. Drop ladder pivots seize after years of disuse, and counterweight cables fray. Inspection therefore includes chipping back mortar around a few bracket ends, tapping steel for hollowness, and working the drop ladder.",
+        "If a bracket end is badly reduced, the anchor is replaced: masonry around it is removed, a new bracket or anchor goes in to the engineer's detail, and the brick is rebuilt and flashed so water drains away from the steel instead of into the wall."
+      ]
+    },
+    {
+      "h2": "Things that should not sit on a fire escape",
+      "list": [
+        {
+          "text": "Plants, grills and furniture that block the path."
+        },
+        {
+          "text": "Window air conditioners resting on platforms."
+        },
+        {
+          "text": "Window gates that are not an approved type for fire escape windows."
+        }
+      ]
+    },
+    {
+      "h2": "Rear fire escapes on walk-ups",
+      "paragraphs": [
+        "Many fire escapes on tenement buildings in the Lower East Side, Washington Heights and Bushwick are on the rear wall over yards. Access is harder than at the front: no curb space for a lift, tight yards, and often neighbors' yards in the way. Steel may need to be carried through the building or lowered by hand. Scaffolds in yards need the yard owner's permission. These logistics add time, so rear fire escapes often cost more to repair than front ones of the same size."
+      ]
+    },
+    {
+      "h2": "Painting after repairs",
+      "paragraphs": [
+        "New steel and repaired areas are primed with a rust-inhibiting primer immediately after installation. The whole fire escape is then usually painted so the coating system is uniform. Older paint may contain lead. On pre-1978 buildings, scraping and sanding old paint follows lead-safe practices, and lead testing is a good first step before removal. Paint choices for steel include alkyd and urethane systems; the right one depends on prep and the existing coating."
+      ]
+    },
+    {
+      "h2": "What a site report from us includes",
+      "list": [
+        {
+          "text": "Photos of each level and problem area."
+        },
+        {
+          "text": "A list of components needing repair or replacement."
+        },
+        {
+          "text": "Masonry issues at anchors and brackets."
+        },
+        {
+          "text": "Notes on blockages or hazards for the owner to address."
+        }
+      ]
+    },
+    {
+      "h2": "Coordinating with a FISP inspector",
+      "paragraphs": [
+        "If your building is in the FISP cycle, we work from the qualified exterior wall inspector's findings, then provide photos and details of completed repairs for the amended report."
+      ]
+    },
+    {
+      "h2": "Load testing and engineer review",
+      "paragraphs": [
+        "When an engineer has concerns about a fire escape's strength, they may require a load test: weights are placed on platforms or stairs and deflection is measured. Load tests are done under the engineer's direction with safety measures in place. A failed test means repairs or replacement before the fire escape is relied on again. Owners should expect that kind of test where corrosion is severe or connections are uncertain, and plan time for it.",
+        "Even without a formal test, an engineer's review gives an owner a clear basis for decisions and documentation for agencies."
+      ]
+    },
+    {
+      "h2": "Gooseneck ladders and roof access",
+      "paragraphs": [
+        "Some fire escapes connect to the roof by a gooseneck ladder at the top level. These ladders rust at their rooftop anchors and where they pass over the parapet. Repairs include new rails, anchors set into sound masonry or roof structure, and flashing where the ladder meets the roof so the membrane is not punctured."
+      ]
+    },
+    {
+      "h2": "Drop ladders and counterbalanced stairs",
+      "paragraphs": [
+        "The bottom section of many fire escapes is a drop ladder or a counterbalanced stair that swings down when someone steps on it. If it is rusted in place, people on the lowest platform cannot reach the ground. Cleaning and lubricating hinges, replacing worn cables and counterweight parts, and testing the movement are part of every repair. The landing area below must be clear, not blocked by fences, garbage cans or parked bikes."
+      ]
+    },
+    {
+      "h2": "Condition check without a report",
+      "paragraphs": [
+        "We can walk the fire escape and give a written list of what we see. A formal FISP report must be signed by a qualified exterior wall inspector, not a contractor."
+      ]
+    },
+    {
+      "h2": "Simple upkeep",
+      "paragraphs": [
+        "Repaint on a regular cycle and keep platforms clear of plants, storage and air conditioners."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Who must fix a fire escape?",
+      "answer": "The owner. Tenants can report problems to the owner or 311."
+    },
+    {
+      "question": "Is rust on a fire escape dangerous?",
+      "answer": "Surface rust is a warning. Holes, loose rails or pulled anchors are hazards."
+    },
+    {
+      "question": "Can a fire escape be taken off?",
+      "answer": "Only where other legal exits exist and DOB approves, which takes a design professional and a filing."
+    },
+    {
+      "question": "Does repair need a permit?",
+      "answer": "Structural repair usually does. Painting alone usually does not."
+    },
+    {
+      "question": "How often should it be repainted?",
+      "answer": "Every few years depending on exposure; peeling paint is the signal."
+    },
+    {
+      "question": "Can the drop ladder be fixed?",
+      "answer": "Yes, including counterweights, hinges and missing parts."
+    },
+    {
+      "question": "Can a window gate stay on a fire escape window?",
+      "answer": "Only approved gates that open from inside without a key. Check current FDNY and HPD guidance."
+    },
+    {
+      "question": "Can you repair the fire escape while tenants are home?",
+      "answer": "Yes, with notice. Window access is coordinated so crews do not surprise anyone."
+    },
+    {
+      "question": "Does paint stop rust?",
+      "answer": "It slows it. Repairs to rusted steel come first, then a proper primer and finish."
+    }
+  ],
+  "related": [
+    {
+      "text": "Fire escape painting",
+      "href": "/services/masonry-work/fire-escape-painting"
+    },
+    {
+      "text": "Fire escape installation",
+      "href": "/services/masonry-work/fire-escape-installation"
+    },
+    {
+      "text": "Fire escape painting guide",
+      "href": "/blog/fire-escape-painting-nyc-guide"
+    },
+    {
+      "text": "Local Law 11 / FISP",
+      "href": "/services/violations/local-law-11"
+    },
+    {
+      "text": "HPD violations",
+      "href": "/services/violations/hpd-violations"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "Fire escapes inspected under FISP; HPD violation authority; DOB permit for structural repairs; FDNY certificate of fitness for hot work.",
+    "Confirm who does welding and holds certificates."
+  ]
+}

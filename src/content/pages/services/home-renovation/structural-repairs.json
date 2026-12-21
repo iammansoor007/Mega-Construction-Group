@@ -1,0 +1,222 @@
+{
+  "path": "/services/home-renovation/structural-repairs",
+  "parent": {
+    "name": "Home Renovation",
+    "href": "/services/home-renovation"
+  },
+  "seoTitle": "Structural Repairs NYC | Joists, Beams, Walls",
+  "metaDescription": "Structural repairs in NYC buildings: joists, beams, bearing walls and lintels, carried out to an engineer's design and DOB permits.",
+  "h1": "Structural Repairs in NYC",
+  "primaryKeyword": "structural repairs nyc",
+  "intro": "Sagging floors, cracked bearing walls and failed beams need an engineer's design and a contractor who builds it correctly. We carry out structural repairs to stamped drawings.",
+  "blocks": [
+    {
+      "h2": "Common repairs",
+      "list": [
+        {
+          "text": "Sistering or replacing joists."
+        },
+        {
+          "text": "New beams and posts."
+        },
+        {
+          "text": "Bearing wall and masonry repairs."
+        },
+        {
+          "text": "Shoring during the work."
+        }
+      ]
+    },
+    {
+      "h2": "Engineering",
+      "paragraphs": [
+        "Structural work is designed by a professional engineer and usually needs a DOB permit and inspections."
+      ]
+    },
+    {
+      "h2": "What structural trouble looks like at home",
+      "list": [
+        {
+          "text": "A marble dropped on the parlor floor rolls to the middle of the house."
+        },
+        {
+          "text": "Diagonal cracks that are wider at one end, running from door and window corners."
+        },
+        {
+          "text": "Doors that suddenly rub at the top corner or will not latch."
+        },
+        {
+          "text": "Joist ends gone soft and dark where they sit in the brick front or rear wall."
+        },
+        {
+          "text": "A basement girder sagging between its posts, or a post rusted at the base."
+        }
+      ]
+    },
+    {
+      "h2": "Causes we keep finding in rowhouses and frame houses",
+      "paragraphs": [
+        "In brownstones and brick rowhouses, the joists bear in pockets in the front and rear walls. When pointing fails or a window head leaks for years, water reaches those pockets and rots the joist ends, and the floor drops along the facade. Plumbers notching joists for drain lines during past renovations is another frequent cause, as is a bearing wall removed to open a kitchen without a properly sized beam. In frame houses in Queens and Staten Island, sill plates rot where soil or paving sits against the siding.",
+        "Each needs a different fix. Sistering a new joist beside a rotted one, adding a flitch plate or steel angle, replacing a sill, or installing a new steel or LVL beam on posts with footings are all common. The engineer chooses based on loads and what is reachable."
+      ]
+    },
+    {
+      "h2": "How a structural repair moves along",
+      "steps": [
+        {
+          "text": "An engineer inspects, measures and writes or draws the repair."
+        },
+        {
+          "text": "The filing goes to DOB, with special inspections listed where the work requires them."
+        },
+        {
+          "text": "Temporary shoring carries the load before anything is cut or removed."
+        },
+        {
+          "text": "The repair is built: sistering, new beams, rebuilt bearing walls or new footings."
+        },
+        {
+          "text": "Special inspectors and DOB check the work, then finishes go back."
+        }
+      ]
+    },
+    {
+      "h2": "Special inspections",
+      "paragraphs": [
+        "DOB requires certain structural work to be checked by an independent special inspection agency hired by the owner, such as structural steel, concrete, underpinning and some wood framing. Their sign-off is part of closing the permit, so the agency is engaged before work starts."
+      ]
+    },
+    {
+      "h2": "Pricing factors for structural work",
+      "paragraphs": [
+        "How much finish has to be opened and restored, the amount of shoring, steel or engineered lumber needed, access through a narrow house, and the engineering and inspection fees."
+      ]
+    },
+    {
+      "h2": "Structure and foundation pages",
+      "links": [
+        {
+          "text": "Home renovation",
+          "href": "/services/home-renovation"
+        },
+        {
+          "text": "Home additions",
+          "href": "/services/home-renovation/home-additions"
+        },
+        {
+          "text": "Foundation repair guide",
+          "href": "/blog/structural-foundation-repair-new-york"
+        },
+        {
+          "text": "Contractor, expediter or engineer?",
+          "href": "/blog/contractor-vs-expediter-vs-engineer"
+        }
+      ]
+    },
+    {
+      "h2": "Shoring before anything is cut",
+      "paragraphs": [
+        "A beam does not get removed until whatever it carries has another place to go. On a rotten joist end, that might be a couple of adjustable steel posts with a timber header. On a failed bearing wall, it can be a line of shores on each floor down to the basement. The engineer specifies what is needed, and we set it before cutting, then check it as the work goes on because old floors move when load shifts.",
+        "Shoring also protects the people working underneath. It takes time to set up and take down, and it is a real part of the price, even though nothing of it is left once the job is done."
+      ]
+    },
+    {
+      "h2": "Repairs that turn up often in older NYC houses",
+      "list": [
+        {
+          "label": "Notched joists",
+          "text": "Plumbers and electricians of past decades sometimes cut deep notches in joists. Sistering or reinforcing those is a common fix."
+        },
+        {
+          "label": "Rotted sill plates",
+          "text": "In frame houses, the wood sill on the foundation can rot where it sits near grade. Replacing it means jacking the wall in sections."
+        },
+        {
+          "label": "Lintels over openings",
+          "text": "Rusted steel lintels above windows expand and crack the brick. New or treated lintels with proper flashing stop the cycle."
+        },
+        {
+          "label": "Stair stringers",
+          "text": "Stairs that sag or bounce often have cracked or overloaded stringers."
+        },
+        {
+          "label": "Chimney breasts removed below",
+          "text": "When an old owner removed a chimney breast on a lower floor but left it above, the upper section may be poorly supported."
+        }
+      ]
+    },
+    {
+      "h2": "Materials for the fix",
+      "paragraphs": [
+        "Not every structural repair calls for steel. Engineers often specify sistered lumber, engineered wood like LVL, or a steel flitch plate bolted between two pieces of wood. Steel beams carry more load in less depth, which helps when headroom is tight, but they are heavy to bring into a rowhouse and often have to come in pieces and be bolted together inside.",
+        "Masonry repairs follow a different logic: matching mortar strength to the old brick matters, because hard modern mortar in soft old brick can damage the brick over time. The engineer and the mason should agree on the mix before work starts."
+      ]
+    },
+    {
+      "h2": "Living in the house while the structure gets fixed",
+      "paragraphs": [
+        "Most homeowners stay put during joist or lintel work. We fence off the work zone, keep a clear path to the exits and hang plastic to keep dust in one area. Shoring posts sometimes stand in a hallway or kitchen for a few weeks. Annoying, but safe. You get told each morning which rooms are off limits, and the shores stay until the engineer agrees the new members are carrying the load."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a cracked wall structural?",
+      "answer": "Some cracks are cosmetic; others are not. An engineer should assess significant or growing cracks."
+    },
+    {
+      "question": "Is my sloping floor dangerous?",
+      "answer": "Many old floors slope from decades-old settlement and are stable. Recent change, bounce or cracking nearby is the warning sign. An engineer can tell the difference."
+    },
+    {
+      "question": "Can rotted joists be fixed without removing the ceiling below?",
+      "answer": "Sometimes from above by lifting floorboards, sometimes from below. The engineer's design and access decide."
+    },
+    {
+      "question": "Do I have to move out during structural work?",
+      "answer": "Usually not for a single floor or beam, though the work area is closed off. Larger jobs may need temporary relocation."
+    },
+    {
+      "question": "Who pays when the problem is in a shared party wall?",
+      "answer": "It depends on the cause and any agreements between neighbors. Getting the engineer's report first helps that conversation."
+    },
+    {
+      "question": "Why does the engineer need to come back?",
+      "answer": "Many permits require the design engineer or a special inspector to see the work before it is covered."
+    },
+    {
+      "question": "How do I find a structural engineer?",
+      "answer": "Many owners get a referral from their architect or contractor. We work with engineers regularly and can suggest a few, but you hire the engineer directly so their report works for you."
+    },
+    {
+      "question": "Will a structural repair need a DOB permit?",
+      "answer": "Many structural repairs do, typically filed by a registered design professional. Some minor work may not. The engineer decides what filing applies, and we do not start structural work that needs a permit until it is issued."
+    },
+    {
+      "question": "Can you add a steel beam to open up a wall?",
+      "answer": "Yes, when an engineer designs it. The beam, its posts and the footings below must be sized for the load, and the work usually needs a permit and inspections."
+    },
+    {
+      "question": "Can structural work be done in stages to spread out the cost?",
+      "answer": "Sometimes. An engineer can rank repairs by urgency so the most serious come first. Phasing can mean opening finished areas twice, which has a cost of its own."
+    },
+    {
+      "question": "Should I buy a house with known structural problems?",
+      "answer": "Plenty of people do, at the right price. Get an engineer's report before closing so you know the scope, and get repair pricing based on that report rather than a guess."
+    }
+  ],
+  "related": [
+    {
+      "text": "Foundation work",
+      "href": "/services/concrete-services/foundation-work"
+    },
+    {
+      "text": "Lintel replacement",
+      "href": "/services/masonry-work/lintel-replacement"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "DOB special inspection requirements for wood framing and other structural work: confirm per scope."
+  ]
+}

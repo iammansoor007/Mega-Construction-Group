@@ -1,0 +1,225 @@
+{
+  "path": "/services/masonry-work/brick-veneer",
+  "parent": {
+    "name": "Masonry",
+    "href": "/services/masonry-work"
+  },
+  "seoTitle": "Brick Veneer NYC | Installation and Repair",
+  "metaDescription": "Brick veneer installation and repair in NYC: full-bed and thin brick over block, frame or concrete, with flashing, weeps and ties done right.",
+  "h1": "Brick Veneer in NYC",
+  "primaryKeyword": "brick veneer nyc",
+  "intro": "Brick veneer is one layer of brick tied to a backup wall instead of carrying the building's weight, and it is how nearly every modern brick wall in New York is built.",
+  "blocks": [
+    {
+      "h2": "Full-bed versus thin brick",
+      "paragraphs": [
+        "Full-bed veneer uses standard-depth brick in mortar with an air gap behind, held to the backup by metal ties. You see it on most newer apartment houses and many one- and two-family homes. Thin brick is a slice roughly half an inch to an inch deep, stuck to a prepared surface much like tile. It weighs little and needs no ledge, which helps on interior walls, storefronts and existing block, but it lives or dies by its bond."
+      ]
+    },
+    {
+      "h2": "Typical veneer projects",
+      "list": [
+        {
+          "text": "New facades and additions on wood or steel framing."
+        },
+        {
+          "text": "Re-facing a block garage, foundation or yard wall to match the house."
+        },
+        {
+          "text": "Feature walls in apartments and restaurants, in thin brick."
+        },
+        {
+          "text": "Rebuilding bulged or cracked runs of an existing veneer."
+        }
+      ]
+    },
+    {
+      "h2": "Failures in existing veneers",
+      "list": [
+        {
+          "text": "Bulges where ties rusted away or were never set at proper spacing."
+        },
+        {
+          "text": "Leaks because mortar droppings clog the cavity and there are no weeps."
+        },
+        {
+          "text": "Cracks at corners and along long walls with no expansion joints."
+        },
+        {
+          "text": "Broken brick over windows where the steel angle has rusted."
+        }
+      ]
+    },
+    {
+      "h2": "What keeps a veneer dry",
+      "paragraphs": [
+        "A veneer is a rain screen. Some water always gets through clay brick, so the wall depends on what sits behind it: a clear air space, a water-resistive barrier on the backup, through-wall flashing at the base and over every opening, and weeps that let water drain out. Ties must resist corrosion and be spaced as code requires. Expansion joints matter because fired clay grows slightly over the years while concrete and block shrink.",
+        "Thin brick has no cavity, so surface prep, the right setting mortar and a sound substrate decide its lifespan."
+      ]
+    },
+    {
+      "h2": "Laying a new veneer",
+      "steps": [
+        {
+          "label": "Base.",
+          "text": "Confirm a footing, ledge or shelf angle for full brick, or a sound flat substrate for thin brick."
+        },
+        {
+          "label": "Barrier and flashing.",
+          "text": "Weather barrier, base flashing and flashing above openings go on first."
+        },
+        {
+          "label": "Lay.",
+          "text": "Set brick with ties at the required spacing, keeping the cavity clear."
+        },
+        {
+          "label": "Movement joints.",
+          "text": "Install expansion joints and sealant where the drawings show them."
+        },
+        {
+          "label": "Wash down.",
+          "text": "Clean with a method suited to that brick."
+        }
+      ]
+    },
+    {
+      "h2": "Filings for veneer work",
+      "paragraphs": [
+        "New exterior veneer or a facade rebuild is generally filed with DOB, and taller buildings later fall under facade inspection cycles. In historic districts LPC controls brick color, size and bond pattern. Interior thin brick usually needs nothing on its own."
+      ]
+    },
+    {
+      "h2": "Mid-century apartment houses with veneer problems",
+      "paragraphs": [
+        "Many 1950s to 1970s apartment houses in Queens and the Bronx were built with brick tied to block backup and steel shelf angles at each floor. Those angles were often set without enough soft joint beneath them. As the concrete frame shortened and the brick grew, the brick got squeezed, producing horizontal cracks and spalls at each floor line. Repair means cutting a proper movement joint under each angle, treating or replacing rusted steel, adding flashing, and rebuilding the courses above. It is detailed work that usually ties into a facade inspection report and a design professional's drawings."
+      ]
+    },
+    {
+      "h2": "Questions to ask before a veneer job",
+      "list": [
+        {
+          "text": "Where will the expansion joints be, and what sealant is specified?"
+        },
+        {
+          "text": "What tie type and spacing will be used?"
+        },
+        {
+          "text": "How will the cavity be kept free of mortar droppings?"
+        },
+        {
+          "text": "Which flashing material goes over openings, and does it extend past the jambs with end dams?"
+        }
+      ]
+    },
+    {
+      "h2": "Veneer on frame houses in the outer boroughs",
+      "paragraphs": [
+        "Detached and semi-attached frame houses in Staten Island, eastern Queens and parts of the Bronx often have brick veneer on the front only, with siding on the sides and back. The brick usually sits on a ledge of the foundation wall and is tied back to the wood sheathing. Over decades two failures show up. The ties rust where water collects, and the wood behind rots where the flashing at the base or at windows was missing. You notice it as a hollow sound when tapping the brick, cracks that open at the corners, or soft spots around windows inside.",
+        "Repair means opening a test area to see the sheathing and ties, then deciding between local tie replacement with retrofit helical ties and removing and relaying the veneer with a proper barrier and flashing."
+      ]
+    },
+    {
+      "h2": "Mortar for veneer and why color matters",
+      "paragraphs": [
+        "Most modern veneers are laid in Type N or Type S mortar, chosen by the designer for strength and exposure. Mortar is roughly a fifth of a brick wall's visible surface, so its color shifts the whole look. Gray mortar makes red brick read darker; buff or tinted mortar warms it up. On additions, matching the old mortar is as important as matching the brick, and the joint tool profile, concave, flush or raked, has to match too. Raked joints look sharp but hold water on the ledge of each brick, so they are a poor choice on exposed walls."
+      ]
+    },
+    {
+      "h2": "Retrofit ties for existing veneer",
+      "list": [
+        {
+          "text": "Helical stainless ties driven through a mortar joint into the backup."
+        },
+        {
+          "text": "Expansion anchors for solid backup walls."
+        },
+        {
+          "text": "Spacing set by the engineer based on the original tie failures."
+        },
+        {
+          "text": "Small holes pointed over afterward with matching mortar."
+        }
+      ]
+    },
+    {
+      "h2": "Thin brick inside apartments",
+      "paragraphs": [
+        "Thin brick feature walls in kitchens and living rooms are popular in Brooklyn and Manhattan apartments. On drywall they need a bonding method approved by the product maker, and around stoves they need to meet clearances. A sealer helps keep kitchen grease from staining porous brick."
+      ]
+    },
+    {
+      "h2": "Cold-weather laying",
+      "paragraphs": [
+        "Brick veneer can be laid in a New York winter, but only with planning. Units must be dry and unfrozen, mortar sand and water are often heated, and finished work is covered with insulated blankets so it does not freeze for the first day or two. Below certain temperatures, an enclosure with heaters is the safer route. Antifreeze admixtures are not a substitute; most brick industry guidance warns against them because they can weaken mortar and stain the face."
+      ]
+    },
+    {
+      "h2": "Price drivers for veneer",
+      "paragraphs": [
+        "Wall area, height and access, whether a ledge or shelf angle must be added, the brick itself, how many windows and doors need flashing, removal of old veneer, and the amount of cutting at corners."
+      ]
+    },
+    {
+      "h2": "Finding a match",
+      "paragraphs": [
+        "On repairs and additions the hard part is often locating brick that matches. Salvage from the same wall, reclaimed brick and custom blends are all options; samples go up next to the wall before anything is ordered."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is veneer real brick?",
+      "answer": "Full veneer is ordinary brick. The name just means it does not hold the building up."
+    },
+    {
+      "question": "Why is my brick wall bulging?",
+      "answer": "Failed or missing ties, or rusting steel behind. Get a bulge looked at soon."
+    },
+    {
+      "question": "Can thin brick be used outdoors?",
+      "answer": "On a properly prepared exterior substrate with freeze-thaw rated materials, yes. Bond and drainage details matter more outside."
+    },
+    {
+      "question": "What are weep holes?",
+      "answer": "Small openings at the base and above openings that let cavity water drain out instead of into rooms."
+    },
+    {
+      "question": "Can my block garage get a brick face?",
+      "answer": "Often, if a footing or ledge can carry it. Thin brick works when there is no room for a full ledge."
+    },
+    {
+      "question": "Is a permit needed?",
+      "answer": "Usually a DOB filing for exterior veneer, plus LPC in a historic district."
+    },
+    {
+      "question": "Can veneer be added to a house that has none?",
+      "answer": "If the foundation offers a ledge or a footing can be added, yes, and thin brick is an option where it cannot."
+    },
+    {
+      "question": "Will retrofit ties show?",
+      "answer": "Only as small pointed spots in the joints, which blend in once weathered."
+    }
+  ],
+  "related": [
+    {
+      "text": "Brick replacement",
+      "href": "/services/masonry-work/brick-replacement"
+    },
+    {
+      "text": "Lintel replacement",
+      "href": "/services/masonry-work/lintel-replacement"
+    },
+    {
+      "text": "Facade restoration",
+      "href": "/services/masonry-work/facade-restoration"
+    },
+    {
+      "text": "Why is my wall leaking",
+      "href": "/blog/why-is-my-wall-leaking"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "DOB filing requirements for new exterior veneer and facade rebuilds."
+  ]
+}

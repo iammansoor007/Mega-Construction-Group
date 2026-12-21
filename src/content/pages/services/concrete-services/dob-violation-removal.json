@@ -1,0 +1,209 @@
+{
+  "path": "/services/concrete-services/dob-violation-removal",
+  "seoTitle": "DOB Violation Removal NYC | Repairs and Paperwork",
+  "metaDescription": "DOB violation on your building? We make the repair and document it so the record can be closed. Send us the violation number.",
+  "h1": "DOB Violation Removal in NYC",
+  "primaryKeyword": "dob violation removal nyc",
+  "intro": "A Department of Buildings violation stays on your building's record until the condition is corrected and the City has proof. We do the repair work and document it so the record can be closed. Send us the violation number and we will tell you what it needs.",
+  "blocks": [
+    {
+      "h2": "What we do, and what an expediter, engineer or architect does",
+      "paragraphs": [
+        "A violation is closed by fixing the physical condition and proving it. We are the contractor: we make the repair. Some violations also need drawings, a permit filed by a registered architect or engineer, or a filing representative. We tell you on day one which of these yours needs."
+      ]
+    },
+    {
+      "h2": "DOB violation or OATH summons? They close in different ways",
+      "list": [
+        {
+          "label": "A DOB violation",
+          "text": "is cleared by correcting the condition and giving proof of the correction to the DOB unit that issued it."
+        },
+        {
+          "label": "An OATH summons",
+          "text": "(formerly an ECB violation) has a hearing date and a penalty. Paying the penalty does not close it. The correction also has to be certified to DOB with a Certificate of Correction, which is now filed through DOB NOW: Safety. The older paper forms are no longer accepted."
+        }
+      ],
+      "paragraphs": [
+        "Many summonses carry a cure date. Correct the condition and certify it by that date and you avoid the hearing and the penalty. Use the date printed on your summons."
+      ]
+    },
+    {
+      "h2": "From notice to closed record",
+      "steps": [
+        {
+          "label": "Look up the record",
+          "text": "and read what the violation requires."
+        },
+        {
+          "label": "Plan the correction,",
+          "text": "including any permit it needs."
+        },
+        {
+          "label": "Do the work",
+          "text": "and photograph it before, during and after."
+        },
+        {
+          "label": "Prove it:",
+          "text": "proof to the issuing unit, or a Certificate of Correction for a summons."
+        },
+        {
+          "label": "Confirm",
+          "text": "the record shows closed."
+        }
+      ],
+      "links": [
+        {
+          "text": "Step-by-step guide: how to remove a DOB violation",
+          "href": "/blog/how-to-remove-a-dob-violation"
+        }
+      ]
+    },
+    {
+      "h2": "Work without a permit violations",
+      "paragraphs": [
+        "The fix is usually to legalize the work: file for the permit it should have had, open up what an inspector needs to see, correct anything not to code, then certify. DOB also charges a separate civil penalty for work without a permit."
+      ]
+    },
+    {
+      "h2": "Stop work order removal",
+      "paragraphs": [
+        "A stop work order halts the job until the condition behind it is resolved and DOB lifts the order. Working against an order carries its own civil penalty: $6,000 for a first violation and $12,000 after that. We correct the cited conditions so the order can be lifted."
+      ]
+    },
+    {
+      "h2": "Vacate order repairs",
+      "paragraphs": [
+        "We make the repairs DOB requires before a vacate order can be lifted, working with your engineer where the conditions are structural."
+      ]
+    },
+    {
+      "h2": "Illegal conversion violations",
+      "paragraphs": [
+        "These are cleared by returning the space to its legal layout or by legalizing it through an architect's filing. We do the construction either way."
+      ]
+    },
+    {
+      "h2": "What it costs",
+      "paragraphs": [
+        "There are up to three separate costs: the repair, professional and filing fees, and any City penalty. We price the repair in writing and tell you which of the others apply."
+      ]
+    },
+    {
+      "h2": "Common building conditions behind DOB violations",
+      "list": [
+        {
+          "text": "Loose or missing brick and failed lintels on the facade."
+        },
+        {
+          "text": "Defective parapets and copings."
+        },
+        {
+          "text": "Retaining walls leaning toward a sidewalk or neighbor."
+        },
+        {
+          "text": "Work done without a permit, such as a rear deck or cellar conversion."
+        },
+        {
+          "text": "Failure to maintain the building in a code-compliant manner."
+        }
+      ]
+    },
+    {
+      "h2": "Documents that get a correction accepted",
+      "paragraphs": [
+        "Photos before and after the work, taken from the same angle and dated; invoices describing the repair in the violation's terms; permit numbers and sign-offs where the work needed a permit; and any engineer or architect's statement. Missing or vague documents are the most common reason a certificate of correction is rejected."
+      ]
+    },
+    {
+      "h2": "Where the violation came from",
+      "paragraphs": [
+        "Most DOB violations start one of three ways: a complaint to 311, an inspector already at the building for something else, or a report the owner had to file, such as a facade inspection. The complaint record on the DOB lookup often tells you what the inspector came to see, which helps when the violation text is written in code-section language.",
+        "Knowing the source matters for the repair. A complaint about a rear deck means an inspector stood in the yard. A facade report means an engineer already documented the conditions, often with photos and a location for each one, and the correction should follow that report line by line."
+      ]
+    },
+    {
+      "h2": "Take it out or make it legal?",
+      "paragraphs": [
+        "Unpermitted decks, sheds, rear extensions and finished cellars all raise the same choice. Removing the work is usually faster and cheaper, and the record can close once removal is shown. Legalizing it keeps the space but needs drawings, a filing from a design professional, inspections, and sometimes changes to bring the work up to code.",
+        "Before deciding, ask your architect one question: could this work ever be approved where it stands? Zoning, fire separation, ceiling height and exits rule out some spaces no matter how well they are built. If the answer is no, money spent on legalization is wasted. We price both routes when both are possible."
+      ]
+    },
+    {
+      "h2": "Repairs that need a neighbor's cooperation",
+      "paragraphs": [
+        "A cracked parapet on a shared party wall, a rear wall that can only be reached from the next yard, or a chimney flashed into the neighbor's roof: plenty of violations cannot be fixed from your own property. Ask early, in writing, and offer a simple access agreement that covers protection, insurance, dates and cleanup.",
+        "If the answer is no, New York has a court process that can grant a license to enter adjoining property for repairs, generally known by its statute number, RPAPL 881. That is a matter for your attorney and it takes time, so start the conversation the week the violation arrives."
+      ]
+    },
+    {
+      "h2": "Co-ops, condos and who answers the notice",
+      "paragraphs": [
+        "At a co-op or condominium the violation is issued against the building, but the cause may sit inside one apartment. A facade or roof condition is usually the corporation's or the association's to fix. An illegal alteration inside a unit, like a moved wall or an added bathroom without a permit, often ends up as the unit owner's responsibility under the governing documents. The board, its agent and counsel decide who pays; we price the work for whoever hires us."
+      ]
+    },
+    {
+      "h2": "An open violation and your next project",
+      "paragraphs": [
+        "Owners often find out about an old violation only when they try to do something new. A bank orders a search before a refinance. Someone on the buyer side starts asking questions. An architect files for a kitchen job and the record shows items from a previous owner. Open items can slow down new permits and sign-offs, so it pays to correct them before the next filing rather than in the middle of it.",
+        "If you are planning a renovation, send the violation numbers with the plans. Sometimes the correction can be folded into the same scope and the same crew visit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "I paid the fine. Why is the violation still open?",
+      "answer": "For an OATH summons, payment and correction are separate. The record stays open until a Certificate of Correction is accepted."
+    },
+    {
+      "question": "Do you also handle sidewalk violations?",
+      "answer": "Yes. See our sidewalk violation removal service."
+    },
+    {
+      "question": "Can one repair close several violations?",
+      "answer": "Yes, if they cite the same condition. Each is still certified separately."
+    },
+    {
+      "question": "What if DOB rejects my certificate?",
+      "answer": "Read the reason, fix the gap in documents or work, and resubmit."
+    },
+    {
+      "question": "Will DOB tell me who complained?",
+      "answer": "Complaint records generally describe the condition, not the caller. The record still helps, because it shows what the inspector was sent to look at."
+    },
+    {
+      "question": "Is it cheaper to remove illegal work than to legalize it?",
+      "answer": "Usually, though not always. If the space could be approved and you need it, legalizing may be worth the design and filing costs. We price both where both are possible."
+    },
+    {
+      "question": "My neighbor will not let us onto their roof. What now?",
+      "answer": "Put the request in writing with an access agreement. If they still refuse, talk to an attorney about a court-ordered license under RPAPL 881."
+    },
+    {
+      "question": "Can the correction be part of a renovation I am already planning?",
+      "answer": "Often, yes. Send the violation numbers with your plans so the architect and we can fold the correction into the same scope."
+    }
+  ],
+  "related": [
+    {
+      "text": "How to remove a DOB violation",
+      "href": "/blog/how-to-remove-a-dob-violation"
+    },
+    {
+      "text": "Sidewalk violation removal",
+      "href": "/services/concrete-services/sidewalk-violation-removal"
+    },
+    {
+      "text": "Local Law 11 / safety assessment",
+      "href": "/services/emergency-service/safety-assessment"
+    },
+    {
+      "text": "Building violations guide",
+      "href": "/blog/nyc-building-violations-dob-removal"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Two tracks; payment does not close a summons; Certificate of Correction via DOB NOW: Safety: NYC DOB pages.",
+    "Stop work order penalties $6,000 / $12,000: NYC DOB SWO page. Who may file the Certificate of Correction: confirm with DOB and the company."
+  ]
+}

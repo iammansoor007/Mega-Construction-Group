@@ -1,0 +1,319 @@
+{
+  "hub": true,
+  "path": "/services/commercial",
+  "seoTitle": "Commercial General Contractor NYC | Buildings and Roofs",
+  "metaDescription": "Commercial general contractor in NYC for building owners and managers: roofing, facade and Local Law 11 repairs, violations and building rebuilds.",
+  "h1": "Commercial General Contractor in NYC",
+  "primaryKeyword": "commercial general contractor nyc",
+  "intro": "Building owners, managers and boards need a contractor who works to schedules, insurance requirements and City rules. We handle the exterior and structural work that keeps commercial and multifamily buildings compliant and watertight.",
+  "blocks": [
+    {
+      "h2": "Commercial services",
+      "links": [
+        {
+          "text": "Commercial roofing",
+          "href": "/services/roofing-services/commercial-roofing"
+        },
+        {
+          "text": "Local Law 11 repairs",
+          "href": "/services/violations/local-law-11"
+        },
+        {
+          "text": "Facade restoration",
+          "href": "/services/masonry-work/facade-restoration"
+        },
+        {
+          "text": "Reconstruction and rebuilds",
+          "href": "/services/masonry-work/reconstruction-rebuilds"
+        },
+        {
+          "text": "Violation removal",
+          "href": "/services/violations"
+        },
+        {
+          "text": "Emergency services",
+          "href": "/services/emergency-service"
+        }
+      ]
+    },
+    {
+      "h2": "Working in occupied buildings",
+      "paragraphs": [
+        "Work is scheduled around tenants, with protection for entrances and sidewalks, insurance certificates naming the owner and managing agent, and clear daily communication with the super or manager."
+      ]
+    },
+    {
+      "h2": "Compliance work",
+      "paragraphs": [
+        "Facade inspections under Local Law 11, parapet requirements and open violations all lead to repair work. We price and carry out the repairs your engineer or architect specifies."
+      ]
+    },
+    {
+      "h2": "Buildings we work on",
+      "list": [
+        {
+          "text": "Walk-up and elevator apartment buildings."
+        },
+        {
+          "text": "Mixed-use buildings with retail below."
+        },
+        {
+          "text": "Co-ops and condos managed by an agent."
+        },
+        {
+          "text": "Small office and industrial buildings."
+        },
+        {
+          "text": "Churches, schools and community facilities."
+        }
+      ]
+    },
+    {
+      "h2": "Capital work versus repairs",
+      "paragraphs": [
+        "Commercial owners balance two kinds of work: repairs that stop today's leak or close today's violation, and capital projects like a new roof, a facade cycle or window replacement that need budgeting a year or more ahead. We price both and show which repairs can wait without making the capital work larger."
+      ]
+    },
+    {
+      "h2": "Local laws that drive the work",
+      "paragraphs": [
+        "Local Law 11 (FISP) facade inspections, the annual parapet observation, Local Law 97 emissions limits for larger buildings, and sidewalk and HPD rules all generate repair work. Roof replacements on larger buildings also have to meet the energy code. We work alongside the engineers and consultants who handle those filings."
+      ]
+    },
+    {
+      "h2": "Working with managing agents",
+      "steps": [
+        {
+          "text": "Scope from the engineer's report, the violation or our inspection."
+        },
+        {
+          "text": "Proposal with line items and options."
+        },
+        {
+          "text": "Insurance, permits and tenant notices."
+        },
+        {
+          "text": "Work with daily updates to the super."
+        },
+        {
+          "text": "Closeout photos and documents for the file."
+        }
+      ]
+    },
+    {
+      "h2": "Commercial pages",
+      "links": [
+        {
+          "text": "Building maintenance",
+          "href": "/services/commercial/building-maintenance"
+        },
+        {
+          "text": "Storefront renovation",
+          "href": "/services/commercial/storefront-renovation"
+        },
+        {
+          "text": "Office renovation",
+          "href": "/services/commercial/office-renovation"
+        },
+        {
+          "text": "Commercial painting",
+          "href": "/services/painting/commercial-painting"
+        },
+        {
+          "text": "Sidewalk sheds",
+          "href": "/services/violations/sidewalk-sheds"
+        }
+      ]
+    },
+    {
+      "h2": "Paperwork that comes before a commercial job",
+      "paragraphs": [
+        "Commercial clients usually ask for more paperwork than residential ones. Insurance certificates are standard, with specific limits and additional insureds. Some clients ask for safety plans, site-specific safety training records, or proof of licensing. Bids often have to follow a set format, include alternates, and break out prices by item.",
+        "We prepare bid documents in the format requested. When the scope is unclear, we ask questions in writing so every bidder gets the same answer."
+      ]
+    },
+    {
+      "h2": "Typical commercial scopes",
+      "list": [
+        {
+          "label": "Facade repairs",
+          "text": "Repairs found in Local Law 11 (FISP) inspections."
+        },
+        {
+          "label": "Roofs",
+          "text": "Repairs and replacements on flat roofs."
+        },
+        {
+          "label": "Common areas",
+          "text": "Lobbies, hallways and stairwells."
+        },
+        {
+          "label": "Tenant spaces",
+          "text": "Office and retail interiors."
+        },
+        {
+          "label": "Violations",
+          "text": "Work to correct DOB or other agency violations."
+        }
+      ]
+    },
+    {
+      "h2": "Coordination on an occupied commercial property",
+      "paragraphs": [
+        "Most commercial work happens while tenants or residents stay. We schedule noisy work, protect paths through the building, and post notices. In mixed-use buildings, residential and commercial tenants have different needs, and we plan around both."
+      ]
+    },
+    {
+      "h2": "Budgets, bids and capital planning",
+      "paragraphs": [
+        "Boards and owners often plan capital work years out. A facade inspection report, a roof survey or an engineer's condition assessment becomes the basis for a budget. We can price line items from those reports so the board sees a realistic range and can plan reserves or an assessment. Numbers stay estimates until the scope is final and someone has looked at the conditions up close."
+      ]
+    },
+    {
+      "h2": "What we ask for when bidding commercial work",
+      "list": [
+        {
+          "label": "Drawings or specs",
+          "text": "From the architect or engineer, if they exist."
+        },
+        {
+          "label": "Reports",
+          "text": "FISP, roof or condition reports."
+        },
+        {
+          "label": "Access",
+          "text": "Whether we can stage on the sidewalk, roof or yard."
+        },
+        {
+          "label": "Deadlines",
+          "text": "Dates tied to inspections, violations or leases."
+        },
+        {
+          "label": "Insurance",
+          "text": "The building's certificate requirements."
+        }
+      ]
+    },
+    {
+      "h2": "Mixed-use buildings",
+      "paragraphs": [
+        "Lots of city buildings have shops on the ground floor and apartments above. Facade repairs over a storefront need overhead protection for customers; roof work affects the top-floor tenants. We plan around both groups."
+      ]
+    },
+    {
+      "h2": "Reports and communication",
+      "paragraphs": [
+        "Managers and boards want to know what happened this week. We send short updates with photos and flag anything unexpected. When hidden conditions turn up, we lay out the options and price them before going further."
+      ]
+    },
+    {
+      "h2": "Closing out a commercial job",
+      "paragraphs": [
+        "Close-out covers sign-offs, manufacturer warranties where they apply, and final photos. On facade jobs, the engineer of record usually inspects the finished work and handles any required reports."
+      ]
+    },
+    {
+      "h2": "Violations and deadlines",
+      "paragraphs": [
+        "Commercial owners often call because a violation or an inspection report has started a clock. DOB violations, ECB/OATH hearings, HPD orders in residential buildings and FISP unsafe conditions all carry dates. We schedule the work against those dates and give the owner's expediter or attorney the documents they need to show the work was done. We cannot promise how an agency will rule, but we can make sure the physical work is complete and photographed."
+      ]
+    },
+    {
+      "h2": "Retail, office and residential under one roof",
+      "paragraphs": [
+        "Work in a building with shops, offices and apartments has three sets of rules. Retail tenants care about the entrance and signage. Office tenants care about noise during business hours. Residents care about noise early and late, and about the elevator. A good plan sets loud work for midday, keeps the storefront entrances open and books the elevator around the busy times."
+      ]
+    },
+    {
+      "h2": "Owners and managers we work for",
+      "list": [
+        {
+          "label": "Co-op and condo boards",
+          "text": "Usually through the managing agent, with the board approving contracts."
+        },
+        {
+          "label": "Private landlords",
+          "text": "Owners of walk-ups and mixed-use buildings."
+        },
+        {
+          "label": "Commercial tenants",
+          "text": "Build-outs and repairs under their lease."
+        },
+        {
+          "label": "Institutions",
+          "text": "Churches and nonprofits with older buildings."
+        }
+      ]
+    },
+    {
+      "h2": "Sidewalk sheds and the cost of waiting",
+      "paragraphs": [
+        "A shed put up for a facade condition stays until the condition is fixed, and the rent on it runs every month. Owners sometimes leave a shed up for years because repairs keep getting pushed. Getting the repair scoped and funded is usually cheaper than paying for the shed indefinitely, and the street looks better for it."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you provide insurance certificates for our managing agent?",
+      "answer": "Yes. Tell us the certificate holder and additional insured requirements."
+    },
+    {
+      "question": "Can you bid against an engineer's specifications?",
+      "answer": "Yes. We price the spec as written and note any alternates."
+    },
+    {
+      "question": "Do you do work for HOAs and boards?",
+      "answer": "Yes, through the managing agent."
+    },
+    {
+      "question": "Do you work on occupied buildings?",
+      "answer": "Almost always, with tenant protection and notices."
+    },
+    {
+      "question": "Can you help budget capital work?",
+      "answer": "We can price items so the board can plan."
+    },
+    {
+      "question": "Do you work under a construction manager?",
+      "answer": "Yes. We can work as a subcontractor to a construction manager or general contractor on larger projects."
+    },
+    {
+      "question": "Do you handle after-hours work?",
+      "answer": "When the building and the work allow. After-hours work may require special arrangements and permits."
+    },
+    {
+      "question": "Can you work under a property manager's procedures?",
+      "answer": "Yes. We follow the building's procedures for access, insurance, notices and invoicing."
+    },
+    {
+      "question": "Do you provide written proposals?",
+      "answer": "Yes, with scope, exclusions and payment terms spelled out."
+    },
+    {
+      "question": "Can you work with our engineer?",
+      "answer": "Yes. We build to the engineer's specifications and coordinate their inspections."
+    },
+    {
+      "question": "Do you help with violation dismissal?",
+      "answer": "We do the corrective work and provide photos, invoices and any certifications. Filing for dismissal is usually handled by the owner, an expediter or the design professional, depending on the violation."
+    },
+    {
+      "question": "Do you give a schedule with the bid?",
+      "answer": "Yes, an outline schedule with the main phases and any lead times we know about. It gets firmed up once the contract is signed and permits are in hand, since agency timing is outside our control."
+    }
+  ],
+  "related": [
+    {
+      "text": "Commercial roofing guide",
+      "href": "/blog/commercial-roofing-nyc-guide"
+    },
+    {
+      "text": "Commercial & multifamily renovation",
+      "href": "/blog/commercial-multifamily-renovation-nyc"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm commercial scope offered.",
+    "Local Law 97 applicability (buildings over 25,000 sq ft): confirm wording."
+  ]
+}

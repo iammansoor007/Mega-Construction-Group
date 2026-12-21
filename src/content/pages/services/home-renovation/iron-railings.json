@@ -1,0 +1,236 @@
+{
+  "path": "/services/home-renovation/iron-railings",
+  "parent": {
+    "name": "Home Renovation",
+    "href": "/services/home-renovation"
+  },
+  "seoTitle": "Iron Railings NYC | Stoop, Stair and Roof Railings",
+  "metaDescription": "Iron and steel railings in NYC: stoop, stair, roof and balcony railings fabricated, installed, repaired and painted, set solidly into masonry.",
+  "h1": "Iron Railings in NYC",
+  "primaryKeyword": "iron railings nyc",
+  "intro": "We fabricate, install and repair iron and steel railings for stoops, stairs, roofs and balconies, set firmly into masonry or concrete.",
+  "blocks": [
+    {
+      "h2": "Safety",
+      "paragraphs": [
+        "Railings must meet code height and spacing, and loose posts are a common hazard and violation."
+      ]
+    },
+    {
+      "h2": "Repairs",
+      "paragraphs": [
+        "Rusted posts are cut out and reset, and railings are scraped, primed and painted."
+      ]
+    },
+    {
+      "h2": "Railing trouble we see on stoops and stairs",
+      "list": [
+        {
+          "text": "Stoop posts rusted off at the brownstone, held only by the rail above."
+        },
+        {
+          "text": "Brownstone treads split around old post holes."
+        },
+        {
+          "text": "Basement-step handrails that move when you lean on them."
+        },
+        {
+          "text": "Roofs where tenants go up with no guard at the edge."
+        },
+        {
+          "text": "So many coats of paint that the rust underneath cannot be seen until it breaks."
+        }
+      ]
+    },
+    {
+      "h2": "Cast iron, wrought iron and steel",
+      "paragraphs": [
+        "Historic stoop railings in Bed-Stuy, Harlem and Park Slope are often cast iron with ornate newel posts, sometimes paired with wrought iron pickets. Cast iron cannot be welded like steel, so broken castings are pinned, brazed or replaced with new castings. Most new railings are mild steel, hot-dip galvanized and painted for outdoor use. Aluminum is lighter and rust-free, though it looks different. In historic districts, changes to stoop railings need LPC approval."
+      ]
+    },
+    {
+      "h2": "Why posts fail where they meet stone",
+      "paragraphs": [
+        "Water runs down the post and pools in the hole. If the post was set in cement or sulfur that cracks, water reaches the steel, it rusts and expands, and the stone splits. Resetting posts in non-shrink grout or lead, with the top crowned so water runs off, stops the cycle. Side-mounted brackets avoid the hole entirely and suit treads that are already damaged."
+      ]
+    },
+    {
+      "h2": "Fabricating and setting a new railing",
+      "steps": [
+        {
+          "text": "Measure and template the stairs and posts on site."
+        },
+        {
+          "text": "Fabricate in the shop, galvanize and prime."
+        },
+        {
+          "text": "Remove old sections and repair the stone or concrete around post holes."
+        },
+        {
+          "text": "Set posts, grout and shape the tops to shed water."
+        },
+        {
+          "text": "Finish paint once the grout has set."
+        }
+      ]
+    },
+    {
+      "h2": "Exterior and stoop pages",
+      "links": [
+        {
+          "text": "Exterior renovation",
+          "href": "/services/exterior-renovation"
+        },
+        {
+          "text": "Fences",
+          "href": "/services/masonry-work/fences"
+        },
+        {
+          "text": "Fire escape painting guide",
+          "href": "/blog/fire-escape-painting-nyc-guide"
+        }
+      ]
+    },
+    {
+      "h2": "Stoop railings on brownstone blocks",
+      "paragraphs": [
+        "On a brownstone stoop, the railing is usually set into the stone treads or the stone wing walls on either side. Over the years, water gets into the hole where the post enters the stone, the iron rusts, rust expands, and the stone cracks around the post. Pulling the post, cleaning the hole, treating the post end and resetting it in a suitable material is the usual repair.",
+        "Old railings were often set in lead or sulfur. Some of that material needs careful handling, and we do not grind or torch near it without knowing what it is."
+      ]
+    },
+    {
+      "h2": "What happens in a typical railing repair",
+      "list": [
+        {
+          "label": "Inspection",
+          "text": "We test every post for movement and look at welds, rails and pickets."
+        },
+        {
+          "label": "Removal",
+          "text": "Damaged sections are cut out or the whole railing is removed to the shop."
+        },
+        {
+          "label": "Shop work",
+          "text": "New posts, rails or pickets are welded in to match."
+        },
+        {
+          "label": "Finishing",
+          "text": "Iron is cleaned of rust and old paint, primed and painted."
+        },
+        {
+          "label": "Reinstallation",
+          "text": "Posts are reset in stone or concrete with a proper anchor."
+        }
+      ]
+    },
+    {
+      "h2": "Railings at the property line and the sidewalk",
+      "paragraphs": [
+        "Areaway railings, the ones that guard the space in front of a basement entrance, often run along the sidewalk. When they rust out or get hit, they can be a hazard. Repairs here sometimes tie into sidewalk work if the curb or concrete at the base needs replacing. In landmark districts, replacing a historic areaway railing with a new design usually requires LPC review; repairing in kind may be simpler to approve."
+      ]
+    },
+    {
+      "h2": "Painting that lasts on exterior iron",
+      "paragraphs": [
+        "Paint is only as good as the surface under it. Loose rust and flaking layers come off with wire wheels on site or by blasting in the shop. Old railings often carry lead paint, so removal is done with methods that contain the dust and chips. Primer goes on the same day the metal is cleaned, before fresh rust can start, followed by finish coats made for exterior metal. Black is the usual color on brownstone blocks, and in historic districts precedent may already settle the question.",
+        "Touch-ups matter more than a full repaint every year. A chip at the foot of a post, left open through one winter, is where most failures begin."
+      ]
+    },
+    {
+      "h2": "Signs a railing needs attention now",
+      "list": [
+        {
+          "label": "Movement",
+          "text": "A post that rocks when you lean on it."
+        },
+        {
+          "label": "Cracked stone",
+          "text": "Hairline cracks fanning out from a post hole."
+        },
+        {
+          "label": "Rust stains",
+          "text": "Orange streaks running down the stoop or the wall below."
+        },
+        {
+          "label": "Missing pieces",
+          "text": "Gaps where pickets or scrolls fell off, sometimes wide enough for a small child."
+        },
+        {
+          "label": "Swelling",
+          "text": "Rust bulging at joints or where posts enter stone."
+        }
+      ]
+    },
+    {
+      "h2": "New railings where none existed",
+      "paragraphs": [
+        "Owners sometimes want a handrail on a stoop or stair that never had one, often for a parent who is getting older. A plain steel handrail can be made to sit beside the existing stone or iron. Anchors go into sound stone or new concrete, never into a cracked edge. On a landmarked building where the rail will show from the street, we check with LPC on what is acceptable before anything is fabricated."
+      ]
+    },
+    {
+      "h2": "Fire escapes are a separate matter",
+      "paragraphs": [
+        "People sometimes lump fire escapes in with railings because both are painted iron. They are not the same. Fire escapes are part of a building's means of egress, they are subject to inspection under the city's facade rules, and structural repairs on them typically involve an engineer. We can do railing work on a stoop in a week; fire escape repairs follow a different path with filings."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why do railing posts loosen?",
+      "answer": "Water rusts the post where it enters the masonry, which cracks around it."
+    },
+    {
+      "question": "Can an old cast-iron railing be restored?",
+      "answer": "Usually. It is stripped, broken parts are repaired or recast, and it is primed and painted."
+    },
+    {
+      "question": "What paint holds up on railings?",
+      "answer": "A rust-inhibiting primer under a direct-to-metal enamel, applied on clean metal."
+    },
+    {
+      "question": "What height does a stair railing need to be?",
+      "answer": "The building code sets handrail and guard heights by location. New work is built to current code."
+    },
+    {
+      "question": "Can you match a missing ornamental piece?",
+      "answer": "Often from stock castings; unusual pieces can be copied from a sample."
+    },
+    {
+      "question": "Can a railing be added where there never was one?",
+      "answer": "Yes. On a landmark, the design needs LPC approval."
+    },
+    {
+      "question": "Can railings be repaired in place?",
+      "answer": "Some can, especially minor welding and painting. Larger repairs are better done in the shop, where welds can be done properly and the iron cleaned fully."
+    },
+    {
+      "question": "How often should iron railings be painted?",
+      "answer": "It varies with exposure and how well the last job was done. Inspect them every year and touch up chips before rust spreads."
+    },
+    {
+      "question": "Is a railing required on my stoop?",
+      "answer": "Building and safety codes generally require guards and handrails at stairs, depending on the number of risers and height. Rules for older buildings can differ. Your architect or the DOB can confirm what applies."
+    },
+    {
+      "question": "Do you make railings from scratch?",
+      "answer": "We fabricate simple steel railings and work with ornamental shops for cast pieces and complex patterns. Lead time depends on the design and the shop's schedule."
+    },
+    {
+      "question": "Can a wobbly post be fixed without removing the whole railing?",
+      "answer": "Often. We cut the post free at its base, clean out the old socket, and reset just that post. If the rails above are rusted through at the same spot, that section comes off for shop repair."
+    }
+  ],
+  "related": [
+    {
+      "text": "Steps and stoops",
+      "href": "/services/masonry-work/steps-repair-construction"
+    },
+    {
+      "text": "Fire escape painting",
+      "href": "/services/masonry-work/fire-escape-painting"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works."
+  ]
+}

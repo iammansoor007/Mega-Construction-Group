@@ -1,0 +1,148 @@
+{
+  "path": "/services/violations/local-law-11-bronx",
+  "borough": "bronx",
+  "parent": {
+    "name": "Violations",
+    "href": "/services/violations"
+  },
+  "seoTitle": "Local Law 11 Repairs Bronx NY | Mega Contracting",
+  "metaDescription": "Bronx Local Law 11 and FISP repair for Grand Concourse Art Deco, Parkchester and Riverdale towers: lintels, corner windows, parapets and terra cotta.",
+  "h1": "Local Law 11 Repairs in the Bronx",
+  "primaryKeyword": "local law 11 bronx",
+  "intro": "Walk up the Grand Concourse from 161st Street and you pass one of the densest runs of six-plus-story apartment buildings in the city, almost all of it facing a FISP cycle. Add Riverdale's towers, the Parkchester complex, the elevator buildings off Pelham Parkway and the South Bronx, and Bronx owners carry a heavy share of the city's facade repairs. Our part begins once the inspector's report is in hand.",
+  "blocks": [
+    {
+      "h2": "The report comes first",
+      "paragraphs": [
+        "An architect or engineer qualified as a QEWI inspects the exterior walls, rates each finding as Safe, SWARMP or Unsafe, and submits the results to the Department of Buildings. Our estimators read it line by line, then go look at every condition in person before putting a number on it. We do not inspect for filing purposes. When we finish, the inspector comes back to confirm the work. Owners new to the program can start with our Local Law 11 guide, linked further down, which lays out the steps in plain terms."
+      ]
+    },
+    {
+      "h2": "When your next cycle falls",
+      "paragraphs": [
+        "The timing is shifting. Under a 2025 amendment, Local Law 49, DOB can set the length of each cycle by rule, anywhere from six years to twelve, starting October 1, 2026. Rather than counting forward from your last report, confirm the window with DOB or your QEWI."
+      ]
+    },
+    {
+      "h2": "Art Deco on the Concourse",
+      "paragraphs": [
+        "Concourse buildings from the late 1920s through the early 1940s used colored and patterned brick, cast stone, terra cotta panels and, famously, wraparound corner windows. Those corner windows sit on steel beams hidden in the brick. Decades of water through the joints rusted that steel, which expands and cracks the masonry at the corners. Repair means opening the brick, treating or replacing steel, adding flashing and rebuilding with matching brick. Part of the Concourse is a designated historic district, so some buildings need LPC sign-off before work.",
+        "Cast stone trim on the same facades often has cracked or spalled where its internal steel rusted. Small losses are patched with a repair mortar matched for color; larger pieces are recast from a mold taken off a sound original."
+      ]
+    },
+    {
+      "h2": "Matching colored brick",
+      "paragraphs": [
+        "Deco facades often mix two or three brick colors in bands or patterns. Replacement brick has to match in size, color and texture, and a mismatch is obvious from the street. We source samples early and get the owner and QEWI, and LPC where it applies, to approve them before ordering.",
+        "Salvaged brick from the same building is the best match of all. When we remove sound brick to reach steel, we clean and stockpile it for reuse in the most visible spots, and use new brick on less prominent elevations. Mortar color gets the same attention: a sample panel is built on site and approved before the main work, because grey Portland mortar in a buff Deco wall stands out for decades."
+      ]
+    },
+    {
+      "h2": "Parkchester",
+      "paragraphs": [
+        "Parkchester's brick buildings, built around 1940, cover a huge area with similar details repeated hundreds of times: brick parapets, steel lintels, terra cotta sculptural pieces. Repairs there are about consistency and schedule. A fix that works on one building gets repeated across many, so getting the first one right matters."
+      ]
+    },
+    {
+      "h2": "Riverdale towers",
+      "paragraphs": [
+        "Postwar high-rises along Independence Avenue, Palisade Avenue and near the Henry Hudson Parkway are mostly brick hung on steel ledges at every story, with long rows of balconies. Bulging or cracked brick at the floor lines points to rusted angles or no room for expansion. Balcony edges spall where reinforcing rusts, and railing posts loosen. Many of these buildings are co-ops whose boards want phased budgets and resident schedules.",
+        "Shelf-angle work goes one bay at a time. Brick is removed above the angle, the steel is cleaned to bare metal and coated or cut out and replaced, through-wall flashing and an end dam go in, and the brick is relaid with a soft sealant joint under the angle so the wall can move without cracking again."
+      ]
+    },
+    {
+      "h2": "South Bronx walk-ups and elevator buildings",
+      "paragraphs": [
+        "Mott Haven, Melrose, Longwood, Hunts Point and the West Bronx have plenty of prewar buildings just over six stories. Typical items: open joints and loose brick at the parapet, cracked stone sills, rusted lintels and fire escape anchors pulling at the brick. Mott Haven has historic districts too, which adds review on some blocks.",
+        "Parapets on these buildings take the worst of the weather. When a parapet is cracked through or leaning, rebuilding the top few courses with new flashing and coping is often cheaper over the long run than patching it every cycle."
+      ]
+    },
+    {
+      "h2": "Protecting the sidewalk",
+      "paragraphs": [
+        "When a report flags an Unsafe condition, protection for people below comes right away, usually a sidewalk shed, with repairs to follow on DOB's schedule. Shed companies hold their own licenses and permits; we coordinate with them. In winter we often take down loose material and stabilize first, then do permanent masonry when temperatures allow mortar to cure properly.",
+        "Every month a shed stands costs the owner rent, and it darkens storefronts and ground-floor apartments. Our schedules aim at the Unsafe items first so the inspector can sign off and the shed can be struck."
+      ]
+    },
+    {
+      "h2": "Tenants and city agencies",
+      "paragraphs": [
+        "Many Bronx facade buildings are rent-stabilized. Repairs touch windows and air conditioners, and leaks reported to HPD often trace to the same cracked parapets or lintels the inspector noted. We work by elevation, give management notice to pass on, and document repairs in a form that helps with both DOB and HPD paperwork."
+      ]
+    },
+    {
+      "h2": "Cost control",
+      "paragraphs": [
+        "We price each condition by its location in the report, list access separately, and separate Unsafe items from SWARMP items so owners can see what must happen now and what can be scheduled. Doing the SWARMP list on the same mobilization as the Unsafe list usually costs less than coming back."
+      ]
+    },
+    {
+      "h2": "Local Law 11 Repairs in other boroughs",
+      "links": [
+        {
+          "text": "Manhattan",
+          "href": "/services/violations/local-law-11-manhattan"
+        },
+        {
+          "text": "Brooklyn",
+          "href": "/services/violations/local-law-11-brooklyn"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Are all Concourse buildings landmarked?",
+      "answer": "No. Only part of the Concourse falls inside the historic district. The LPC's online map shows whether your address is included, and your architect can confirm what review applies."
+    },
+    {
+      "question": "Why do our corner windows have cracked brick around them?",
+      "answer": "The steel hidden at the corner has likely rusted and swollen. The brick needs to be opened so the steel can be treated or replaced and flashed."
+    },
+    {
+      "question": "Can your company do our facade inspection too?",
+      "answer": "That work belongs to an independent QEWI, who signs and submits the report. Our crews handle the masonry, steel and terra cotta fixes it lists."
+    },
+    {
+      "question": "Can the shed come down before every repair is done?",
+      "answer": "The shed generally stays until Unsafe conditions are fixed and DOB receives the required update from your QEWI."
+    },
+    {
+      "question": "What happens if we miss our FISP filing?",
+      "answer": "DOB can issue penalties for late or missing reports. Contact your QEWI right away to get it filed."
+    },
+    {
+      "question": "Do you work at Parkchester?",
+      "answer": "We repair facades wherever the building's QEWI and management approve our scope, including large complexes."
+    },
+    {
+      "question": "What is the difference between SWARMP and Unsafe?",
+      "answer": "Unsafe needs immediate protection and prompt repair. SWARMP is not dangerous now but must be fixed before the next cycle."
+    },
+    {
+      "question": "Can facade repairs happen in winter?",
+      "answer": "Stabilizing and removing loose material can. Mortar and patching work needs temperatures within product limits, so permanent masonry usually waits for milder weather."
+    }
+  ],
+  "related": [
+    {
+      "text": "Sidewalk sheds",
+      "href": "/services/violations/sidewalk-sheds"
+    },
+    {
+      "text": "Local Law 11 repairs",
+      "href": "/services/violations/local-law-11"
+    },
+    {
+      "text": "Local Law 11 guide",
+      "href": "/blog/local-law-11-nyc-fisp-guide"
+    },
+    {
+      "text": "All services in the Bronx",
+      "href": "/locations/bronx"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner: add a real local law 11 repairs project in the Bronx with photos."
+  ]
+}

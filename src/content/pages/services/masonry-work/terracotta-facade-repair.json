@@ -1,0 +1,232 @@
+{
+  "path": "/services/masonry-work/terracotta-facade-repair",
+  "parent": {
+    "name": "Masonry",
+    "href": "/services/masonry-work"
+  },
+  "seoTitle": "Terra Cotta Facade Repair NYC | Restoration",
+  "metaDescription": "Terra cotta facade repair in NYC: cracked and spalled units patched, pinned or replaced, rusted anchors fixed, glaze and joints restored.",
+  "h1": "Terra Cotta Facade Repair in NYC",
+  "primaryKeyword": "terra cotta repair nyc",
+  "intro": "Terra cotta repair restores the glazed or unglazed fired-clay units on many pre-war NYC facades, fixing cracked pieces and the rusted anchors that usually cause the cracking.",
+  "blocks": [
+    {
+      "h2": "A pre-war cladding",
+      "paragraphs": [
+        "From roughly the 1880s through the 1930s, architectural terra cotta dressed cornices, window surrounds, spandrels and entire facades across Manhattan, Brooklyn and the Bronx. The units are hollow, often glazed, and hung on a steel frame or masonry backup with iron or steel clips. The clay itself is durable. Trouble starts when water gets inside the units or reaches the anchors."
+      ]
+    },
+    {
+      "h2": "Typical failures",
+      "list": [
+        {
+          "text": "Cracked pieces, often from rusting anchors swelling inside."
+        },
+        {
+          "text": "Crazed or spalled glaze that lets water into the clay body."
+        },
+        {
+          "text": "Open joints at the tops of cornices and sills that fill units with water."
+        },
+        {
+          "text": "Displaced pieces, a falling hazard and a common inspection finding."
+        },
+        {
+          "text": "Old cement patches or paint that trap moisture."
+        }
+      ]
+    },
+    {
+      "h2": "Patch, pin or replace",
+      "paragraphs": [
+        "Small spalls and glaze losses can be patched with compatible mortars and coatings, which is cheaper but may not match glaze shine. Cracked but stable pieces can be pinned with stainless steel and the cracks sealed. Badly damaged units are replaced, either with new terra cotta made to match (long lead time, best look) or with cast stone or glass-fiber reinforced concrete (faster, different up close). Rusted anchors are cleaned and coated or swapped for stainless."
+      ]
+    },
+    {
+      "h2": "How we approach terra cotta",
+      "steps": [
+        {
+          "label": "Hands-on survey.",
+          "text": "Sound each unit to find hollow and loose pieces."
+        },
+        {
+          "label": "Secure.",
+          "text": "Remove or strap anything that could drop."
+        },
+        {
+          "label": "Record.",
+          "text": "Photos, profile drawings and molds for replacements."
+        },
+        {
+          "label": "Repair.",
+          "text": "Anchors, pinning, patching and new units."
+        },
+        {
+          "label": "Seal.",
+          "text": "Repoint and seal joints so water stays out."
+        }
+      ]
+    },
+    {
+      "h2": "FISP and LPC",
+      "paragraphs": [
+        "Terra cotta on buildings over six stories is examined under Local Law 11, where loose or cracked units are frequent unsafe findings. On landmarks, LPC must approve the work and looks hard at substitute materials. Scaffolds and sheds need DOB permits, and many repairs are filed through a design professional."
+      ]
+    },
+    {
+      "h2": "Schedule and cost drivers",
+      "paragraphs": [
+        "Number of damaged units, custom replacements, anchor condition, height, LPC review and how long scaffolds and sheds stay up. New-unit lead time often sets the whole schedule."
+      ]
+    },
+    {
+      "h2": "How a cornice unit fails, step by step",
+      "paragraphs": [
+        "Take a typical glazed cornice block on a Manhattan loft building. The top joint opens slightly after decades of sun. Rain soaks into the hollow core and sits there. The iron anchor inside begins to rust and swell. One winter, water in the core freezes, the glaze crazes, and the rusting anchor cracks the unit's web. A piece of the nosing loosens. That sequence is why repairs focus on two things together: making the anchor sound, and making the top of the unit shed water. A patched face over a rusting anchor will crack again.",
+        "For units that stay, the joints are cut out and repointed or sealed, small weep holes may be drilled at the low point of hollow units, and the top surface may receive a flashing or a coating. Replacement units get stainless anchors and are set so their tops drain outward."
+      ]
+    },
+    {
+      "h2": "Substitute materials compared",
+      "list": [
+        {
+          "text": "New fired terra cotta: closest match in glaze and weathering, longest lead time."
+        },
+        {
+          "text": "Glass-fiber reinforced concrete: lightweight panels, good for large profiles."
+        },
+        {
+          "text": "Cast stone: heavier, suits unglazed units, matte finish."
+        },
+        {
+          "text": "Fiberglass or polymer: used selectively for ornaments high up, not common on primary facades."
+        }
+      ]
+    },
+    {
+      "h2": "Glazed terra cotta buildings around the city",
+      "paragraphs": [
+        "From the lofts of the Flatiron District and SoHo to Art Deco apartment buildings along the Grand Concourse, glazed terra cotta is a big part of the city's architecture. Colors range from cream and buff that imitate limestone to blues, greens and polychrome. Each color is a glaze fired onto the clay. Matching a glaze for a replacement unit means the manufacturer tests and fires samples, compares them under daylight, and adjusts. On buildings with many identical units, a replacement made from a mold of an existing unit can be very close; on unique ornaments, a sculptor may make a new model."
+      ]
+    },
+    {
+      "h2": "Coatings for crazed glaze",
+      "paragraphs": [
+        "Fine crazing in old glaze lets in some water. Where units are otherwise sound, a breathable, compatible coating can reduce absorption and restore color uniformity. Coatings are tested on site and reviewed by the design professional, and LPC where applicable, because some products change appearance or trap moisture. Coatings are maintenance, not a fix for structural cracking."
+      ]
+    },
+    {
+      "h2": "Making a unit safe when it cannot be repaired right away",
+      "list": [
+        {
+          "text": "Strap or net the unit to hold loose pieces."
+        },
+        {
+          "text": "Remove dangerous fragments and store them for matching."
+        },
+        {
+          "text": "Keep sidewalk protection in place until the repair is complete."
+        },
+        {
+          "text": "Document what was done for the inspector's report."
+        }
+      ]
+    },
+    {
+      "h2": "Steel frames behind terra cotta",
+      "paragraphs": [
+        "Terra cotta on steel-framed buildings often surrounds steel columns and spandrel beams. When those members rust, they expand and crack the cladding around them. Repair can mean removing units, cleaning and coating the steel, adding flashing, and reinstalling or replacing the units. It is filed and designed by the engineer."
+      ]
+    },
+    {
+      "h2": "Reading an older repair",
+      "paragraphs": [
+        "Many terra cotta facades carry the marks of past repairs: cement patches painted to match, units replaced with brick, missing ornament filled with stucco, or sheet-metal caps over damaged tops. Some of these were reasonable at the time. Others trap water and cause more damage. During the survey, we record each prior repair and suggest whether to leave it, remove it, or replace it. Removing a poor repair usually reveals more deterioration than expected, so quantities are kept flexible for those areas."
+      ]
+    },
+    {
+      "h2": "Joint materials for terra cotta",
+      "paragraphs": [
+        "Joints between glazed units were originally mortar. Where units move with temperature, some joints, especially on horizontal surfaces and at the tops of cornices, work better with sealant over backer rod. The choice is made by location: mortar in vertical faces to match the original look, sealant where water sits or movement concentrates."
+      ]
+    },
+    {
+      "h2": "Records for the next cycle",
+      "paragraphs": [
+        "Each repaired or replaced unit is mapped on elevation drawings with photos. At the next facade inspection, that record shows the inspector what was done and where, and helps spot new problems quickly. Owners should keep it with the building's FISP files."
+      ]
+    },
+    {
+      "h2": "Cheapest prevention",
+      "paragraphs": [
+        "Keeping joints and the tops of projections sealed and draining is what keeps terra cotta in service."
+      ]
+    },
+    {
+      "h2": "Painted units",
+      "paragraphs": [
+        "Paint over terra cotta can hold water in. Removal or a breathable coating may be part of the repair."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can broken terra cotta be matched?",
+      "answer": "Yes, by casting new units from molds or using substitutes, with glaze color checked on samples."
+    },
+    {
+      "question": "Why do pieces crack?",
+      "answer": "Rusting anchors inside, and water coming in through open joints."
+    },
+    {
+      "question": "Is cast stone acceptable?",
+      "answer": "Sometimes. On landmarks LPC decides; elsewhere it is cost versus appearance."
+    },
+    {
+      "question": "Is a cracked unit dangerous?",
+      "answer": "Loose or shifted units can fall. Have them checked and secured promptly."
+    },
+    {
+      "question": "How long do new units take?",
+      "answer": "Custom terra cotta has long lead times; ask the manufacturer for current estimates."
+    },
+    {
+      "question": "Can terra cotta be painted?",
+      "answer": "It can, but paint often holds moisture. Breathable coatings are preferred."
+    },
+    {
+      "question": "Does LPC require new terra cotta?",
+      "answer": "LPC looks at each case. Visible units on prominent facades are more likely to need matching material."
+    },
+    {
+      "question": "Can original units be removed and reinstalled?",
+      "answer": "Often, if they come out intact. They are numbered, stored and reset with new anchors."
+    },
+    {
+      "question": "Is terra cotta repair a FISP item?",
+      "answer": "Loose or cracked terra cotta on buildings over six stories is commonly reported under FISP."
+    }
+  ],
+  "related": [
+    {
+      "text": "Cornice repair",
+      "href": "/services/masonry-work/cornice-repair"
+    },
+    {
+      "text": "Local Law 11 / FISP",
+      "href": "/services/violations/local-law-11"
+    },
+    {
+      "text": "Landmark facade restoration",
+      "href": "/services/masonry-work/landmark-facade-restoration"
+    },
+    {
+      "text": "FISP guide",
+      "href": "/blog/local-law-11-nyc-fisp-guide"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "Confirm the company does terra cotta work and its supplier relationships; LPC statements."
+  ]
+}

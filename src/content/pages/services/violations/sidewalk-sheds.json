@@ -1,0 +1,253 @@
+{
+  "path": "/services/violations/sidewalk-sheds",
+  "parent": {
+    "name": "Violations",
+    "href": "/services/violations"
+  },
+  "seoTitle": "Sidewalk Sheds and Scaffolding NYC | Facade Work",
+  "metaDescription": "Sidewalk sheds and scaffolding for NYC facade, roof and Local Law 11 work, coordinated with the repairs so they come down sooner.",
+  "h1": "Sidewalk Sheds and Scaffolding in NYC",
+  "primaryKeyword": "sidewalk shed nyc",
+  "intro": "Sidewalk sheds protect the public during facade and roof work. We coordinate sheds and scaffolding with the repairs, so the work gets done and the shed comes down.",
+  "blocks": [
+    {
+      "h2": "Permits",
+      "paragraphs": [
+        "Sheds and scaffolds require DOB permits and installation by licensed riggers or erectors where required."
+      ]
+    },
+    {
+      "h2": "Keep it short",
+      "paragraphs": [
+        "Sheds left up for years cost money and hurt storefronts. Planning repairs to start when the shed goes up shortens the time it stays."
+      ]
+    },
+    {
+      "h2": "When the City requires a shed",
+      "paragraphs": [
+        "A shed goes up when a FISP report or a parapet observation finds a condition that could drop material onto the street, and when certain construction or demolition happens next to a sidewalk. It stays until the hazard is repaired. Sidewalk sheds, pipe scaffolds and suspended scaffolds are separate permit types at DOB, each with rules on lighting, signs, load ratings and periodic inspection."
+      ]
+    },
+    {
+      "h2": "Why some sheds stand for years",
+      "list": [
+        {
+          "text": "Nobody scheduled the repairs once the engineer filed the report."
+        },
+        {
+          "text": "The owner is waiting on financing, insurance or a board vote."
+        },
+        {
+          "text": "Scope grew after the scaffold let someone see the facade up close."
+        },
+        {
+          "text": "The engineer, contractor and owner disagree about what is required."
+        }
+      ]
+    },
+    {
+      "h2": "Getting a shed down faster",
+      "steps": [
+        {
+          "text": "Read the engineer's findings and turn them into a priced repair scope before the shed is ordered."
+        },
+        {
+          "text": "Book the shed or scaffold so the crew can start repairs the week it goes up."
+        },
+        {
+          "text": "Work the worst drops first, so the engineer can re-inspect in stages."
+        },
+        {
+          "text": "Get the engineer's sign-off and file what DOB needs to close the condition."
+        },
+        {
+          "text": "Strike the shed as soon as the permit conditions allow."
+        }
+      ]
+    },
+    {
+      "h2": "Storefront tenants and sheds",
+      "paragraphs": [
+        "Ground-floor businesses lose light and visibility under a shed, and some leases give tenants rights when one stays up too long. Clear, painted sheds with good lighting help, but the real fix is a short schedule. Owners of mixed-use buildings often ask us to phase work so the shed only covers the frontage being repaired."
+      ]
+    },
+    {
+      "h2": "Facade and compliance pages",
+      "links": [
+        {
+          "text": "Violations services",
+          "href": "/services/violations"
+        },
+        {
+          "text": "Cornice repair",
+          "href": "/services/masonry-work/cornice-repair"
+        },
+        {
+          "text": "Local Law 11 guide",
+          "href": "/blog/local-law-11-nyc-fisp-guide"
+        },
+        {
+          "text": "Facade restoration guide",
+          "href": "/blog/facade-restoration-nyc-guide"
+        }
+      ]
+    },
+    {
+      "h2": "What a shed actually costs an owner",
+      "paragraphs": [
+        "The rental invoice is only part of it. A shed darkens storefronts, gives retail tenants a reason to complain, attracts graffiti and needs its lights kept on. The longest-standing sheds in the city are rarely there because the work is hard. They stay because nobody scheduled the repair behind them.",
+        "Under Local Law 48 of 2025, shed permits run for 90 days at a time rather than a year, which pushes owners to show progress. Confirm current renewal terms with DOB or your expediter before you plan around them."
+      ]
+    },
+    {
+      "h2": "Ways to shorten the time a shed stands",
+      "list": [
+        {
+          "label": "Price the repair with the shed",
+          "text": "Get the facade scope and the shed on one schedule from day one, not two separate decisions."
+        },
+        {
+          "label": "Order long-lead items early",
+          "text": "Replacement stone, custom cornice parts and matching brick can take weeks. Order before the shed goes up when possible."
+        },
+        {
+          "label": "Work in sections",
+          "text": "On a long frontage, finish one bay and let the shed be shortened there if the engineer and permit allow."
+        },
+        {
+          "label": "Keep a weekly log",
+          "text": "Short notes and photos make it easy to show DOB and tenants that work is moving."
+        }
+      ]
+    },
+    {
+      "h2": "Shed, netting or a hanging scaffold",
+      "paragraphs": [
+        "A shed protects people walking below. Netting may contain loose material on some facades for a short period, if the engineer of record agrees. A suspended or pipe scaffold gives masons access to the wall. Many jobs need a shed plus a scaffold, and some small repairs can be done from a lift with a short sidewalk closure. The right mix depends on height, street traffic and what the inspector reported."
+      ]
+    },
+    {
+      "h2": "Living with a shed on a commercial block",
+      "paragraphs": [
+        "Retail tenants worry about signage and foot traffic. Shed installers can often place tenant signs on the shed face where the permit allows, and leave clear openings at entrances. We coordinate with the installer so our deliveries and debris chutes do not block a shop door at its busiest hours."
+      ]
+    },
+    {
+      "h2": "Taking the shed down",
+      "steps": [
+        {
+          "label": "Repairs complete",
+          "text": "The engineer or architect who reported the condition confirms the hazard is corrected."
+        },
+        {
+          "label": "Filing",
+          "text": "Paperwork goes to DOB so the record matches the field."
+        },
+        {
+          "label": "Removal",
+          "text": "The installer strips the shed, usually over a weekend or overnight on busy streets."
+        },
+        {
+          "label": "Sidewalk check",
+          "text": "We look at anchor points and patch any sidewalk damage left behind."
+        }
+      ]
+    },
+    {
+      "h2": "Questions to settle before the shed goes up",
+      "paragraphs": [
+        "Who holds the permit, who pays for lighting, how long the rental runs and what happens if the job runs over are all contract points. Read the installer's agreement before signing. Monthly rental terms after an initial period are common, and overruns are where owners lose money.",
+        "Ask also how the installer handles damage: a truck clipping a post, graffiti, or a broken light. Clear answers now avoid arguments later."
+      ]
+    },
+    {
+      "h2": "Things neighbors and tenants ask about",
+      "list": [
+        {
+          "label": "Noise",
+          "text": "Erecting a shed is noisy for a day or two; we tell tenants in advance."
+        },
+        {
+          "label": "Security",
+          "text": "Some owners add lights or cameras under the shed."
+        },
+        {
+          "label": "Garbage pickup",
+          "text": "Sanitation pickup points sometimes move during the work."
+        },
+        {
+          "label": "Accessibility",
+          "text": "The walkway under the shed must remain passable, including for wheelchairs."
+        }
+      ]
+    },
+    {
+      "h2": "Sheds required for work on a neighboring property",
+      "paragraphs": [
+        "Sometimes the shed protects pedestrians from work on the building next door, and its legs or deck sit in front of your property. That usually rests on an access agreement between the owners. Read it, keep photos of your sidewalk and storefront before installation, and note who repairs damage at removal."
+      ]
+    },
+    {
+      "h2": "Photos before the first post goes in",
+      "paragraphs": [
+        "Take dated pictures of the sidewalk, curb, storefront glass and awnings before installation. Shed removal can leave chipped concrete or bolt holes, and arguments over what was already there are settled fastest by a clear record."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why has my shed been up so long?",
+      "answer": "Usually because repairs have not started. The shed protects the public until the unsafe condition is fixed."
+    },
+    {
+      "question": "Can the shed come down before the facade is fixed?",
+      "answer": "No. It protects people from the unsafe condition and stays until the engineer confirms the repair."
+    },
+    {
+      "question": "Who checks the shed while it is up?",
+      "answer": "The permit holder must keep it inspected and maintained, and DOB inspectors can cite defects in it."
+    },
+    {
+      "question": "Is a shed or a pipe scaffold better for my building?",
+      "answer": "Sheds protect the sidewalk; scaffolds give access to the wall. Many facade jobs use both, and the engineer and installer decide the setup."
+    },
+    {
+      "question": "Do sheds need lights?",
+      "answer": "Yes, DOB sets lighting rules under the deck. The installer is responsible for meeting them."
+    },
+    {
+      "question": "Does a shed itself carry a permit?",
+      "answer": "Yes, a separate DOB permit, renewed while it stands."
+    },
+    {
+      "question": "Do you own the sheds?",
+      "answer": "No. Licensed shed installers erect and permit them. We coordinate with them and do the repair work the shed is protecting."
+    },
+    {
+      "question": "Can my neighbor's shed extend in front of my building?",
+      "answer": "It can happen when a neighbor's work requires it, usually under an agreement between owners. Ask for the permit and the agreement before it goes up."
+    },
+    {
+      "question": "Who maintains the shed lighting?",
+      "answer": "The shed has to stay lit as required. Usually the installer maintains it under the rental contract, but check who is responsible in yours."
+    },
+    {
+      "question": "Can repair work happen in winter with the shed up?",
+      "answer": "Some can. Mortar work in freezing weather needs protection or has to wait, which is one reason to start facade jobs early in the year."
+    }
+  ],
+  "related": [
+    {
+      "text": "Local Law 11 repairs",
+      "href": "/services/violations/local-law-11"
+    },
+    {
+      "text": "Facade restoration",
+      "href": "/services/masonry-work/facade-restoration"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm whether sheds are supplied in-house or through a partner.",
+    "Shed / scaffold permit, lighting and duration rules (recent Local Laws): confirm with DOB."
+  ]
+}

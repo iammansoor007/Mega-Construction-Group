@@ -1,0 +1,310 @@
+{
+  "parent": {
+    "name": "Violations",
+    "href": "/services/violations"
+  },
+  "path": "/services/violations/local-law-11",
+  "seoTitle": "Local Law 11 Contractor NYC | FISP Facade Repairs",
+  "metaDescription": "Local Law 11 (FISP) facade repairs in NYC: we carry out the repairs your QEWI report requires, from SWARMP items to unsafe conditions.",
+  "h1": "Local Law 11 Facade Repairs in NYC",
+  "primaryKeyword": "local law 11 contractor nyc",
+  "intro": "Under the Facade Inspection Safety Program (FISP), buildings taller than six stories must have their exterior walls inspected periodically by a QEWI. FISP has run on five-year cycles; Local Law 49 of 2025 lets DOB set a 6- to 12-year inspection interval by rule from October 1, 2026, so check DOB for your building's current cycle. We are the contractor that carries out the repairs the inspection report calls for.",
+  "blocks": [
+    {
+      "h2": "Who does what",
+      "paragraphs": [
+        "The inspection and report are done by a Qualified Exterior Wall Inspector (QEWI), a licensed architect or engineer. The contractor carries out the repairs the QEWI specifies, and the QEWI confirms them."
+      ],
+      "links": [
+        {
+          "text": "Contractor, expediter or engineer?",
+          "href": "/blog/contractor-vs-expediter-vs-engineer"
+        }
+      ]
+    },
+    {
+      "h2": "Report categories",
+      "list": [
+        {
+          "label": "Safe:",
+          "text": "no action needed."
+        },
+        {
+          "label": "SWARMP:",
+          "text": "safe with a repair and maintenance program; repairs due before the next cycle."
+        },
+        {
+          "label": "Unsafe:",
+          "text": "requires immediate public protection, such as a sidewalk shed, and prompt repair."
+        }
+      ]
+    },
+    {
+      "h2": "Typical repairs",
+      "paragraphs": [
+        "Brick pointing and replacement, lintel replacement, parapet rebuilding, facade and terra cotta repairs, and fire escape work."
+      ],
+      "links": [
+        {
+          "text": "Facade restoration",
+          "href": "/services/masonry-work/facade-restoration"
+        },
+        {
+          "text": "Parapet wall repair",
+          "href": "/services/masonry-work/parapet-wall"
+        },
+        {
+          "text": "Lintel replacement",
+          "href": "/services/masonry-work/lintel-replacement"
+        }
+      ]
+    },
+    {
+      "h2": "Typical findings in a FISP report",
+      "list": [
+        {
+          "text": "Cracked or displaced brick at parapets and corners."
+        },
+        {
+          "text": "Rusted steel lintels and shelf angles bulging the brick."
+        },
+        {
+          "text": "Spalled terra cotta and cast stone."
+        },
+        {
+          "text": "Loose fire escape anchors."
+        },
+        {
+          "text": "Failed caulking and open mortar joints."
+        }
+      ]
+    },
+    {
+      "h2": "SWARMP versus unsafe",
+      "paragraphs": [
+        "A SWARMP condition must be repaired before the next inspection, and the QEWI will check it then. An unsafe condition requires immediate public protection, usually a sidewalk shed, notice to DOB and repair, followed by an amended report. Owners who let SWARMP conditions slide often find them reclassified as unsafe next cycle."
+      ]
+    },
+    {
+      "h2": "Our role in a FISP cycle",
+      "steps": [
+        {
+          "text": "Read the QEWI report."
+        },
+        {
+          "text": "Price the repairs with access."
+        },
+        {
+          "text": "Repair under DOB permits."
+        },
+        {
+          "text": "QEWI inspects."
+        },
+        {
+          "text": "Amended report filed."
+        }
+      ]
+    },
+    {
+      "h2": "Cost drivers",
+      "paragraphs": [
+        "Building height, access method, scope of repairs, and how long a sidewalk shed stays up."
+      ]
+    },
+    {
+      "h2": "Facade pages",
+      "links": [
+        {
+          "text": "Facade restoration guide",
+          "href": "/blog/facade-restoration-nyc-guide"
+        },
+        {
+          "text": "Sidewalk sheds",
+          "href": "/services/violations/sidewalk-sheds"
+        },
+        {
+          "text": "Parapet inspection",
+          "href": "/services/violations/parapet-inspection"
+        },
+        {
+          "text": "Cornice repair",
+          "href": "/services/masonry-work/cornice-repair"
+        }
+      ]
+    },
+    {
+      "h2": "Looking past this cycle",
+      "paragraphs": [
+        "Most owners think about FISP once every five years, when the QEWI calls. A better approach treats the facade as a running maintenance item. Repairs done between cycles, while conditions are small, keep the next report from listing a long run of SWARMP items.",
+        "A 2025 amendment (Local Law 49) gives DOB room to change the cycle length, somewhere between 6 and 12 years, through rulemaking that can begin October 1, 2026. Until DOB publishes that rule and your cycle is confirmed, plan around the schedule your QEWI gives you."
+      ]
+    },
+    {
+      "h2": "Facade elements that show up again and again",
+      "list": [
+        {
+          "label": "Steel lintels",
+          "text": "Rusting steel above windows expands and cracks the brick around it. Replacement means opening the masonry."
+        },
+        {
+          "label": "Terra cotta",
+          "text": "Glazed units crack and spall; replacement pieces can take a long time to fabricate."
+        },
+        {
+          "label": "Balconies and railings",
+          "text": "Corroded railing posts and cracked slab edges get close attention."
+        },
+        {
+          "label": "Window caulk and sills",
+          "text": "Failing seals let water into the wall behind the facade."
+        },
+        {
+          "label": "Fire escapes",
+          "text": "Rust at connections and loose anchors into the wall."
+        }
+      ]
+    },
+    {
+      "h2": "Pricing work from a QEWI report",
+      "paragraphs": [
+        "We price from the report and its photos, then walk the building, ideally from a lift or the scaffold, because what the report calls cracked brick at a lintel can mean one window or the whole stack. Our price lists each item by location, with unit prices for the quantities that can only be counted once the wall is open. That keeps the board or owner from paying for guesses."
+      ]
+    },
+    {
+      "h2": "Order of work on a typical FISP repair job",
+      "steps": [
+        {
+          "label": "Public protection",
+          "text": "Shed and scaffold per permit."
+        },
+        {
+          "label": "Probes",
+          "text": "Opening a few spots to confirm hidden conditions."
+        },
+        {
+          "label": "Structural items",
+          "text": "Lintels, anchors and unsafe masonry first."
+        },
+        {
+          "label": "Repointing and patching",
+          "text": "Once the structure is sound."
+        },
+        {
+          "label": "Sealants and coatings",
+          "text": "Last, so they are not damaged by other trades."
+        },
+        {
+          "label": "Review",
+          "text": "The QEWI reviews the work and files what is required."
+        }
+      ]
+    },
+    {
+      "h2": "Records the next QEWI will want",
+      "paragraphs": [
+        "Keep invoices, before and after photos and drawings for each repair in a single folder by elevation. A QEWI arriving in five years can then see what changed and why. It also helps when the building is sold, refinanced or handed to a new managing agent."
+      ]
+    },
+    {
+      "h2": "Small buildings in the program",
+      "paragraphs": [
+        "Owners of seven- and eight-story walk-ups are sometimes surprised they are covered at all. The program applies to buildings taller than six stories, regardless of how many units they hold. These buildings often have simpler facades, which helps cost, but they also tend to have older lintels and fire escapes that need attention."
+      ]
+    },
+    {
+      "h2": "What to expect once scaffolding goes up",
+      "list": [
+        {
+          "label": "Weeks one to two",
+          "text": "Shed and scaffold erection, permits posted."
+        },
+        {
+          "label": "Opening work",
+          "text": "Noisy demolition at lintels and damaged masonry."
+        },
+        {
+          "label": "Quieter phase",
+          "text": "Rebuilding, repointing and sealant work."
+        },
+        {
+          "label": "Final weeks",
+          "text": "Cleaning, QEWI review and dismantling."
+        }
+      ]
+    },
+    {
+      "h2": "Working with the QEWI during repairs",
+      "paragraphs": [
+        "The QEWI who wrote the report usually reviews the repairs before amending the filing. We invite them to see the wall while it is open, at lintels especially, because what they see at that stage is better evidence than any photo. Their notes during construction can change the scope, sometimes reducing it, so we price changes the same way we priced the base work: by item and location, agreed in writing before we proceed.",
+        "On co-ops and condos the board's engineer and the QEWI are sometimes the same firm. On rental buildings the owner may hire them separately. Either way, one person on the owner's side should approve scope changes, and we ask for that name in writing before work begins."
+      ]
+    },
+    {
+      "h2": "Scaffold days are the expensive days",
+      "paragraphs": [
+        "Every week the shed and scaffold stand costs rent. The cheapest facade jobs we run are the ones where materials are ordered, crews are booked, and the QEWI's schedule is known before erection. Owners who wait to approve probes or lintel replacements while the scaffold is up pay for that wait. We send decisions to the owner in batches with photos so questions can be answered in one sitting."
+      ]
+    },
+    {
+      "h2": "When the report comes back clean",
+      "paragraphs": [
+        "A Safe filing is good news, but it is not a reason to ignore the wall for five years. Sealant joints, roof-level masonry and window perimeters keep aging between cycles. A light maintenance visit in the middle of the cycle keeps small items from growing into report items next time."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a contractor do the FISP inspection?",
+      "answer": "No. The inspection must be done by a QEWI."
+    },
+    {
+      "question": "What happens with an unsafe condition?",
+      "answer": "Public protection goes up immediately and the condition must be repaired."
+    },
+    {
+      "question": "Can repairs be done before the inspection?",
+      "answer": "Yes, and it often helps."
+    },
+    {
+      "question": "Are there penalties for late filing?",
+      "answer": "Yes, DOB charges late filing penalties."
+    },
+    {
+      "question": "Who hires the QEWI?",
+      "answer": "The owner."
+    },
+    {
+      "question": "Do you put up sheds?",
+      "answer": "We coordinate sheds with licensed installers."
+    },
+    {
+      "question": "Can we split repairs over two seasons?",
+      "answer": "Often, for SWARMP items. Unsafe conditions need prompt repair and public protection. Your QEWI decides how items are classified."
+    },
+    {
+      "question": "Do you do the work from a rope or a scaffold?",
+      "answer": "It depends on the building and the repairs. Larger masonry work usually goes faster from a scaffold; small items can sometimes be done from a rope or lift."
+    },
+    {
+      "question": "Will repairs change how the building looks?",
+      "answer": "We try to match brick, mortar color and stone as closely as possible. On landmarked buildings, the Landmarks Preservation Commission may need to approve materials."
+    },
+    {
+      "question": "Do residents need to clear their window sills?",
+      "answer": "Where we work at windows, yes. We give notice by line or floor before that work starts."
+    }
+  ],
+  "related": [
+    {
+      "text": "Local Law 11 guide",
+      "href": "/blog/local-law-11-nyc-fisp-guide"
+    },
+    {
+      "text": "Commercial hub",
+      "href": "/services/commercial"
+    }
+  ],
+  "checkBeforePublishing": [
+    "FISP statements, categories and timelines: NYC DOB FISP page and 1 RCNY 103-04."
+  ]
+}

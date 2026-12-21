@@ -1,0 +1,259 @@
+{
+  "path": "/services/violations/pipe-scaffolding",
+  "parent": {
+    "name": "Violations",
+    "href": "/services/violations"
+  },
+  "seoTitle": "Pipe Scaffolding NYC | Supported Scaffold Installation",
+  "metaDescription": "Pipe and frame scaffolding for NYC facade, roof and masonry work: permits, trained crews, netting and sidewalk protection planned with the job.",
+  "h1": "Pipe Scaffolding in NYC",
+  "primaryKeyword": "pipe scaffolding nyc",
+  "intro": "Pipe scaffolding is a supported scaffold of steel tubes or frames built up the face of a building, giving crews stable platforms for facade, masonry, roof and window work.",
+  "blocks": [
+    {
+      "h2": "The workhorse for heavy facade work",
+      "paragraphs": [
+        "Supported scaffolds carry parapet rebuilds, brick replacement, full-wall repointing, lintel and cornice work and window swaps. They hold materials and several people at once and stay steady for months. On tall buildings, or where the sidewalk can't be blocked, a swing stage may fit better."
+      ]
+    },
+    {
+      "h2": "Pieces of a scaffold job",
+      "list": [
+        {
+          "text": "Drawings where code requires them, based on height and loads."
+        },
+        {
+          "text": "Ties into the building at set spacing, base plates and mud sills."
+        },
+        {
+          "text": "Planks, guardrails, toe boards and debris netting."
+        },
+        {
+          "text": "A sidewalk shed or overhead protection where people walk."
+        },
+        {
+          "text": "Ongoing inspections while it stands."
+        }
+      ]
+    },
+    {
+      "h2": "Complaints we hear",
+      "list": [
+        {
+          "text": "Scaffolds left up months after work stopped, still costing rent."
+        },
+        {
+          "text": "Violations for missing netting, rails or permits."
+        },
+        {
+          "text": "Facade damage from badly placed ties."
+        }
+      ]
+    },
+    {
+      "h2": "Tube, frame, or something else",
+      "paragraphs": [
+        "Tube-and-clamp fits irregular buildings and setbacks. Frame scaffold goes up faster on straight walls. Supported systems occupy sidewalk or yard space and need protection below; suspended scaffolds leave the sidewalk freer but need roof anchors and a licensed rigger. For low buildings and short jobs, a boom lift can be cheaper."
+      ]
+    },
+    {
+      "h2": "Erect to dismantle",
+      "steps": [
+        {
+          "label": "Plan.",
+          "text": "Pick a type from the scope, height and site."
+        },
+        {
+          "label": "Permits.",
+          "text": "Scaffold and shed permits filed where required."
+        },
+        {
+          "label": "Erect.",
+          "text": "Trained crew installs scaffold, ties and protection."
+        },
+        {
+          "label": "Inspect.",
+          "text": "Competent-person checks during use."
+        },
+        {
+          "label": "Strike.",
+          "text": "Take it down promptly when work ends."
+        }
+      ]
+    },
+    {
+      "h2": "Scaffold rules in the city",
+      "paragraphs": [
+        "DOB requires permits for supported scaffolds above certain heights and for all sidewalk sheds. People who erect, modify or remove supported scaffolds, and people who work from them, need DOB-recognized training. Above a set height, a design professional must draw the scaffold. Larger buildings carry site safety requirements, and neighboring property may need protection or access agreements."
+      ]
+    },
+    {
+      "h2": "Scaffolds on attached rowhouses",
+      "paragraphs": [
+        "Scaffolding a three- or four-story rowhouse looks simple until you consider the neighbors. The scaffold face usually crosses the lot line onto adjacent stoops or areaways. Ties go into your own facade, but base plates may need to sit on a neighbor's paving or over a cellar hatch. Rear-yard scaffolds often must be carried through the house or over a fence. A written access agreement with each neighbor, protection for their property and a photo record before work starts prevent most disputes. If a neighbor refuses, New York law offers a court process for owners who need access, which takes time.",
+        "Sidewalk sheds in front are a separate permit, often required where work happens above the sidewalk, depending on the building and scope."
+      ]
+    },
+    {
+      "h2": "Loads and planking",
+      "list": [
+        {
+          "text": "Scaffold rated for masonry loads when brick and mortar will be staged on it."
+        },
+        {
+          "text": "Full planking at work levels, with guardrails and toe boards."
+        },
+        {
+          "text": "Netting to contain dust and debris from grinding."
+        }
+      ]
+    },
+    {
+      "h2": "Scaffold inspections and logs",
+      "paragraphs": [
+        "A scaffold changes during a job. Planks get moved, ties are removed to reach brick, and netting tears. That is why scaffolds are inspected regularly by a competent person, and after storms or modifications. A log records who inspected and what was fixed. Missing or broken guardrails, missing planks, and removed ties are among the most common causes of stop-work orders. Keeping the log current protects the owner and the workers."
+      ]
+    },
+    {
+      "h2": "Winter scaffolds and enclosures",
+      "paragraphs": [
+        "For winter masonry, scaffolds are often wrapped in heavy plastic and heated so mortar can cure. Enclosures catch wind like a sail, so ties and bracing must be designed for that load. Heaters inside need fire precautions. The scaffold design should account for the enclosure from the start."
+      ]
+    },
+    {
+      "h2": "Neighbors and the sidewalk",
+      "list": [
+        {
+          "text": "Lighting under sheds and scaffolds at night."
+        },
+        {
+          "text": "Clear paths for pedestrians and wheelchairs."
+        },
+        {
+          "text": "Protection for neighbors' windows and roofs."
+        },
+        {
+          "text": "Posted permit and contact information."
+        }
+      ]
+    },
+    {
+      "h2": "Removing the scaffold",
+      "paragraphs": [
+        "Dismantling follows the reverse order of erection, with ties removed only as each level comes down. Anchor holes in the facade are patched and pointed afterward."
+      ]
+    },
+    {
+      "h2": "Scaffolding on narrow streets and busy avenues",
+      "paragraphs": [
+        "On narrow side streets in Manhattan and Brooklyn, scaffold bases and sheds may leave only the minimum sidewalk width for pedestrians. On busy avenues, deliveries and bus stops complicate placement. DOT may need to approve street use for material storage or a crane. Scaffold layouts are planned with these constraints, and sometimes split into phases so only part of the facade is covered at a time.",
+        "Storefronts under scaffolds still need visibility and access; signage on sheds and clear entrances keep businesses running."
+      ]
+    },
+    {
+      "h2": "Coordination with other trades",
+      "paragraphs": [
+        "Window installers, roofers and painters often share a scaffold with masons. Planning the sequence so each trade gets its turn before the scaffold comes down avoids paying to put it back up."
+      ]
+    },
+    {
+      "h2": "Scaffold over roofs and setbacks",
+      "paragraphs": [
+        "Buildings with setbacks or lower adjoining roofs often need scaffolds that start on a roof rather than the ground. The roof must carry the scaffold load, so the design professional checks it, and the roof surface is protected with boards and pads. Drainage on that roof must stay open so water does not pond under the scaffold base."
+      ]
+    },
+    {
+      "h2": "Fall protection inside the scaffold",
+      "paragraphs": [
+        "Guardrails are the main protection on supported scaffolds. Where guardrails cannot be installed, such as during erection, workers use personal fall arrest tied to proper anchors. Training covers both."
+      ]
+    },
+    {
+      "h2": "Choosing a scaffold company",
+      "paragraphs": [
+        "Ask for the company's insurance, its experience with buildings of your height, who prepares drawings when needed, and how inspections are logged. Confirm that erectors hold the required DOB training cards. The cheapest scaffold bid can become expensive if it is late, non-compliant or stays up longer than planned."
+      ]
+    },
+    {
+      "h2": "Scaffold cost drivers",
+      "paragraphs": [
+        "Facade height and length, scaffold type, sidewalk protection, rental duration, netting and lighting, permits and engineering, and access over neighbors' property."
+      ]
+    },
+    {
+      "h2": "Time is money",
+      "paragraphs": [
+        "Rental runs by the week or month. Planning the work before the scaffold goes up and striking it promptly is the surest way to save."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does scaffolding need a permit?",
+      "answer": "Many supported scaffolds and every sidewalk shed do. Height and location decide."
+    },
+    {
+      "question": "Do workers need training?",
+      "answer": "Yes, DOB-approved supported scaffold training for erectors and users."
+    },
+    {
+      "question": "Pipe scaffold or swing stage?",
+      "answer": "Pipe for heavy, long work on low and mid-rise buildings; swing stage for tall walls and tight sidewalks."
+    },
+    {
+      "question": "Can it sit on my neighbor's property?",
+      "answer": "Only with consent or a legal access arrangement."
+    },
+    {
+      "question": "Why is netting required?",
+      "answer": "It catches falling debris and is mandatory on many facade scaffolds."
+    },
+    {
+      "question": "How fast does it go up?",
+      "answer": "Small scaffolds can rise in a day or two; large ones take longer."
+    },
+    {
+      "question": "Who owns the scaffold?",
+      "answer": "Often a scaffold company that rents it for the job. We coordinate erection, inspections and removal."
+    },
+    {
+      "question": "Can a scaffold be wrapped for winter work?",
+      "answer": "Yes, if the design accounts for wind load on the enclosure."
+    },
+    {
+      "question": "Are tie holes repaired after?",
+      "answer": "Yes, they are filled and pointed to match."
+    },
+    {
+      "question": "What happens if a scaffold gets a violation?",
+      "answer": "The issue is corrected right away, such as replacing missing rails or netting, and the owner or permit holder follows the agency's process to resolve it. Work may stop until the condition is fixed."
+    },
+    {
+      "question": "Can lights be mounted on the scaffold?",
+      "answer": "Yes, and under sheds lighting is required at night."
+    }
+  ],
+  "related": [
+    {
+      "text": "Sidewalk sheds",
+      "href": "/services/violations/sidewalk-sheds"
+    },
+    {
+      "text": "Rigging",
+      "href": "/services/violations/rigging"
+    },
+    {
+      "text": "Local Law 11 / FISP",
+      "href": "/services/violations/local-law-11"
+    },
+    {
+      "text": "Facade restoration",
+      "href": "/services/masonry-work/facade-restoration"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "Owner must confirm who erects scaffolds and their DOB training cards (SST / supported scaffold 4- and 32-hour).",
+    "DOB permit and design thresholds for supported scaffolds (e.g. 40 ft / 75 ft)."
+  ]
+}

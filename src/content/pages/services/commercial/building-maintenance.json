@@ -1,0 +1,296 @@
+{
+  "path": "/services/commercial/building-maintenance",
+  "parent": {
+    "name": "Commercial",
+    "href": "/services/commercial"
+  },
+  "seoTitle": "Building Maintenance Contractor NYC | Exterior Repairs",
+  "metaDescription": "Building maintenance contractor for NYC owners and managers: roofs, facades, parapets, sidewalks and leaks handled on a schedule.",
+  "h1": "Building Maintenance Contractor in NYC",
+  "primaryKeyword": "building maintenance contractor nyc",
+  "intro": "Planned maintenance costs less than emergency repairs and keeps buildings out of violation. We inspect and maintain roofs, facades, parapets and sidewalks for owners and managers.",
+  "blocks": [
+    {
+      "h2": "What we maintain",
+      "list": [
+        {
+          "text": "Roofs, drains and flashing."
+        },
+        {
+          "text": "Facades, mortar and caulking."
+        },
+        {
+          "text": "Parapets and copings."
+        },
+        {
+          "text": "Sidewalks and curbs."
+        }
+      ]
+    },
+    {
+      "h2": "Reporting",
+      "paragraphs": [
+        "Photo reports after each visit so managers and boards can plan repairs."
+      ]
+    },
+    {
+      "h2": "A season-by-season cycle",
+      "paragraphs": [
+        "In spring we walk the roof once the snow is gone, clear drains and scuppers, look at flashing and parapets that took a winter of freeze-thaw, and line up pointing. Summer is for facade work, sealants, painting, and sidewalk flags while concrete cures well. Fall means gutters and leaders after leaf drop and caulking windows before the cold. In winter we respond to leaks after storms and plan larger capital items for spring."
+      ]
+    },
+    {
+      "h2": "Buildings this works for",
+      "list": [
+        {
+          "text": "Four- to twenty-unit walk-ups run by an owner and a part-time super."
+        },
+        {
+          "text": "Mixed-use buildings with a store or restaurant on the ground floor."
+        },
+        {
+          "text": "Co-ops and condos where a managing agent reports to a board."
+        },
+        {
+          "text": "Small office buildings, churches and community facilities."
+        }
+      ]
+    },
+    {
+      "h2": "Records that pay off later",
+      "paragraphs": [
+        "Dated photos and short written reports become the paper trail for insurance claims, violation certifications and board budgets. Kept year over year, they show which cracks are growing and which roof areas keep needing patches, so money goes to the right repair before the next inspection cycle forces it."
+      ]
+    },
+    {
+      "h2": "Setting up a maintenance program",
+      "steps": [
+        {
+          "text": "We walk the building top to bottom with the super or manager."
+        },
+        {
+          "text": "Conditions are ranked: safety items, leak sources, then wear."
+        },
+        {
+          "text": "A visit schedule and budget for routine items is agreed in writing."
+        },
+        {
+          "text": "After each visit you get photos and a list of what was done and what is coming."
+        }
+      ]
+    },
+    {
+      "h2": "Owner and manager resources",
+      "links": [
+        {
+          "text": "Commercial services",
+          "href": "/services/commercial"
+        },
+        {
+          "text": "Parapet inspection",
+          "href": "/services/violations/parapet-inspection"
+        },
+        {
+          "text": "Commercial painting",
+          "href": "/services/painting/commercial-painting"
+        },
+        {
+          "text": "Commercial and multifamily renovation",
+          "href": "/blog/commercial-multifamily-renovation-nyc"
+        }
+      ]
+    },
+    {
+      "h2": "What a maintenance contractor actually does",
+      "paragraphs": [
+        "Building maintenance is mostly prevention. Clean drains, sound flashing and solid mortar joints keep larger problems away. We look for small things: a loose coping stone, a split roof seam, a blocked drain, a cracked sidewalk flag. Fixing them while they are small is cheaper than waiting for the leak or the violation."
+      ]
+    },
+    {
+      "h2": "Typical maintenance items",
+      "list": [
+        {
+          "label": "Roof drains",
+          "text": "Cleaned and checked."
+        },
+        {
+          "label": "Flashing",
+          "text": "Checked at parapets, bulkheads and penetrations."
+        },
+        {
+          "label": "Sealant joints",
+          "text": "Inspected around windows and at expansion joints."
+        },
+        {
+          "label": "Facade",
+          "text": "Looked at for cracks, loose material and stains."
+        },
+        {
+          "label": "Sidewalks",
+          "text": "Checked for trip hazards."
+        }
+      ]
+    },
+    {
+      "h2": "Working with the super and the managing agent",
+      "paragraphs": [
+        "The super knows the building. We meet the super on the first visit and agree on access, keys and how to report problems. Reports go to the managing agent with photos and a short description, and we can mark items as urgent, soon, or monitor."
+      ]
+    },
+    {
+      "h2": "Roofs and drains",
+      "paragraphs": [
+        "Flat roofs here collect leaves, grit and the odd tennis ball. A clogged drain lets water pond, and ponding water finds the weakest seam. Clearing drains and strainers is simple work, but it has to happen on a schedule, especially in fall. While up there, we look at seams, the flashing at bulkheads and penetrations, and the general state of the roof surface."
+      ]
+    },
+    {
+      "h2": "Seasonal checks",
+      "list": [
+        {
+          "label": "Spring",
+          "text": "Roof after the freeze-thaw months, facade, sidewalks."
+        },
+        {
+          "label": "Summer",
+          "text": "Sealants and coatings while the weather allows."
+        },
+        {
+          "label": "Fall",
+          "text": "Drains, gutters and leaders before leaves and snow."
+        },
+        {
+          "label": "Winter",
+          "text": "Leaks, ice at entrances, heat-related problems."
+        }
+      ]
+    },
+    {
+      "h2": "Facades between FISP cycles",
+      "paragraphs": [
+        "Local Law 11 inspections run on a set cycle, but walls do not wait for it. A loose brick or cracked stone spotted mid-cycle should be dealt with. Notes and photos kept along the way help the next inspector and can shrink the repair list."
+      ]
+    },
+    {
+      "h2": "Small repairs before they grow",
+      "paragraphs": [
+        "Typical maintenance jobs: repointing a small patch, resealing one window, fixing a roof seam, resetting a loose coping stone. Small work that heads off big work. We price these one at a time or under a maintenance agreement."
+      ]
+    },
+    {
+      "h2": "Sidewalks around the building",
+      "paragraphs": [
+        "City rules generally put sidewalk upkeep on the adjoining property owner. Lifted flags and cracks lead to violations or injuries. We check the sidewalk on routine visits and can repair it when needed."
+      ]
+    },
+    {
+      "h2": "Why the super's notes matter",
+      "paragraphs": [
+        "The super sees things we would never catch on a quarterly visit: which drain backs up in a storm, which apartment always calls about a leak in March, where ice forms on the front steps. We ask for that history on day one. A leak that shows up only in wind-driven rain from the east is a different repair than one that shows up every time it rains."
+      ]
+    },
+    {
+      "h2": "Records worth keeping for every building",
+      "list": [
+        {
+          "label": "Roof",
+          "text": "Age, type, warranty, and the dates of repairs."
+        },
+        {
+          "label": "Facade",
+          "text": "Past FISP reports and the repairs done after them."
+        },
+        {
+          "label": "Violations",
+          "text": "Open and closed, with the work that cleared them."
+        },
+        {
+          "label": "Contractors",
+          "text": "Who did what, and when."
+        },
+        {
+          "label": "Photos",
+          "text": "Dated, by location, so changes are obvious."
+        }
+      ]
+    },
+    {
+      "h2": "Budgeting for maintenance",
+      "paragraphs": [
+        "A maintenance budget does not need to be large to be useful. Setting aside money each year for drains, sealants, small masonry repairs and roof patches is far cheaper than paying for water damage inside apartments. Boards that review maintenance reports each year tend to see fewer emergencies."
+      ]
+    },
+    {
+      "h2": "Heating season prep",
+      "paragraphs": [
+        "Before the boiler fires in October, roof work near the chimney and flue should be done, since crews cannot safely work around an active flue. We also look at the chimney cap, the liner exit and any loose brick at the top of the stack, which is a frequent source of falling debris over a yard."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do you offer maintenance contracts?",
+      "answer": "Ask us; we can set up a schedule for your buildings."
+    },
+    {
+      "question": "Will you coordinate with our super?",
+      "answer": "Yes. Supers know where the leaks start and when tenants are home, so we plan visits with them."
+    },
+    {
+      "question": "Can reports go straight to the board?",
+      "answer": "Yes, in a format the managing agent can forward."
+    },
+    {
+      "question": "Does maintenance include interior work?",
+      "answer": "Exterior envelope work is the focus. Interior repairs can be added for specific items like hallway plaster after a leak."
+    },
+    {
+      "question": "How does this connect to Local Law 11?",
+      "answer": "Regular facade upkeep reduces what the FISP engineer finds. We also carry out repairs the engineer specifies."
+    },
+    {
+      "question": "What about the yearly parapet check?",
+      "answer": "We can schedule the parapet observation alongside the spring roof visit."
+    },
+    {
+      "question": "Can you do emergency repairs between visits?",
+      "answer": "We respond to calls from buildings we maintain as quickly as we can. Timing depends on the problem and our schedule."
+    },
+    {
+      "question": "Do you keep records of past work?",
+      "answer": "Yes. We keep photos and notes so the next visit can compare."
+    },
+    {
+      "question": "Can maintenance prevent violations?",
+      "answer": "It can reduce the risk by catching issues early, but it does not replace required inspections such as FISP."
+    },
+    {
+      "question": "Do you provide reports with photos?",
+      "answer": "Yes. Each visit gets a short report with photos and recommended actions."
+    },
+    {
+      "question": "Do you maintain small buildings?",
+      "answer": "Yes, from four-story walk-ups to larger multifamily buildings."
+    },
+    {
+      "question": "Can maintenance visits be scheduled around tenants?",
+      "answer": "Yes. Most of the work is on the roof or exterior. When we need access to an apartment, the managing agent or super arranges it with notice."
+    },
+    {
+      "question": "What does a first visit to a new building involve?",
+      "answer": "A walk of the roof, the facade from the ground and any accessible setbacks, the sidewalk, and the cellar if leaks show there. We take photos, list what we see by urgency, and send it to the manager within a few days."
+    }
+  ],
+  "related": [
+    {
+      "text": "Property managers",
+      "href": "/property-managers"
+    },
+    {
+      "text": "Commercial hub",
+      "href": "/services/commercial"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works."
+  ]
+}

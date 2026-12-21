@@ -1,0 +1,308 @@
+{
+  "path": "/services/commercial/office-renovation",
+  "parent": {
+    "name": "Commercial",
+    "href": "/services/commercial"
+  },
+  "seoTitle": "Office Renovation NYC | Interior Build-Outs",
+  "metaDescription": "Office renovation and interior build-outs in NYC: partitions, ceilings, flooring, finishes and coordination with licensed trades and building rules.",
+  "h1": "Office Renovation in NYC",
+  "primaryKeyword": "office renovation nyc",
+  "intro": "We renovate offices and build out commercial interiors: partitions, ceilings, flooring, finishes and coordination with licensed trades.",
+  "blocks": [
+    {
+      "h2": "Building rules",
+      "paragraphs": [
+        "Commercial buildings set work hours, freight elevator bookings and insurance requirements. We work within them."
+      ]
+    },
+    {
+      "h2": "What an office build-out covers",
+      "list": [
+        {
+          "text": "Demising walls between tenants and new partitions inside the suite."
+        },
+        {
+          "text": "Acoustic ceiling grids, lighting layouts and access to the plenum."
+        },
+        {
+          "text": "Flooring: carpet tile, LVT or polished concrete."
+        },
+        {
+          "text": "Pantries and restrooms, with plumbing by licensed plumbers."
+        },
+        {
+          "text": "Data and power coordinated with the tenant's IT vendor."
+        }
+      ]
+    },
+    {
+      "h2": "Landlord rules and the work letter",
+      "paragraphs": [
+        "Office buildings in Midtown, downtown Brooklyn and Long Island City run renovations through the landlord's construction rules: insurance limits, approved trades for fire alarm and sprinklers, freight elevator reservations, noisy work after hours, and protection of common corridors. The lease work letter often decides who pays for which items. We read both before pricing so the estimate fits the building."
+      ]
+    },
+    {
+      "h2": "Filings and life safety",
+      "paragraphs": [
+        "Most build-outs are filed with DOB by the tenant's architect or engineer. Sprinkler heads, fire alarm devices and exit signs often move when walls move, and that work is done by the building's required licensed trades. Asbestos paperwork is needed before demolition, even in newer buildings. Accessibility rules apply to new restrooms, pantries and doors."
+      ]
+    },
+    {
+      "h2": "Build-out sequence",
+      "steps": [
+        {
+          "text": "Review drawings, landlord rules and the schedule."
+        },
+        {
+          "text": "Demolition after asbestos clearance, with corridors protected."
+        },
+        {
+          "text": "Framing, then rough plumbing, electrical and sprinkler work."
+        },
+        {
+          "text": "Inspections, then drywall, ceilings and finishes."
+        },
+        {
+          "text": "Final inspections and a punch list before the tenant moves in."
+        }
+      ]
+    },
+    {
+      "h2": "Cost factors for office work",
+      "paragraphs": [
+        "Square footage, how much demolition is needed, ceiling and lighting changes, restrooms, after-hours labor, and the building's trade requirements."
+      ]
+    },
+    {
+      "h2": "Commercial pages",
+      "links": [
+        {
+          "text": "Commercial services",
+          "href": "/services/commercial"
+        },
+        {
+          "text": "Commercial painting",
+          "href": "/services/painting/commercial-painting"
+        },
+        {
+          "text": "Demolition",
+          "href": "/services/home-renovation/demolition"
+        },
+        {
+          "text": "Commercial and multifamily renovation",
+          "href": "/blog/commercial-multifamily-renovation-nyc"
+        }
+      ]
+    },
+    {
+      "h2": "Office renovations in occupied buildings",
+      "paragraphs": [
+        "Office work often happens on one floor while tenants work above and below. Noise, odors and elevator use are the main concerns. Many buildings require loud work after hours and restrict elevator use for deliveries."
+      ]
+    },
+    {
+      "h2": "Typical office items",
+      "list": [
+        {
+          "label": "Partitions",
+          "text": "New walls and doors."
+        },
+        {
+          "label": "Ceilings",
+          "text": "Ceiling grids and tiles."
+        },
+        {
+          "label": "Lighting",
+          "text": "Lights and switches."
+        },
+        {
+          "label": "Finishes",
+          "text": "Paint, flooring and millwork."
+        },
+        {
+          "label": "Kitchens",
+          "text": "Pantries and break rooms."
+        }
+      ]
+    },
+    {
+      "h2": "Close-out",
+      "paragraphs": [
+        "At the end of a job, buildings want sign-offs, as-built drawings and warranties. We collect these during the job so close-out is quick."
+      ]
+    },
+    {
+      "h2": "The tenant manual",
+      "paragraphs": [
+        "Office buildings usually hand out a tenant manual covering work hours, insurance, contractor approval, loading dock use and elevators. Some require their own subcontractors for fire alarm, sprinkler or electrical work tied to building systems. We read the manual before pricing, not after."
+      ]
+    },
+    {
+      "h2": "Steps in an office renovation",
+      "list": [
+        {
+          "label": "Planning",
+          "text": "Layout, scope, budget."
+        },
+        {
+          "label": "Design",
+          "text": "Architect prepares drawings and filings."
+        },
+        {
+          "label": "Approvals",
+          "text": "Landlord and DOB as required."
+        },
+        {
+          "label": "Construction",
+          "text": "Demolition, framing, systems, finishes."
+        },
+        {
+          "label": "Inspections",
+          "text": "DOB and building sign-offs."
+        },
+        {
+          "label": "Move-in",
+          "text": "Furniture, IT, final punch list."
+        }
+      ]
+    },
+    {
+      "h2": "Building-wide systems",
+      "paragraphs": [
+        "Fire alarm, sprinkler and HVAC in office towers are usually building-wide. Changes inside your suite get coordinated with the building engineer. Relocating sprinkler heads, adding smoke detectors and rebalancing air are routine parts of office work."
+      ]
+    },
+    {
+      "h2": "Small office projects",
+      "paragraphs": [
+        "Not every job is a full build-out. Fresh paint, new carpet tile, a couple of new walls or an updated pantry come up all the time. Smaller jobs may skip DOB filings but still follow the building's rules."
+      ]
+    },
+    {
+      "h2": "Keeping staff working",
+      "paragraphs": [
+        "When staff stay, we phase the work to keep part of the floor usable, seal off work zones and push loud tasks to after hours. The office manager gets the schedule ahead of time."
+      ]
+    },
+    {
+      "h2": "Restoration at lease end",
+      "paragraphs": [
+        "Many leases require tenants to restore the space when they leave. We can strip out tenant improvements and return the suite to the condition the lease spells out."
+      ]
+    },
+    {
+      "h2": "Pricing an office job",
+      "paragraphs": [
+        "Office prices move with a few things: how much demolition is needed, whether ceilings and lighting are replaced, how many new walls and doors, what the building requires for after-hours work and union labor, and the finishes chosen. A building that demands union trades or its own approved subcontractors costs more than one that does not. We price from drawings when we have them and from a walkthrough when we do not, and we list what is excluded so the comparison with other bids is fair."
+      ]
+    },
+    {
+      "h2": "Moving in on time",
+      "paragraphs": [
+        "Office projects usually have a hard date: a lease starting, a lease ending somewhere else, or a team that needs desks. We build the schedule backward from that date, order long-lead items early, and keep a punch list moving during the last weeks rather than leaving it for the end. Furniture and IT vendors get access as soon as rooms are ready."
+      ]
+    },
+    {
+      "h2": "What to have ready before the first meeting",
+      "list": [
+        {
+          "label": "Floor plan",
+          "text": "Even a rough one."
+        },
+        {
+          "label": "Headcount",
+          "text": "Desks, offices, meeting rooms."
+        },
+        {
+          "label": "Lease",
+          "text": "Work letter and alteration clauses."
+        },
+        {
+          "label": "Date",
+          "text": "When you need to move in."
+        }
+      ]
+    },
+    {
+      "h2": "Ceilings and what sits above them",
+      "paragraphs": [
+        "Above an office ceiling there is usually a mix of ducts, sprinkler pipes, cabling and old abandoned wire. When we replace a ceiling, we often pull out abandoned cable, which many buildings require anyway. New partitions that go up to the deck need fire-stopping where pipes and cables pass through. Partitions that stop at the ceiling are cheaper but let sound pass over them, which matters for private offices and conference rooms."
+      ]
+    },
+    {
+      "h2": "Bathrooms and pantries",
+      "paragraphs": [
+        "Adding a pantry sink or a new bathroom depends on where the building's plumbing risers are. A sink far from a riser may need a pump. Bathrooms that serve the public or employees generally have to meet accessibility rules, which sets their size."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do office renovations need permits?",
+      "answer": "Most build-outs do, filed by an architect or engineer."
+    },
+    {
+      "question": "Can staff keep working during the renovation?",
+      "answer": "With phasing, yes. Noisy work goes after hours, and finished areas are turned over while others are built."
+    },
+    {
+      "question": "Who pulls the permits for a build-out?",
+      "answer": "The architect or engineer files; licensed trades pull their own permits."
+    },
+    {
+      "question": "Do we need an asbestos survey in a newer building?",
+      "answer": "An asbestos investigation is usually required before demolition permits regardless of age."
+    },
+    {
+      "question": "How long does a small office renovation take?",
+      "answer": "It depends on approvals and scope. Lead time for materials and inspections often sets the schedule."
+    },
+    {
+      "question": "Can you reuse our existing ceiling grid?",
+      "answer": "Often, if it is in good shape and the layout works."
+    },
+    {
+      "question": "Can you work at night?",
+      "answer": "When the building allows and the work requires it."
+    },
+    {
+      "question": "Do you coordinate with IT vendors?",
+      "answer": "Yes, we schedule around cabling and equipment installs."
+    },
+    {
+      "question": "Can you reuse furniture?",
+      "answer": "Yes, we can work around existing furniture or coordinate moving it."
+    },
+    {
+      "question": "Who approves the office drawings?",
+      "answer": "Usually the landlord's architect or engineer reviews them, and DOB reviews any filing that needs a permit."
+    },
+    {
+      "question": "Can you install new flooring over a weekend?",
+      "answer": "For smaller areas, often yes, if the building allows weekend work."
+    },
+    {
+      "question": "Do you work in union buildings?",
+      "answer": "Some buildings require union labor for certain trades. We tell you upfront if a building's requirements affect who can do the work and how it is priced."
+    },
+    {
+      "question": "Can you work from our existing furniture plan?",
+      "answer": "Yes. If you already have a furniture layout, we plan walls, power and data around it. Changes to desk locations late in the job tend to move outlets and data drops, so locking the layout early saves money."
+    }
+  ],
+  "related": [
+    {
+      "text": "Commercial hub",
+      "href": "/services/commercial"
+    },
+    {
+      "text": "Storefront renovation",
+      "href": "/services/commercial/storefront-renovation"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "Asbestos investigation requirement for office demolition (DEP ACP-5 / ACP-7): confirm."
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "path": "/services/painting/exterior-painting",
+  "parent": {
+    "name": "Painting",
+    "href": "/services/painting"
+  },
+  "seoTitle": "Exterior Painting NYC | Houses, Trim and Facades",
+  "metaDescription": "Exterior painting in NYC: houses, trim, stucco and masonry coatings with proper prep and breathable paints. Written estimate.",
+  "h1": "Exterior Painting in NYC",
+  "primaryKeyword": "exterior painting nyc",
+  "intro": "Exterior paint has to survive NYC weather. We scrape, repair and prime properly, and use breathable coatings on masonry and stucco.",
+  "blocks": [
+    {
+      "h2": "Surfaces",
+      "list": [
+        {
+          "text": "Wood siding and trim."
+        },
+        {
+          "text": "Stucco and painted masonry."
+        },
+        {
+          "text": "Metal railings and fire escapes."
+        }
+      ]
+    },
+    {
+      "h2": "Masonry caution",
+      "paragraphs": [
+        "Unpainted brick and brownstone usually should stay unpainted. Painting them can trap moisture."
+      ]
+    },
+    {
+      "h2": "Lead paint",
+      "paragraphs": [
+        "Exterior paint on pre-1978 buildings is handled with lead-safe practices under the EPA RRP rule."
+      ]
+    },
+    {
+      "h2": "Signs the outside needs repainting",
+      "list": [
+        {
+          "text": "Paint peeling in sheets off wood clapboard on the weather side."
+        },
+        {
+          "text": "Bare wood at window sills and the bottom of door casings."
+        },
+        {
+          "text": "Chalky residue that rubs off on your hand."
+        },
+        {
+          "text": "Rust bleeding through paint on iron railings and fire escapes."
+        },
+        {
+          "text": "Hairline cracks in stucco letting water in behind the paint."
+        }
+      ]
+    },
+    {
+      "h2": "Prep makes the job",
+      "paragraphs": [
+        "On frame houses in Queens and Staten Island, most paint failure comes from moisture behind the siding or from painting over loose layers. Loose paint is scraped and sanded, bare wood gets a primer suited to it, rotted trim is replaced, and gaps are caulked. Stucco and painted brick are washed, cracks are filled with compatible material, and coatings are chosen to let vapor out.",
+        "Old exterior paint on prewar buildings almost always contains lead. Dry scraping and power sanding without containment are not allowed under lead-safe rules, so prep is done wet, with plastic sheeting, HEPA vacuums and cleanup verification."
+      ]
+    },
+    {
+      "h2": "Exterior painting sequence",
+      "steps": [
+        {
+          "text": "Walk the building and note repairs and lead-safe requirements."
+        },
+        {
+          "text": "Set ladders, scaffolding or a lift, and protect plants, walks and windows."
+        },
+        {
+          "text": "Wash, scrape and repair surfaces."
+        },
+        {
+          "text": "Prime bare areas and caulk joints."
+        },
+        {
+          "text": "Apply two finish coats, top down."
+        }
+      ]
+    },
+    {
+      "h2": "Exterior paint job cost drivers",
+      "paragraphs": [
+        "Building height and access, amount of scraping and wood repair, number of colors and trim details, lead-safe containment, and metalwork like railings and fire escapes."
+      ]
+    },
+    {
+      "h2": "Exterior pages",
+      "links": [
+        {
+          "text": "Painting services",
+          "href": "/services/painting"
+        },
+        {
+          "text": "Power washing",
+          "href": "/services/painting/power-washing"
+        },
+        {
+          "text": "Siding",
+          "href": "/services/home-renovation/siding"
+        },
+        {
+          "text": "Fire escape painting guide",
+          "href": "/blog/fire-escape-painting-nyc-guide"
+        }
+      ]
+    },
+    {
+      "h2": "Weather windows in New York",
+      "paragraphs": [
+        "Most exterior paints list a minimum surface temperature on the can, often around 35 to 50 degrees depending on the product. The air reading on your phone is not the wall. A north wall in April can sit colder than the forecast all day, and a south wall in August can be too hot to hold wet paint. We watch dew point too. Paint rolled at four in the afternoon in October can catch the evening dew before it skins over, which leaves a dull, streaky surface.",
+        "Rain the night before is another delay. Wood and stucco need to dry out before priming. Pushing a schedule here is the usual reason paint fails in the first two years."
+      ]
+    },
+    {
+      "h2": "Wood details on older frame houses",
+      "list": [
+        {
+          "label": "Window sills.",
+          "text": "Flat surfaces hold water. Soft spots get dug out and filled with epoxy or replaced with a new piece."
+        },
+        {
+          "label": "Porch columns and rails.",
+          "text": "Rot tends to start at the base where water sits. Lifting the column and sealing its end grain helps."
+        },
+        {
+          "label": "Fascia and soffits.",
+          "text": "Peeling here often means a gutter overflows. Fix the gutter or it peels again."
+        },
+        {
+          "label": "Clapboard ends.",
+          "text": "End grain soaks water. Each cut end gets primed before it is nailed back."
+        }
+      ]
+    },
+    {
+      "h2": "Coatings for stucco and painted masonry",
+      "paragraphs": [
+        "Masonry and stucco breathe. A coating that seals them like a plastic bag can trap water, which then pushes paint off from behind or freezes in the surface. For those walls we use masonry primers and finish coats made to let vapor pass, such as acrylic masonry paints or mineral silicate systems where the existing surface allows it.",
+        "Elastomeric coatings bridge hairline cracks and shed rain well, which makes them useful on some stucco. They are less vapor-open than standard acrylics, so they are a choice made wall by wall, not a default."
+      ]
+    },
+    {
+      "h2": "Iron railings and fences",
+      "paragraphs": [
+        "Railings fail where they meet stone. Water runs down the post, sits at the base, and rust swells the iron until it cracks the stoop around it. Painting cannot fix that, but sealing the joint and keeping the coating intact slows it down. We knock off flaking scale with a wire wheel, spot-prime every bright patch of steel the same day so it cannot flash rust, and follow with two enamel coats. Black is the usual color, and it shows every missed spot."
+      ]
+    },
+    {
+      "h2": "Neighbors, sidewalks and access",
+      "paragraphs": [
+        "Row-house fronts sit on the sidewalk, so drop cloths, ladders and pedestrians share the same three feet. Taller fronts may need a pipe scaffold or a supported scaffold, and sidewalk work can require DOT or DOB filings depending on setup. Attached houses also mean paint drift onto the neighbor's brick. We mask the shared edges, give neighbors a heads-up, and keep sprayers away from windy days."
+      ]
+    },
+    {
+      "h2": "Choosing colors for the outside",
+      "paragraphs": [
+        "Outdoor color looks lighter and brighter than the swatch, because daylight is far stronger than any room light. Most people who pick an exterior color indoors end up wishing they had gone a step darker. Paint a two-foot sample on the sunny side and the shaded side and check it at different hours.",
+        "Dark colors absorb heat. On vinyl siding that can warp panels unless the paint is formulated for it. On wood, deep colors fade faster on south walls. In historic districts, house color itself is generally not regulated the way materials are, but anything that changes the facade should be checked with the Landmarks Preservation Commission first.",
+        "Keep a record of the product and color, and order a little extra. Touching up a sill or a door in the same paint two years later keeps the house looking cared for without a full repaint."
+      ]
+    },
+    {
+      "h2": "Gutters, leaders and downspouts",
+      "paragraphs": [
+        "Aluminum gutters and leaders take paint well once cleaned and primed with a product made for metal. Galvanized steel needs a primer for galvanized surfaces, or paint peels in sheets."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "When is the best time to paint outside?",
+      "answer": "Dry weather within the paint maker's temperature range, typically spring through fall."
+    },
+    {
+      "question": "How long does exterior paint last in NYC?",
+      "answer": "It depends on exposure and prep. South and west walls wear fastest."
+    },
+    {
+      "question": "Can vinyl siding be painted?",
+      "answer": "Yes, with paint rated for vinyl in a color that does not overheat the siding."
+    },
+    {
+      "question": "Should I paint my brick?",
+      "answer": "Usually not. Painted brick needs repainting forever and paint can trap moisture."
+    },
+    {
+      "question": "Do you paint fire escapes?",
+      "answer": "Yes. Fire escapes are scraped, primed with rust-inhibiting primer and painted."
+    },
+    {
+      "question": "Does exterior painting need a permit?",
+      "answer": "Usually not, but scaffolding over a sidewalk may, and lead-safe rules apply to older buildings."
+    },
+    {
+      "question": "Can you paint in late fall?",
+      "answer": "Sometimes, with a product rated for lower temperatures and work stopped early in the day. Once nights get near freezing, we usually wait for spring."
+    },
+    {
+      "question": "Why does my porch paint fail every year?",
+      "answer": "Usually trapped moisture, a floor paint not made for foot traffic, or paint on wood that was not dry. We check all three before repainting."
+    },
+    {
+      "question": "Can stucco be painted with regular house paint?",
+      "answer": "It is better to use a masonry coating that lets vapor out. Ordinary paint can trap moisture in stucco."
+    },
+    {
+      "question": "Why does my new color look lighter outside?",
+      "answer": "Daylight is much brighter than indoor light. Test large samples on the house before buying gallons."
+    },
+    {
+      "question": "Should my front door be glossy?",
+      "answer": "A semi-gloss or gloss door looks crisp and wipes clean, but it shows dents and brush marks, so the prep has to be careful."
+    }
+  ],
+  "related": [
+    {
+      "text": "Fire escape painting",
+      "href": "/services/masonry-work/fire-escape-painting"
+    },
+    {
+      "text": "Painting hub",
+      "href": "/services/painting"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "Lead rules: EPA RRP (pre-1978) and NYC Local Law 1 of 2004 (multiple dwellings): confirm wording with HPD/EPA."
+  ]
+}

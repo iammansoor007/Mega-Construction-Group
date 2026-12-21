@@ -1,0 +1,235 @@
+{
+  "path": "/services/painting/cabinet-painting",
+  "parent": {
+    "name": "Painting",
+    "href": "/services/painting"
+  },
+  "seoTitle": "Cabinet Painting NYC | Kitchen Cabinet Refinishing",
+  "metaDescription": "Kitchen cabinet painting in NYC: degreasing, sanding, priming and hard-wearing finishes for a new look without replacing the cabinets. Written estimate.",
+  "h1": "Cabinet Painting in NYC",
+  "primaryKeyword": "cabinet painting nyc",
+  "intro": "Painting sound cabinets is a fraction of the cost of replacing them. We clean, sand, prime and finish doors and boxes for a durable result.",
+  "blocks": [
+    {
+      "h2": "Process",
+      "steps": [
+        {
+          "text": "Remove doors and hardware; label everything."
+        },
+        {
+          "text": "Degrease, sand and prime."
+        },
+        {
+          "text": "Apply durable finish coats."
+        },
+        {
+          "text": "Reinstall and adjust."
+        }
+      ]
+    },
+    {
+      "h2": "Cabinets that are good candidates",
+      "list": [
+        {
+          "text": "Solid wood or MDF boxes that are square and sturdy."
+        },
+        {
+          "text": "Dated oak or cherry finishes in an otherwise working kitchen."
+        },
+        {
+          "text": "Doors with a shape you like but a color you do not."
+        },
+        {
+          "text": "Rental units where full replacement does not make sense."
+        }
+      ]
+    },
+    {
+      "h2": "Cabinets that usually are not",
+      "list": [
+        {
+          "text": "Thermofoil doors peeling at the edges."
+        },
+        {
+          "text": "Particleboard boxes swollen from leaks under the sink."
+        },
+        {
+          "text": "Layouts that do not work and need to change."
+        }
+      ]
+    },
+    {
+      "h2": "Finishes that hold up",
+      "paragraphs": [
+        "Cabinet doors take far more wear than walls, so wall paint is not used. A bonding primer goes on after degreasing and scuff-sanding, then a hard-curing enamel such as a urethane-modified alkyd or a waterborne cabinet lacquer. Doors are sprayed off site or in a protected area for a smooth finish; boxes are brushed and rolled in place. Full cure takes longer than dry-to-touch, so hardware and heavy use wait a few days."
+      ]
+    },
+    {
+      "h2": "How the job runs",
+      "steps": [
+        {
+          "text": "Label and remove doors, drawers and hardware."
+        },
+        {
+          "text": "Mask counters, floors and appliances."
+        },
+        {
+          "text": "Degrease, sand and fill holes for new hardware if changing it."
+        },
+        {
+          "text": "Prime and apply finish coats to boxes and doors."
+        },
+        {
+          "text": "Rehang, adjust hinges and install hardware."
+        }
+      ]
+    },
+    {
+      "h2": "What sets the price",
+      "paragraphs": [
+        "Number of doors and drawers, wood or laminate surfaces, color change from dark to light, new hardware holes and interior painting of boxes."
+      ]
+    },
+    {
+      "h2": "Kitchen pages",
+      "links": [
+        {
+          "text": "Painting services",
+          "href": "/services/painting"
+        },
+        {
+          "text": "Carpentry",
+          "href": "/services/home-renovation/carpentry"
+        },
+        {
+          "text": "Kitchen renovation guide",
+          "href": "/blog/kitchen-renovation-bronx-guide"
+        }
+      ]
+    },
+    {
+      "h2": "Why kitchens are hard on paint",
+      "paragraphs": [
+        "Every kitchen surface gets touched with greasy hands, splashed with water and banged by pots. The cabinet just to the right of the range takes cooking vapor all day. The sink base swells if a drain drips. Doors near the dishwasher get a puff of steam every night. Paint has to bond well enough to survive that, which is why the cleaning step takes longer than people expect.",
+        "Grease is invisible but deadly to adhesion. We wash with a degreaser made for pre-paint cleaning, rinse, and wash again on the boxes around the stove. Then the gloss gets knocked down with a fine sanding pad so primer has something to hold."
+      ]
+    },
+    {
+      "h2": "Grain, filler and the look you want",
+      "paragraphs": [
+        "Oak has deep open grain. Paint it and the grain shows through as a texture, which some people like. If you want a smooth, modern look, the grain has to be filled first with a grain filler or several coats of high-build primer sanded back. That adds a day or two and is the single biggest choice in an oak cabinet job.",
+        "Maple, birch and painted MDF are tighter and come out smooth with a normal primer. Cherry can bleed reddish tannin through light paint, so it gets a stain-blocking primer."
+      ]
+    },
+    {
+      "h2": "Spray, brush or both",
+      "list": [
+        {
+          "label": "Doors and drawer fronts.",
+          "text": "Sprayed flat on racks for the smoothest finish. In apartments, that usually means taking them to a shop or setting up a ventilated spray area."
+        },
+        {
+          "label": "Face frames and boxes.",
+          "text": "Brushed and rolled in place with a fine foam roller and a good brush. Some enamels level well enough that brush marks mostly flatten out."
+        },
+        {
+          "label": "Interior shelves.",
+          "text": "Often left as is. If they are painted, the kitchen is out longer because shelves need to cure before dishes go back."
+        }
+      ]
+    },
+    {
+      "h2": "Hardware and hinges",
+      "paragraphs": [
+        "Old cabinets often have exposed hinges, which can be cleaned and reused, or swapped for concealed European hinges if the door and box allow the bore. Pulls are an easy place to change the look. If new pulls use a different spacing, old holes are filled with a hard filler, sanded flush and primed so they disappear under paint. A drilling template keeps every pull at the same height."
+      ]
+    },
+    {
+      "h2": "Living without a kitchen for a few days",
+      "paragraphs": [
+        "Plan to empty the cabinets into boxes. Keep a coffee maker, a few plates and a microwave in another room. The sink usually stays usable once the boxes have dried, and the range can often be used carefully once the nearby boxes are past their first day. Doors come back last, after the finish has hardened enough to handle. The first few weeks, close doors gently and skip sticky tape on painted surfaces."
+      ]
+    },
+    {
+      "h2": "Bathroom vanities, built-ins and other cabinetry",
+      "paragraphs": [
+        "The same process works beyond the kitchen. Bathroom vanities are small but sit in steam, so the finish needs to be fully cured before the room gets daily showers again. A vanity with a swollen bottom panel from a leak should be repaired or replaced first; paint will not hide water damage on particleboard.",
+        "Built-in bookcases and window seats in prewar living rooms are common candidates. Many were stained dark decades ago or painted over in a hurry. Shelves get the toughest enamel we can use, since books dragged across a soft finish leave marks. Glass-front doors get their panes masked or removed, and leaded glass is protected with extra care.",
+        "Laundry room and mudroom cabinets take wet coats, boots and detergent spills. Lighter colors show scuffs less than you might expect, and a satin sheen cleans up easier than flat or matte."
+      ]
+    },
+    {
+      "h2": "Choosing a cabinet color",
+      "paragraphs": [
+        "White and off-white remain the most requested, but pure bright white can look stark next to warm wood floors and butcher block. A soft off-white or a gray with some warmth tends to sit better in older kitchens. Darker colors such as navy and deep green hide fingerprints near handles. Whatever the shade, choose it under the kitchen's own lighting, because under-cabinet LEDs change color more than most people expect. Ask for a sample door, or at least a painted board, before committing to the whole kitchen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will painted cabinets chip?",
+      "answer": "Proper prep and a hard-wearing finish reduce chipping significantly."
+    },
+    {
+      "question": "How long is my kitchen out of use?",
+      "answer": "Usually several days, while doors are finished and cured."
+    },
+    {
+      "question": "Can laminate cabinets be painted?",
+      "answer": "Some can, with a bonding primer. Peeling thermofoil cannot."
+    },
+    {
+      "question": "Should cabinet interiors be painted too?",
+      "answer": "It is optional and adds time."
+    },
+    {
+      "question": "Do painted cabinets need special cleaning?",
+      "answer": "Mild soap and water. Avoid abrasive pads."
+    },
+    {
+      "question": "Can you add new hardware at the same time?",
+      "answer": "Yes, old holes are filled before painting."
+    },
+    {
+      "question": "Will I see wood grain through the paint?",
+      "answer": "On oak, yes, unless the grain is filled first. Maple, birch and MDF paint out smooth."
+    },
+    {
+      "question": "Can you paint the island a different color?",
+      "answer": "Yes. A darker island with lighter perimeter cabinets is common and costs little more."
+    },
+    {
+      "question": "Can you change to hidden hinges?",
+      "answer": "Sometimes. It depends on the door thickness and cabinet style. We check before promising it."
+    },
+    {
+      "question": "Can you paint a bathroom vanity?",
+      "answer": "Yes, if the box is solid. Swollen particleboard should be replaced first, and the finish needs to cure before heavy steam."
+    },
+    {
+      "question": "Can you paint just the lower cabinets?",
+      "answer": "Yes. Two-tone kitchens with darker lowers and lighter uppers are common, and painting only one set shortens the job."
+    },
+    {
+      "question": "What about the cabinet sides next to the fridge?",
+      "answer": "Exposed end panels are painted with the boxes. Panels hidden behind appliances are usually left alone unless you ask."
+    },
+    {
+      "question": "Do you touch up chips later?",
+      "answer": "We leave a labeled container of the finish so small chips can be filled. Larger damage is best sanded and recoated on that door."
+    }
+  ],
+  "related": [
+    {
+      "text": "Kitchen renovation",
+      "href": "/services/home-renovation/kitchen-renovation"
+    },
+    {
+      "text": "Interior painting",
+      "href": "/services/painting/interior-painting"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works."
+  ]
+}

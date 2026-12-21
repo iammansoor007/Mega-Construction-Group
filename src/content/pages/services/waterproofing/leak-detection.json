@@ -1,0 +1,225 @@
+{
+  "parent": {
+    "name": "Waterproofing",
+    "href": "/services/waterproofing"
+  },
+  "path": "/services/waterproofing/leak-detection",
+  "seoTitle": "Leak Detection NYC | Find the Source of Building Leaks",
+  "metaDescription": "Leak detection for NYC buildings: we trace water through roofs, parapets, walls and windows to the real entry point before any repair.",
+  "h1": "Leak Detection in NYC",
+  "primaryKeyword": "leak detection nyc",
+  "intro": "Repairs fail when they are made in the wrong place. We trace water from where it shows inside to where it actually enters the building.",
+  "blocks": [
+    {
+      "h2": "How we trace a leak",
+      "steps": [
+        {
+          "text": "Map where and when it leaks: wind direction, heavy rain only, or always."
+        },
+        {
+          "text": "Inspect the exterior above and around it: roof, parapet, mortar, windows, lintels."
+        },
+        {
+          "text": "Use moisture readings and, where needed, controlled water testing one area at a time."
+        },
+        {
+          "text": "Report with photos and a repair scope."
+        }
+      ]
+    },
+    {
+      "h2": "What we look at",
+      "paragraphs": [
+        "Roof membranes and flashing, parapet copings, mortar joints, window perimeters, lintels, stucco and brownstone surfaces, terraces and balconies."
+      ]
+    },
+    {
+      "h2": "Why leaks are hard to find",
+      "paragraphs": [
+        "Water rarely appears where it enters. It runs along beams, inside masonry and across the top of window heads. A stain on a second-floor ceiling can begin at a parapet coping, a cracked lintel, or a terrace on the floor above. In brick walls, water can drop down inside the wall cavity a full story before showing up."
+      ]
+    },
+    {
+      "h2": "Tools and tests",
+      "list": [
+        {
+          "text": "Moisture meters to map wet areas on walls and ceilings."
+        },
+        {
+          "text": "Controlled water testing with a hose or spray rack, one area at a time."
+        },
+        {
+          "text": "Thermal imaging to spot wet insulation and cold spots."
+        },
+        {
+          "text": "Borescopes to look inside wall cavities and flues."
+        },
+        {
+          "text": "Flood tests on terraces and roof areas."
+        }
+      ]
+    },
+    {
+      "h2": "Leak diary",
+      "paragraphs": [
+        "Keep a record of when the leak appears: date, rain amount, wind direction, temperature. A leak that only shows with northeast winds points to the north or east facade. A leak during snowmelt only points to ice damming or the roof edge."
+      ]
+    },
+    {
+      "h2": "After the source is found",
+      "paragraphs": [
+        "You get a short report with photos showing the entry point and the repair needed. Then we price it."
+      ]
+    },
+    {
+      "h2": "Leak repair pages",
+      "links": [
+        {
+          "text": "Exterior wall waterproofing",
+          "href": "/services/waterproofing/exterior-wall-waterproofing"
+        },
+        {
+          "text": "Roof flashing repair",
+          "href": "/services/roofing-services/roof-flashing-repair"
+        },
+        {
+          "text": "Skylights",
+          "href": "/services/roofing-services/skylights"
+        },
+        {
+          "text": "Terrace waterproofing",
+          "href": "/services/waterproofing/terrace-balcony-waterproofing"
+        }
+      ]
+    },
+    {
+      "h2": "Water tests done the slow way",
+      "paragraphs": [
+        "A hose test finds leaks only if it is done patiently and in order. We start at the bottom of the suspect area and work up, wetting one section at a time for a set period while someone watches inside. Starting high and soaking everything at once tells you only that water gets in somewhere. Going section by section, a test can show the exact window corner, the one joint in a coping, or the single pipe boot that lets water through.",
+        "On a tall wall this can take most of a day, and it needs dry weather beforehand so the inside surfaces are dry enough to show new water."
+      ]
+    },
+    {
+      "h2": "Thermal cameras and what they really show",
+      "paragraphs": [
+        "An infrared camera shows temperature differences, not water. Wet materials often read cooler because evaporation cools them, so a damp spot inside a wall can show up as a darker patch. But cold air leaks, missing insulation and plumbing lines show up too. We use the camera to decide where to look next and confirm with a moisture meter or a small inspection hole before calling something a leak."
+      ]
+    },
+    {
+      "h2": "Plumbing, roof or wall",
+      "paragraphs": [
+        "Before any test, it helps to rule out plumbing. A leak that happens on sunny days is almost never weather-related. Shutting off a bathroom above and watching the stain, or reading the water meter with every fixture off, can show a pressurized leak quickly. If plumbing is the cause, you need a plumber, and we tell you so."
+      ],
+      "list": [
+        {
+          "label": "Rain only",
+          "text": "Roof, flashing, wall, window or below-grade source."
+        },
+        {
+          "label": "Every day",
+          "text": "Supply plumbing, or a drain used every day."
+        },
+        {
+          "label": "After showers",
+          "text": "Shower pan, tub drain or tile joints upstairs."
+        },
+        {
+          "label": "Cold mornings",
+          "text": "Condensation, often at windows, skylights or cold pipes."
+        }
+      ]
+    },
+    {
+      "h2": "Leaks in co-op and condo buildings",
+      "paragraphs": [
+        "In shared buildings, the source of a leak and the damaged apartment are often owned by different people. The building, the unit above and the affected owner may all have a stake. We document what we find and who the source appears to belong to, with photos, and send it to whoever hired us. Questions about who pays belong to the proprietary lease, condo bylaws or the insurance carriers, not to the contractor."
+      ]
+    },
+    {
+      "h2": "A report you can act on",
+      "paragraphs": [
+        "At the end of an investigation, you get a short report with marked photos showing the path of the water, what we tested, what was ruled out and what repair we recommend. If more than one source turned up, each one is listed separately. That report is useful even if another contractor does the repair."
+      ]
+    },
+    {
+      "h2": "Leaks that travel",
+      "paragraphs": [
+        "Water follows the path of least resistance, not gravity alone. It runs along the top of a beam, wicks across a plaster ceiling, or drops down inside a wall cavity and shows up two rooms away. A stain on the third floor can start at a cracked sill on the fourth. That is why we start at the stain and trace backward along framing and pipes, opening small holes where we need to, instead of guessing from outside.",
+        "In masonry buildings the brick itself acts like a sponge. Water soaked into a parapet during a storm can keep showing up inside for days after the rain stops, which confuses many owners into thinking the leak is plumbing."
+      ]
+    },
+    {
+      "h2": "When we bring a second trade",
+      "paragraphs": [
+        "Some leaks need two people looking at once. A plumber pressure-testing a riser while we watch the wall, or an HVAC tech shutting down a unit so we can check its condensate line on the roof. We arrange that visit together so you are not paying for separate trips that each find half the answer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do you find plumbing leaks?",
+      "answer": "We focus on water entering through the building envelope. Constant leaks unrelated to rain are often plumbing and need a plumber."
+    },
+    {
+      "question": "How long does leak testing take?",
+      "answer": "A few hours to a day, depending on how many areas are tested."
+    },
+    {
+      "question": "Is testing done in dry weather?",
+      "answer": "Yes, controlled water tests are best when the building is dry."
+    },
+    {
+      "question": "Will you open walls?",
+      "answer": "Only when needed, with your approval."
+    },
+    {
+      "question": "Can you find leaks in my neighbor's building affecting mine?",
+      "answer": "We can inspect what is accessible and recommend next steps."
+    },
+    {
+      "question": "Can a thermal camera see a leak through the wall?",
+      "answer": "It shows temperature differences that often point to wet material, but it is not proof by itself. We confirm with a moisture meter or a small inspection hole."
+    },
+    {
+      "question": "How do I know if my leak is plumbing or rain?",
+      "answer": "If it appears without rain, especially after someone upstairs uses water, plumbing is the likely cause. Rain-only leaks point to the building envelope."
+    },
+    {
+      "question": "Will I get a written report?",
+      "answer": "Yes. Photos marked with the water path, what was tested and ruled out, and the repair we recommend."
+    },
+    {
+      "question": "Why does my wall keep leaking days after the rain?",
+      "answer": "Brick and stone absorb water and release it slowly. A wall soaked in a storm can stay wet inside long after the weather clears."
+    },
+    {
+      "question": "What can I do before you arrive?",
+      "answer": "Keep a log of dates, weather and where water appeared, and photograph stains with a ruler or coin for scale. Move valuables away and leave the stains unpainted so we can read them."
+    },
+    {
+      "question": "Does a leak test need anyone home?",
+      "answer": "Yes. Someone has to watch the inside while we wet the outside, and we need access to every room the stain touches."
+    },
+    {
+      "question": "Do you cut holes to find leaks?",
+      "answer": "Only small ones, and only where meters and tests point. We patch them or leave them for your painter, depending on what you prefer."
+    }
+  ],
+  "related": [
+    {
+      "text": "Why is my wall leaking?",
+      "href": "/blog/why-is-my-wall-leaking"
+    },
+    {
+      "text": "Roof leak repair",
+      "href": "/services/roofing-services/roof-leakage-repair"
+    },
+    {
+      "text": "Facade waterproofing",
+      "href": "/services/masonry-work/waterproofing"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm testing methods used."
+  ]
+}

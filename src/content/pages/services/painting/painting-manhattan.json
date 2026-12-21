@@ -1,0 +1,161 @@
+{
+  "path": "/services/painting/painting-manhattan",
+  "borough": "manhattan",
+  "parent": {
+    "name": "Painting",
+    "href": "/services/painting"
+  },
+  "seoTitle": "Painting Contractor Manhattan NY | Mega Contracting",
+  "metaDescription": "Manhattan painting contractor for co-op and condo apartments, plaster skim coats, prewar trim, lobbies and hallways, with board paperwork handled.",
+  "h1": "Painting Contractor in Manhattan",
+  "primaryKeyword": "painting contractor manhattan",
+  "intro": "Painting an apartment in Manhattan is mostly logistics wrapped around a modest amount of brushwork. There is a managing agent who wants an insurance certificate, a super who controls the service elevator, a board that allows work on weekdays only, and neighbors who will complain if a sander runs at eight in the morning. The walls are usually old plaster with a century of paint on them. We handle both sides of that.",
+  "blocks": [
+    {
+      "h2": "Prewar plaster",
+      "paragraphs": [
+        "Buildings from before the Second World War have three-coat plaster on metal or wood lath. It holds paint beautifully when sound and cracks in predictable places: over doorways, at ceiling corners, where lath was nailed to a stud that shrank. Hairline cracks get opened slightly, filled with setting compound and taped where they keep returning. Loose plaster that moves when pressed gets reattached with plaster washers or cut back and patched, and walls with years of patches may need a full skim coat to look right under raking light from big windows."
+      ]
+    },
+    {
+      "h2": "Moldings, doors and radiators",
+      "paragraphs": [
+        "Prewar apartments are full of trim: crown, picture rail, door casings, and paneled doors with layers of paint in the recesses. Built-up paint hides the profiles and makes doors bind. We scrape and sand where it has failed, and quote stripping as a separate item when you want details back. Radiators can be painted with heat-tolerant coatings or left alone; that is your call, and we cover them either way."
+      ]
+    },
+    {
+      "h2": "Oil under latex",
+      "paragraphs": [
+        "Older trim was usually painted in oil. Latex put straight over glossy oil peels off in sheets. We test with a rag and denatured alcohol: latex softens, oil does not. Where we find oil, it gets sanded and primed with a bonding primer before any latex topcoat. Skipping that step is the most common reason trim paint fails in old buildings.",
+        "Bathroom and kitchen doors in these buildings are the most common offenders, since they were often redone in oil long after the rest of the apartment went to latex."
+      ]
+    },
+    {
+      "h2": "Lead in buildings before 1978",
+      "paragraphs": [
+        "Most prewar and many postwar Manhattan buildings have lead paint under the newer coats. When work disturbs painted surfaces in a pre-1978 home, federal rules require an EPA-certified firm using lead-safe practices: containment, no dry sanding or open-flame removal, HEPA cleanup and a cleaning check at the end. New York City adds its own requirements for rental units where a young child lives. We work to those rules, and it shows up in the prep time."
+      ]
+    },
+    {
+      "h2": "Paperwork before we start",
+      "paragraphs": [
+        "For co-ops and condos we send a certificate of insurance naming the building and agent, fill out the alteration or decorative-work form if the building has one, and confirm the work hours and elevator booking. Simple painting usually only needs a decorative notice, but some boards treat skim coating as more. We ask before quoting the start date."
+      ]
+    },
+    {
+      "h2": "Living in it while we paint",
+      "paragraphs": [
+        "Most clients stay home. We work a room or two at a time, move furniture to the center and cover it, mask floors with breathable paper, and clean up daily so the apartment is usable each evening. Low-odor, low-VOC paints are standard for occupied units."
+      ]
+    },
+    {
+      "h2": "Lobbies and hallways",
+      "paragraphs": [
+        "For buildings we paint public halls, stairwells and lobbies floor by floor, scheduled so residents always have a clear way out. Stairwells get durable finishes that hold up to scuffing. Lobby work with decorative plaster, glazing or gilding is specialist work, and we tell you if your lobby needs a decorative finisher rather than a painter.",
+        "Hallway projects also mean coordinating with the super on door closers, fire-rated door labels that must not be painted over, and sprinkler heads and smoke detectors that get masked and never coated. Painted-over fire door labels and sprinkler heads are the kind of thing an inspector notices, so we treat them as no-paint zones from day one."
+      ]
+    },
+    {
+      "h2": "Colors and sheens",
+      "paragraphs": [
+        "Old plaster shows every bump in a shiny finish, so flat or matte on ceilings and eggshell on walls are common choices. Trim and doors take semi-gloss or satin for washability. Paint brands differ in coverage and touch-up behavior. We are happy to use the line your designer specifies or recommend one.",
+        "We brush out sample patches on two walls so you can see the color in morning and evening light before committing."
+      ]
+    },
+    {
+      "h2": "Rentals between tenants",
+      "paragraphs": [
+        "Owners of rental apartments and condo investors call us between leases. Those jobs are about speed and durability: patch, prime stains, paint walls and trim, and leave the unit ready to show. If damage is found behind a wall, we flag it rather than paint over it.",
+        "For condo owners who rent out their units, we can coordinate access through the doorman or managing agent and send photos when the work is done, so an owner who lives elsewhere knows the unit is ready."
+      ]
+    },
+    {
+      "h2": "What the estimate covers",
+      "paragraphs": [
+        "We walk the apartment, note plaster condition room by room, check trim for oil and test for lead concern where the building's age calls for it, and then write a scope that lists prep separately from painting. You see where the time goes, and you can drop items without guessing what changes."
+      ]
+    },
+    {
+      "h2": "Kitchens, baths and high-humidity rooms",
+      "paragraphs": [
+        "Bathrooms in older apartments often have a small exhaust fan, or none, and the ceiling over the shower peels within a couple of years. We scrape it back, treat any mildew, prime with a product rated for damp rooms and use a moisture-resistant finish. Kitchen walls near the range collect grease that keeps paint from bonding, so they get degreased before priming. If the bath ceiling keeps failing, the honest fix is better ventilation, and we will tell you when that is the real issue."
+      ]
+    },
+    {
+      "h2": "Painting Contractor in other boroughs",
+      "links": [
+        {
+          "text": "Brooklyn",
+          "href": "/services/painting/painting-brooklyn"
+        },
+        {
+          "text": "Staten Island",
+          "href": "/services/painting/painting-staten-island"
+        },
+        {
+          "text": "Queens",
+          "href": "/services/painting/painting-queens"
+        },
+        {
+          "text": "The Bronx",
+          "href": "/services/painting/painting-bronx"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How long does it take to paint a two-bedroom apartment?",
+      "answer": "It depends on the plaster, how much trim there is, and whether we skim coat. We give a schedule in the written estimate after seeing the place instead of guessing."
+    },
+    {
+      "question": "Do I need board approval just to paint?",
+      "answer": "Many buildings only ask for a decorative-work notice and an insurance certificate. Some need more for plaster work. We check with your agent."
+    },
+    {
+      "question": "Can you paint while I am working from home?",
+      "answer": "Yes. We plan rooms in sequence so you keep a quiet space, and we use low-odor paint."
+    },
+    {
+      "question": "Will you strip the old paint off my moldings?",
+      "answer": "We can, as a separate priced item. Stripping in a pre-1978 building is done with lead-safe methods, which takes longer than standard prep."
+    },
+    {
+      "question": "Why is my trim paint peeling in sheets?",
+      "answer": "Usually latex over old oil paint without a bonding primer. It has to be scraped, sanded and primed correctly."
+    },
+    {
+      "question": "Do you paint lobbies and hallways?",
+      "answer": "Yes, for managing agents and boards, scheduled floor by floor so residents keep access."
+    },
+    {
+      "question": "What brand of paint do you use?",
+      "answer": "We work with major brands and will use whatever your designer or building specifies."
+    },
+    {
+      "question": "Do you do skim coating, or just painting?",
+      "answer": "Both. Skim coating is quoted separately because it takes several coats and drying time. Walls that are only cracked in a few places may not need it."
+    }
+  ],
+  "related": [
+    {
+      "text": "Interior painting",
+      "href": "/services/painting/interior-painting"
+    },
+    {
+      "text": "Apartment painting",
+      "href": "/services/painting/apartment-painting"
+    },
+    {
+      "text": "Painting hub",
+      "href": "/services/painting"
+    },
+    {
+      "text": "All services in Manhattan",
+      "href": "/locations/manhattan"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner: add a real painting contractor project in Manhattan with photos."
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "path": "/free-estimate",
+  "seoTitle": "Free Estimate NYC Contractor | Roofing, Masonry, Violations",
+  "metaDescription": "Request a free written estimate from an NYC general contractor for roofing, masonry, sidewalks, waterproofing, renovation or violation repairs.",
+  "h1": "Request a Free Written Estimate",
+  "primaryKeyword": "roofing estimate nyc",
+  "intro": "Tell us what you need and where. We review it, visit if the job needs it, and send a written, itemized estimate.",
+  "blocks": [
+    {
+      "h2": "What to send us",
+      "list": [
+        {
+          "text": "Your name, phone number and the property address."
+        },
+        {
+          "text": "The service you need, or the violation number."
+        },
+        {
+          "text": "Photos of the problem area, if you have them."
+        }
+      ],
+      "links": [
+        {
+          "text": "Send your request",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "h2": "What happens next",
+      "steps": [
+        {
+          "text": "We review your request and call you to confirm the details."
+        },
+        {
+          "text": "We visit the property when the job needs an inspection."
+        },
+        {
+          "text": "You receive a written estimate."
+        }
+      ]
+    },
+    {
+      "h2": "What the written estimate includes",
+      "list": [
+        {
+          "text": "The scope of work, item by item."
+        },
+        {
+          "text": "Access needs such as ladders, scaffold or a sidewalk shed."
+        },
+        {
+          "text": "Permits, where the work requires them."
+        },
+        {
+          "text": "What is not included, so there are no surprises."
+        }
+      ]
+    },
+    {
+      "h2": "Prefer to call?",
+      "paragraphs": [
+        "Call us directly using the number above."
+      ]
+    },
+    {
+      "h2": "Photos that help us price",
+      "list": [
+        {
+          "text": "One wide shot of the whole wall, roof or sidewalk."
+        },
+        {
+          "text": "Close-ups of the damage with something for scale."
+        },
+        {
+          "text": "The violation notice or inspection sheet, if there is one."
+        },
+        {
+          "text": "Inside damage, such as ceiling stains, if it relates to a leak."
+        }
+      ]
+    },
+    {
+      "h2": "Jobs we can price from photos and jobs we cannot",
+      "paragraphs": [
+        "A few sidewalk flags marked on a DOT sheet, or a single window to caulk, can often be priced from photos and measurements. Roof leaks, facade repairs, structural work and renovations need a visit because the scope depends on what we find up close. We tell you which it is when you call."
+      ]
+    },
+    {
+      "h2": "After you accept an estimate",
+      "steps": [
+        {
+          "text": "We confirm schedule and any permits."
+        },
+        {
+          "text": "You receive a contract with scope and payment terms."
+        },
+        {
+          "text": "Work begins on the agreed date, weather permitting."
+        }
+      ]
+    },
+    {
+      "h2": "Comparing estimates",
+      "paragraphs": [
+        "When you compare bids, check that each one covers the same scope, access and permits. A lower number that leaves out scaffolding or permit fees is not cheaper."
+      ]
+    },
+    {
+      "h2": "What makes an estimate accurate",
+      "paragraphs": [
+        "Most cost differences between contractors come from scope, not markup. One bid includes the shed and debris removal; another leaves them out. Ours lists what is included and what is not, so you can tell whether a lower number is cheaper or just smaller. If a line depends on conditions we cannot see yet, we price it as a unit price or mark it as an allowance."
+      ]
+    },
+    {
+      "h2": "Details that change the price",
+      "list": [
+        {
+          "label": "Access",
+          "text": "Ground level, ladder, lift, scaffold or rope. Height usually costs more than material."
+        },
+        {
+          "label": "Building rules",
+          "text": "Working hours, elevator reservations and insurance requirements set by the building."
+        },
+        {
+          "label": "Permits",
+          "text": "Whether the job needs a DOB filing, a shed permit or a sidewalk permit."
+        },
+        {
+          "label": "Season",
+          "text": "Masonry and roofing in freezing weather may need protection or must wait."
+        },
+        {
+          "label": "Hidden conditions",
+          "text": "What lies under a floor or behind a wall until it is opened."
+        }
+      ]
+    },
+    {
+      "h2": "Questions to ask any contractor",
+      "paragraphs": [
+        "Ask for the company's license or registration number and check it on the city's website. Ask for current insurance certificates. Ask who will be on the job day to day and whether any of the work is subcontracted. A contractor who is reluctant to answer any of those is telling you something."
+      ]
+    },
+    {
+      "h2": "How we visit",
+      "steps": [
+        {
+          "label": "Booking",
+          "text": "We agree a time that works for you, your super or your tenant."
+        },
+        {
+          "label": "On site",
+          "text": "Measurements, photos and questions about the history of the problem."
+        },
+        {
+          "label": "Writing it up",
+          "text": "The estimate is written, not quoted verbally on the spot."
+        },
+        {
+          "label": "Follow-up",
+          "text": "We call to go over it and answer questions."
+        }
+      ]
+    },
+    {
+      "h2": "When we decline to quote",
+      "paragraphs": [
+        "Sometimes the right first step is an engineer, an architect or a licensed specialist such as a plumber or asbestos abatement firm. When that is the case we say so, and if useful we suggest who to call. Pricing a job before it is properly understood helps nobody."
+      ]
+    },
+    {
+      "h2": "Estimates for jobs tied to a deadline",
+      "paragraphs": [
+        "If the work is tied to a violation, a sale or a lease start date, tell us the date first. We schedule visits for deadline jobs ahead of open-ended ones, and the written estimate will say plainly whether the date looks realistic for the scope. If it does not, we say so before you sign anything."
+      ]
+    },
+    {
+      "h2": "What to have ready on the call",
+      "list": [
+        {
+          "label": "Address and access",
+          "text": "Who will let us in and when."
+        },
+        {
+          "label": "What you want done",
+          "text": "Even a rough list helps."
+        },
+        {
+          "label": "Any paperwork",
+          "text": "Violations, engineer reports or board rules."
+        },
+        {
+          "label": "Budget or timing limits",
+          "text": "So the estimate can show options that fit."
+        }
+      ]
+    },
+    {
+      "h2": "Our estimate versus a contract",
+      "paragraphs": [
+        "The estimate tells you what we plan to do and what it should cost. The contract that follows adds dates, payment terms, insurance and how changes are handled. For small jobs the two can be one page; for larger ones they are separate. Read both, and ask us to explain any line you do not understand before you sign."
+      ]
+    },
+    {
+      "h2": "Jobs where an engineer comes first",
+      "paragraphs": [
+        "Cracks in bearing walls, sagging floors, settlement around a foundation and anything listed in a facade report as unsafe should be looked at by a licensed engineer before a contractor prices repairs. We can still visit and give you a sense of what the work might involve, but our written price will follow the engineer's recommendations, not get ahead of them."
+      ]
+    },
+    {
+      "h2": "Ways to use an itemized estimate",
+      "list": [
+        {
+          "label": "Phase the work",
+          "text": "Do urgent items now and plan the rest."
+        },
+        {
+          "label": "Compare bids",
+          "text": "Check whether other bids include the same items."
+        },
+        {
+          "label": "Talk to the owner or board",
+          "text": "Show exactly what each dollar covers."
+        },
+        {
+          "label": "Insurance",
+          "text": "Separate damage covered by a claim from upgrades."
+        }
+      ]
+    },
+    {
+      "h2": "What happens to the photos you send",
+      "paragraphs": [
+        "We use your photos to plan the visit: which ladder to bring, whether to book a lift, and whether the job needs a specialist. They stay with your estimate file and are not used for anything else. If the photos make it clear the work is outside what we do, we tell you within a day so you can call someone who does it.",
+        "Short video clips also help, especially for leaks. A ten-second clip of water coming through a ceiling during rain tells us more than a still photo taken the next morning."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the estimate free?",
+      "answer": "Yes."
+    },
+    {
+      "question": "Do you need to visit?",
+      "answer": "Many exterior and roofing jobs need a visit to price accurately. Simple jobs can sometimes be priced from photos."
+    },
+    {
+      "question": "How quickly will I get the estimate?",
+      "answer": "It depends on whether a visit is needed. We will tell you when to expect it."
+    },
+    {
+      "question": "Is there an obligation?",
+      "answer": "No."
+    },
+    {
+      "question": "Can I get options?",
+      "answer": "Yes, we can price alternatives."
+    },
+    {
+      "question": "Do you estimate insurance claims?",
+      "answer": "We provide scopes and photos your adjuster can use."
+    },
+    {
+      "question": "How long is an estimate valid?",
+      "answer": "Each written estimate shows how long its prices hold. Material prices change, so check the date before signing."
+    },
+    {
+      "question": "Can I get the estimate split by item?",
+      "answer": "Yes. Itemized pricing is the default, which also lets you choose to do some items now and others later."
+    },
+    {
+      "question": "Do you charge to come back for a second look?",
+      "answer": "Ask when you book. Free estimates cover the visit needed to price the job properly."
+    },
+    {
+      "question": "Can my super meet you instead of me?",
+      "answer": "Yes. We send the written estimate to you afterward."
+    },
+    {
+      "question": "Can you price a job for a building I have not bought yet?",
+      "answer": "Yes, with the seller's permission to visit. We mark the estimate as pre-purchase, list what we could and could not see, and keep the numbers itemized so your attorney can use them."
+    }
+  ],
+  "related": [
+    {
+      "text": "Services",
+      "href": "/services"
+    },
+    {
+      "text": "Licenses",
+      "href": "/licenses"
+    },
+    {
+      "text": "Projects",
+      "href": "/projects"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm estimates are free and the follow-up process."
+  ]
+}

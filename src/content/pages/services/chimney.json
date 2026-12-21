@@ -1,0 +1,208 @@
+{
+  "path": "/services/chimney",
+  "parent": {
+    "name": "Services",
+    "href": "/services"
+  },
+  "seoTitle": "Chimney Repair and Relining NYC | Masonry Chimneys",
+  "metaDescription": "Chimney repair, rebuilding, caps and relining in NYC for houses and apartment buildings: crowns, flashing, liners and masonry. Written estimate.",
+  "h1": "Chimney Services in NYC",
+  "primaryKeyword": "chimney repair nyc",
+  "intro": "Chimneys are exposed on every side and fail at the crown, mortar joints and flashing. We repair, rebuild, cap and reline chimneys.",
+  "blocks": [
+    {
+      "h2": "Services",
+      "links": [
+        {
+          "text": "Chimney repair and rebuilds",
+          "href": "/services/masonry-work/chimney-caps-rebuilds"
+        },
+        {
+          "text": "Chimney relining",
+          "href": "/services/masonry-work/chimney-relining"
+        },
+        {
+          "text": "Roof flashing repair",
+          "href": "/services/roofing-services/roof-flashing-repair"
+        }
+      ]
+    },
+    {
+      "h2": "Where chimneys break down",
+      "list": [
+        {
+          "text": "The crown, the concrete or mortar cap on top, cracks and lets water into the core."
+        },
+        {
+          "text": "Mortar joints wash out on the weather side, and bricks loosen near the top."
+        },
+        {
+          "text": "Step and counter-flashing separates where the chimney passes through the roof."
+        },
+        {
+          "text": "Flue tiles crack from heat and from condensate from modern boilers."
+        },
+        {
+          "text": "Abandoned chimneys with no cap fill with debris and birds."
+        }
+      ]
+    },
+    {
+      "h2": "Chimneys on NYC buildings",
+      "paragraphs": [
+        "Rowhouses and brownstones often have several chimneys along the party walls, many no longer in use since fireplaces were closed and boilers moved. Apartment buildings have a tall boiler chimney that serves the whole building. Frame houses in Queens and Staten Island usually have one chimney for the boiler and sometimes a fireplace. Unused chimneys still need a cap and sound masonry, because they catch rain and wind like any other part of the roof."
+      ]
+    },
+    {
+      "h2": "Repair, rebuild or remove",
+      "paragraphs": [
+        "Repointing and a new crown fix many chimneys. When the brick above the roof is loose or leaning, it is taken down to sound masonry and rebuilt, with new flashing where it meets the roof. Chimneys no longer serving anything can sometimes be taken down below the roofline and roofed over, which removes a leak source; this depends on structure, neighbors' flues on party walls, and landmark rules where the chimney is visible."
+      ]
+    },
+    {
+      "h2": "A chimney job from the roof down",
+      "steps": [
+        {
+          "text": "Inspect the crown, brick, flashing and flue, with a camera inside where needed."
+        },
+        {
+          "text": "Set up safe access: roof brackets, ladder or scaffold."
+        },
+        {
+          "text": "Rebuild or repoint the brick, pour or form a new crown with a drip edge."
+        },
+        {
+          "text": "Install or replace step and counter-flashing into the roof."
+        },
+        {
+          "text": "Fit a cap, and reline if the flue serves an appliance."
+        }
+      ]
+    },
+    {
+      "h2": "Factors that set chimney work cost",
+      "paragraphs": [
+        "Height above the roof, how many flues it holds, how much brick is rebuilt, flashing type, roof access, and whether a liner is needed."
+      ]
+    },
+    {
+      "h2": "Crowns, caps and the top course",
+      "paragraphs": [
+        "Most chimney leaks start at the top. The crown is the concrete or mortar slab around the flue at the top of the chimney. Old crowns were often just a mortar wash that cracks within a few winters, letting water down into the brick. A new crown, cast with an overhang and a drip edge, sheds water clear of the brick faces. A metal cap over the flue keeps rain, birds and debris out of the flue itself."
+      ]
+    },
+    {
+      "h2": "Flue liners and boiler venting",
+      "paragraphs": [
+        "Many NYC chimneys were built for coal or oil and now vent a gas boiler or water heater. Gas exhaust is cooler and wetter, and acidic condensate can attack old clay tile liners and mortar. Crumbling liners can block the flue. When equipment changes, the chimney should be checked and may need a new stainless liner sized for the appliance. Liner work is done with the boiler installer or a licensed plumber, depending on the job.",
+        "If you smell exhaust in the house or see soot around a boiler, call your gas utility or a licensed plumber first."
+      ]
+    },
+    {
+      "h2": "Shared chimneys on attached buildings",
+      "paragraphs": [
+        "On rowhouses, chimneys often sit on the party wall and serve both houses. Repairing your half while the neighbor's half is crumbling rarely works, because water and loose brick do not respect property lines. We try to talk with both owners and quote the whole stack, with the cost split worked out between neighbors. When that is not possible, we document the condition of the other side."
+      ]
+    },
+    {
+      "h2": "Spalling brick and leaning stacks",
+      "paragraphs": [
+        "Chimneys take weather on all four sides and get heat from inside. Brick faces pop off, mortar washes out and, over time, a stack may lean. Leaning chimneys are a falling hazard and should be looked at soon. Repairs range from repointing and replacing a few bricks to taking the stack down to the roof line and rebuilding."
+      ],
+      "list": [
+        {
+          "label": "Repoint",
+          "text": "For washed-out joints with sound brick."
+        },
+        {
+          "label": "Partial rebuild",
+          "text": "For loose brick at the top courses."
+        },
+        {
+          "label": "Full rebuild",
+          "text": "For leaning stacks or widely failed brick."
+        },
+        {
+          "label": "Removal",
+          "text": "For unused chimneys, with the roof patched over the old opening."
+        }
+      ]
+    },
+    {
+      "h2": "Working on chimneys safely",
+      "paragraphs": [
+        "Chimney work happens at the roof edge and above it. We use roof anchors, harnesses and, where needed, a small scaffold around the stack. Debris from rebuilding is lowered rather than dropped, and the roof below is covered with boards or tarps to protect the membrane. On landmarked buildings, rebuilt chimneys may need to match the original in brick and detail, so it is worth checking with the Landmarks Preservation Commission before work starts."
+      ]
+    },
+    {
+      "h2": "Chimney flashing and the roof joint",
+      "paragraphs": [
+        "Where the chimney meets the roof, flashing has to move with both. On flat roofs we run the membrane up the stack and cover it with counterflashing set into a mortar joint cut into the brick. On pitched roofs, step flashing goes in with each course and a cricket behind wide stacks splits the water. Sealant smeared over the joint looks like a repair but breaks down within a season or two."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why is my chimney leaking?",
+      "answer": "Usually a cracked crown, open joints or failed flashing where it meets the roof."
+    },
+    {
+      "question": "Why does my chimney leak only in heavy rain?",
+      "answer": "Usually the crown or flashing. Water runs into cracks in the crown or behind flashing that has pulled away."
+    },
+    {
+      "question": "Should an unused chimney be capped?",
+      "answer": "Yes. A cap keeps water, debris and animals out, and a sealed top reduces drafts."
+    },
+    {
+      "question": "Can a chimney be removed?",
+      "answer": "Often down below the roofline with a permit, if it does not serve a neighbor's flue on the party wall."
+    },
+    {
+      "question": "Do chimneys need inspection after a boiler change?",
+      "answer": "Yes. A new appliance may need a different liner size."
+    },
+    {
+      "question": "Does chimney work need landmark approval?",
+      "answer": "Visible chimney rebuilds in historic districts are reviewed by the LPC."
+    },
+    {
+      "question": "What is a chimney crown?",
+      "answer": "The cap of concrete or mortar around the flue at the top of the chimney. A well-built crown with an overhang sheds water away from the brick."
+    },
+    {
+      "question": "Does switching to a gas boiler affect my chimney?",
+      "answer": "It can. Gas exhaust produces acidic condensate that can damage old liners. A new liner sized for the appliance is often recommended, coordinated with the boiler installer."
+    },
+    {
+      "question": "Can I repair only my half of a shared chimney?",
+      "answer": "You can, but it often does not stop the problem. Repairing the whole stack, with costs split between neighbors, usually works better."
+    },
+    {
+      "question": "Is a leaning chimney dangerous?",
+      "answer": "It can be. A leaning stack may drop brick onto the roof, street or yard and should be inspected promptly."
+    },
+    {
+      "question": "What does a chimney cap do?",
+      "answer": "It covers the flue opening to keep out rain, snow, birds and leaves. A cap with mesh sides also keeps animals out. It does not replace a sound crown."
+    },
+    {
+      "question": "Can a chimney be shortened instead of rebuilt?",
+      "answer": "Sometimes, if it no longer vents anything or if the appliance it serves can be vented another way. Active flues must keep the height required for safe venting, so that decision involves the heating contractor."
+    },
+    {
+      "question": "How long does a chimney rebuild take?",
+      "answer": "It depends on the height, access and the weather, since mortar needs time to cure. We give you a schedule after seeing the stack."
+    }
+  ],
+  "related": [
+    {
+      "text": "Free estimate",
+      "href": "/free-estimate"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm services offered.",
+    "Chimney removal permit requirements and LPC review: confirm."
+  ]
+}

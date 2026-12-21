@@ -1,0 +1,147 @@
+{
+  "path": "/services/waterproofing/waterproofing-brooklyn",
+  "borough": "brooklyn",
+  "parent": {
+    "name": "Waterproofing",
+    "href": "/services/waterproofing"
+  },
+  "seoTitle": "Waterproofing Contractor Brooklyn NY | Mega Contracting",
+  "metaDescription": "Brooklyn basement and cellar waterproofing: rubble and brick foundations, stoop areaways, party-wall leaks and storm prep for Canarsie and Red Hook.",
+  "h1": "Waterproofing Contractor in Brooklyn",
+  "primaryKeyword": "waterproofing contractor brooklyn",
+  "intro": "A wet cellar in Brooklyn rarely has one cause. On a Bed-Stuy brownstone it might be a clogged areaway drain plus a cracked leader boot plus a stone wall that has been damp since 1899. We find each source, rank them by how much water they actually let in, and fix them in that order. Sometimes the cheapest item solves eighty percent of it. Sometimes you need a full drainage system. You get told which before anything is sold to you.",
+  "blocks": [
+    {
+      "h2": "What a Brooklyn cellar is built from",
+      "paragraphs": [
+        "Rowhouses put up before about 1910 mostly stand on rubble stone or common brick bedded in lime mortar. Nobody coated those walls. Builders expected some dampness and relied on the cellar staying unheated and ventilated. Later houses in Flatbush, Midwood and Bay Ridge moved to poured concrete or concrete block. Each material leaks differently, and a fix that works on block can trap moisture in rubble and make the mortar crumble faster, so the first question we answer on site is what the wall really is."
+      ]
+    },
+    {
+      "h2": "The areaway under the stoop",
+      "paragraphs": [
+        "Brownstone and brick rowhouse fronts usually have a sunken areaway with a cellar door tucked beneath the stoop. A single small drain in that paved pit handles every storm. Leaves, takeout bags and silt choke it, water climbs, and the cellar door becomes a weir. We clear and scope the line, reset the drain body if it has settled, regrade the slab toward it and, where the door sill sits too low, raise the threshold. It is unglamorous work and it fixes a surprising share of Brooklyn calls."
+      ]
+    },
+    {
+      "h2": "Leaders, yards and the rear wall",
+      "paragraphs": [
+        "Back yards behind rowhouses are often paved right to the foundation with a slab that tipped toward the house decades ago. Add a roof leader that dumps at the base of the wall, and the rear cellar wall stays saturated for days after rain. Redirecting the leader into a drywell or the house drain where allowed, and cutting a new slab with real pitch away from the building, often dries the back wall without touching the cellar interior at all."
+      ]
+    },
+    {
+      "h2": "Water that starts at the roof",
+      "paragraphs": [
+        "Stains on a top-floor party wall or a chimney breast two stories down usually trace back to the parapet coping, the counterflashing on the neighbor's side, or an abandoned chimney with no cap. Water travels inside a masonry wall a long way before it shows. We walk the roof first when the leak pattern points upward, and we will tell you if the source is on the adjoining roof so you can talk to that owner."
+      ]
+    },
+    {
+      "h2": "Inside drainage when you cannot dig",
+      "paragraphs": [
+        "Attached houses have no side yards. Excavating the front means breaking the areaway; excavating the rear means losing the garden. For many rowhouse cellars the practical answer is an interior perimeter channel cut into the slab at the base of the wall, piped to a sump pit with a pump that discharges to an approved location. The wall keeps getting wet, but the water is collected before it crosses the floor. We pair that with a breathable finish on the stone rather than a sealed coating."
+      ]
+    },
+    {
+      "h2": "Digging out a detached house",
+      "paragraphs": [
+        "Detached and semi-detached homes in Marine Park, Mill Basin and Dyker Heights usually have enough side clearance to excavate. With the wall exposed we clean it, patch voids, apply a membrane, add drainage board and lay a perforated footing drain in gravel. It costs more than interior work and lasts longer, because it stops water on the outside face where it belongs. Neighbor driveways and fences decide how much of the perimeter we can reach."
+      ]
+    },
+    {
+      "h2": "Low ground along the bay",
+      "paragraphs": [
+        "Canarsie, Bergen Beach, Gerritsen Beach, Sheepshead Bay, Coney Island and Red Hook took heavy flooding in 2012 and many lots there are mapped flood zones. No coating holds back surge water. What helps is keeping mechanicals above expected flood levels, installing a pump with battery backup, and having a licensed plumber add a backwater valve so the sewer cannot push into the cellar. If your project is large enough to count as a substantial improvement, flood-resistant construction rules in the Building Code may apply, and your architect should confirm that early."
+      ]
+    },
+    {
+      "h2": "Brownstone cellar floors",
+      "paragraphs": [
+        "Many old cellars have a thin slab poured over dirt, or just brick laid on sand. Groundwater wicks straight up. Where the floor is in poor shape we break it out, lay gravel and a vapor barrier, set drainage where water collects and pour a new slab. Ceiling height is tight in many rowhouses, so we measure before proposing anything that raises the floor."
+      ]
+    },
+    {
+      "h2": "Finishing a damp cellar",
+      "paragraphs": [
+        "Owners often want a rental unit or a playroom downstairs. Framing and drywall placed tight against a rubble wall will mold within a season. If you are finishing the space, let us deal with the water and pick wall assemblies that let the masonry dry. Any change of use for a cellar also has legal limits in NYC, so check with your architect about what is permitted before you plan bedrooms there."
+      ]
+    },
+    {
+      "h2": "How the visit goes",
+      "paragraphs": [
+        "We look at the roof drains and leaders, the areaway, the yard grading and the cellar walls and floor, and we use a moisture meter to map where it is wettest. You get a written scope listing each source and the repair for it, in priority order, with the option to do the simple items first and see what remains."
+      ]
+    },
+    {
+      "h2": "Waterproofing Contractor in other boroughs",
+      "links": [
+        {
+          "text": "Queens",
+          "href": "/services/waterproofing/waterproofing-queens"
+        },
+        {
+          "text": "Staten Island",
+          "href": "/services/waterproofing/waterproofing-staten-island"
+        },
+        {
+          "text": "The Bronx",
+          "href": "/services/waterproofing/waterproofing-bronx"
+        },
+        {
+          "text": "Manhattan",
+          "href": "/services/waterproofing/waterproofing-manhattan"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a damp smell in my rowhouse cellar a sign of a leak?",
+      "answer": "Not always. Old stone cellars hold moisture. Run a dehumidifier for a couple of weeks and watch the walls. If the dampness tracks with rain, there is an outside source to fix. If it stays constant, ventilation may be most of the answer."
+    },
+    {
+      "question": "Can you seal rubble stone walls with a waterproof paint?",
+      "answer": "We advise against it. Sealing the inside face of a lime-mortar wall traps moisture in the stone and mortar, which then breaks down faster. Repointing with a compatible mortar and draining water at the base works better."
+    },
+    {
+      "question": "Who fixes the areaway drain, a plumber or a waterproofer?",
+      "answer": "Clearing and regrading the areaway is our work. If the drain line itself is broken under the sidewalk or connected to the house sewer, a licensed plumber handles that piece, and we can coordinate."
+    },
+    {
+      "question": "The water appears on my party wall. Is it my roof or my neighbor's?",
+      "answer": "It can be either. We check your parapet, coping and flashing first and look at what we can see of the adjoining roof. If the source is next door, we document it so you can raise it with that owner."
+    },
+    {
+      "question": "Do I need a permit for basement waterproofing in Brooklyn?",
+      "answer": "Interior drainage and coatings generally do not, but excavation near the foundation, new plumbing connections and backwater valves may involve permits. We say which parts need what before work starts."
+    },
+    {
+      "question": "Does a sump pump need its own circuit?",
+      "answer": "It should have a dedicated outlet that is not shared with other loads, ideally with a battery backup. Wiring changes are done by a licensed electrician."
+    },
+    {
+      "question": "How long does an interior drainage job take in a typical brownstone cellar?",
+      "answer": "It depends on wall length, floor condition and how much has to be moved out of the way. We give you a schedule in the written proposal after the site visit rather than guess here."
+    }
+  ],
+  "related": [
+    {
+      "text": "Basement waterproofing",
+      "href": "/services/waterproofing/basement-waterproofing"
+    },
+    {
+      "text": "Leak detection",
+      "href": "/services/waterproofing/leak-detection"
+    },
+    {
+      "text": "Why is my wall leaking?",
+      "href": "/blog/why-is-my-wall-leaking"
+    },
+    {
+      "text": "All services in Brooklyn",
+      "href": "/locations/brooklyn"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner: add a real waterproofing contractor project in Brooklyn with photos."
+  ]
+}

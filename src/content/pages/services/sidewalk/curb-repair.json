@@ -1,0 +1,239 @@
+{
+  "path": "/services/sidewalk/curb-repair",
+  "parent": {
+    "name": "Sidewalk",
+    "href": "/services/sidewalk"
+  },
+  "seoTitle": "Curb Repair NYC | Concrete and Steel-Faced Curbs",
+  "metaDescription": "Curb repair and replacement in NYC: concrete and steel-faced curbs and driveway curb cuts, built to DOT specifications with permits.",
+  "h1": "Curb Repair in NYC",
+  "primaryKeyword": "curb repair nyc",
+  "intro": "Curbs are often repaired with the sidewalk in front of them. We repair and replace concrete and steel-faced curbs to DOT specifications.",
+  "blocks": [
+    {
+      "h2": "Permits",
+      "paragraphs": [
+        "Curb work is done under a DOT permit, and new curb cuts for driveways have their own approval process."
+      ]
+    },
+    {
+      "h2": "What moves the price",
+      "paragraphs": [
+        "Length of curb, steel facing, driveway aprons and whether the sidewalk is being replaced too. Every estimate is written and itemized."
+      ]
+    },
+    {
+      "h2": "Curb conditions that cause trouble",
+      "list": [
+        {
+          "text": "Concrete curbs crumbled at the gutter line from salt and plows."
+        },
+        {
+          "text": "Steel curb facing that has rusted or pulled away."
+        },
+        {
+          "text": "Curbs sunk so low that water ponds at the sidewalk edge."
+        },
+        {
+          "text": "Old granite curbs knocked out of line by cars or tree roots."
+        },
+        {
+          "text": "Driveway aprons cracked where trucks turn in."
+        }
+      ]
+    },
+    {
+      "h2": "Concrete, steel-faced and granite curbs",
+      "paragraphs": [
+        "Most residential blocks have concrete curbs, many with a steel angle along the top edge to protect it from tires and plows. Some older streets still have granite curbs, which last a long time and are usually reset rather than replaced. Repairs match what is on the block and follow DOT standard details for height, slope and joints."
+      ]
+    },
+    {
+      "h2": "Curb cuts for driveways",
+      "paragraphs": [
+        "Opening a new curb cut is not a simple repair. It needs approval tied to the property's zoning and an available driveway, and the work is done under permits. Closing an unused curb cut and restoring a full-height curb is also done under a permit. Ask about your lot before committing to a new driveway."
+      ]
+    },
+    {
+      "h2": "Steps in a curb replacement",
+      "steps": [
+        {
+          "text": "Confirm permit needs and mark utilities."
+        },
+        {
+          "text": "Saw-cut and remove the failed curb and adjacent sidewalk where needed."
+        },
+        {
+          "text": "Set forms and steel facing to DOT line and grade."
+        },
+        {
+          "text": "Pour, finish and cure, then restore the sidewalk and roadway edge."
+        }
+      ]
+    },
+    {
+      "h2": "Sidewalk pages",
+      "links": [
+        {
+          "text": "Sidewalk services",
+          "href": "/services/sidewalk"
+        },
+        {
+          "text": "Bluestone sidewalks",
+          "href": "/services/sidewalk/bluestone-sidewalk"
+        },
+        {
+          "text": "City or private sidewalk repair?",
+          "href": "/blog/city-vs-private-sidewalk-repair"
+        },
+        {
+          "text": "Tree root sidewalk damage",
+          "href": "/blog/tree-root-sidewalk-damage-nyc"
+        }
+      ]
+    },
+    {
+      "h2": "What a curb actually does",
+      "paragraphs": [
+        "A curb is the edge of the street's drainage system. It holds the gutter line so rainwater runs to the catch basin instead of spreading under the sidewalk, and it keeps car tires off the walk. When a section sinks or breaks, water pools at the low spot, freezes in winter, and undermines the sidewalk flags behind it.",
+        "That is why a curb problem rarely stays small. A broken stretch in front of one house can show up a year later as a cracked sidewalk flag, a puddle that never dries, or a tripping edge at the corner."
+      ]
+    },
+    {
+      "h2": "Questions owners ask us at the curb",
+      "list": [
+        {
+          "label": "Does the curb belong to me?",
+          "text": "Responsibility for curbs can differ from sidewalks. We check what applies at your address before quoting."
+        },
+        {
+          "label": "Can the steel edge be reused?",
+          "text": "Sometimes, if it is straight and not rusted through. Bent or corroded steel is replaced."
+        },
+        {
+          "label": "Will the road be dug up?",
+          "text": "A narrow strip of roadway along the gutter is usually disturbed and restored as part of curb work."
+        },
+        {
+          "label": "Where will cars park?",
+          "text": "Parking in front may be restricted while concrete cures. We post notice as the permit requires."
+        }
+      ]
+    },
+    {
+      "h2": "Driveway aprons and the dropped curb",
+      "paragraphs": [
+        "At a driveway the curb is lowered and the sidewalk thickens so cars can cross. Aprons crack when trucks use them, when the base under them washes out, or when the original concrete was poured too thin. Replacing an apron usually means removing the dropped curb section, the sidewalk where cars cross, and sometimes a bit of the road edge, so the pieces tie together and drain properly."
+      ]
+    },
+    {
+      "h2": "Matching the street line",
+      "paragraphs": [
+        "A new curb has to line up with the ones on each side, both in height and in its run along the street. If neighbors' curbs have sunk, matching them exactly can trap water. If they are higher, a short ramp in the gutter can result. We shoot elevations along the block and set the new section so water still reaches the nearest drain, and we note when a neighboring curb is the cause of a low spot."
+      ]
+    },
+    {
+      "h2": "Granite curb resets",
+      "paragraphs": [
+        "Older blocks in Brooklyn and Manhattan still have granite curbs, and some historic districts want them kept. Granite rarely wears out. It tips, sinks or gets pushed by roots. Resetting means digging it out, rebuilding the bed, and placing the same stone back at the right height. Broken granite can be replaced with salvaged pieces where the City or a landmark rule requires it."
+      ]
+    },
+    {
+      "h2": "Curb types you may see on your block",
+      "list": [
+        {
+          "label": "Plain concrete",
+          "text": "Most common on residential streets. Poured in place."
+        },
+        {
+          "label": "Steel-faced concrete",
+          "text": "A steel angle on the top edge resists chipping from tires and plows."
+        },
+        {
+          "label": "Granite",
+          "text": "Older blocks and historic districts. Long-lasting, set in a concrete bed."
+        },
+        {
+          "label": "Curb ramps at corners",
+          "text": "Built to accessibility specifications. Usually City work rather than an owner's."
+        }
+      ]
+    },
+    {
+      "h2": "Coordinating with the sidewalk",
+      "paragraphs": [
+        "Curb and sidewalk are usually poured on the same visit when both need work. The sidewalk is pitched toward the curb so water drains to the gutter, and the joint between them is formed so the two can move a little without cracking. Doing them together means one permit setup, one set of barricades and one concrete delivery."
+      ]
+    },
+    {
+      "h2": "Winter wear on curbs",
+      "paragraphs": [
+        "Plows, salt and freezing water work on curbs harder than on any other piece of concrete outside a house. Steel facing protects the top edge, and air-entrained concrete, which is standard in exterior work in cold climates, holds up better to freeze-thaw. Even so, curbs along heavy plow routes may show wear sooner than the sidewalk behind them. Keeping the gutter clear of debris helps water drain before it freezes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the curb the owner's responsibility?",
+      "answer": "Curb responsibility differs from sidewalk responsibility in some cases. Check your DOT notice or ask us."
+    },
+    {
+      "question": "Will fixing the sidewalk include the curb?",
+      "answer": "Only if the violation or the job includes it. Curbs are listed separately on our estimates."
+    },
+    {
+      "question": "Can I paint my curb yellow to stop parking?",
+      "answer": "No. Curb markings are controlled by DOT, and private markings are not enforceable."
+    },
+    {
+      "question": "How long before cars can drive over a new apron?",
+      "answer": "Concrete needs time to gain strength; we give a date based on the mix and weather."
+    },
+    {
+      "question": "Do I need a permit to fix a curb?",
+      "answer": "Yes, curb work in the public right-of-way is done under a DOT permit."
+    },
+    {
+      "question": "Who fixes curbs damaged by city trees?",
+      "answer": "Tree damage can fall under the Parks Department's programs. Check with Parks and see our tree-root guide."
+    },
+    {
+      "question": "Can a curb be raised to stop water from pooling?",
+      "answer": "Sometimes. If the low spot comes from a sunken curb section, resetting it to the right height helps, provided the gutter still drains to a catch basin."
+    },
+    {
+      "question": "Can a driveway curb cut be closed?",
+      "answer": "Yes, by restoring full-height curb and standard sidewalk. It usually needs City approval, just as opening one does."
+    },
+    {
+      "question": "Does salt damage curbs?",
+      "answer": "De-icing salt speeds up scaling and cracking at the gutter line. Concrete curbs on busy plow routes wear fastest."
+    },
+    {
+      "question": "Can you repair just a few feet of curb?",
+      "answer": "Yes. Short sections are common. The new piece is matched to the curb on both sides."
+    },
+    {
+      "question": "Can the curb be poured on a different day from the sidewalk?",
+      "answer": "It can, but pouring both together lets us tie them properly and set slopes once, which usually gives a cleaner result."
+    },
+    {
+      "question": "What is the gutter flag?",
+      "answer": "The strip of concrete or roadway right along the curb where water runs. It is often repaired along with the curb."
+    }
+  ],
+  "related": [
+    {
+      "text": "Sidewalk hub",
+      "href": "/services/sidewalk"
+    },
+    {
+      "text": "Sidewalk replacement",
+      "href": "/services/concrete-services/sidewalk-replacement"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Curb responsibility and curb-cut rules: NYC DOT.",
+    "Curb cut approval path (DOB/DOT) and Parks Trees & Sidewalks program: confirm current rules."
+  ]
+}

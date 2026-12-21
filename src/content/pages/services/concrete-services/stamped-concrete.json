@@ -1,0 +1,260 @@
+{
+  "path": "/services/concrete-services/stamped-concrete",
+  "parent": {
+    "name": "Concrete",
+    "href": "/services/concrete-services"
+  },
+  "seoTitle": "Stamped Concrete NYC | Patios, Walkways, Driveways",
+  "metaDescription": "Stamped and decorative concrete in NYC for patios, walkways and driveways: patterns, colors and sealing. Written estimate.",
+  "h1": "Stamped Concrete in NYC",
+  "primaryKeyword": "stamped concrete nyc",
+  "intro": "Stamped concrete gives the look of stone or brick with the cost and strength of a poured slab. We pour, color, stamp and seal it for patios, walks and driveways.",
+  "blocks": [
+    {
+      "h2": "Maintenance",
+      "paragraphs": [
+        "Stamped concrete should be resealed periodically to keep its color and protect it from de-icing salts."
+      ]
+    },
+    {
+      "h2": "Stamped concrete or pavers?",
+      "paragraphs": [
+        "Pavers can be lifted and relaid if something settles; stamped concrete is one slab. See our comparison guide."
+      ],
+      "links": [
+        {
+          "text": "Pavers vs concrete patio",
+          "href": "/blog/pavers-vs-concrete-patio"
+        }
+      ]
+    },
+    {
+      "h2": "Patterns and color",
+      "paragraphs": [
+        "Common patterns are ashlar slate, cobblestone, running bond brick and wood plank. Color comes from integral pigment mixed into the whole batch, a broadcast color hardener troweled into the surface, or both, with a release agent in a darker shade to give the textured joints depth. Integral color does not wear off when the surface chips, while a hardener gives stronger, harder color on the face."
+      ]
+    },
+    {
+      "h2": "Where stamped concrete works in NYC yards",
+      "list": [
+        {
+          "text": "Backyard patios behind attached houses in Queens and the Bronx."
+        },
+        {
+          "text": "Walkways from the gate to a side door."
+        },
+        {
+          "text": "Pool decks and the area around outdoor kitchens."
+        },
+        {
+          "text": "Driveways, with thicker slabs and reinforcement."
+        }
+      ]
+    },
+    {
+      "h2": "From excavation to sealer",
+      "steps": [
+        {
+          "text": "Excavate, compact a stone base and set forms to slope water away from the house."
+        },
+        {
+          "text": "Place reinforcement and pour."
+        },
+        {
+          "text": "Apply color hardener and release, then stamp while the concrete is still workable."
+        },
+        {
+          "text": "Cut control joints to hide inside the pattern lines."
+        },
+        {
+          "text": "Wash off release and seal once cured."
+        }
+      ]
+    },
+    {
+      "h2": "Trade-offs to know",
+      "paragraphs": [
+        "Stamped concrete cracks like any slab; control joints make sure it cracks in planned places. Repairs are harder to blend than on plain concrete. Sealer needs renewing every few years, more often in areas that get salted or heavy sun."
+      ]
+    },
+    {
+      "h2": "What sets the price",
+      "paragraphs": [
+        "Area, base preparation, pattern complexity, number of colors, borders, steps and demolition of the existing surface."
+      ]
+    },
+    {
+      "h2": "Patio and yard pages",
+      "links": [
+        {
+          "text": "Pavers and patios",
+          "href": "/services/pavers-patios"
+        },
+        {
+          "text": "Concrete repair and resurfacing",
+          "href": "/services/concrete-services/concrete-repair-resurfacing"
+        },
+        {
+          "text": "Yard drainage",
+          "href": "/services/masonry-work/yard-drainage"
+        }
+      ]
+    },
+    {
+      "h2": "Timing is everything on pour day",
+      "paragraphs": [
+        "Stamped concrete gives the crew one window to get it right. The slab has to be firm enough to hold the pattern but soft enough to take it. Too early and the mats sink and smear; too late and the texture is shallow and patchy. Hot sun shortens that window, and cool, damp days stretch it. On larger areas we bring enough hands to stamp quickly and keep the pattern lined up.",
+        "That is also why we limit how big each pour is. Two smaller pours with a planned joint between them often look better than one large slab that started to set before the stamping crew reached the far end."
+      ]
+    },
+    {
+      "h2": "Ways to add color",
+      "list": [
+        {
+          "label": "Integral color",
+          "text": "Mixed into the concrete at the plant. Color runs through the slab, so chips do not show gray."
+        },
+        {
+          "label": "Color hardener",
+          "text": "Broadcast on the fresh surface and troweled in. Strong colors and a harder top layer."
+        },
+        {
+          "label": "Release agent",
+          "text": "Powder or liquid that keeps mats from sticking and leaves darker tones in the low spots."
+        },
+        {
+          "label": "Stain after curing",
+          "text": "Adds variation or tones down a color that came out too bright."
+        }
+      ]
+    },
+    {
+      "h2": "Borders, steps and edges",
+      "paragraphs": [
+        "A border in a contrasting pattern or color frames the field and hides the edge where forms were. Steps can be stamped on the treads and finished on the risers, with the pattern running over the nosing. Where the patio meets the house, we keep a gap with a joint filler so the slab can move without pushing against the foundation."
+      ]
+    },
+    {
+      "h2": "Resealing and keeping it looking right",
+      "paragraphs": [
+        "Sealer protects the color and brings out the pattern, but it wears. A dull, chalky look or water soaking in instead of beading means it is time. Resealing involves cleaning the surface, letting it dry fully, and applying sealer in thin coats. Thick coats can trap moisture and turn cloudy. A small amount of anti-slip grit can be added to the sealer for areas that get wet."
+      ]
+    },
+    {
+      "h2": "Picking a pattern for the space",
+      "list": [
+        {
+          "label": "Ashlar slate",
+          "text": "Rectangles of varied sizes. Looks like cut stone and suits most yards."
+        },
+        {
+          "label": "Random stone",
+          "text": "Irregular shapes, casual look. Hides cracks well."
+        },
+        {
+          "label": "Brick",
+          "text": "Pairs with brick houses. Running bond or herringbone."
+        },
+        {
+          "label": "Wood plank",
+          "text": "Looks like boards. Popular around pools."
+        },
+        {
+          "label": "Cobblestone",
+          "text": "Rounded shapes for driveways and paths."
+        }
+      ]
+    },
+    {
+      "h2": "Base and reinforcement",
+      "paragraphs": [
+        "Most stamped patios that crack badly were poured on soft fill. We dig out soft soil, lay and compact stone, and set reinforcement as the area and use call for. Slope is built into the forms so water runs to a drain or lawn rather than toward the house."
+      ]
+    },
+    {
+      "h2": "Repairs and patches",
+      "paragraphs": [
+        "Stamped concrete can be repaired, but a patch is rarely invisible. Small chips can be filled and tinted to blend. Larger damaged areas are cut out along pattern lines and repoured with the same stamp, then colored and sealed to come as close as possible."
+      ]
+    },
+    {
+      "h2": "Weather and curing",
+      "paragraphs": [
+        "Fresh stamped concrete is protected from rain for the first hours and kept from drying too fast in summer. In cold weather it is not poured on frozen ground and may be covered to hold heat. The first sealer coat goes on once the surface has cured enough, and furniture and grills wait until the slab can take them."
+      ]
+    },
+    {
+      "h2": "Combining stamped concrete with other materials",
+      "paragraphs": [
+        "Some owners pair a stamped field with a border of real pavers or a brick edge, or use stamped concrete for the main patio and natural stone for the steps. That mix can look good and keep costs down, but each material moves differently, so joints between them are planned rather than left to chance."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is stamped concrete slippery?",
+      "answer": "It can be when wet; slip-resistant additives in the sealer help."
+    },
+    {
+      "question": "Can stamped concrete go over an old slab?",
+      "answer": "A stamped overlay can go over sound concrete. A full-depth stamped pour needs the old slab removed."
+    },
+    {
+      "question": "Does stamped concrete fade?",
+      "answer": "Sun and traffic dull it. Resealing restores the depth of color."
+    },
+    {
+      "question": "How soon can I use my new patio?",
+      "answer": "Foot traffic usually after a few days; furniture and cars later, depending on weather."
+    },
+    {
+      "question": "Is stamped concrete good around a pool?",
+      "answer": "Yes, with a slip-resistant additive in the sealer."
+    },
+    {
+      "question": "Can cracks in stamped concrete be fixed?",
+      "answer": "They can be filled and tinted, but repairs rarely disappear completely."
+    },
+    {
+      "question": "Can stamped concrete be used on a driveway?",
+      "answer": "Yes, poured at driveway thickness with the right reinforcement. Deep textures can hold dirt under tires."
+    },
+    {
+      "question": "Can you match an existing stamped patio?",
+      "answer": "We can come close with the same pattern and similar color. An exact match to aged concrete is hard."
+    },
+    {
+      "question": "Does stamped concrete need joints?",
+      "answer": "Yes. Control joints are cut or tooled into the pattern lines so cracks fall where they are hard to see."
+    },
+    {
+      "question": "What sealer do you use?",
+      "answer": "A sealer made for exterior decorative concrete. Some are solvent-based, some water-based, and each has a different look."
+    },
+    {
+      "question": "Can stamped concrete go on steps?",
+      "answer": "Yes. Treads and risers can be stamped to match the patio, with the nosing formed so it stays crisp."
+    },
+    {
+      "question": "Does stamped concrete heave in winter?",
+      "answer": "A slab on a draining stone base with proper joints moves very little. Heaving usually traces back to wet, poorly drained soil."
+    },
+    {
+      "question": "Is resealing a job I can do myself?",
+      "answer": "Many owners do. Clean the surface well, let it dry for a full day, and roll on thin coats in mild, dry weather."
+    }
+  ],
+  "related": [
+    {
+      "text": "Backyard concrete",
+      "href": "/services/concrete-services/backyard-concrete"
+    },
+    {
+      "text": "Paver patios",
+      "href": "/services/masonry-work/patios"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works."
+  ]
+}

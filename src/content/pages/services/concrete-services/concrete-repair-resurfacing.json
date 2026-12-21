@@ -1,0 +1,282 @@
+{
+  "path": "/services/concrete-services/concrete-repair-resurfacing",
+  "parent": {
+    "name": "Concrete",
+    "href": "/services/concrete-services"
+  },
+  "seoTitle": "Concrete Repair and Resurfacing NYC | Slabs, Steps",
+  "metaDescription": "Concrete repair and resurfacing in NYC: cracks, spalls and worn surfaces on driveways, steps, patios and slabs. Written estimate.",
+  "h1": "Concrete Repair and Resurfacing in NYC",
+  "primaryKeyword": "concrete repair nyc",
+  "intro": "Not every worn slab needs replacing. We repair cracks and spalls and resurface concrete that is structurally sound, and tell you plainly when replacement is the better choice.",
+  "blocks": [
+    {
+      "h2": "When resurfacing works",
+      "paragraphs": [
+        "Surface scaling and minor cracking on a slab that is not sunken or heaved. Badly cracked, sunken or undermined concrete needs replacement."
+      ]
+    },
+    {
+      "h2": "Services",
+      "list": [
+        {
+          "text": "Crack and spall repair."
+        },
+        {
+          "text": "Resurfacing overlays."
+        },
+        {
+          "text": "Step nosing and edge repairs."
+        }
+      ]
+    },
+    {
+      "h2": "Damage that repair can handle",
+      "list": [
+        {
+          "text": "Scaling, where the top layer flakes off after salt and freeze-thaw cycles."
+        },
+        {
+          "text": "Pop-outs and small spalls on steps and landings."
+        },
+        {
+          "text": "Hairline and shrinkage cracks that are not moving."
+        },
+        {
+          "text": "Worn nosings and broken edges on concrete steps."
+        }
+      ]
+    },
+    {
+      "h2": "Damage that means replacement",
+      "list": [
+        {
+          "text": "Sections that have sunk or tilted toward the house."
+        },
+        {
+          "text": "Wide cracks with one side higher than the other."
+        },
+        {
+          "text": "Rusting rebar showing through the surface."
+        },
+        {
+          "text": "Concrete that sounds hollow over large areas."
+        }
+      ]
+    },
+    {
+      "h2": "Repair materials",
+      "paragraphs": [
+        "Polymer-modified cement overlays bond to clean, sound concrete and can be troweled, broom-finished or stamped. Patching mortars rebuild edges and spalls. Epoxy or polyurethane injection seals some interior cracks. Every one of them depends on surface prep: the old concrete is ground or blasted clean so the new layer bonds and does not delaminate after the first winter."
+      ]
+    },
+    {
+      "h2": "How a resurfacing job goes",
+      "steps": [
+        {
+          "text": "Sound the slab and mark hollow or loose areas."
+        },
+        {
+          "text": "Cut out and patch bad spots."
+        },
+        {
+          "text": "Pressure wash or grind to open the surface."
+        },
+        {
+          "text": "Apply the bonding coat and overlay, then finish to match."
+        },
+        {
+          "text": "Seal and keep traffic off until cured."
+        }
+      ]
+    },
+    {
+      "h2": "What makes resurfacing cost more or less",
+      "paragraphs": [
+        "Area, amount of patching first, thickness of the overlay, decorative finish, and whether steps and edges need forming."
+      ]
+    },
+    {
+      "h2": "Concrete pages",
+      "links": [
+        {
+          "text": "Concrete services",
+          "href": "/services/concrete-services"
+        },
+        {
+          "text": "Stamped concrete",
+          "href": "/services/concrete-services/stamped-concrete"
+        },
+        {
+          "text": "Basement floors",
+          "href": "/services/concrete-services/basement-floor"
+        },
+        {
+          "text": "Concrete contractor guide",
+          "href": "/blog/concrete-contractor-bronx-guide"
+        }
+      ]
+    },
+    {
+      "h2": "Why surface prep is most of the job",
+      "paragraphs": [
+        "Overlays fail at the bond line, almost never in the middle of the new material. If the old concrete is dusty, oily, sealed or weak at the top, the new layer peels off within a winter or two. So before anything is mixed, the slab is cleaned, loose material is ground or chipped off, and the surface is opened up so the new coat can grip.",
+        "We also check moisture and temperature. Overlay materials have limits on how cold the slab and air can be during application and curing. On a cold spring morning, we may wait for the surface to warm up before starting."
+      ]
+    },
+    {
+      "h2": "Common surfaces we repair",
+      "list": [
+        {
+          "label": "Stoops and steps",
+          "text": "Chipped nosings, cracked treads, loose railings set in crumbling concrete."
+        },
+        {
+          "label": "Driveways",
+          "text": "Scaling from salt and wear lines from tires. Deep cracks are evaluated before topping."
+        },
+        {
+          "label": "Garage floors",
+          "text": "Oil stains and pitting. Stains are cleaned or ground first so the overlay bonds."
+        },
+        {
+          "label": "Patios",
+          "text": "Surface flaking or old paint coatings that are peeling."
+        },
+        {
+          "label": "Walkways along the house",
+          "text": "Small cracks and low spots that hold water near the foundation."
+        }
+      ]
+    },
+    {
+      "h2": "Cracks: fill, route or leave alone",
+      "paragraphs": [
+        "Not every crack needs fixing. Fine shrinkage cracks that have not moved are often left or simply sealed. Cracks that open and close with the seasons are routed out and filled with a flexible sealant, since a rigid patch will just crack again beside itself. If one side is higher than the other, the slab has moved, and a surface repair will not hide it for long.",
+        "Running an overlay over a moving crack only copies it to the top. We mark moving cracks before resurfacing so a joint can be cut along the same line."
+      ]
+    },
+    {
+      "h2": "Stoop repairs on rowhouses",
+      "paragraphs": [
+        "Concrete and parged stoops on attached houses take hard use and lots of salt. The front edge of each step usually goes first, then the treads crack around the railing posts where water gets in and rusts the steel. We cut out the damaged concrete back to sound material, treat or replace the rail bases, and rebuild nosings with forms so each step keeps a crisp, even edge. Riser heights are kept consistent, since an uneven step is a trip hazard."
+      ]
+    },
+    {
+      "h2": "Finish options for overlays",
+      "list": [
+        {
+          "label": "Broom",
+          "text": "Simple texture with grip. Standard for walks and steps."
+        },
+        {
+          "label": "Smooth trowel",
+          "text": "Indoor floors and garages."
+        },
+        {
+          "label": "Knockdown or swirl",
+          "text": "Decorative texture that hides small flaws."
+        },
+        {
+          "label": "Stamped or stenciled",
+          "text": "Patterns pressed into a thicker overlay."
+        },
+        {
+          "label": "Tinted",
+          "text": "Color added to the mix or stained after."
+        }
+      ]
+    },
+    {
+      "h2": "Weather windows",
+      "paragraphs": [
+        "Resurfacing is done in dry weather. Rain on fresh overlay can wash the surface or leave marks, and high heat dries it before it can be finished. Spring and fall are often the best seasons. If weather turns while we are working, we stop and cover the area."
+      ]
+    },
+    {
+      "h2": "Setting expectations",
+      "paragraphs": [
+        "Resurfacing makes tired concrete look fresh and sheds water better, but it does not fix structural problems. If the slab underneath shifts, the overlay moves with it. We are honest when a slab has reached the point where replacement is the better money."
+      ]
+    },
+    {
+      "h2": "Patching spalls and holes",
+      "paragraphs": [
+        "Spalls are spots where a chunk of the surface has broken away, often around rusted steel or on edges. We cut the edges of the spall square so the patch does not feather out to a thin, weak edge, clean any exposed rebar and coat it, then fill with a repair mortar suited to the depth. Deep holes are filled in layers."
+      ]
+    },
+    {
+      "h2": "Garage and driveway slabs",
+      "paragraphs": [
+        "Garages see oil drips, hot tires and road salt carried in on cars. Overlays there need to bond well and take wheel loads. Oil soaked into the concrete has to be cleaned out first, or the patch will lift. After resurfacing, a sealer helps keep future drips from soaking in."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does resurfacing clear a sidewalk violation?",
+      "answer": "Generally no; DOT violations usually require replacing the flagged sections."
+    },
+    {
+      "question": "How long does resurfaced concrete last?",
+      "answer": "On a sound, well-prepared slab it can last many years. On a slab that is moving, it cracks again quickly."
+    },
+    {
+      "question": "Can resurfacing change the color?",
+      "answer": "Yes. Overlays can be tinted or stained."
+    },
+    {
+      "question": "What causes concrete to scale?",
+      "answer": "De-icing salts and freeze-thaw, especially on concrete without enough air entrainment or that was over-troweled."
+    },
+    {
+      "question": "Which de-icer is easier on concrete?",
+      "answer": "Sand for traction, or calcium magnesium acetate, is gentler than rock salt. Avoid ammonium-based products."
+    },
+    {
+      "question": "Can you repair concrete stoops?",
+      "answer": "Yes, nosings and treads can be rebuilt. Badly cracked stoops may need to be replaced."
+    },
+    {
+      "question": "Can a painted slab be resurfaced?",
+      "answer": "The paint generally has to be removed first. Overlays do not bond reliably to paint or sealers."
+    },
+    {
+      "question": "Will resurfacing raise the floor height?",
+      "answer": "Slightly. Thin overlays add little, but check doors and thresholds on garage and basement floors."
+    },
+    {
+      "question": "Can I walk on resurfaced concrete the same day?",
+      "answer": "Often light foot traffic is allowed within hours, but it depends on the product and the weather. We tell you when."
+    },
+    {
+      "question": "Can resurfacing fix a trip hazard?",
+      "answer": "Small lips can sometimes be feathered out. A raised edge from a moving slab usually needs the section replaced."
+    },
+    {
+      "question": "Can old steps be resurfaced instead of rebuilt?",
+      "answer": "If the steps are solid and only the surface is worn, yes. Steps that move, or have hollow sounding spots, need deeper repair first."
+    },
+    {
+      "question": "Is a resurfaced slab slippery?",
+      "answer": "Not if it gets a broom or textured finish. Smooth finishes are kept for indoor or covered areas."
+    },
+    {
+      "question": "Can you resurface around a drain?",
+      "answer": "Yes. We protect the drain while working and feather the overlay so water still flows into it."
+    }
+  ],
+  "related": [
+    {
+      "text": "Driveway replacement",
+      "href": "/services/concrete-services/driveway-replacement"
+    },
+    {
+      "text": "Concrete services",
+      "href": "/services/concrete-services"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works."
+  ]
+}

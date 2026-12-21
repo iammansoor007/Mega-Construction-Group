@@ -1,0 +1,230 @@
+{
+  "path": "/services/waterproofing/foundation-waterproofing",
+  "parent": {
+    "name": "Waterproofing",
+    "href": "/services/waterproofing"
+  },
+  "seoTitle": "Foundation Waterproofing NYC | Exterior and Interior",
+  "metaDescription": "Foundation waterproofing in NYC: exterior membranes and drainage, crack injection and interior drainage systems for stone, brick and concrete foundations.",
+  "h1": "Foundation Waterproofing in NYC",
+  "primaryKeyword": "foundation waterproofing nyc",
+  "intro": "Older NYC foundations are stone, brick or block, and water finds its way through all of them. We waterproof from outside where it can be dug, and manage water inside where it cannot.",
+  "blocks": [
+    {
+      "h2": "Methods",
+      "list": [
+        {
+          "label": "Exterior:",
+          "text": "excavate, repair, apply membrane and drainage board, add footing drains."
+        },
+        {
+          "label": "Crack injection:",
+          "text": "for individual cracks in poured concrete walls."
+        },
+        {
+          "label": "Interior drainage:",
+          "text": "perimeter drain and sump where outside access is not possible."
+        }
+      ]
+    },
+    {
+      "h2": "Attached buildings",
+      "paragraphs": [
+        "Rowhouses share walls and have little outside access, so interior systems and front areaway work are common."
+      ]
+    },
+    {
+      "h2": "How water announces itself in a cellar",
+      "list": [
+        {
+          "text": "Dark patches on the lower wall after a heavy rain."
+        },
+        {
+          "text": "White, powdery salts on brick or stone, called efflorescence."
+        },
+        {
+          "text": "A wet line at the joint between floor and wall."
+        },
+        {
+          "text": "A musty smell that comes back after every storm."
+        },
+        {
+          "text": "Paint on foundation walls bubbling and flaking off."
+        }
+      ]
+    },
+    {
+      "h2": "Rubble stone, brick and block",
+      "paragraphs": [
+        "Brownstones and many frame houses sit on rubble stone or brick foundations laid in lime mortar. After a hundred years the mortar has washed out of the joints and water finds its way through. Postwar houses usually have concrete block, whose hollow cores fill with water and drain at the bottom course. Poured concrete walls leak at cracks, tie holes and the cold joint with the footing. Each wall type needs a different approach."
+      ]
+    },
+    {
+      "h2": "Digging out from the outside",
+      "paragraphs": [
+        "Exterior work is possible where the wall can be reached: front areaways of rowhouses, side yards of detached houses, and rear yards. The wall is exposed to the footing, cleaned, repointed or parged, and coated with a membrane. Drainage board protects the membrane and lets water fall to a footing drain that leads to a sump or an approved outlet. Shared walls and neighbors' properties limit where digging can happen."
+      ]
+    },
+    {
+      "h2": "Interior drainage when digging is not possible",
+      "steps": [
+        {
+          "text": "Cut a strip of the slab along the leaking walls."
+        },
+        {
+          "text": "Excavate a trench and lay perforated pipe in clean stone."
+        },
+        {
+          "text": "Fit a dimple membrane on the wall to direct seepage into the trench."
+        },
+        {
+          "text": "Run the pipe to a sump pit with a pump and a check valve."
+        },
+        {
+          "text": "Re-pour the concrete and test the pump."
+        }
+      ]
+    },
+    {
+      "h2": "Basement and drainage pages",
+      "links": [
+        {
+          "text": "Waterproofing services",
+          "href": "/services/waterproofing"
+        },
+        {
+          "text": "Basement floor",
+          "href": "/services/concrete-services/basement-floor"
+        },
+        {
+          "text": "Yard drainage",
+          "href": "/services/masonry-work/yard-drainage"
+        },
+        {
+          "text": "Basement renovation guide",
+          "href": "/blog/basement-renovation-nyc-guide"
+        }
+      ]
+    },
+    {
+      "h2": "Crack injection in poured concrete",
+      "paragraphs": [
+        "Poured concrete foundations, common in houses built after the war in Queens and Staten Island, crack as they shrink and settle. A thin vertical crack that leaks in heavy rain is one of the more fixable problems in waterproofing. From the inside, we set ports along the crack, seal the surface and inject a polyurethane resin under low pressure. The resin foams in contact with water and fills the crack through the wall's thickness.",
+        "Cracks that are wide, stepped or keep moving are a structural question first. We point those out and suggest an engineer look before anything is sealed."
+      ]
+    },
+    {
+      "h2": "Drainage board, filter fabric and backfill",
+      "paragraphs": [
+        "When a foundation is dug out from the outside, the membrane is only one part of the work. A dimpled drainage board goes over it to give water a path down to the footing drain and to protect the membrane from stones in the backfill. Filter fabric keeps soil from clogging the drain. The backfill itself should be free-draining material near the wall, and the final grade should slope away from the house.",
+        "Skipping any of these layers is how a new exterior membrane ends up leaking a few years later."
+      ]
+    },
+    {
+      "h2": "Footing drains and where they go",
+      "paragraphs": [
+        "A footing drain is a perforated pipe laid alongside the base of the foundation in gravel. It collects water before it builds pressure against the wall. The water then has to go somewhere: a sump pit, a dry well, or a legal connection where the building's plumbing allows. Older city houses rarely have footing drains, and adding one is part of most full exterior jobs. Where the drain discharges is decided with the plumber and must comply with city rules."
+      ]
+    },
+    {
+      "h2": "Underpinning, excavation and neighbors",
+      "paragraphs": [
+        "Digging near a foundation, especially on attached buildings, can affect neighbors' foundations. Deeper excavations may require permits, engineering and notice to adjoining owners under the city's rules. We stay with shallow work we are equipped for and bring in the right professionals when a job approaches that line. If a basement is being lowered, that is an underpinning project, not waterproofing."
+      ]
+    },
+    {
+      "h2": "Signs a foundation needs more than waterproofing",
+      "paragraphs": [
+        "Water is one problem; movement is another. These point to structure."
+      ],
+      "list": [
+        {
+          "label": "Stair-step cracks",
+          "text": "In block or brick walls, often from settlement."
+        },
+        {
+          "label": "Bowing walls",
+          "text": "Inward bulge from soil pressure."
+        },
+        {
+          "label": "Sticking doors",
+          "text": "Upstairs doors and windows that suddenly bind."
+        },
+        {
+          "label": "Gaps at sills",
+          "text": "Openings between the foundation and the framing above."
+        }
+      ]
+    },
+    {
+      "h2": "Grading, downspouts and the ground near the house",
+      "paragraphs": [
+        "Before paying for a foundation system, look at the yard. A patio that tilts toward the house, a flower bed piled against the siding, or a downspout that empties at the corner of the foundation can account for most of the water. Regrading so the ground falls away from the wall and extending leaders well past the foundation cost very little and sometimes stop the leak by themselves. On a narrow rowhouse yard the room to regrade is limited, but even a small fall away from the wall helps."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is exterior waterproofing always better?",
+      "answer": "It stops water at the wall, but needs excavation; interior systems are often the practical choice in attached buildings."
+    },
+    {
+      "question": "Will waterproof paint on the inside stop leaks?",
+      "answer": "On walls with water pushing through, paint blisters off. It helps only with minor dampness."
+    },
+    {
+      "question": "Do I need a sump pump?",
+      "answer": "With interior drainage, yes; the water needs a way out. A battery backup helps during storms."
+    },
+    {
+      "question": "Where can the sump discharge?",
+      "answer": "It has to go to an approved location under plumbing and DEP rules, not onto a neighbor's property."
+    },
+    {
+      "question": "Can crumbling stone foundations be strengthened?",
+      "answer": "Yes, by repointing and sometimes adding a concrete or block lining, with an engineer's design where structural."
+    },
+    {
+      "question": "Is exterior work possible on an attached house?",
+      "answer": "Often only at the front areaway or rear yard. The shared side walls are handled from inside."
+    },
+    {
+      "question": "Can a cracked concrete foundation be sealed from inside?",
+      "answer": "Narrow, stable cracks often can, by injecting polyurethane resin that fills the crack through the wall. Wide or moving cracks should be looked at by an engineer first."
+    },
+    {
+      "question": "What is a footing drain?",
+      "answer": "A perforated pipe in gravel along the base of the foundation that collects groundwater and carries it to a sump or other approved outlet."
+    },
+    {
+      "question": "Does digging along my foundation affect my neighbor?",
+      "answer": "It can, especially on attached houses. Deeper excavation may need engineering, permits and notice to adjoining owners."
+    },
+    {
+      "question": "Can fixing my yard grading stop basement leaks?",
+      "answer": "Sometimes. Ground sloping toward the house and leaders emptying at the foundation feed water to the wall. Correcting both is cheap and worth doing first."
+    },
+    {
+      "question": "How deep do you dig for exterior waterproofing?",
+      "answer": "Down to the footing where it can be reached safely, so the membrane and drain cover the full wall. Depth depends on the house; deeper digs may need shoring and engineering."
+    },
+    {
+      "question": "Will my plantings survive an excavation?",
+      "answer": "Shrubs right against the wall usually have to come out. We can set aside plants you want to keep, but replanting is up to you or a landscaper."
+    }
+  ],
+  "related": [
+    {
+      "text": "Basement waterproofing",
+      "href": "/services/waterproofing/basement-waterproofing"
+    },
+    {
+      "text": "Foundation work",
+      "href": "/services/concrete-services/foundation-work"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "Sump discharge rules (DEP / plumbing code): confirm."
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "hub": true,
+  "path": "/services/violations",
+  "seoTitle": "Violation Removal Services NYC | DOB, ECB, DOT, LL11",
+  "metaDescription": "NYC violation removal: we correct the conditions behind DOB, OATH (ECB), sidewalk and Local Law 11 violations and document the work to close the record.",
+  "h1": "Violation Removal Services in NYC",
+  "primaryKeyword": "violation removal services nyc",
+  "intro": "A violation stays open until the condition is fixed and the agency accepts proof of the fix. Our part is the repair and the record of it: photos, dated invoices and the scope. If your item also needs an architect, engineer or expediter, we say so at the first visit.",
+  "blocks": [
+    {
+      "h2": "Violations we correct",
+      "links": [
+        {
+          "text": "DOB violation removal",
+          "href": "/services/concrete-services/dob-violation-removal"
+        },
+        {
+          "text": "Sidewalk violation removal",
+          "href": "/services/concrete-services/sidewalk-violation-removal"
+        },
+        {
+          "text": "DOT violation removal",
+          "href": "/services/concrete-services/dot-violation-removal"
+        },
+        {
+          "text": "Local Law 11 repairs",
+          "href": "/services/violations/local-law-11"
+        }
+      ]
+    },
+    {
+      "h2": "Different violations close in different ways",
+      "list": [
+        {
+          "label": "DOB violation:",
+          "text": "fixed, then certified back to the DOB office that wrote it."
+        },
+        {
+          "label": "OATH summons (formerly ECB):",
+          "text": "comes with a hearing and possibly a fine. Paying it leaves the condition open; the correction is certified separately in DOB NOW."
+        },
+        {
+          "label": "DOT sidewalk violation:",
+          "text": "repaired under a DOT permit and dismissed on re-inspection."
+        }
+      ]
+    },
+    {
+      "h2": "Guides",
+      "links": [
+        {
+          "text": "How to remove a DOB violation",
+          "href": "/blog/how-to-remove-a-dob-violation"
+        },
+        {
+          "text": "Paid the fine but still open?",
+          "href": "/blog/certificate-of-correction-dob-now"
+        },
+        {
+          "text": "How to look up violations",
+          "href": "/blog/nyc-violation-lookup"
+        },
+        {
+          "text": "Selling with open violations",
+          "href": "/blog/selling-with-open-violations-nyc"
+        },
+        {
+          "text": "Contractor, expediter or engineer?",
+          "href": "/blog/contractor-vs-expediter-vs-engineer"
+        }
+      ]
+    },
+    {
+      "h2": "How to read what you received",
+      "paragraphs": [
+        "A DOB violation lists the condition and the code section. An OATH summons also sets a hearing and can carry a penalty. A DOT notice of violation for sidewalks comes with an inspection sheet marking the flags. HPD notices list a class, A, B or C, and a correction date. Each agency keeps its own record, so a building can have open items in several places at once. Looking them up in DOB BIS or DOB NOW, the OATH summons finder, HPD Online and DOT's sidewalk records gives the full picture."
+      ]
+    },
+    {
+      "h2": "Conditions behind the most common violations",
+      "list": [
+        {
+          "text": "Failure to maintain the facade: loose brick, cracked lintels, spalling stone."
+        },
+        {
+          "text": "Defective parapets and cornices."
+        },
+        {
+          "text": "Work without a permit, or not done as approved."
+        },
+        {
+          "text": "Broken sidewalk flags and raised edges."
+        },
+        {
+          "text": "Leaks, mold and peeling paint in apartments."
+        },
+        {
+          "text": "Boiler, elevator and gas piping filing requirements."
+        }
+      ]
+    },
+    {
+      "h2": "Our process",
+      "steps": [
+        {
+          "text": "Look up every open violation on the property."
+        },
+        {
+          "text": "Group them by what needs a contractor, an architect or engineer, or only paperwork."
+        },
+        {
+          "text": "Fix the conditions in priority order, with permits."
+        },
+        {
+          "text": "Hand over photos and documents for each certification."
+        },
+        {
+          "text": "Recheck the records until they show closed."
+        }
+      ]
+    },
+    {
+      "h2": "Selling or refinancing",
+      "paragraphs": [
+        "Open violations turn up in title and municipal searches. Buyers' lawyers often ask for them to be cleared or for money held in escrow. Starting early leaves time for re-inspections and agency processing."
+      ]
+    },
+    {
+      "h2": "Start with the paper, not the wall",
+      "paragraphs": [
+        "Owners often call us about the crack they can see. The agency cares about the item number printed on its notice. Before we price anything we match each open record to the condition in the field, because a single brownstone can carry a 1998 elevator item, a cracked sidewalk flag and a boiler note at the same time, and only some of those are ours to fix.",
+        "We pull the building's records on the DOB, HPD and OATH lookup portals, write the list out by agency, and mark which lines need a trade, which need an engineer or architect, and which are purely clerical. That sheet goes to you before a ladder goes up."
+      ]
+    },
+    {
+      "h2": "Three questions we answer for every open item",
+      "list": [
+        {
+          "label": "Who issued it?",
+          "text": "DOB, HPD, the Department of Transportation and the Fire Department each keep separate records and separate ways of closing them."
+        },
+        {
+          "label": "What proof does that agency accept?",
+          "text": "Some want a certificate of correction, some a re-inspection, some a sign-off from a licensed professional. Photos alone rarely do it."
+        },
+        {
+          "label": "Is there a date on it?",
+          "text": "Cure periods and hearing dates are printed on the notice. Missing one can turn a cheap fix into a penalty plus the same fix."
+        }
+      ]
+    },
+    {
+      "h2": "Why a repaired item can still show open",
+      "paragraphs": [
+        "Fixing the condition and clearing the record are two different jobs. We have seen owners rebuild a stoop, hand in nothing, and find the old violation on a title report three years later when they try to refinance. The repair counts only after the agency has the paperwork it asked for and updates its system.",
+        "So our closeout package is part of the job: dated photos of the before and after, the scope we performed, invoices, and whatever form the specific agency uses. Where a licensed engineer or registered architect has to sign, we coordinate with yours or recommend one; we do not sign those forms ourselves."
+      ]
+    },
+    {
+      "h2": "A realistic sequence for an older building",
+      "steps": [
+        {
+          "label": "Week one",
+          "text": "Records pulled, site walk, list sorted by agency and urgency."
+        },
+        {
+          "label": "Pricing",
+          "text": "One written price per trade item, with anything that needs a design professional shown separately."
+        },
+        {
+          "label": "Hazards first",
+          "text": "Loose masonry, open guards and unsafe stairs get handled before cosmetic items."
+        },
+        {
+          "label": "Filing",
+          "text": "Corrections submitted the way each agency requires, with copies to you."
+        },
+        {
+          "label": "Follow-up",
+          "text": "We check the portals until the status changes, and tell you if an inspector wants another look."
+        }
+      ]
+    },
+    {
+      "h2": "Buyers, lenders and the clean search",
+      "paragraphs": [
+        "Contracts of sale in the city often mention open violations, and a lender's attorney may ask about them late in the process. If you are on either side of a deal, a short records review before signing is cheaper than a holdback at closing. We can walk the building and give a rough repair scope so the parties argue over numbers instead of guesses."
+      ]
+    },
+    {
+      "h2": "Items we hand off",
+      "paragraphs": [
+        "Elevators, boilers, gas piping, sprinklers and fire alarms belong to licensed specialists with their own inspection regimes. When those turn up on a records pull, we list them with the agency and the kind of firm you will need. Mixing them into a masonry or carpentry contract only slows the whole package down.",
+        "Plumbing violations tied to gas work are a good example. A licensed master plumber has to do the work and file it, and the utility may be involved before service comes back. We can open and close walls around that work, but the sign-off is theirs."
+      ]
+    },
+    {
+      "h2": "Habits that keep the list short",
+      "list": [
+        {
+          "label": "Open the mail weekly",
+          "text": "Agency notices go to the registered owner address. Make sure HPD registration and DOB records show an address someone actually reads."
+        },
+        {
+          "label": "Check the portals twice a year",
+          "text": "New items can appear from inspections you never heard about."
+        },
+        {
+          "label": "Fix trip hazards fast",
+          "text": "Sidewalk flags, stoop treads and loose railings draw complaints and claims."
+        },
+        {
+          "label": "Keep a repair folder per building",
+          "text": "Proof is easier to assemble when the photos already exist."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you remove any violation?",
+      "answer": "We correct physical conditions. Some violations also need a design professional's filing, and we tell you when."
+    },
+    {
+      "question": "What should I send you?",
+      "answer": "The violation or summons number and a photo of the notice."
+    },
+    {
+      "question": "How long does it take to close a violation?",
+      "answer": "Repair time plus agency processing. Some close within weeks; others take months."
+    },
+    {
+      "question": "Do old violations from previous owners matter?",
+      "answer": "Yes. Violations stay with the property until they are closed."
+    },
+    {
+      "question": "Do you handle boiler or elevator violations?",
+      "answer": "Those need specialized licensed firms; we focus on building and sidewalk conditions."
+    },
+    {
+      "question": "Can you check a property before I buy?",
+      "answer": "We can look up public records and inspect the conditions cited."
+    },
+    {
+      "question": "Can one visit cover violations from several agencies?",
+      "answer": "Usually yes. We look at every condition on the list in one walk and then explain which items each agency will want proof for."
+    },
+    {
+      "question": "Will you tell me if an item is not worth fixing yet?",
+      "answer": "We will tell you which ones carry dates or hazards and which ones are older records that can wait. The decision on timing stays with you."
+    },
+    {
+      "question": "Do you remove violations by contacting the agency?",
+      "answer": "No. Records clear when the agency accepts proof of correction. Our job is the repair and the documentation that supports it."
+    },
+    {
+      "question": "Can you check whether a violation I fixed years ago is still open?",
+      "answer": "Yes. Send the address and we will look it up and tell you what record, if any, still needs filing."
+    }
+  ],
+  "related": [
+    {
+      "text": "Sidewalk hub",
+      "href": "/services/sidewalk"
+    },
+    {
+      "text": "Emergency services",
+      "href": "/services/emergency-service"
+    }
+  ],
+  "checkBeforePublishing": [
+    "DOB / OATH / DOT statements: agency pages on publish date."
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "path": "/services/commercial/storefront-renovation",
+  "parent": {
+    "name": "Commercial",
+    "href": "/services/commercial"
+  },
+  "seoTitle": "Storefront Renovation NYC | Facades and Fit-Outs",
+  "metaDescription": "Storefront renovation in NYC: facades, entrances, signage backing and interior fit-outs, with permits and landlord approvals.",
+  "h1": "Storefront Renovation in NYC",
+  "primaryKeyword": "storefront renovation nyc",
+  "intro": "A storefront has to look right, open on time and pass inspection. We renovate storefront facades and interiors with permits and landlord approvals in place.",
+  "blocks": [
+    {
+      "h2": "Approvals",
+      "paragraphs": [
+        "Storefront work can need DOB permits, landlord approval, and in historic districts, LPC approval. Signs have their own rules."
+      ]
+    },
+    {
+      "h2": "What a storefront job usually includes",
+      "list": [
+        {
+          "text": "New entry doors, glazing and aluminum storefront framing."
+        },
+        {
+          "text": "Roll-down security gates and the housing above the opening."
+        },
+        {
+          "text": "Backing, power and lighting for signs."
+        },
+        {
+          "text": "Bulkheads below the glass, and cladding on piers and the sign band."
+        },
+        {
+          "text": "Interior fit-out: floors, ceilings, lighting and counters."
+        }
+      ]
+    },
+    {
+      "h2": "Accessibility at the entrance",
+      "paragraphs": [
+        "New storefronts and substantial alterations must meet accessibility requirements in the NYC Building Code, and businesses open to the public also fall under the federal ADA. Step-free entry, door clear width, hardware and the landing outside the door are reviewed in the design. On sloping streets that can mean a recessed entry or a ramp inside the line of the building."
+      ]
+    },
+    {
+      "h2": "Gates, signs and landmarks",
+      "paragraphs": [
+        "NYC rules require roll-down gates on storefronts to allow visibility into the store, so many solid gates must be replaced with open-mesh or perforated ones. Signs above a certain size or that project from the building need a DOB sign permit, often installed by a licensed sign hanger. In historic districts, storefront design, signs and gates are also reviewed by the LPC."
+      ]
+    },
+    {
+      "h2": "How a storefront project runs",
+      "steps": [
+        {
+          "text": "Survey the existing opening, structure and utilities."
+        },
+        {
+          "text": "Design with the tenant's architect and get the landlord's sign-off."
+        },
+        {
+          "text": "File for DOB and, where needed, LPC approvals."
+        },
+        {
+          "text": "Build in phases so the store can stay open or close for as short a time as possible."
+        },
+        {
+          "text": "Final inspections, then the space opens."
+        }
+      ]
+    },
+    {
+      "h2": "Commercial pages",
+      "links": [
+        {
+          "text": "Commercial services",
+          "href": "/services/commercial"
+        },
+        {
+          "text": "Sidewalk cellar doors",
+          "href": "/services/sidewalk/cellar-doors-vaults"
+        },
+        {
+          "text": "Sidewalk sheds",
+          "href": "/services/violations/sidewalk-sheds"
+        }
+      ]
+    },
+    {
+      "h2": "Storefront work while the street keeps moving",
+      "paragraphs": [
+        "Storefronts face the sidewalk, which means pedestrians, deliveries and sometimes a bus stop. Work often needs a sidewalk shed or barricades and may need DOT permits for using the sidewalk. We plan deliveries for off-hours where allowed and keep the entrance open when the store stays open."
+      ]
+    },
+    {
+      "h2": "Typical storefront items",
+      "list": [
+        {
+          "label": "Glazing",
+          "text": "Glass and frames."
+        },
+        {
+          "label": "Entry doors",
+          "text": "Doors, hardware and closers."
+        },
+        {
+          "label": "Security gates",
+          "text": "Roll-down gates and housings."
+        },
+        {
+          "label": "Signs",
+          "text": "Signs and lighting."
+        },
+        {
+          "label": "Facade",
+          "text": "Panels and cladding around the storefront."
+        }
+      ]
+    },
+    {
+      "h2": "Working with landlords",
+      "paragraphs": [
+        "Most leases give the landlord control over storefront changes. Approvals may require drawings, product samples and insurance. We prepare what is needed so the landlord can approve quickly."
+      ]
+    },
+    {
+      "h2": "What a storefront is made of",
+      "paragraphs": [
+        "Older storefronts often have wood frames, cast-iron columns and transom windows. Newer ones run aluminum framing with tempered or laminated glass. Above it, there is usually a steel beam carrying the wall overhead. Changes that touch that beam need an engineer."
+      ]
+    },
+    {
+      "h2": "Steps in a storefront renovation",
+      "list": [
+        {
+          "label": "Survey",
+          "text": "Measurements, existing conditions, approvals needed."
+        },
+        {
+          "label": "Design",
+          "text": "Drawings and product selections."
+        },
+        {
+          "label": "Approvals",
+          "text": "Landlord, DOB and LPC as required."
+        },
+        {
+          "label": "Fabrication",
+          "text": "Frames, glass and doors ordered."
+        },
+        {
+          "label": "Installation",
+          "text": "Old front out, new front in."
+        },
+        {
+          "label": "Finishing",
+          "text": "Sealants, signs, gates."
+        }
+      ]
+    },
+    {
+      "h2": "Security gates",
+      "paragraphs": [
+        "Roll-down gates are everywhere in the city. Local rules have pushed new installs toward open-mesh gates that let light and views through. Replacing a gate can involve electrical work for a motor and changes to the hood above the storefront."
+      ]
+    },
+    {
+      "h2": "Accessibility",
+      "paragraphs": [
+        "An altered entrance generally has to meet accessibility requirements. That can mean leveling the threshold, widening the door or adding a ramp. Sidewalk space is tight, so the ramp often ends up inside the store."
+      ]
+    },
+    {
+      "h2": "Timing for retail",
+      "paragraphs": [
+        "A closed store loses money every day. We prepare as much as possible before the old front comes out and, where the rules allow, work nights or weekends to shorten the shutdown."
+      ]
+    },
+    {
+      "h2": "Signs and the facade above",
+      "paragraphs": [
+        "Old signs leave holes, rusted brackets and stains when they come down. Patching the facade before a new sign goes up keeps water from getting behind it. Illuminated signs need power, which means an electrician and a clean penetration through the wall. Many signs need a DOB permit filed by a licensed sign hanger, and landmarked buildings typically need LPC approval for signage as well."
+      ]
+    },
+    {
+      "h2": "Before you sign the lease",
+      "paragraphs": [
+        "Retail tenants often take a space before anyone looks closely at the storefront. It is worth having a contractor walk it first. A rotted wood front, a failing steel beam over the opening or a gate that does not meet current rules can turn into big costs. The lease should be clear about who pays for storefront work, the landlord or the tenant."
+      ]
+    },
+    {
+      "h2": "Questions to settle with the landlord early",
+      "list": [
+        {
+          "label": "Who pays",
+          "text": "Storefront replacement, gates and signs."
+        },
+        {
+          "label": "Design control",
+          "text": "What the landlord must approve."
+        },
+        {
+          "label": "Schedule",
+          "text": "When work can happen and how long."
+        },
+        {
+          "label": "Restoration",
+          "text": "What has to be removed at lease end."
+        }
+      ]
+    },
+    {
+      "h2": "Glass types for a storefront",
+      "paragraphs": [
+        "Tempered glass breaks into small pieces and is common in doors. Laminated glass holds together when cracked, which helps with break-ins and keeps the opening closed until it can be replaced. Insulated units cut heat loss and condensation for stores that are heated and cooled. Low-iron glass looks clearer for displays. The choice affects price, weight and lead time, and safety glazing is required in many locations by code."
+      ]
+    },
+    {
+      "h2": "After-hours deliveries and street permits",
+      "paragraphs": [
+        "Large panes of glass come on a truck with an A-frame rack and need a crew to carry them in. On busy streets, deliveries may be easier early in the morning. Using the curb or the street for a truck, crane or container may need a DOT permit. We plan the delivery date around the install so glass does not sit on the sidewalk."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you work while the store is open?",
+      "answer": "Often, with phasing and after-hours work."
+    },
+    {
+      "question": "Does the landlord have to approve storefront changes?",
+      "answer": "Nearly always. Most commercial leases require written approval of plans and contractor insurance."
+    },
+    {
+      "question": "Which signs need a DOB permit?",
+      "answer": "Illuminated signs, projecting signs and signs above certain sizes generally do. The sign hanger or architect confirms."
+    },
+    {
+      "question": "Can work happen overnight?",
+      "answer": "Inside, often. Exterior work at night needs DOB after-hours variances and may bother neighbors."
+    },
+    {
+      "question": "Who does the electrical?",
+      "answer": "A licensed electrician files and installs it."
+    },
+    {
+      "question": "How long does a storefront take?",
+      "answer": "Approvals often take longer than construction; plan for both."
+    },
+    {
+      "question": "Can the storefront be replaced in one day?",
+      "answer": "Small parts, like a door, sometimes. A full storefront usually takes longer."
+    },
+    {
+      "question": "Do you remove old signs?",
+      "answer": "Yes, and we patch the facade behind them."
+    },
+    {
+      "question": "Can you add a ramp?",
+      "answer": "Sometimes. Space on the sidewalk is limited, and work on public property needs approval."
+    },
+    {
+      "question": "Can glass be replaced quickly after a break?",
+      "answer": "Broken glass is boarded first, then replaced once new glass is cut. Lead time depends on size and type."
+    },
+    {
+      "question": "Do you repair cast-iron storefronts?",
+      "answer": "We repair and paint cast iron and bring in specialists for missing castings."
+    },
+    {
+      "question": "Do storefronts need a permit?",
+      "answer": "Many storefront replacements need a DOB filing, especially when structure or egress changes. Landmarked buildings also need LPC approval. The architect confirms what applies."
+    },
+    {
+      "question": "How long does a new storefront take to fabricate?",
+      "answer": "It depends on the system and glass. Standard aluminum frames move faster than custom work, and special glass adds time. We give a lead time with the proposal and confirm it when ordering."
+    }
+  ],
+  "related": [
+    {
+      "text": "Commercial hub",
+      "href": "/services/commercial"
+    },
+    {
+      "text": "Office renovation",
+      "href": "/services/commercial/office-renovation"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "Roll-down gate visibility law (Local Law 75 of 2009) and sign permit thresholds: confirm.",
+    "After-hours variance (AHV) requirement: confirm with DOB."
+  ]
+}

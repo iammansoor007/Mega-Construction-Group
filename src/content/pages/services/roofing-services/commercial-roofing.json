@@ -1,0 +1,223 @@
+{
+  "parent": {
+    "name": "Roofing",
+    "href": "/services/roofing-services"
+  },
+  "path": "/services/roofing-services/commercial-roofing",
+  "seoTitle": "Commercial Roofing NYC | Flat Roofs for NYC Buildings",
+  "metaDescription": "Commercial roofing in NYC: flat roof repair, replacement and maintenance for multifamily, mixed-use and commercial buildings. Written proposals.",
+  "h1": "Commercial Roofing in NYC",
+  "primaryKeyword": "commercial roofing nyc",
+  "intro": "Commercial and multifamily roofs in NYC are mostly low-slope roofs with parapets, bulkheads, equipment and drains. We repair, replace and maintain them with the detailing that keeps them watertight.",
+  "blocks": [
+    {
+      "h2": "Systems",
+      "paragraphs": [
+        "TPO, EPDM and modified bitumen (torch-down), chosen for how the roof is used and what is already there."
+      ],
+      "links": [
+        {
+          "text": "TPO vs EPDM vs torch-down",
+          "href": "/blog/tpo-vs-epdm-vs-torch-down"
+        },
+        {
+          "text": "TPO roofing",
+          "href": "/services/roofing-services/tpo-roofing"
+        }
+      ]
+    },
+    {
+      "h2": "Details that cause most leaks",
+      "paragraphs": [
+        "Parapet flashing and copings, drains and leaders, bulkheads and hatches, and penetrations for equipment. These are inspected on every roof."
+      ]
+    },
+    {
+      "h2": "Code and safety",
+      "paragraphs": [
+        "NYC's energy code expects reflective (cool) roof surfaces on most low-slope roofs, and torch-applied roofing requires workers with an FDNY Certificate of Fitness."
+      ]
+    },
+    {
+      "h2": "Maintenance",
+      "paragraphs": [
+        "Regular inspections, drain cleaning and small repairs extend a roof's life and catch problems before tenants report leaks."
+      ]
+    },
+    {
+      "h2": "What we see on larger NYC roofs",
+      "list": [
+        {
+          "text": "Several old roofs layered on top of each other."
+        },
+        {
+          "text": "Bulkheads and elevator rooms with failing flashing."
+        },
+        {
+          "text": "Rooftop units on rotted wood sleepers."
+        },
+        {
+          "text": "Drains with broken strainers or missing clamping rings."
+        },
+        {
+          "text": "Ponding over areas where the deck has deflected."
+        }
+      ]
+    },
+    {
+      "h2": "Roof surveys",
+      "paragraphs": [
+        "A survey records the roof's layers, insulation condition, drains and details, with core cuts and moisture readings where needed. It turns a roof decision into a plan: which areas can be repaired, which should be replaced and when. Boards and owners use it to budget across several years."
+      ]
+    },
+    {
+      "h2": "A commercial reroof",
+      "steps": [
+        {
+          "text": "Survey and specification."
+        },
+        {
+          "text": "Tenant notices and protection of entrances."
+        },
+        {
+          "text": "Tear-off in sections so the roof is closed each night."
+        },
+        {
+          "text": "Insulation, membrane and flashing."
+        },
+        {
+          "text": "Final inspection and closeout documents."
+        }
+      ]
+    },
+    {
+      "h2": "Cost drivers",
+      "paragraphs": [
+        "Roof area, tear-off layers, insulation required by the energy code, equipment curbs, crane or hoist access, and parapet work."
+      ]
+    },
+    {
+      "h2": "Roofs over stores, garages and warehouses",
+      "paragraphs": [
+        "Commercial roofs across Queens, Brooklyn and the Bronx come in many forms. One-story retail strips with long, low parapets. Garages with concrete decks and wide expansion joints. Older warehouses with bowstring trusses and roofs of plank under many layers of asphalt. Each fails in its own way. A garage deck under traffic needs a traffic-rated system; a warehouse roof needs drains sized for a large area; a retail strip needs flashing at every storefront sign bracket and exhaust fan."
+      ]
+    },
+    {
+      "h2": "Restaurants, exhaust and grease",
+      "paragraphs": [
+        "Kitchen exhaust fans throw grease onto the roof. Grease breaks down many membranes, especially rubber, and leaves a slick, soft patch around the fan. A grease containment box or pad under the fan keeps it off the roof, and the area gets a membrane that tolerates it. Coordinating the fan shutdown with the restaurant is part of scheduling; we work around service hours."
+      ]
+    },
+    {
+      "h2": "Working on occupied commercial buildings",
+      "paragraphs": [
+        "Stores stay open, offices keep running, and tenants want to know when the noise starts. We plan the job in sections so only part of the roof is open at once, and each section is dried in at the end of the day. Interior protection goes up under areas where we expect debris or dust through gaps in the deck. Loading through the street side may need a sidewalk shed or a DOT permit, which is arranged before the crane or hoist shows up.",
+        "Rooftop units and gas lines often need a mechanical contractor to disconnect and reset them. We coordinate that so the roof under each unit is not left as an afterthought."
+      ]
+    },
+    {
+      "h2": "Tapered insulation and drainage",
+      "paragraphs": [
+        "Many flat commercial roofs are close to dead level, which means water sits for days. A tapered insulation system sloped toward the drains moves it off. It also adds insulation value, and the energy code may require a certain amount of insulation when a roof is replaced. Your architect or engineer can confirm what applies to your building; we build the taper to their layout or to a manufacturer's taper plan."
+      ]
+    },
+    {
+      "h2": "Paperwork and the people involved",
+      "paragraphs": [
+        "Commercial work usually involves more parties than a house. Property managers, owners' reps, roof consultants, tenants' facility staff. We send the same set of documents to everyone who needs them so nothing gets lost."
+      ],
+      "list": [
+        {
+          "label": "Before work",
+          "text": "Scope, schedule by section, insurance certificates the building requires."
+        },
+        {
+          "label": "During",
+          "text": "Daily notes and photos of each completed section."
+        },
+        {
+          "label": "After",
+          "text": "Closeout photos, material data sheets, and any manufacturer paperwork."
+        }
+      ]
+    },
+    {
+      "h2": "Repair or recover on a large roof",
+      "paragraphs": [
+        "On a roof covering thousands of square feet, the choice is rarely all or nothing. Sections with wet insulation can be cut out and replaced while dry areas stay. A recover over the existing roof is possible only if the code limit on roof layers allows it and the existing roof is dry and attached. An infrared or core survey gives the map for that decision and often saves tearing off roof that still works."
+      ]
+    },
+    {
+      "h2": "Planned maintenance on commercial roofs",
+      "paragraphs": [
+        "Two visits a year, typically spring and fall, catch most problems while they are still small: cleared drains, resealed pitch pockets, loose edge metal refastened, debris from contractors removed. Many commercial roof leaks start after another trade has been on the roof, like an HVAC tech who left screws on the membrane or cut a new line through it. A walk after that kind of work is worth it."
+      ]
+    },
+    {
+      "h2": "Roof access, hatches and ladders on commercial buildings",
+      "paragraphs": [
+        "On a lot of one- and two-story commercial buildings, the only way up is a fixed ladder in a back room or a hatch over a storage closet. Getting materials up that way is slow, so loading usually happens from the street or the rear lot with a hoist or a boom. Tenants lose use of that back room for a day or two while we work through it. We agree on that with the manager before the start date, along with where the dumpster sits and whether parking spaces need to be blocked.",
+        "Hatches themselves wear out. A rusted hatch curb leaks like any other curb, and a hatch with a broken spring is a hazard for whoever opens it next."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Repair or replace?",
+      "answer": "It depends on the membrane's condition, how widespread the leaks are and the insulation below. An inspection with photos answers it."
+    },
+    {
+      "question": "Can tenants stay during a reroof?",
+      "answer": "Yes. Sections are closed every night."
+    },
+    {
+      "question": "Do you do maintenance contracts?",
+      "answer": "Ask about scheduled roof inspections."
+    },
+    {
+      "question": "Can you work with our roof consultant?",
+      "answer": "Yes, we price and build to their spec."
+    },
+    {
+      "question": "How long does a commercial reroof take?",
+      "answer": "It depends on size and weather."
+    },
+    {
+      "question": "Can a restaurant stay open while the roof is replaced?",
+      "answer": "In most cases, yes. We plan sections around service hours, coordinate exhaust fan shutdowns, and dry in each section at the end of the day."
+    },
+    {
+      "question": "Why does the roof around our kitchen fan keep failing?",
+      "answer": "Grease from the exhaust breaks down many roofing materials. A grease containment pad and a resistant membrane in that area usually solve it."
+    },
+    {
+      "question": "Can only part of a commercial roof be replaced?",
+      "answer": "Often. A moisture survey shows which areas are wet. Those can be replaced while dry sections are repaired and kept."
+    },
+    {
+      "question": "Do other trades damage commercial roofs?",
+      "answer": "It happens often. Mechanical and electrical work on the roof can leave cuts and debris. A quick roof check after such work catches the damage early."
+    },
+    {
+      "question": "How do materials get onto a roof with only a hatch?",
+      "answer": "Usually from outside, with a hoist or boom truck from the street or a rear lot. The hatch is used for people, not pallets."
+    }
+  ],
+  "related": [
+    {
+      "text": "Commercial hub",
+      "href": "/services/commercial"
+    },
+    {
+      "text": "Roof replacement",
+      "href": "/services/roofing-services/roof-replacement"
+    },
+    {
+      "text": "Commercial roofing guide",
+      "href": "/blog/commercial-roofing-nyc-guide"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Cool roof and FDNY C of F statements: NYC DOB / FDNY."
+  ]
+}

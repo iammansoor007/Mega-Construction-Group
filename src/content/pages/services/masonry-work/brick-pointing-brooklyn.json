@@ -1,0 +1,158 @@
+{
+  "path": "/services/masonry-work/brick-pointing-brooklyn",
+  "borough": "brooklyn",
+  "parent": {
+    "name": "Masonry",
+    "href": "/services/masonry-work"
+  },
+  "seoTitle": "Brick Pointing Brooklyn NY | Mega Contracting",
+  "metaDescription": "Brick repointing for Brooklyn rowhouses and two-family homes: hand-raked joints, lime-based mortar matched in color, and tooling that follows the original.",
+  "h1": "Brick Pointing in Brooklyn",
+  "primaryKeyword": "brick pointing brooklyn",
+  "intro": "Repointing is the most common masonry job on Brooklyn houses, and the one most often done badly. The work itself is simple to describe: cut out weathered mortar, pack in new. Whether the wall lasts another fifty years or starts shedding brick faces in five comes down to how deep the old joint is cut out, what goes into the mortar and how the joint is tooled.",
+  "blocks": [
+    {
+      "h2": "Why Brooklyn joints wear out",
+      "paragraphs": [
+        "Rows in Crown Heights, Bed-Stuy, Bushwick and Greenpoint were laid with mortar made mostly of lime and sand. Lime mortar is soft and breathable on purpose. It flexes as the wall moves with temperature and lets moisture escape through the joint instead of the brick. Over a century, rain slowly dissolves it from the outside in.",
+        "That is the system working as designed. The mortar is sacrificial, and repointing every several decades is normal upkeep, like a roof."
+      ]
+    },
+    {
+      "h2": "Signs a wall is due",
+      "paragraphs": [
+        "Run a key along a joint. If sand trickles out, or the key sinks in more than a quarter inch, the joint is spent. Other signs: recessed joints that hold shadow, white salt bloom spreading below windowsills, damp plaster inside on the front or rear wall after storms, and bricks you can wiggle near the parapet."
+      ]
+    },
+    {
+      "h2": "The damage hard mortar does",
+      "paragraphs": [
+        "A great many Brooklyn fronts were repointed in the 1960s through the 1990s with gray Portland cement mortar, sometimes smeared wide over the brick edges. Cement mortar is harder and less permeable than old brick. Water that used to leave through the joints now leaves through the brick, carrying salts that crystallize under the surface. The face of the brick pops off and the hard joint stands proud.",
+        "Removing that cement without chipping the brick is the slowest part of many jobs. We cut the center of the joint with a narrow grinder blade, then take out what is left with hand chisels."
+      ]
+    },
+    {
+      "h2": "How deep to rake",
+      "paragraphs": [
+        "Masons generally rake old mortar out at least twice as deep as the joint is wide, a little deeper on soft joints, and never stop short of sound material. On a typical three-eighths-inch Brooklyn joint that means roughly three-quarters of an inch to an inch. Shallow raking leaves a thin skin of new mortar on top of crumbling old mortar, and it falls out in a few winters."
+      ]
+    },
+    {
+      "h2": "Picking the mortar",
+      "paragraphs": [
+        "The rule is that new mortar should be weaker and more vapor-open than the brick. For most Brooklyn rows that points to a lime-rich mix: a Type O, a Type N, or a natural hydraulic lime mortar, chosen after looking at the brick and the original joint. Type S, which is right for some new construction, is usually too hard here.",
+        "Color comes mainly from the sand, with pigment used sparingly. We make sample panels on the wall and let them dry for several days, since wet mortar looks darker than it will cure."
+      ]
+    },
+    {
+      "h2": "Tooling the joint",
+      "paragraphs": [
+        "Original Brooklyn joints come in a few profiles: flush, slightly concave, struck, and on some fancier fronts a thin raised ribbon called tuckpointing. Copying the profile is part of the job. A wide smeared joint on a pressed-brick front ruins the look, and a deep raked joint collects water.",
+        "Mortar is packed in layers of a quarter inch or so, each firmed up before the next, then tooled when it is thumbprint-hard."
+      ]
+    },
+    {
+      "h2": "Curing and weather",
+      "paragraphs": [
+        "Lime mortar cures slowly and needs to stay damp. In hot weather we mist the wall and hang burlap or shade cloth. Below about 40°F, without heat and enclosure, it should not be laid at all. Rain on fresh work washes out lime and stains the brick, so we tarp ahead of storms."
+      ]
+    },
+    {
+      "h2": "Rear walls and lot-line walls",
+      "paragraphs": [
+        "The street front gets admired; the rear wall gets the weather. On many Brooklyn houses the back wall, built from cheaper common brick, is in far worse shape than the front. If your interior back rooms are damp, pointing the rear is likely the better spend. Exposed side walls above a lower neighbor also take a beating and are often overlooked until plaster falls inside."
+      ]
+    },
+    {
+      "h2": "Landmarks approval",
+      "paragraphs": [
+        "In Brooklyn's historic districts, from Brooklyn Heights to Prospect Lefferts Gardens, repointing a visible wall needs a Landmarks permit. Staff typically want to see the mortar color, joint profile and removal method. Rear walls not seen from the street may need only a simpler sign-off, but the application is still filed."
+      ]
+    },
+    {
+      "h2": "Pointing on two-family brick houses",
+      "paragraphs": [
+        "Not every Brooklyn job is a nineteenth-century row. Bensonhurst, Dyker Heights, Midwood, Canarsie and Marine Park are full of brick two-family houses and semi-detached homes from the 1920s through the 1960s. Their brick is harder, their joints are usually a cement-lime mix, and the wear concentrates at chimneys, porch walls and the brick around windows rather than across whole fronts.",
+        "On those houses we often point selectively and pair it with new sills or flashing, since water coming off a failed sill is what wore the joints out in the first place."
+      ]
+    },
+    {
+      "h2": "What a fair repointing estimate shows",
+      "paragraphs": [
+        "Ask any contractor for the square footage of each wall, how deep they will cut, what mortar type and color they propose, how joints will be tooled, what access and protection they are including, and whether damaged brick replacement is priced per unit. If a quote is a single number with none of those, there is no way to compare it with another, and no way to hold anyone to the scope later."
+      ]
+    },
+    {
+      "h2": "Brick Pointing in other boroughs",
+      "links": [
+        {
+          "text": "The Bronx",
+          "href": "/services/masonry-work/brick-pointing-bronx"
+        },
+        {
+          "text": "Manhattan",
+          "href": "/services/masonry-work/brick-pointing-manhattan"
+        },
+        {
+          "text": "Queens",
+          "href": "/services/masonry-work/brick-pointing-queens"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How often does a Brooklyn rowhouse need repointing?",
+      "answer": "Done well with a compatible mortar, a front wall can go many decades. Parapets and exposed tops of walls wear faster and may need attention sooner."
+    },
+    {
+      "question": "Can you point only the bad areas?",
+      "answer": "Yes. Spot repointing is common, and with good color matching it blends in once it weathers. If more than about half the wall is failing, doing the whole elevation is often better value."
+    },
+    {
+      "question": "Can you match the color of my old mortar?",
+      "answer": "Not on day one. We match to dry sample panels, and fresh mortar keeps lightening for weeks. Some difference is normal at first."
+    },
+    {
+      "question": "Why not use a stronger mortar so it lasts longer?",
+      "answer": "Because the brick then becomes the weak point and starts to crack and flake. Mortar is meant to be replaced; brick is not."
+    },
+    {
+      "question": "Do you use grinders?",
+      "answer": "For cutting cement mortar, carefully, then finish by hand. On soft lime joints, hand tools alone are often enough and safer for the brick."
+    },
+    {
+      "question": "What about painted brick?",
+      "answer": "Paint traps moisture and hides the joints. We can strip it with gentle methods so the wall can be assessed, then decide whether it needs repointing."
+    },
+    {
+      "question": "How long does repointing a Brooklyn front take?",
+      "answer": "On a typical three- or four-story row front, a few weeks once the scaffold is up, depending on how hard the old mortar is to remove and how much brick needs replacing. Cement-pointed walls take longer than lime-pointed ones."
+    },
+    {
+      "question": "Do I need scaffolding?",
+      "answer": "For most three- and four-story fronts, yes, either a pipe scaffold or a rented frame scaffold, plus overhead protection where the public walks below."
+    }
+  ],
+  "related": [
+    {
+      "text": "Brick pointing service",
+      "href": "/services/masonry-work/brick-grinding-pointing"
+    },
+    {
+      "text": "When to repoint brick",
+      "href": "/blog/when-to-repoint-brick"
+    },
+    {
+      "text": "Brick replacement",
+      "href": "/services/masonry-work/brick-replacement"
+    },
+    {
+      "text": "All services in Brooklyn",
+      "href": "/locations/brooklyn"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner: add a real brick pointing project in Brooklyn with photos."
+  ]
+}

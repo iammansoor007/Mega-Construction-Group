@@ -1,0 +1,265 @@
+{
+  "path": "/services/violations/rigging",
+  "parent": {
+    "name": "Violations",
+    "href": "/services/violations"
+  },
+  "seoTitle": "Rigging Contractor NYC | Hoisting and Swing Stages",
+  "metaDescription": "Construction rigging in NYC: swing stages, hoisting of equipment and materials, and roof anchors, done under licensed riggers per DOB rules.",
+  "h1": "Rigging for Construction in NYC",
+  "primaryKeyword": "rigging contractor nyc",
+  "intro": "Rigging in NYC construction is hoisting and suspended scaffold work, such as swing stages for facade repairs and lifting materials or equipment, which DOB requires to be done under licensed riggers.",
+  "blocks": [
+    {
+      "h2": "What counts as rigging",
+      "paragraphs": [
+        "On facade and roof jobs, rigging includes hanging swing stages from the roof, setting outrigger beams and tiebacks, and lifting materials, rooftop units or steel with cranes, derricks or hoists. A mistake drops a load or a worker, which is why the city controls who may do it."
+      ]
+    },
+    {
+      "h2": "Rigging on our projects",
+      "list": [
+        {
+          "text": "Swing stages for repointing, sealant and facade repairs on taller buildings."
+        },
+        {
+          "text": "Hoisting roofing materials and debris."
+        },
+        {
+          "text": "Lifting rooftop HVAC units, tanks or steel."
+        },
+        {
+          "text": "Installing and testing roof anchors and davits."
+        }
+      ]
+    },
+    {
+      "h2": "NYC licenses",
+      "paragraphs": [
+        "New York City issues its own:"
+      ],
+      "list": [
+        {
+          "text": "DOB Master Rigger licenses cover hoisting loads above set weights and heights."
+        },
+        {
+          "text": "DOB Special Rigger licenses cover installing suspended scaffolds."
+        },
+        {
+          "text": "Crane operators hold DOB licenses for their crane class."
+        },
+        {
+          "text": "Workers on suspended scaffolds need DOB-recognized training."
+        }
+      ]
+    },
+    {
+      "h2": "Choosing the setup",
+      "paragraphs": [
+        "Swing stages are efficient on tall, straight walls and keep the sidewalk mostly open, but they need sound roof structure or anchors and stop in high wind. Pipe scaffold is steadier for heavy masonry. Small loads ride a hoist or material lift; heavy units may need a mobile crane and a street closure. The plan follows the building, the load and the block."
+      ]
+    },
+    {
+      "h2": "Rigging sequence",
+      "steps": [
+        {
+          "label": "Roof survey.",
+          "text": "Structure, anchors, parapets and street conditions."
+        },
+        {
+          "label": "Plan.",
+          "text": "Rigging plan, engineered where required."
+        },
+        {
+          "label": "Permits.",
+          "text": "DOB, plus DOT for crane placement or closures."
+        },
+        {
+          "label": "Rig.",
+          "text": "Licensed rigger installs and supervises."
+        },
+        {
+          "label": "Remove.",
+          "text": "Daily checks, then removal and roof patching at anchor points."
+        }
+      ]
+    },
+    {
+      "h2": "DOB, DOT and LPC",
+      "paragraphs": [
+        "DOB licenses riggers and enforces suspended scaffold and hoisting rules. DOT permits crane placement and street or sidewalk closures. On landmarks, permanent roof anchors visible from the street need LPC approval."
+      ]
+    },
+    {
+      "h2": "Roof checks before hanging a stage",
+      "paragraphs": [
+        "A swing stage puts concentrated loads on the roof through outrigger beams and counterweights, or on permanent davits and anchors. Before rigging, the roof structure, parapet strength and membrane are checked. Counterweights sit on protective pads so insulation and membranes are not crushed. Tiebacks attach to structural members or engineered anchors, never to vent pipes or railings. Old parapets, often the reason for the work in the first place, are not used for support unless an engineer approves. After the job, any roof penetrations from temporary anchors are flashed by a roofer.",
+        "Wind governs the schedule. Stages come down or are secured when gusts pick up, and work pauses in storms."
+      ]
+    },
+    {
+      "h2": "Hoisting on tight city sites",
+      "list": [
+        {
+          "text": "Material hoists mounted on scaffolds for brick and mortar."
+        },
+        {
+          "text": "Rooftop davits for smaller loads."
+        },
+        {
+          "text": "Mobile cranes on the street for heavy units, with DOT permits."
+        },
+        {
+          "text": "Hand-carrying when nothing else fits, which affects cost and schedule."
+        }
+      ]
+    },
+    {
+      "h2": "Permanent davits and anchors on taller buildings",
+      "paragraphs": [
+        "Buildings that need regular facade work or window washing often have permanent roof anchors or davit bases. They save time and money on each job because temporary outriggers and counterweights do not have to be hauled up. Permanent anchors need periodic inspection and load testing by qualified people, and records kept by the owner. When adding anchors during a roof replacement, they can be installed with proper flashing at a lower cost than adding them later."
+      ]
+    },
+    {
+      "h2": "Swing stage work in practice",
+      "paragraphs": [
+        "A typical swing stage job on a 10- to 20-story apartment building involves setting outriggers on the roof, attaching wire ropes, and lowering the stage to the street. Each drop covers a vertical strip of the facade. The crew works top to bottom, then the rig is moved to the next drop. Weather, wind and window access in apartments all affect productivity. Tenants are told when the stage will pass their windows."
+      ]
+    },
+    {
+      "h2": "Safety elements on every suspended scaffold",
+      "list": [
+        {
+          "text": "Independent lifelines for each worker."
+        },
+        {
+          "text": "Tiebacks to structural anchors."
+        },
+        {
+          "text": "Daily inspection before use."
+        },
+        {
+          "text": "Guardrails and toe boards on the platform."
+        }
+      ]
+    },
+    {
+      "h2": "Coordinating with the roof",
+      "paragraphs": [
+        "Before rigging, roofs are protected with pads and boards. After the job, any damage is repaired so the roof warranty and watertightness are not compromised."
+      ]
+    },
+    {
+      "h2": "Crane picks for rooftop equipment",
+      "paragraphs": [
+        "Replacing a rooftop HVAC unit or water tank on a mid-rise often means a crane on the street for one day. The pick is planned weeks ahead: crane size chosen for the load and reach, street closure permits from DOT, and sometimes weekend or early-morning scheduling. The roof is prepared to receive the unit, with dunnage or curbs ready. The old unit comes down first. Weather can force postponement, so a backup date is useful.",
+        "Smaller loads may go up by a rooftop hoist or davit, avoiding a crane and street closure."
+      ]
+    },
+    {
+      "h2": "Responsibility and paperwork",
+      "paragraphs": [
+        "Rigging permits and licenses are tied to the licensed rigger. Owners should keep copies of permits, the rigger's license information and insurance certificates in project files."
+      ]
+    },
+    {
+      "h2": "Rigging on landmarked and decorative roofs",
+      "paragraphs": [
+        "Older buildings may have ornamental cornices, balustrades and copper roofs that cannot take outrigger loads or anchors. Rigging plans route loads to structure behind them, use protective padding, and avoid drilling into decorative elements. On landmarks, anchor locations may need LPC review. Planning for this early prevents damage that is expensive to repair."
+      ]
+    },
+    {
+      "h2": "When rigging is not the answer",
+      "paragraphs": [
+        "On low buildings, a boom lift or pipe scaffold is often simpler than a suspended stage. Choosing the method that fits the job saves money and risk."
+      ]
+    },
+    {
+      "h2": "Insurance for rigging work",
+      "paragraphs": [
+        "Rigging and suspended scaffold work carry specific insurance requirements. Owners and managers should request certificates naming them as additional insureds and confirm coverage limits with their own broker before work begins."
+      ]
+    },
+    {
+      "h2": "Rigging cost drivers",
+      "paragraphs": [
+        "Building height, roof condition, number of drops, load weight, crane needs, street permits, duration and engineering."
+      ]
+    },
+    {
+      "h2": "Our role",
+      "paragraphs": [
+        "We plan the work and coordinate it with licensed riggers. Ask to see the rigger's DOB license for your job."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do you hold a rigging license?",
+      "answer": "Rigging is done under a DOB-licensed rigger for each job; ask for the license number."
+    },
+    {
+      "question": "What is a swing stage?",
+      "answer": "A suspended platform hung on cables from the roof and moved up and down the facade."
+    },
+    {
+      "question": "Can my roof hold a swing stage?",
+      "answer": "Depends on the roof and parapet; an engineer checks anchors and outriggers."
+    },
+    {
+      "question": "Does a crane need a street permit?",
+      "answer": "Usually from DOT, sometimes with off-hour limits."
+    },
+    {
+      "question": "Are roof anchors permanent?",
+      "answer": "They can be, and they make future facade work easier."
+    },
+    {
+      "question": "Swing stage or pipe scaffold?",
+      "answer": "Swing stage for tall walls and lighter tasks; pipe scaffold for heavy, long work."
+    },
+    {
+      "question": "What happens to the roof afterward?",
+      "answer": "Anchor points and any equipment damage are repaired and flashed."
+    },
+    {
+      "question": "How many drops does a facade need?",
+      "answer": "It depends on width and stage length; we plan drops during the roof survey."
+    },
+    {
+      "question": "Can tenants open windows during swing stage work?",
+      "answer": "They are asked to keep windows closed when the stage is at their floor."
+    },
+    {
+      "question": "What is the difference between a rigger and a scaffold erector?",
+      "answer": "In NYC terms, licensed riggers handle hoisting and suspended scaffold installation under DOB licenses. Supported scaffolds are erected by trained crews under the scaffold permit holder. Many jobs involve both."
+    },
+    {
+      "question": "Can a swing stage be used in winter?",
+      "answer": "Yes, within wind and temperature limits; masonry and sealant work on the stage still needs suitable weather."
+    }
+  ],
+  "related": [
+    {
+      "text": "Pipe scaffolding",
+      "href": "/services/violations/pipe-scaffolding"
+    },
+    {
+      "text": "Sidewalk sheds",
+      "href": "/services/violations/sidewalk-sheds"
+    },
+    {
+      "text": "Commercial masonry",
+      "href": "/services/masonry-work/commercial-masonry"
+    },
+    {
+      "text": "Commercial roofing guide",
+      "href": "/blog/commercial-roofing-nyc-guide"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "Owner must confirm which licensed rigger performs work; company should not imply it holds a Master or Special Rigger license unless true.",
+    "License categories and thresholds per DOB."
+  ]
+}

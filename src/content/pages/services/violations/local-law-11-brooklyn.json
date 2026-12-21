@@ -1,0 +1,156 @@
+{
+  "path": "/services/violations/local-law-11-brooklyn",
+  "borough": "brooklyn",
+  "parent": {
+    "name": "Violations",
+    "href": "/services/violations"
+  },
+  "seoTitle": "Local Law 11 Repairs Brooklyn NY | Mega Contracting",
+  "metaDescription": "Local Law 11 repairs in Brooklyn for Downtown, Brooklyn Heights, Eastern Parkway and Ocean Parkway buildings: brick, lintels, parapets, sheds.",
+  "h1": "Local Law 11 Repairs in Brooklyn",
+  "primaryKeyword": "local law 11 brooklyn",
+  "intro": "Brooklyn's FISP buildings cluster in a few places: the prewar towers of Brooklyn Heights and Downtown, the elevator buildings along Eastern Parkway, Ocean Avenue and Ocean Parkway, the big apartment blocks of Flatbush and Prospect Lefferts Gardens, and newer towers rising along the waterfront. Each type fails in its own way. We repair what the building's QEWI reports, and we try to do it once.",
+  "blocks": [
+    {
+      "h2": "The inspection and our role",
+      "paragraphs": [
+        "Buildings taller than six stories in Brooklyn fall under the Facade Inspection and Safety Program. A Qualified Exterior Wall Inspector inspects, classes conditions as Safe, SWARMP or Unsafe and files with DOB. We are the contractor who fixes the items. If you want the rules explained start to finish, read our Local Law 11 guide first; the link sits at the bottom of this page."
+      ]
+    },
+    {
+      "h2": "A note on timing",
+      "paragraphs": [
+        "Under Local Law 49 of 2025, DOB gets authority to set the cycle length by rule, between six and twelve years, effective October 1, 2026. Ask your QEWI or check DOB for your building's current window before planning around an old date."
+      ]
+    },
+    {
+      "h2": "Prewar brick on Eastern Parkway and Ocean Avenue",
+      "paragraphs": [
+        "Six- to sixteen-story brick buildings from the 1920s and 1930s line Eastern Parkway, Ocean Avenue and the Flatbush blocks around Prospect Park. Common findings: open mortar joints at upper floors and parapets, rusted steel lintels pushing out brick, cracked stone sills and loose decorative brick or cast stone at the top. Repointing, lintel replacement and rebuilding parapets are the bread and butter of these scopes.",
+        "Many of these buildings also have fire escapes bolted to the facade. Corroded brackets and anchors where the steel enters the brick show up in reports, and repairs there mix masonry and ironwork: the brick around the anchor is opened, the anchor is replaced or reset, and the opening is rebuilt and pointed."
+      ]
+    },
+    {
+      "h2": "Brooklyn Heights and Downtown",
+      "paragraphs": [
+        "Brooklyn Heights is a historic district with prewar hotels and apartment buildings, many with terra cotta or stone trim. Downtown mixes older office buildings converted to apartments with postwar and recent towers. On landmarked buildings, materials and methods may need LPC approval, so the owner's architect usually prepares submissions before we start replacement work."
+      ]
+    },
+    {
+      "h2": "Postwar brick and shelf angles",
+      "paragraphs": [
+        "Postwar buildings along Ocean Parkway, in Bay Ridge and Sheepshead Bay are often brick veneer on a frame, with steel shelf angles at the floor lines. When the angle rusts or the wall lacks soft joints, the brick bulges or cracks horizontally at each floor. Repairs need brick removal, steel treatment or replacement, flashing, a sealant joint and new brick.",
+        "Owners sometimes ask whether sealing the cracks will do. It will not: the steel keeps rusting and the brick keeps moving. The work happens floor by floor along each affected elevation, and shoring keeps the brick above supported while the angle is exposed."
+      ]
+    },
+    {
+      "h2": "Newer towers",
+      "paragraphs": [
+        "Towers built in the last two decades in Downtown, Williamsburg and Greenpoint have their own issues: failed sealant at curtain-wall and panel joints, window perimeter leaks and balcony rail connections. These are usually sealant and hardware repairs rather than masonry, done from swing stages or rope access where allowed.",
+        "Sealant joints usually have a service life far shorter than the building itself, so on a tower that is fifteen or twenty years old, the joints may simply be at the end of their life rather than defective. Full removal and replacement of the sealant on a drop is often cheaper over time than patching it joint by joint."
+      ]
+    },
+    {
+      "h2": "Sheds and urgency",
+      "paragraphs": [
+        "An Unsafe finding requires immediate public protection, typically a sidewalk shed or fence, and repairs within the timeframe DOB sets. Sheds are put up by licensed shed contractors with DOB permits, which we coordinate. Owners pay for every month a shed stands, which is reason enough to get Unsafe items repaired quickly and documented.",
+        "On commercial blocks, sheds also hide storefronts, which makes ground-floor tenants anxious to see them gone."
+      ]
+    },
+    {
+      "h2": "Planning SWARMP work",
+      "paragraphs": [
+        "SWARMP findings buy a building time, though the clock runs out at the next cycle. They make good companions to Unsafe repairs because the access equipment is already up. We price them as separate line items so the owner can decide what to do now and what can wait.",
+        "A few small items, such as a cracked sill, can often be done from the same rig in an afternoon."
+      ]
+    },
+    {
+      "h2": "Rent-stabilized buildings",
+      "paragraphs": [
+        "Many Brooklyn FISP buildings are rent-stabilized rentals. Facade work means removing through-wall air conditioners, accessing windows and coordinating with tenants. We schedule by elevation and floor, and management sends notices in advance.",
+        "HPD violations for leaks in these same buildings often trace to the facade conditions the QEWI listed. Fixing the wall closes both problems, and we document the repair in a way management can use for each."
+      ]
+    },
+    {
+      "h2": "What a proposal from us includes",
+      "paragraphs": [
+        "We read the QEWI's report and drawings, walk the building, and price each condition by location with the access method noted: scaffold, swing stage, pipe scaffold or rig. That lets owners compare bids item by item and lets the QEWI check that each condition has a fix.",
+        "We also flag items in the report that we think need a closer look once the scaffold is up, since conditions found up close are sometimes worse than they appeared from the inspection drop. Any change in scope goes to the QEWI and the owner before work proceeds."
+      ]
+    },
+    {
+      "h2": "Access and neighbors",
+      "paragraphs": [
+        "Brooklyn FISP buildings often sit tight against lower neighbors, so a rig or scaffold may need to land on or hang over someone else's roof. That calls for an access agreement, protection of the neighbor's roof and sometimes a license from the neighbor before DOB issues permits. Early contact with adjoining owners saves weeks. On wide avenues, a pipe scaffold may be more practical than swing stages; on deep rear courtyards, a hanging rig from the roof is usually the answer."
+      ]
+    },
+    {
+      "h2": "Local Law 11 Repairs in other boroughs",
+      "links": [
+        {
+          "text": "The Bronx",
+          "href": "/services/violations/local-law-11-bronx"
+        },
+        {
+          "text": "Manhattan",
+          "href": "/services/violations/local-law-11-manhattan"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which Brooklyn buildings are under FISP?",
+      "answer": "Every building above six stories. Look the address up in DOB's system or ask your inspector for its sub-cycle."
+    },
+    {
+      "question": "Do you file the FISP report?",
+      "answer": "No. The QEWI files. We repair and give the QEWI what they need to verify the work."
+    },
+    {
+      "question": "Do repairs in Brooklyn Heights need landmarks approval?",
+      "answer": "Exterior work in historic districts often needs LPC approval, typically filed by the owner's architect."
+    },
+    {
+      "question": "How do I know my building's next filing date?",
+      "answer": "Check with DOB and your QEWI. Local Law 49 of 2025 lets DOB set the interval by rule within six to twelve years starting October 1, 2026."
+    },
+    {
+      "question": "Can you work with tenants in place?",
+      "answer": "Yes. Most of our FISP work is in occupied buildings, phased by floor with notice through management."
+    },
+    {
+      "question": "Who puts up the sidewalk shed?",
+      "answer": "A permitted shed firm builds it; we schedule around it and aim our Unsafe repairs at getting it removed early."
+    },
+    {
+      "question": "Do you repair balconies on Brooklyn buildings?",
+      "answer": "Yes. Spalled concrete balcony slabs and loose railing posts are common FISP items, and we repair them to the QEWI's specifications."
+    },
+    {
+      "question": "What happens to our air conditioners during facade work?",
+      "answer": "Through-wall and window units in work areas usually have to come out temporarily. Management arranges it with tenants, and we reinstall or reseal sleeves as part of the scope where agreed."
+    }
+  ],
+  "related": [
+    {
+      "text": "Local Law 11 guide",
+      "href": "/blog/local-law-11-nyc-fisp-guide"
+    },
+    {
+      "text": "Sidewalk sheds",
+      "href": "/services/violations/sidewalk-sheds"
+    },
+    {
+      "text": "Local Law 11 repairs",
+      "href": "/services/violations/local-law-11"
+    },
+    {
+      "text": "All services in Brooklyn",
+      "href": "/locations/brooklyn"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner: add a real local law 11 repairs project in Brooklyn with photos."
+  ]
+}

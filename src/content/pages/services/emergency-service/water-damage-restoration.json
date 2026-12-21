@@ -1,0 +1,313 @@
+{
+  "path": "/services/emergency-service/water-damage-restoration",
+  "parent": {
+    "name": "Emergency Services",
+    "href": "/services/emergency-service"
+  },
+  "seoTitle": "Water Damage Repair NYC | Leaks, Floods, Rebuilds",
+  "metaDescription": "Water damage repair in NYC: stopping the source, removing wet materials and rebuilding walls, ceilings and floors after leaks and floods.",
+  "h1": "Water Damage Repair in NYC",
+  "primaryKeyword": "water damage restoration nyc",
+  "intro": "Water damage is fixed in the right order: stop the source, dry out, remove what cannot be saved, then rebuild. We handle the source repair and the rebuild.",
+  "blocks": [
+    {
+      "h2": "Order of work",
+      "steps": [
+        {
+          "text": "Find and stop the source: roof, wall, plumbing or flooding."
+        },
+        {
+          "text": "Dry out; remove wet drywall, insulation and flooring."
+        },
+        {
+          "text": "Check for mold."
+        },
+        {
+          "text": "Rebuild and refinish."
+        }
+      ]
+    },
+    {
+      "h2": "Documentation",
+      "paragraphs": [
+        "Photos and written scopes for insurance claims."
+      ]
+    },
+    {
+      "h2": "Where water damage starts in city buildings",
+      "list": [
+        {
+          "text": "A washing machine hose bursting in the apartment upstairs."
+        },
+        {
+          "text": "Roof drains blocked by leaves during a summer cloudburst."
+        },
+        {
+          "text": "Cellar flooding when sewers back up in a heavy storm."
+        },
+        {
+          "text": "Radiator valves and steam risers leaking once the heat comes on."
+        },
+        {
+          "text": "Wind-driven rain entering at window heads and parapets."
+        }
+      ]
+    },
+    {
+      "h2": "Dry it or tear it out",
+      "paragraphs": [
+        "Plaster on wood lath can sometimes dry and stay if work starts quickly. Drywall that has wicked water usually gets cut out above the wet line. Hardwood can cup and then settle back with controlled drying, or it may need replacing. Insulation in exterior walls holds water and comes out. Moisture meter readings guide the choices so dry material is not torn out for nothing."
+      ]
+    },
+    {
+      "h2": "Mold rules for apartment buildings",
+      "paragraphs": [
+        "In buildings with 10 or more units, NYC law requires mold over a set area to be assessed and remediated by licensed professionals, and landlords must correct the moisture source. Smaller jobs still need the cause fixed first, affected material removed under containment, and surfaces dried before they are closed up."
+      ]
+    },
+    {
+      "h2": "Rebuild after the water stops",
+      "steps": [
+        {
+          "text": "Stop the source and photograph everything for the insurer."
+        },
+        {
+          "text": "Remove saturated materials and set fans and dehumidifiers."
+        },
+        {
+          "text": "Check for mold and remediate where needed."
+        },
+        {
+          "text": "Rebuild walls, ceilings and floors once readings are dry."
+        },
+        {
+          "text": "Prime, paint and finish."
+        }
+      ]
+    },
+    {
+      "h2": "Leak and repair pages",
+      "links": [
+        {
+          "text": "Leak detection",
+          "href": "/services/waterproofing/leak-detection"
+        },
+        {
+          "text": "Drywall",
+          "href": "/services/painting/drywall"
+        },
+        {
+          "text": "Fire damage restoration",
+          "href": "/services/emergency-service/fire-damage-restoration"
+        },
+        {
+          "text": "Why is my wall leaking?",
+          "href": "/blog/why-is-my-wall-leaking"
+        }
+      ]
+    },
+    {
+      "h2": "Finding the source",
+      "paragraphs": [
+        "Water travels. A stain on a ceiling may come from a pipe two rooms away or a roof leak several floors up. We trace the source before repairing finishes, because fixing a ceiling without stopping the leak just means fixing it again."
+      ]
+    },
+    {
+      "h2": "Typical water damage items",
+      "list": [
+        {
+          "label": "Ceilings",
+          "text": "Plaster and drywall."
+        },
+        {
+          "label": "Walls",
+          "text": "Wet insulation and drywall."
+        },
+        {
+          "label": "Floors",
+          "text": "Wood floors and subfloors."
+        },
+        {
+          "label": "Cabinets",
+          "text": "Kitchen and bath cabinets."
+        },
+        {
+          "label": "Electrical",
+          "text": "Wet wiring and devices."
+        }
+      ]
+    },
+    {
+      "h2": "Drying",
+      "paragraphs": [
+        "Materials have to dry before they are closed up. We use moisture meters to check, and fans and dehumidifiers to speed drying. Closing up wet material can lead to mold."
+      ]
+    },
+    {
+      "h2": "Common sources in NYC buildings",
+      "paragraphs": [
+        "Frozen pipes in January, overflowing tubs, burst washing-machine hoses, roof leaks and backed-up drains are the usual suspects. In apartment buildings, one unit's leak often damages several below it. Pinning down the source matters both for the repair and for the insurance claim."
+      ]
+    },
+    {
+      "h2": "Steps after a leak",
+      "list": [
+        {
+          "label": "Stop",
+          "text": "Shut the water or fix the leak."
+        },
+        {
+          "label": "Remove",
+          "text": "Standing water and soaked material."
+        },
+        {
+          "label": "Dry",
+          "text": "Fans and dehumidifiers."
+        },
+        {
+          "label": "Check",
+          "text": "Moisture readings before closing up."
+        },
+        {
+          "label": "Rebuild",
+          "text": "Walls, ceilings, floors."
+        }
+      ]
+    },
+    {
+      "h2": "Mold",
+      "paragraphs": [
+        "Material that stays wet can start growing mold within days. Fast drying and pulling out wet porous material help prevent it. Larger mold problems in multifamily buildings may fall under city rules on assessment and remediation by licensed professionals."
+      ]
+    },
+    {
+      "h2": "Ceilings after a leak",
+      "paragraphs": [
+        "Wet plaster ceilings sag and can fall. If one is bulging, stay out from under it. We open it to let the water out and take down loose material, then repair once everything is dry."
+      ]
+    },
+    {
+      "h2": "Insurance",
+      "paragraphs": [
+        "Many policies cover sudden water damage but not slow, long-running leaks. We document the damage and its source for the claim."
+      ]
+    },
+    {
+      "h2": "Upstairs, downstairs and who pays",
+      "paragraphs": [
+        "In a co-op or condo, a leak from one unit into another raises the question of who pays. It depends on where the leak started, what the proprietary lease or bylaws say, and each owner's insurance. A pipe inside your wall may be your responsibility; a riser may be the building's. We document the source and the damage so the insurers and the managing agent can sort it out."
+      ]
+    },
+    {
+      "h2": "Basements and garden floors",
+      "paragraphs": [
+        "Basements flood from heavy rain, sewer backups or groundwater. The fix depends on the source: backwater valves for sewer backups, drains and sump pumps for groundwater, regrading and leader extensions for surface water. Finishes in basements should be chosen to survive getting wet, since it may happen again."
+      ]
+    },
+    {
+      "h2": "What to do in the first hour",
+      "list": [
+        {
+          "label": "Shut the water",
+          "text": "Find the valve for the fixture or the apartment."
+        },
+        {
+          "label": "Cut power",
+          "text": "To wet areas, if it is safe."
+        },
+        {
+          "label": "Call the super",
+          "text": "In an apartment, so the building can act."
+        },
+        {
+          "label": "Photograph",
+          "text": "Before cleanup starts."
+        }
+      ]
+    },
+    {
+      "h2": "What can be saved",
+      "paragraphs": [
+        "Plaster on wood lath often survives a leak if it is dried and still bonded; plaster on metal lath may rust from inside. Drywall that got soaked usually gets cut out to a line above the wet mark. Hardwood floors can flatten after drying, though some boards stay cupped and need sanding or replacing. Cabinets made of particleboard swell and rarely recover. Insulation inside walls stays wet for a long time and is usually removed."
+      ]
+    },
+    {
+      "h2": "Preventing the next leak",
+      "paragraphs": [
+        "After the repair, it is worth looking at what caused it. Braided hoses on washers, leak sensors under sinks, insulated pipes on exterior walls and a check of the roof drains each fall prevent a lot of repeat calls. In co-ops, the building may require shutoff valves or sensors after a leak."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How quickly should water damage be addressed?",
+      "answer": "As soon as possible; wet materials can start growing mold within a few days."
+    },
+    {
+      "question": "Does insurance cover water damage?",
+      "answer": "Sudden events like burst pipes often are; slow leaks and flooding may not be. Your policy decides."
+    },
+    {
+      "question": "Who pays when the water came from upstairs?",
+      "answer": "It depends on the cause, the lease or bylaws and the insurance policies involved."
+    },
+    {
+      "question": "Can wet plaster be saved?",
+      "answer": "Sometimes, if it is still keyed to the lath and dries quickly."
+    },
+    {
+      "question": "How long does drying take?",
+      "answer": "Several days of fans and dehumidifiers is typical, confirmed by meter readings."
+    },
+    {
+      "question": "What about a sewage backup?",
+      "answer": "Contaminated porous materials are removed and surfaces disinfected before rebuilding."
+    },
+    {
+      "question": "Can wood floors be saved after a leak?",
+      "answer": "Sometimes, if dried quickly. Cupped boards may flatten as they dry."
+    },
+    {
+      "question": "Do you fix the leak too?",
+      "answer": "We fix building leaks within our trades and coordinate plumbers for pipe repairs."
+    },
+    {
+      "question": "Should I file an insurance claim?",
+      "answer": "That depends on your policy and the damage. We provide documentation for your claim."
+    },
+    {
+      "question": "How do you know when walls are dry?",
+      "answer": "Moisture meters compare readings against dry areas of the same material. We close up only when readings are back to normal."
+    },
+    {
+      "question": "Can water damage affect electrical wiring?",
+      "answer": "Yes. Wet wiring and devices should be checked by an electrician before power is restored."
+    },
+    {
+      "question": "Can I stay in my apartment during drying?",
+      "answer": "Usually, yes, though fans and dehumidifiers are noisy. If a ceiling is unsafe or there is sewage involved, staying out of that area is wiser."
+    },
+    {
+      "question": "Do you work with mold remediation companies?",
+      "answer": "Yes. When mold growth is beyond what normal cleanup handles, a licensed assessor and remediator take over that part, and we rebuild after they clear the area."
+    },
+    {
+      "question": "Should I wait for the adjuster before removing wet material?",
+      "answer": "Take thorough photos and call the insurer first, but do not let wet drywall or carpet sit for days. Most policies expect owners to limit further damage. Keep a sample of removed material if the adjuster asks."
+    }
+  ],
+  "related": [
+    {
+      "text": "Leak detection",
+      "href": "/services/waterproofing/leak-detection"
+    },
+    {
+      "text": "Water damage guide",
+      "href": "/blog/water-damage-restoration-bronx"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "NYC Local Law 61 of 2018 mold thresholds (10+ units, 10 sq ft): confirm with DOHMH."
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "path": "/services/home-renovation/carpentry",
+  "parent": {
+    "name": "Home Renovation",
+    "href": "/services/home-renovation"
+  },
+  "seoTitle": "Carpentry NYC | Trim, Doors, Built-ins and Framing",
+  "metaDescription": "Carpentry in NYC apartments and houses: framing, doors, trim and moldings, built-ins, closets and repairs fitted to older out-of-square walls.",
+  "h1": "Carpentry in NYC",
+  "primaryKeyword": "carpentry nyc",
+  "intro": "From framing walls to installing doors, trim and built-ins, our carpentry is done to fit older, out-of-square NYC buildings.",
+  "blocks": [
+    {
+      "h2": "Services",
+      "list": [
+        {
+          "text": "Interior framing."
+        },
+        {
+          "text": "Doors and hardware."
+        },
+        {
+          "text": "Trim, moldings and casings, including matching prewar profiles."
+        },
+        {
+          "text": "Built-in shelving and closets."
+        }
+      ]
+    },
+    {
+      "h2": "Carpentry work in older buildings",
+      "list": [
+        {
+          "text": "Doors that bind because the building has settled."
+        },
+        {
+          "text": "Missing baseboard or crown in renovated rooms."
+        },
+        {
+          "text": "Window casings damaged by radiator heat and leaks."
+        },
+        {
+          "text": "Closets that waste space with a single rod and shelf."
+        },
+        {
+          "text": "Stair treads and handrails loose in a rowhouse."
+        }
+      ]
+    },
+    {
+      "h2": "Fitting to old walls",
+      "paragraphs": [
+        "Walls in prewar apartments and brownstones are rarely plumb, and floors rarely level. Trim and built-ins are scribed to the wall so there are no gaps, and doors are planed or reframed so they close properly. Plaster walls need different fasteners and anchoring than drywall."
+      ]
+    },
+    {
+      "h2": "Built-ins and storage",
+      "paragraphs": [
+        "Built-in bookshelves, window seats, closet systems and radiator covers make use of awkward corners. Radiator covers need ventilation so the heat gets out. Built-ins are built in the shop or on site from plywood and hardwood, then painted or stained."
+      ]
+    },
+    {
+      "h2": "A carpentry job",
+      "steps": [
+        {
+          "text": "Measure and confirm design."
+        },
+        {
+          "text": "Build or order materials."
+        },
+        {
+          "text": "Install, scribe and fasten."
+        },
+        {
+          "text": "Fill, sand and prepare for paint or finish."
+        }
+      ]
+    },
+    {
+      "h2": "What affects price",
+      "paragraphs": [
+        "Size, materials, custom milling, finish and the condition of walls and floors."
+      ]
+    },
+    {
+      "h2": "Related pages",
+      "links": [
+        {
+          "text": "Home renovation",
+          "href": "/services/home-renovation"
+        },
+        {
+          "text": "Flooring",
+          "href": "/services/home-renovation/flooring"
+        },
+        {
+          "text": "Cabinet painting",
+          "href": "/services/painting/cabinet-painting"
+        }
+      ]
+    },
+    {
+      "h2": "Doors in older buildings",
+      "paragraphs": [
+        "Prewar apartment doors are often solid wood panels, heavy and well made, but buildings settle and the doors stop closing. Rather than replace them, we reset hinges, shim jambs, plane the top or latch edge, and move strikes. Fire-rated entrance doors to apartments must stay self-closing and rated, so changes to them follow building rules and code. Interior doors that are beyond saving can be matched with new solid-core doors with similar panel layouts."
+      ]
+    },
+    {
+      "h2": "Trim and moldings",
+      "paragraphs": [
+        "Baseboards in a 1920s apartment may be eight or ten inches tall with a cap molding; new stock is usually much smaller. Matching means stacking stock profiles or having a millwork shop cut knives to copy an original piece. Casings around windows and doors, picture rails and chair rails follow the same approach. Painted trim can be pine or poplar; stained trim needs the right species."
+      ]
+    },
+    {
+      "h2": "Stairs",
+      "paragraphs": [
+        "In rowhouses and two-family houses, interior stairs loosen over time: treads creak, balusters wobble, and the newel post moves. Treads are refastened from below where accessible, balusters re-glued or replaced, and newels anchored with hidden bolts. Code applies when stairs are rebuilt, so headroom, riser height and handrail details are checked."
+      ]
+    },
+    {
+      "h2": "Framing during renovations",
+      "paragraphs": [
+        "Carpentry also covers the framing behind walls: new partitions, soffits for ductwork, blocking for cabinets and grab bars, and furring out uneven walls. Steel studs are common in apartment buildings where combustible framing is limited; wood is typical in houses."
+      ]
+    },
+    {
+      "h2": "Wood that has been in the building for a century",
+      "paragraphs": [
+        "Lumber in a prewar house was cut to different sizes than what the yard sells now. A 2x10 joist from 1910 can actually measure two by ten inches, while a new one is an inch and a half by nine and a quarter. When we sister a joist or patch a stud wall, we shim or rip new stock so it lines up with the old faces. Otherwise the plaster or drywall that goes over it will show a ridge.",
+        "Old-growth wood is also harder and denser than most of what is sold today. Screws snap if they are driven without a pilot hole, and old trim splits when it is pried off carelessly. When we remove casings or baseboard to reuse them, we number the back of each piece, pull the nails through from the back with nippers, and stack them flat so they do not warp before reinstalling."
+      ]
+    },
+    {
+      "h2": "Carpentry that comes up inside co-op and condo apartments",
+      "list": [
+        {
+          "label": "Closet rebuilds",
+          "text": "Turning a shallow coat closet into usable storage with a proper rod, shelf and a solid-core door."
+        },
+        {
+          "label": "Pocket doors",
+          "text": "Useful in tight hallways, but they need a framed pocket inside the wall, which means opening the wall and checking for pipes and wires first."
+        },
+        {
+          "label": "Window seats and stools",
+          "text": "Rebuilding the interior window stool and apron after new windows go in, sized to the new frame depth."
+        },
+        {
+          "label": "Kitchen filler and scribe work",
+          "text": "Cabinets rarely meet an old wall cleanly; scribed fillers and end panels close the gap."
+        },
+        {
+          "label": "Bookshelves in alcoves",
+          "text": "Prewar living rooms often have alcoves beside a chimney breast that suit fixed shelving."
+        }
+      ]
+    },
+    {
+      "h2": "Finish carpentry and the order of trades",
+      "paragraphs": [
+        "Finish carpentry comes late, after the drywall is taped and primed and after the floor is down, because base and casings sit on and against those surfaces. Installing base before the floor means either a gap later or cutting the base in place. We like the painter to prime trim before it goes up and touch up nail holes and caulk joints after, which gives a cleaner result than painting raw wood on the wall.",
+        "Doors are hung once the floor height is fixed, so the bottom clearance is right for any rug or saddle. In buildings with fire-rated apartment entry doors, the entry door is a separate matter; changing it usually needs a rated assembly and the building's approval."
+      ]
+    },
+    {
+      "h2": "Hardware is part of the carpentry",
+      "paragraphs": [
+        "Old doors often have mortise locks set deep into the stile, and a modern tubular latch will not drop into that pocket. We rebuild the old mortise lock, fit a new mortise set, or fill the cavity with a glued block and bore for a new latch. Heavy solid doors get at least one longer hinge screw that bites the stud behind the jamb, which stops the slow sag that makes a door rub at the top corner."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you match old moldings?",
+      "answer": "Often, with stock profiles or custom-milled pieces."
+    },
+    {
+      "question": "Can you fix a door that sticks?",
+      "answer": "Yes, by adjusting hinges, planing or reframing."
+    },
+    {
+      "question": "Do you build radiator covers?",
+      "answer": "Yes, with vents for heat."
+    },
+    {
+      "question": "Can prewar moldings be reproduced?",
+      "answer": "Yes, by matching stock profiles or milling custom knives."
+    },
+    {
+      "question": "Do you do structural framing?",
+      "answer": "Yes, with an engineer's design where needed."
+    },
+    {
+      "question": "Can built-ins be painted on site?",
+      "answer": "Yes, or finished in the shop."
+    },
+    {
+      "question": "Can a squeaky floor be fixed?",
+      "answer": "Usually, by screwing the boards to the joists from above or below, or shimming gaps."
+    },
+    {
+      "question": "Do you build closets?",
+      "answer": "Yes, from framing a new closet to fitting shelving and rods."
+    },
+    {
+      "question": "Can old doors be stripped and refinished?",
+      "answer": "Yes, though old paint may contain lead and needs lead-safe stripping."
+    },
+    {
+      "question": "Can you reuse my original baseboard and door casings?",
+      "answer": "In most cases, yes. We remove them carefully, label the pieces, and reinstall after the walls and floors are done. Split or missing sections can be patched with new wood milled to the same profile."
+    },
+    {
+      "question": "Do you build custom shelving on site or in a shop?",
+      "answer": "Simple shelving and built-ins are often built on site so they can be fitted to the walls. Larger cabinetry with drawers and doors is usually better built in a shop and installed. We decide based on the piece."
+    },
+    {
+      "question": "Will a new pocket door fit in my wall?",
+      "answer": "That depends on what is inside the wall. We check for pipes, wiring, ducts and whether the wall is bearing. A non-bearing wall without services is the easiest case."
+    }
+  ],
+  "related": [
+    {
+      "text": "Interior remodeling",
+      "href": "/services/home-renovation/interior-remodeling"
+    },
+    {
+      "text": "Apartment renovation",
+      "href": "/services/home-renovation/apartment-renovation"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works."
+  ]
+}

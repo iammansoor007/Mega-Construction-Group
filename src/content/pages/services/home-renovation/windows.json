@@ -1,0 +1,228 @@
+{
+  "path": "/services/home-renovation/windows",
+  "parent": {
+    "name": "Home Renovation",
+    "href": "/services/home-renovation"
+  },
+  "seoTitle": "Window Replacement NYC | Homes and Apartments",
+  "metaDescription": "Window replacement in NYC homes and buildings: sized, flashed and sealed into masonry openings, with board and LPC rules checked.",
+  "h1": "Window Replacement in NYC",
+  "primaryKeyword": "window replacement nyc",
+  "intro": "A new window only performs if it is flashed and sealed into the wall correctly. We replace windows and repair the masonry and lintels around them.",
+  "blocks": [
+    {
+      "h2": "Approvals",
+      "paragraphs": [
+        "Co-ops often have window rules, and landmarked buildings need LPC approval for window changes."
+      ]
+    },
+    {
+      "h2": "The opening matters",
+      "paragraphs": [
+        "Rusted lintels and failed perimeter seals are repaired during replacement so the new window does not leak."
+      ],
+      "links": [
+        {
+          "text": "Lintel replacement",
+          "href": "/services/masonry-work/lintel-replacement"
+        },
+        {
+          "text": "Window caulking",
+          "href": "/services/masonry-work/window-caulking"
+        }
+      ]
+    },
+    {
+      "h2": "Signs your windows have reached the end",
+      "list": [
+        {
+          "text": "Sashes that rattle in wind and let in cold at the meeting rail."
+        },
+        {
+          "text": "Double glazing fogged between the panes, so the seal has failed."
+        },
+        {
+          "text": "Wood sills soft under a screwdriver or vinyl frames cracked at the corners."
+        },
+        {
+          "text": "Windows painted shut for years in a prewar apartment."
+        },
+        {
+          "text": "Plaster stains under the window after a rainstorm."
+        }
+      ]
+    },
+    {
+      "h2": "Frame materials and styles",
+      "paragraphs": [
+        "Double-hung windows are the standard on brownstones, walk-ups and frame houses. Vinyl is the low-cost choice for houses in the outer boroughs and works well when properly installed. Aluminum and fiberglass are stiffer and slimmer, which suits large openings and apartment buildings. Wood or wood-clad windows are what landmark rules often expect on visible facades. Casement and tilt-turn units seal tighter but change how the window looks and opens, so check co-op and landmark rules first."
+      ]
+    },
+    {
+      "h2": "Window guards and lead",
+      "paragraphs": [
+        "The NYC Health Code requires landlords of buildings with three or more apartments to install approved window guards where a child 10 or under lives, and in common-area windows in some cases. Replacement windows must accept approved guards. Old window frames and sashes are among the most common sources of lead dust, so removal in pre-1978 buildings follows lead-safe practices."
+      ]
+    },
+    {
+      "h2": "Replacing windows in a masonry opening",
+      "steps": [
+        {
+          "text": "Measure each opening, since old buildings rarely have two the same."
+        },
+        {
+          "text": "Order units sized with room for shims and sealant."
+        },
+        {
+          "text": "Remove old sashes and frames with lead-safe containment where needed."
+        },
+        {
+          "text": "Repair sills, lintels and brick returns around the opening."
+        },
+        {
+          "text": "Set, shim, insulate and flash the new unit, then seal the perimeter."
+        },
+        {
+          "text": "Install interior trim and exterior capping, and test operation."
+        }
+      ]
+    },
+    {
+      "h2": "What changes a window estimate",
+      "paragraphs": [
+        "Number and size of windows, frame material, special shapes like arches, lintel or sill repairs, landmark requirements, lead-safe containment, and access to upper floors."
+      ]
+    },
+    {
+      "h2": "Window and wall pages",
+      "links": [
+        {
+          "text": "Home renovation",
+          "href": "/services/home-renovation"
+        },
+        {
+          "text": "Siding",
+          "href": "/services/home-renovation/siding"
+        },
+        {
+          "text": "Exterior wall waterproofing",
+          "href": "/services/waterproofing/exterior-wall-waterproofing"
+        },
+        {
+          "text": "Caulking guide",
+          "href": "/blog/caulking-contractors-nyc-guide"
+        }
+      ]
+    },
+    {
+      "h2": "Measuring three times on old openings",
+      "paragraphs": [
+        "Masonry openings in an old building are almost never square or the same size from window to window. We measure each opening width at the top, middle and bottom, and the height on both sides, then order to the smallest dimension with room for shimming and sealant. Ordering every window from one measurement is the fastest way to end up with a unit that does not fit, and custom windows can take weeks to replace.",
+        "Before measuring, we usually remove some interior trim on one window to see what the frame looks like inside, whether old weights and pulleys are in the jamb, and whether the old frame is solid enough to take an insert."
+      ]
+    },
+    {
+      "h2": "Install day in an apartment",
+      "list": [
+        {
+          "label": "Furniture",
+          "text": "We ask that the area near each window be cleared about six feet back."
+        },
+        {
+          "label": "Order",
+          "text": "Typically, one window comes out and its replacement goes in before the next one is opened, so the apartment is never left open."
+        },
+        {
+          "label": "Weather",
+          "text": "We watch the forecast. Rain or high wind can delay an install, especially on upper floors."
+        },
+        {
+          "label": "Interior finish",
+          "text": "New stools, casings or patching around the frame are part of the job, not left for later."
+        },
+        {
+          "label": "Building rules",
+          "text": "Co-ops often require a specific window model and color and may ask for the install to be done from inside."
+        }
+      ]
+    },
+    {
+      "h2": "Air sealing makes the difference",
+      "paragraphs": [
+        "A new window with good glass can still leak air if the gap between the frame and the masonry is stuffed with loose insulation and caulked over. We use low-expansion foam or backer rod with sealant so the joint stays sealed as the building moves. Exterior caulk joints at the brick need to be tooled properly; a thin bead smeared over a wide gap fails in a few years.",
+        "For rowhouses, the window often sits in a brownstone or brick opening with a stone sill. Water that runs off the window has to clear that sill. Sill pans or flashings under the new frame help keep water out of the wall below."
+      ]
+    },
+    {
+      "h2": "Glass choices for street noise and sun",
+      "paragraphs": [
+        "Double glazing helps with heat loss, but an avenue full of buses usually needs more. Laminated glass, and panes of unequal thickness in the same unit, cut more sound than two identical panes. Low-e coatings keep summer heat out of south and west rooms. Each upgrade adds weight and cost, so we often put the heavier glass only on the loud or sunny side of the apartment."
+      ]
+    },
+    {
+      "h2": "Old weight pockets and drafts",
+      "paragraphs": [
+        "Double-hung windows from the first half of the last century usually ran on sash weights hanging in hollow pockets inside the jamb. Put an insert into that frame and the empty pockets stay behind as cold, leaky voids. We open them, pull the weights and pack the space with insulation before the new unit goes in. Small step. You notice it next to the radiator in January."
+      ]
+    },
+    {
+      "h2": "Rental buildings and window work",
+      "paragraphs": [
+        "Landlords replacing windows in occupied units have to schedule access with each tenant and give notice. Guards go back in where the building's rules and the city's window guard law call for them, and we leave each apartment with its guards in place on install day, not a week later. Older units may have lead paint on sills and trim, so disturbance is handled with lead-safe practices."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need a permit to replace windows?",
+      "answer": "Like-for-like replacement often does not; changes to openings usually do. LPC rules apply in historic districts."
+    },
+    {
+      "question": "How long does a window install take?",
+      "answer": "On a house, several windows a day is typical. The interior is open only briefly per window."
+    },
+    {
+      "question": "Can I replace windows in my co-op?",
+      "answer": "Most co-ops allow it with board approval and set rules on color, style and installer insurance."
+    },
+    {
+      "question": "Are window guards my responsibility as a landlord?",
+      "answer": "In buildings with three or more units, yes, where a child 10 or under lives. Tenants notify the landlord annually."
+    },
+    {
+      "question": "Insert or full-frame replacement?",
+      "answer": "Inserts fit inside the old frame and save trim work but lose some glass area. Full-frame lets us fix rotted frames and flashing."
+    },
+    {
+      "question": "Will new windows reduce street noise?",
+      "answer": "Yes, tighter seals and laminated or thicker glass help a lot on busy avenues."
+    },
+    {
+      "question": "Can I replace just one window?",
+      "answer": "Yes. Matching the existing windows is the challenge, especially in buildings that require a specific style. We check the building's rules or landmarks status first."
+    },
+    {
+      "question": "Do new windows need to match my neighbors in a landmark district?",
+      "answer": "In a historic district, the Landmarks Preservation Commission typically reviews window changes on visible facades and has rules about style, material and profile. Rear windows may be treated differently. We check what applies before ordering."
+    },
+    {
+      "question": "Will the install damage my plaster?",
+      "answer": "Some plaster around the frame often cracks when the old frame comes out. We patch it as part of the job. Painting may be separate unless it is in the scope."
+    }
+  ],
+  "related": [
+    {
+      "text": "Siding",
+      "href": "/services/home-renovation/siding"
+    },
+    {
+      "text": "Facade restoration",
+      "href": "/services/masonry-work/facade-restoration"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "Window guard rule (NYC Health Code Article 131): confirm.",
+    "Lead rules: EPA RRP (pre-1978) and NYC Local Law 1 of 2004 (multiple dwellings): confirm wording with HPD/EPA."
+  ]
+}

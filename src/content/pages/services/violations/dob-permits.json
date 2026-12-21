@@ -1,0 +1,242 @@
+{
+  "path": "/services/violations/dob-permits",
+  "parent": {
+    "name": "Violations",
+    "href": "/services/violations"
+  },
+  "seoTitle": "DOB Permit Services NYC | Permits for Your Project",
+  "metaDescription": "Help with NYC DOB permits for repairs and renovations: what your job needs, who files it, and work carried out under the permit.",
+  "h1": "DOB Permits for Your Project in NYC",
+  "primaryKeyword": "dob permit services",
+  "intro": "Knowing which permit a job needs, and who must file it, avoids violations later. We tell you what your project needs and carry out the work under the permit with your architect or engineer.",
+  "blocks": [
+    {
+      "h2": "Who files",
+      "paragraphs": [
+        "Many permits are filed by a registered architect or engineer; some are pulled by licensed or registered contractors. An expediter can manage filings."
+      ],
+      "links": [
+        {
+          "text": "Contractor, expediter or engineer?",
+          "href": "/blog/contractor-vs-expediter-vs-engineer"
+        }
+      ]
+    },
+    {
+      "h2": "Common permits",
+      "list": [
+        {
+          "text": "Alteration permits for renovations."
+        },
+        {
+          "text": "Plumbing and electrical permits by licensed trades."
+        },
+        {
+          "text": "Sidewalk shed and scaffold permits."
+        },
+        {
+          "text": "DOT permits for sidewalk work."
+        }
+      ]
+    },
+    {
+      "h2": "Work that usually needs a permit",
+      "paragraphs": [
+        "Moving or adding walls, plumbing or gas lines; anything structural; new or enlarged openings in walls or roofs; a change of use or occupancy; scaffolds, sheds and construction fences; and new buildings and enlargements. Like-for-like ordinary repairs, such as painting, plastering, new flooring or swapping cabinets in the same spot, often need none. The boundary is not always obvious, and DOB publishes guidance on work that does not need a permit."
+      ]
+    },
+    {
+      "h2": "How unpermitted work surfaces",
+      "paragraphs": [
+        "It usually comes up at the worst moment: a buyer's attorney finds a renovated kitchen with no filing, a lender asks about an open job, or an inspector responding to a neighbor's complaint writes a stop-work order. Legalizing afterward means as-built drawings, a filing, inspections and sometimes opening finished walls so an inspector can see the work. Doing it in the right order costs less."
+      ]
+    },
+    {
+      "h2": "How we fit into the permit process",
+      "steps": [
+        {
+          "text": "You describe the job, and we tell you which trades and filings it is likely to involve."
+        },
+        {
+          "text": "Your architect or engineer prepares drawings and files them in DOB NOW."
+        },
+        {
+          "text": "Licensed plumbers and electricians pull their own permits for their work."
+        },
+        {
+          "text": "We build to the approved drawings and keep the permit posted on site."
+        },
+        {
+          "text": "Inspections are scheduled, and the job is signed off so it does not stay open on the record."
+        }
+      ]
+    },
+    {
+      "h2": "What adds time to approvals",
+      "paragraphs": [
+        "Asbestos paperwork, landmark review in historic districts, co-op or condo board review, zoning questions, objections from the plan examiner, and incomplete applications. A clear scope at the start helps all of these."
+      ]
+    },
+    {
+      "h2": "Permit and violation resources",
+      "links": [
+        {
+          "text": "Violations services",
+          "href": "/services/violations"
+        },
+        {
+          "text": "How to check a contractor license",
+          "href": "/blog/how-to-check-a-contractor-license-nyc"
+        },
+        {
+          "text": "Renovation permits in NYC",
+          "href": "/blog/renovation-permits-nyc-dob"
+        }
+      ]
+    },
+    {
+      "h2": "Types of work and how DOB treats them",
+      "paragraphs": [
+        "DOB does not treat every job the same. Some minor repairs need no permit at all. Many interior alterations need plans filed by a registered architect or licensed engineer. Structural changes, changes of use and new openings in bearing walls need more review. Facade repairs above certain heights usually involve a permit for the work and another for any shed or scaffold.",
+        "We give you our best read on which category your project falls in, then the design professional confirms it. Guessing low on this is how owners end up with stop-work orders."
+      ]
+    },
+    {
+      "h2": "What we bring to the filing",
+      "list": [
+        {
+          "label": "Scope description",
+          "text": "A clear written description of the work so the architect or engineer can prepare drawings that match it."
+        },
+        {
+          "label": "Field measurements",
+          "text": "Existing conditions, wall thicknesses and openings, measured rather than estimated."
+        },
+        {
+          "label": "Insurance certificates",
+          "text": "General liability and workers' compensation certificates in the form DOB and the owner require."
+        },
+        {
+          "label": "Contractor registration",
+          "text": "Our registration details where the permit type calls for a registered contractor."
+        }
+      ]
+    },
+    {
+      "h2": "Permits in occupied buildings",
+      "paragraphs": [
+        "In a building with tenants, the permit is only part of the paperwork. Larger jobs may need a tenant protection plan describing how residents stay safe and housed during the work, and some leases and board rules set their own working hours. We plan noise, dust and egress around those rules before demolition starts."
+      ]
+    },
+    {
+      "h2": "Closing the permit at the end",
+      "paragraphs": [
+        "A job is not finished when the crew leaves. Inspections have to be scheduled, final sign-offs filed, and in some cases a new or amended certificate of occupancy issued. Open permits from earlier owners show up on searches just like violations. If we find old open permits during your project, we tell you and help assemble what is needed to close them."
+      ]
+    },
+    {
+      "h2": "Rough order for a typical interior alteration",
+      "steps": [
+        {
+          "label": "Survey",
+          "text": "Measure the space and photograph existing conditions."
+        },
+        {
+          "label": "Drawings",
+          "text": "Your architect or engineer prepares and files plans."
+        },
+        {
+          "label": "Approval",
+          "text": "Objections, if any, are answered and the plans approved."
+        },
+        {
+          "label": "Permit issued",
+          "text": "Work starts only after the permit is pulled and posted."
+        },
+        {
+          "label": "Inspections",
+          "text": "Plumbing, electrical and other inspections as the work proceeds."
+        },
+        {
+          "label": "Sign-off",
+          "text": "Final inspection and permit closed."
+        }
+      ]
+    },
+    {
+      "h2": "Common misunderstandings about permits",
+      "paragraphs": [
+        "A permit is not a guarantee that the work is done right; inspections and sign-off are. A plan approval is not a permit; work can start only once the permit is issued. And a permit pulled by one contractor generally does not carry over to the next if you change firms halfway, which can mean new filings.",
+        "We also hear owners say the last contractor told them no permit was needed. Sometimes that was true. Sometimes it was not, and the new owner pays for it later. When in doubt, ask a design professional before the work starts."
+      ]
+    },
+    {
+      "h2": "Permits for exterior work",
+      "paragraphs": [
+        "Exterior jobs bring their own filings. Facade repairs often need a work permit and a separate permit for the shed or scaffold. Sidewalk replacement involves the Department of Transportation rather than DOB in most cases. Curb cuts and vault work have their own rules. When a job touches the street, tell us early so the right agencies are involved from the start."
+      ]
+    },
+    {
+      "h2": "Asbestos checks before demolition",
+      "paragraphs": [
+        "Before many permits are issued for work that disturbs walls, floors or ceilings, the city requires an asbestos investigation by a certified investigator. In older buildings, pipe insulation, floor tiles and some plasters can contain asbestos. If abatement is needed, a licensed firm does it before our crews start. Plan for that step; it can add weeks to the schedule."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What happens if work is done without a permit?",
+      "answer": "It can bring violations, penalties and the need to legalize the work later."
+    },
+    {
+      "question": "Does a bathroom remodel need a DOB filing?",
+      "answer": "If fixtures move or new plumbing is run, usually yes, with a licensed plumber. A cosmetic update in place often does not."
+    },
+    {
+      "question": "How long does permit approval take?",
+      "answer": "It ranges from days for simple filings to months for larger projects with objections or landmark review."
+    },
+    {
+      "question": "Can a contractor file the permit?",
+      "answer": "Some permits, like certain minor alterations or sheds, are pulled by licensed or registered contractors. Most plans are filed by an architect or engineer."
+    },
+    {
+      "question": "What does a stop-work order mean?",
+      "answer": "Work must halt until the violation is resolved with DOB, often by filing for permits and paying penalties."
+    },
+    {
+      "question": "What is DOB NOW?",
+      "answer": "DOB's online system for filings, permits, inspections and many violation corrections."
+    },
+    {
+      "question": "Do you have an architect you work with?",
+      "answer": "We work with whoever you hire and can suggest professionals we have worked with before. The design professional files and signs the plans."
+    },
+    {
+      "question": "Can I start demolition before the permit is issued?",
+      "answer": "Not for work that needs the permit. Starting early is one of the most common reasons for a stop-work order."
+    },
+    {
+      "question": "Does replacing a kitchen in place need a permit?",
+      "answer": "Simple like-for-like cabinet and finish replacement often does not, but moving gas or plumbing lines generally does. Have a design professional confirm for your case."
+    },
+    {
+      "question": "Will a permit raise my property taxes?",
+      "answer": "Permits do not set taxes, but improvements can affect assessed value. Ask a tax professional for your case."
+    }
+  ],
+  "related": [
+    {
+      "text": "Renovation permits in NYC",
+      "href": "/blog/renovation-permits-nyc-dob"
+    },
+    {
+      "text": "Violations hub",
+      "href": "/services/violations"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm this service is offered and the method described matches how the crew works.",
+    "DOB permit-exempt work list and contractor-filed permit types: confirm on DOB site."
+  ]
+}

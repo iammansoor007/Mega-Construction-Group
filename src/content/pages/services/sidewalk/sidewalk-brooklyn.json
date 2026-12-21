@@ -1,0 +1,141 @@
+{
+  "path": "/services/sidewalk/sidewalk-brooklyn",
+  "borough": "brooklyn",
+  "parent": {
+    "name": "Sidewalk",
+    "href": "/services/sidewalk"
+  },
+  "seoTitle": "Sidewalk Contractor Brooklyn NY | Mega Contracting",
+  "metaDescription": "Brooklyn sidewalk repair for DOT notices: root-heaved flags beside street trees, stoop and areaway edges, bluestone in historic districts, curbs.",
+  "h1": "Sidewalk Contractor in Brooklyn",
+  "primaryKeyword": "sidewalk contractors brooklyn",
+  "intro": "Walk any brownstone block in Park Slope, Fort Greene or Bed-Stuy and you can usually spot the trouble before you see the house numbers. A London plane has pushed two flags up an inch, a third has cracked into a spiderweb, and the joint at the curb has opened wide enough to catch a heel. That is the kind of frontage that ends up with a DOT notice taped to the door or mailed to the owner. Most of the Brooklyn sidewalk jobs we price start right there, with a piece of paper the owner never expected and a short list of questions about what it means.",
+  "blocks": [
+    {
+      "h2": "Reading the notice before you call anyone",
+      "paragraphs": [
+        "A Brooklyn owner holding a sidewalk violation is not holding a fine. The city does not charge a penalty for the defect itself. What it does is record the violation against the property with the County Clerk, which matters later when you sell or refinance, and give you 75 days to fix it. If nothing happens, the city may send its own crew and bill you for the work, and an unpaid bill left 90 days can become a lien.",
+        "So the real cost of ignoring the paper is losing control of the job: who does it, how it looks, and what you pay. We walk the frontage with the notice in hand and mark each flag it calls out. Sometimes the inspector flagged three squares and the neighbor's lifted edge is actually the worst one on the block. We only quote what is on your side of the property line."
+      ]
+    },
+    {
+      "h2": "Plane trees, roots and the Parks question",
+      "paragraphs": [
+        "Street trees in front of Brooklyn rowhouses are city property. The roots under your flags belong to that tree, and nobody can just saw through them. Parks controls the tree and the pit, and any pruning of significant roots needs its sign-off.",
+        "For an owner-occupied one-, two- or three-family house used only as a residence, the city does not write violations for damage caused by a city tree's roots, and Parks runs a program that can repair that damage. Selection isn't guaranteed and the wait can be long. If your notice is clearly about root heave beside a street tree, look into that route first. Our sidewalk violation guide on the blog lays out the steps. If the defect is not tree-related, or the building is a mixed-use or larger multifamily, the work falls back on the owner."
+      ]
+    },
+    {
+      "h2": "What a brownstone frontage looks like up close",
+      "paragraphs": [
+        "Frontages here are short. Many lots run about 20 feet wide, and a good share of that width is taken up by the stoop, the areaway gate and a strip of iron fence. The concrete you replace may be only four or five flags, but every one of them has to meet something awkward: the base of the stoop stringer, a bluestone areaway curb, a cellar hatch, a cast-iron coal-hole cover from the 1800s.",
+        "We cut those edges by hand rather than forcing a straight saw line through them. New concrete has to pitch toward the street so rain doesn't collect against the areaway wall and find its way into the cellar, which on a brownstone is often finished living space now."
+      ]
+    },
+    {
+      "h2": "Bluestone, granite and landmarked blocks",
+      "paragraphs": [
+        "Brooklyn has a lot of designated historic districts, and some of their sidewalks are still bluestone slabs or have granite curbs. Where a property sits in a district, the Landmarks Preservation Commission has a say in whether historic paving can be removed and what replaces it. Owners are sometimes surprised that a cracked bluestone slab can't simply become gray concrete.",
+        "Old slabs can sometimes be lifted, rebedded level and reused. Where one has split beyond saving, matching stone has to be sourced, and good bluestone at that size is not cheap. We tell owners up front which squares are salvageable before anyone orders material."
+      ]
+    },
+    {
+      "h2": "Avenues with storefronts",
+      "paragraphs": [
+        "Mixed-use buildings on Fifth Avenue, Flatbush, Atlantic, Nostrand and Court Street bring a different set of headaches. The sidewalk is wider, foot traffic never stops, and the shop on the ground floor needs its door open. We break the frontage into sections so pedestrians always have a protected path, and schedule the pour to avoid the store's busiest hours. Barricades, plywood bridges at the entrance and clear signage are part of the job, not extras."
+      ]
+    },
+    {
+      "h2": "Getting the permit and the paperwork right",
+      "paragraphs": [
+        "Every repair in front of your building has to be done under a DOT sidewalk permit, issued to a licensed and insured contractor or the owner. Once the concrete is down, the violation does not clear itself. An inspection has to confirm the work meets city standards before the record is updated.",
+        "We hold onto the permit number, before-and-after photos and a dated invoice for each job. If a buyer's attorney asks about an old violation three years from now, you will want those three things in one folder."
+      ]
+    },
+    {
+      "h2": "How we build the new flags",
+      "paragraphs": [
+        "Old concrete comes out in pieces, gets loaded onto a truck the same day and goes to a recycler. The subgrade under Brooklyn sidewalks is often a mix of cinders, old brick and sand from a century of utility work. Soft spots get dug out and replaced with compacted stone before any forms go in.",
+        "Joints are scored to line up with the neighbors' flags so the block reads as one continuous walk. Concrete thickness follows DOT's rules, with extra depth where a vehicle crosses. The finish is a light broom texture that gives grip when wet. We keep deicing salt off fresh concrete for its first winter, since it can scale a young surface."
+      ]
+    },
+    {
+      "h2": "Curbs and the gutter line",
+      "paragraphs": [
+        "Many older Brooklyn curbs are granite. Some have been sunk by repaving so that the street is now almost level with the walk. A curb that has dropped or tilted is often listed on the same notice as the sidewalk. Resetting a granite curb is heavy work, and replacing one with steel-faced concrete is not always allowed on every street. We check what the block calls for before proposing either."
+      ]
+    },
+    {
+      "h2": "Sidewalk Contractor in other boroughs",
+      "links": [
+        {
+          "text": "Queens",
+          "href": "/services/sidewalk/sidewalk-queens"
+        },
+        {
+          "text": "Staten Island",
+          "href": "/services/sidewalk/sidewalk-staten-island"
+        },
+        {
+          "text": "The Bronx",
+          "href": "/services/sidewalk/sidewalk-bronx"
+        },
+        {
+          "text": "Manhattan",
+          "href": "/services/sidewalk/sidewalk-manhattan"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "My neighbor's flags are worse than mine. Do I have to fix theirs?",
+      "answer": "No. Each owner answers for the frontage of their own lot. We stop at the property line and match our joint to theirs so the transition is clean."
+    },
+    {
+      "question": "Will new concrete look different from the rest of the block?",
+      "answer": "At first, yes. Fresh gray concrete is lighter than flags that have weathered for decades, and the color difference fades over a few years."
+    },
+    {
+      "question": "Can the coal-hole cover in my sidewalk stay?",
+      "answer": "Usually. If it sits flush and doesn't rock, it can be left in place. A loose or sunken cover gets reset at the right height or, where it serves nothing, closed properly."
+    },
+    {
+      "question": "How long before I can walk on the new sidewalk?",
+      "answer": "Light foot traffic is fine after roughly a day in mild weather. Heavy loads, like a moving truck's dolly or dumpster, should wait longer."
+    },
+    {
+      "question": "Does a landmarked block mean I need LPC approval for sidewalk work?",
+      "answer": "If the work alters historic paving or curbing in a district, LPC may need to review it. Plain concrete replaced in kind is often simpler, but check before you start."
+    },
+    {
+      "question": "Can tree roots be cut so the flags stay flat?",
+      "answer": "Not without Parks approval. Large roots support the tree. We work around them, adjust the base, or seek permission where trimming is needed."
+    },
+    {
+      "question": "Do I get anything in writing at the end?",
+      "answer": "Yes. You receive the permit number, dated photos of the finished frontage and an itemized invoice, which together show what was done and when."
+    }
+  ],
+  "related": [
+    {
+      "text": "Sidewalk violation removal",
+      "href": "/services/concrete-services/sidewalk-violation-removal"
+    },
+    {
+      "text": "NYC sidewalk violation guide",
+      "href": "/blog/nyc-sidewalk-violation-guide"
+    },
+    {
+      "text": "Sidewalk hub",
+      "href": "/services/sidewalk"
+    },
+    {
+      "text": "All services in Brooklyn",
+      "href": "/locations/brooklyn"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner: add a real sidewalk contractor project in Brooklyn with photos."
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "path": "/services/exterior-renovation",
+  "parent": {
+    "name": "Services",
+    "href": "/services"
+  },
+  "seoTitle": "Exterior Renovation NYC | Siding, Windows, Facades",
+  "metaDescription": "Exterior renovation for NYC homes: siding, windows, stucco, facades, roofs, stoops and railings planned and built as one coordinated project.",
+  "h1": "Exterior Renovation in NYC",
+  "primaryKeyword": "exterior renovation nyc",
+  "intro": "When a house needs several exterior trades, one contractor coordinating roof, walls, windows and entry saves time and avoids gaps between trades.",
+  "blocks": [
+    {
+      "h2": "Services",
+      "links": [
+        {
+          "text": "Siding",
+          "href": "/services/home-renovation/siding"
+        },
+        {
+          "text": "Windows",
+          "href": "/services/home-renovation/windows"
+        },
+        {
+          "text": "Stucco",
+          "href": "/services/stucco"
+        },
+        {
+          "text": "Facade restoration",
+          "href": "/services/masonry-work/facade-restoration"
+        },
+        {
+          "text": "Roofing",
+          "href": "/services/roofing-services"
+        },
+        {
+          "text": "Stoops and steps",
+          "href": "/services/masonry-work/steps-repair-construction"
+        },
+        {
+          "text": "Iron railings",
+          "href": "/services/home-renovation/iron-railings"
+        },
+        {
+          "text": "Exterior painting",
+          "href": "/services/painting/exterior-painting"
+        }
+      ]
+    },
+    {
+      "h2": "Doing the trades in order",
+      "paragraphs": [
+        "On the outside of a house, sequence matters. The roof and gutters come first so water is controlled from the top. Windows go in before siding or stucco so the flashing can lap correctly over the window fins. Masonry repairs and pointing come before any coatings. Painting and railings finish the job. Splitting this among unrelated contractors often leaves gaps at the joints between their work, and those joints are where leaks start."
+      ]
+    },
+    {
+      "h2": "Typical whole-exterior projects",
+      "list": [
+        {
+          "text": "A Queens two-family getting a new roof, vinyl siding, windows and gutters."
+        },
+        {
+          "text": "A brownstone facade restored with a rebuilt stoop and new railings."
+        },
+        {
+          "text": "A Staten Island frame house reclad in fiber cement with new trim."
+        },
+        {
+          "text": "A Bronx rowhouse with stucco repair, new windows and a waterproofed front areaway."
+        }
+      ]
+    },
+    {
+      "h2": "How an exterior project is planned",
+      "steps": [
+        {
+          "text": "Walk the house and photograph every elevation."
+        },
+        {
+          "text": "Agree what is needed now and what can wait, in priority order."
+        },
+        {
+          "text": "Check permits, landmark rules and scaffolding needs."
+        },
+        {
+          "text": "Build top down: roof, windows, walls, then entry and finishes."
+        },
+        {
+          "text": "Final walk and a list of maintenance items."
+        }
+      ]
+    },
+    {
+      "h2": "What affects an exterior budget",
+      "paragraphs": [
+        "Number of trades, scaffolding time, house height and access, landmark review, and how much hidden rot or damage shows up once old siding or stucco comes off."
+      ]
+    },
+    {
+      "h2": "Thinking about the building envelope as one system",
+      "paragraphs": [
+        "Roof, walls, windows and foundation all keep water out, and a failure in one often shows up somewhere else. A leaking parapet stains the ceiling under it; a missing window flashing rots the wall below. When we look at an exterior, we follow water from the top down: roof, parapets and copings, cornice, walls and joints, windows, then the base of the building and the ground around it.",
+        "Owners often call about a single symptom. Finding the source may mean looking at more than one element."
+      ]
+    },
+    {
+      "h2": "Questions to settle before a large exterior job",
+      "list": [
+        {
+          "label": "Access",
+          "text": "Scaffolding, a pipe scaffold, a sidewalk shed, a lift or rope access."
+        },
+        {
+          "label": "Permits",
+          "text": "Sidewalk sheds, scaffolds and some exterior work require DOB permits."
+        },
+        {
+          "label": "Landmarks",
+          "text": "Historic districts or individual landmarks need LPC review."
+        },
+        {
+          "label": "Neighbors",
+          "text": "Access to adjoining roofs or yards may require permission."
+        },
+        {
+          "label": "Phasing",
+          "text": "Which work needs to happen now and what can wait."
+        }
+      ]
+    },
+    {
+      "h2": "Seasons and exterior work",
+      "paragraphs": [
+        "Masonry, sealants and paint all have temperature limits. Mortar should not freeze before it cures, and many sealants need dry, mild conditions. We schedule work accordingly and protect it in cold weather when it has to continue. Roofing in winter is possible with the right materials but needs dry days."
+      ]
+    },
+    {
+      "h2": "Walls, joints and the materials under them",
+      "paragraphs": [
+        "Brick, brownstone, stucco, siding and metal panels each fail in their own way. Brick depends on sound mortar joints. Stone spalls and needs patching or dutchman repairs. Stucco cracks and loses its bond to the wall. Siding leaks at openings. Sealant joints at windows and between dissimilar materials dry out and split after some years. One building can have four of these going on at once."
+      ]
+    },
+    {
+      "h2": "Order of trades on an exterior",
+      "list": [
+        {
+          "label": "Roof",
+          "text": "Water stops at the top first."
+        },
+        {
+          "label": "Parapets and copings",
+          "text": "Then the top of the walls."
+        },
+        {
+          "label": "Masonry",
+          "text": "Pointing, patching, stone repair."
+        },
+        {
+          "label": "Windows",
+          "text": "Repair or replacement, with flashing."
+        },
+        {
+          "label": "Sealants",
+          "text": "Joints at windows and between materials."
+        },
+        {
+          "label": "Coatings",
+          "text": "Last, once the surface is sound."
+        }
+      ]
+    },
+    {
+      "h2": "Front, rear and side elevations",
+      "paragraphs": [
+        "The street front gets the attention. Rear walls are often in worse shape precisely because nobody looks at them. Side walls on corner lots and detached houses take the full force of wind-driven rain. A complete exterior job covers all of them, even when the work is split across seasons."
+      ]
+    },
+    {
+      "h2": "Scaffolding and access",
+      "paragraphs": [
+        "On taller buildings, access can be a large slice of the cost. Pipe scaffold, suspended scaffold, sidewalk sheds and boom lifts each fit different jobs, depending on height, scope and the street. Running several trades under one scaffold beats paying to put it up twice."
+      ]
+    },
+    {
+      "h2": "Keeping the building usable",
+      "paragraphs": [
+        "People still need to get in and out. Entrances stay open under overhead protection, noisy work happens in daytime hours, and notices go up before work moves onto each elevation."
+      ]
+    },
+    {
+      "h2": "Exterior work on different building types",
+      "paragraphs": [
+        "A frame house in Staten Island, a brick rowhouse in the Bronx and a six-story walk-up in Washington Heights need different things. Frame houses are mostly about siding, roofing, gutters and windows. Rowhouses center on pointing, parapets, cornices and stoops. Larger walk-ups bring in FISP cycles, sidewalk sheds and fire escapes. We price each based on what the building actually is."
+      ]
+    },
+    {
+      "h2": "Phasing a large exterior over several years",
+      "paragraphs": [
+        "Not every owner can fund a whole exterior in one season. A practical order: fix whatever lets water in, then whatever could fall, then whatever just looks worn. An engineer or architect can help rank items. Phasing costs more in total because access gets set up more than once, but it can keep a building safe and dry while money is raised."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you do the whole exterior?",
+      "answer": "Yes, we coordinate the trades in the right order."
+    },
+    {
+      "question": "Can exterior work be phased over years?",
+      "answer": "Yes, as long as the order makes sense: roof and windows before cladding."
+    },
+    {
+      "question": "Do I need a permit for an exterior renovation?",
+      "answer": "It depends on scope. Siding and windows like-for-like often do not; structural or facade changes, and sidewalk scaffolding, usually do."
+    },
+    {
+      "question": "How long does a whole exterior take?",
+      "answer": "It depends on scope and weather. Cold months limit masonry, stucco and paint."
+    },
+    {
+      "question": "Will the work affect my neighbors?",
+      "answer": "Scaffolding and access may need their cooperation on attached houses."
+    },
+    {
+      "question": "Can you inspect my building's exterior before I commit?",
+      "answer": "Yes. We walk the exterior, the roof and accessible areas and tell you what we see. Larger buildings may need a formal inspection by an engineer or architect."
+    },
+    {
+      "question": "Should I do the roof before the walls?",
+      "answer": "Generally, yes, if both need work: water comes from above. But priorities depend on what is actually failing."
+    },
+    {
+      "question": "Do exterior jobs need a sidewalk shed?",
+      "answer": "Not always. Sheds are typically required when work over a sidewalk creates a falling-object risk or when the building has unsafe facade conditions."
+    },
+    {
+      "question": "Can windows be replaced as part of an exterior job?",
+      "answer": "Yes, and doing it while the scaffold is already up usually costs less than a separate project later."
+    },
+    {
+      "question": "Does exterior work need a licensed contractor?",
+      "answer": "Most of it requires the right licensing and insurance, and some work also needs filings by an architect or engineer."
+    },
+    {
+      "question": "Will exterior work disturb tenants inside?",
+      "answer": "Some. Drilling and grinding are loud, and windows may need to stay closed on work days. We post notices ahead of time and tell tenants which elevation we are on."
+    },
+    {
+      "question": "Can you match the old mortar color?",
+      "answer": "We make test panels with different sand and pigment mixes and let them cure before choosing, since mortar dries lighter than it looks wet. Matching hundred-year-old mortar is close work, not exact."
+    },
+    {
+      "question": "How do I know which exterior problem to fix first?",
+      "answer": "Start with anything that lets water in or could fall. Leaks damage the inside of the building, and loose material is a safety risk to people below. Cosmetic items, like faded paint or stained stone, can usually wait a season."
+    }
+  ],
+  "related": [
+    {
+      "text": "Free estimate",
+      "href": "/free-estimate"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm services offered."
+  ]
+}

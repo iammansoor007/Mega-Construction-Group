@@ -1,0 +1,159 @@
+{
+  "path": "/services/masonry-work/brick-pointing-manhattan",
+  "borough": "manhattan",
+  "parent": {
+    "name": "Masonry",
+    "href": "/services/masonry-work"
+  },
+  "seoTitle": "Brick Pointing Manhattan NY | Mega Contracting",
+  "metaDescription": "Brick repointing for Manhattan co-ops, condos and rowhouses: FISP repair items, parapets, landmark mortar matching, and work from scaffolds and rigs.",
+  "h1": "Brick Pointing in Manhattan",
+  "primaryKeyword": "brick pointing manhattan",
+  "intro": "Manhattan repointing ranges from a three-story Harlem row that can be done from a frame scaffold to a sixteen-story co-op on Riverside Drive pointed from a suspended platform. The craft is the same at both ends. What changes is the paperwork, the access, the inspection report driving the job and how many neighbors are watching.",
+  "blocks": [
+    {
+      "h2": "What is on Manhattan walls",
+      "paragraphs": [
+        "Prewar apartment buildings usually have a hard face brick on the street and a softer common brick on lot-line and courtyard walls. Rowhouses have pressed brick or brownstone on the front and common brick at the rear. Loft buildings downtown are often solid masonry with heavy piers. Original mortars were lime-based or lime-cement, and most buildings carry patches from every decade since.",
+        "The survey notes each wall separately, since one building can easily need three different approaches.",
+        "We also record what is attached to each wall: air conditioner sleeves, old sign brackets, abandoned conduit, satellite dish mounts and fire escape anchors. Every one of those penetrations is a place water gets in, and dealing with them during the pointing job is far cheaper than coming back with a second scaffold."
+      ]
+    },
+    {
+      "h2": "Repointing tied to an inspection report",
+      "paragraphs": [
+        "On buildings over six stories, the Facade Inspection and Safety Program sends an engineer or architect over every wall on a recurring cycle. Their report often calls for repointing in specific zones, and areas with loose brick may push the building to an unsafe rating that needs a sidewalk shed until fixed.",
+        "We price the masonry scope straight from the report's drawings, flag anything we find once the wall is opened, and keep photo records by area so the inspector can verify the work."
+      ]
+    },
+    {
+      "h2": "Hard mortar and spalled brick",
+      "paragraphs": [
+        "Mid-century repairs on Manhattan buildings often used gray cement mortar. On soft common brick, especially on rear walls and in light courts, that has left faces flaking off around rigid joints. Taking out cement without damaging the brick is slow. We cut a relief slot with a narrow blade under dust extraction, then chisel the rest out by hand. Damaged brick is cut out and replaced as we go."
+      ]
+    },
+    {
+      "h2": "Mortar that suits the wall",
+      "paragraphs": [
+        "New mortar has to be weaker and more breathable than the brick it sits between. That generally means a Type N or Type O for older buildings, or a natural hydraulic lime mortar for very soft brick and landmark work. Color is set mostly by sand selection and confirmed with sample panels dried for several days. We batch with measuring containers so a long job stays consistent from floor to floor."
+      ]
+    },
+    {
+      "h2": "Landmarks requirements",
+      "paragraphs": [
+        "With so much of Manhattan in historic districts or designated as individual landmarks, repointing frequently needs a Landmarks Preservation Commission permit. Staff review the removal method, mortar color, texture and joint profile, and sometimes want a sample area on the wall before work goes ahead. Using power tools on fragile historic joints may be limited.",
+        "We prepare samples and documentation and wait for approval before starting."
+      ]
+    },
+    {
+      "h2": "Access on tall buildings",
+      "paragraphs": [
+        "Low buildings are pointed from pipe or frame scaffolds. Taller ones use suspended scaffolds hung from roof outriggers or parapet clamps, which need rigging plans, permits and qualified riggers, or mast climbers on bigger jobs. Sidewalk sheds protect the public below. Getting the access right affects the schedule more than the masonry itself."
+      ]
+    },
+    {
+      "h2": "Courtyards and lot-line walls",
+      "paragraphs": [
+        "Rear and side walls are where water does most of its damage in Manhattan, partly because no one sees them. Lot-line walls exposed above a lower neighbor take driving rain and often show the worst brick in the building. Reaching them may mean working over the neighbor's roof, which needs a written access agreement and roof protection."
+      ]
+    },
+    {
+      "h2": "Rowhouses uptown and in the Village",
+      "paragraphs": [
+        "On rowhouses in Harlem, Hamilton Heights, the Upper West Side and Greenwich Village, repointing is often combined with lintel repair, stoop work and cornice maintenance while the scaffold is up. Many fronts have narrow joints in pressed brick, and some have thin raised tuckpointing that needs a specialist hand to copy.",
+        "Tuckpointing done right uses a mortar colored to match the brick, filled flush, then a thin line of contrasting lime putty run along the center to make the joints look razor-fine. It is slow, and few crews still do it. Where the original survives, we photograph and measure it before anything is removed."
+      ]
+    },
+    {
+      "h2": "Parapets and roof edges",
+      "paragraphs": [
+        "The top of the wall gets wet from three sides and freezes hardest. Parapet joints therefore wear out long before the rest of the facade. Pointing them, resetting coping stones on new flashing and repairing the roof membrane where it turns up the wall are best done together, otherwise the leak just moves."
+      ]
+    },
+    {
+      "h2": "Terra cotta and stone set in brick walls",
+      "paragraphs": [
+        "Most Manhattan brick facades also hold limestone sills, terra cotta trim or cast stone bands. Their joints are pointed in a different mortar from the brick, often with sealant at certain horizontal joints where the stone or clay needs to move. Pointing over a joint designed for sealant, or sealing one meant for mortar, causes cracking. We mark those joints during the survey and treat each material on its own terms."
+      ]
+    },
+    {
+      "h2": "Scheduling around a building's life",
+      "paragraphs": [
+        "Co-op and condo work runs on a calendar set by the board and the managing agent, and residents notice everything. We agree on working hours, how terraces and window units are protected, where material is stored and when the noisiest cutting happens. Elevator use for debris is booked with the super, with padding on the cab.",
+        "Rowhouse owners have it simpler, but neighbors still get a note before scaffolding goes up beside their stoop."
+      ]
+    },
+    {
+      "h2": "Brick Pointing in other boroughs",
+      "links": [
+        {
+          "text": "Brooklyn",
+          "href": "/services/masonry-work/brick-pointing-brooklyn"
+        },
+        {
+          "text": "Queens",
+          "href": "/services/masonry-work/brick-pointing-queens"
+        },
+        {
+          "text": "The Bronx",
+          "href": "/services/masonry-work/brick-pointing-bronx"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Our engineer's report lists repointing. Can you price from it?",
+      "answer": "Yes. We price by area from the report and drawings, and walk the building to confirm conditions before starting."
+    },
+    {
+      "question": "Do you need a sidewalk shed for repointing?",
+      "answer": "Often, on any wall over a public sidewalk, and always when the report calls for one. The shed is erected by a licensed installer under its own permit."
+    },
+    {
+      "question": "Is Type S mortar acceptable?",
+      "answer": "On old Manhattan brick it is usually too hard. We generally use Type N, Type O or a lime mortar, depending on the brick."
+    },
+    {
+      "question": "How long will a co-op facade take?",
+      "answer": "It depends on wall area, access and weather. A mid-size building commonly takes a season, and we schedule by elevation."
+    },
+    {
+      "question": "Will Landmarks allow us to use grinders?",
+      "answer": "It depends on the building and the joints. Staff sometimes limit power tools on historic mortar. We propose a method and follow what is approved."
+    },
+    {
+      "question": "Can you work over our neighbor's roof?",
+      "answer": "With a written access agreement and roof protection. Where a neighbor refuses, state law lets an owner seek a court license for needed repair access."
+    },
+    {
+      "question": "Can repointing be split across two budget years?",
+      "answer": "Yes. Most buildings start with the parapet and the worst elevation, then finish the rest the following season. We price each phase on its own so the board can plan."
+    },
+    {
+      "question": "Does repointing fix water in our top-floor apartment?",
+      "answer": "If the water comes through the parapet or upper wall, it usually helps a lot. We check coping, flashing and roof edges too."
+    }
+  ],
+  "related": [
+    {
+      "text": "Brick pointing service",
+      "href": "/services/masonry-work/brick-grinding-pointing"
+    },
+    {
+      "text": "When to repoint brick",
+      "href": "/blog/when-to-repoint-brick"
+    },
+    {
+      "text": "Brick replacement",
+      "href": "/services/masonry-work/brick-replacement"
+    },
+    {
+      "text": "All services in Manhattan",
+      "href": "/locations/manhattan"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner: add a real brick pointing project in Manhattan with photos."
+  ]
+}

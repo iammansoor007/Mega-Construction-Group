@@ -1,0 +1,244 @@
+{
+  "parent": {
+    "name": "Waterproofing",
+    "href": "/services/waterproofing"
+  },
+  "path": "/services/waterproofing/basement-waterproofing",
+  "seoTitle": "Basement Waterproofing NYC | Leaks, Cracks, Seepage",
+  "metaDescription": "Basement waterproofing in NYC: crack repair, interior drainage, sump pumps and exterior membranes, chosen after finding how water gets in.",
+  "h1": "Basement Waterproofing in NYC",
+  "primaryKeyword": "basement waterproofing nyc",
+  "intro": "A wet basement has a cause: cracks, failed wall joints, groundwater pressure or water pouring off the yard. We find it first, then choose the fix that matches.",
+  "blocks": [
+    {
+      "h2": "Options",
+      "list": [
+        {
+          "label": "Crack injection:",
+          "text": "sealing individual cracks in concrete walls."
+        },
+        {
+          "label": "Interior drainage and sump pump:",
+          "text": "collecting water at the base of the wall and pumping it out."
+        },
+        {
+          "label": "Exterior membrane:",
+          "text": "excavating outside the wall to waterproof it from the outside, where access allows."
+        },
+        {
+          "label": "Grading and leaders:",
+          "text": "sending roof and yard water away from the foundation."
+        }
+      ]
+    },
+    {
+      "h2": "NYC basements",
+      "paragraphs": [
+        "Many NYC basements share walls with neighbors and have no outside access, which often makes interior drainage the practical choice. Where we can reach the outside, exterior work stops water before it reaches the wall."
+      ]
+    },
+    {
+      "h2": "Signs",
+      "paragraphs": [
+        "Damp or white-stained walls, puddles after rain, musty smell, peeling paint and rusting at the base of walls."
+      ]
+    },
+    {
+      "h2": "Rowhouse cellars versus detached-house basements",
+      "paragraphs": [
+        "In attached rowhouses, the side walls are party walls, so the only places to work outside are the front areaway and the rear yard. Most work happens inside. Detached houses in Queens and Staten Island usually allow excavation around most of the foundation, which makes exterior membranes and footing drains more practical."
+      ]
+    },
+    {
+      "h2": "Before you call",
+      "list": [
+        {
+          "text": "Note when the water appears: every rain, heavy storms only, or after snow melts."
+        },
+        {
+          "text": "Check where the leaders discharge."
+        },
+        {
+          "text": "Look at the yard slope against the house."
+        },
+        {
+          "text": "Photograph the wet areas."
+        }
+      ]
+    },
+    {
+      "h2": "Typical interior drainage project",
+      "steps": [
+        {
+          "text": "Clear the perimeter of the basement."
+        },
+        {
+          "text": "Cut the floor and dig a trench."
+        },
+        {
+          "text": "Install pipe, stone and wall membrane."
+        },
+        {
+          "text": "Set a sump pit and pump with discharge."
+        },
+        {
+          "text": "Re-pour concrete."
+        }
+      ]
+    },
+    {
+      "h2": "Sewer backups are different",
+      "paragraphs": [
+        "Water that comes up through floor drains during storms is often a sewer backup, not groundwater. A backwater valve installed by a licensed plumber can help. DEP has guidance for homeowners on backwater valves."
+      ]
+    },
+    {
+      "h2": "Basement pages",
+      "links": [
+        {
+          "text": "Foundation waterproofing",
+          "href": "/services/waterproofing/foundation-waterproofing"
+        },
+        {
+          "text": "Basement floor",
+          "href": "/services/concrete-services/basement-floor"
+        },
+        {
+          "text": "Yard drainage",
+          "href": "/services/masonry-work/yard-drainage"
+        },
+        {
+          "text": "Basement renovation guide",
+          "href": "/blog/basement-renovation-nyc-guide"
+        }
+      ]
+    },
+    {
+      "h2": "Cove joints and the line of water at the floor",
+      "paragraphs": [
+        "The most common basement leak in a newer house is at the cove joint, where the floor slab meets the wall. Concrete for the wall and slab is poured at different times, so a seam exists there. When the ground outside is saturated, water comes up through that seam and spreads in a thin line along the base of the wall. It often looks like a puddle that appeared from nowhere. Interior drainage at the perimeter collects it before it reaches the floor surface."
+      ]
+    },
+    {
+      "h2": "Pipe entries, window wells and other weak spots",
+      "paragraphs": [
+        "Water and sewer pipes come through the foundation wall at the street side. The gap around the pipe is often packed with old oakum or mortar that has crumbled. Basement windows sit in wells that fill with leaves and then with rain. Both are point leaks with a specific fix: sealing the pipe penetration from the inside or the outside, and clearing, draining or covering the well. These are cheap compared with a full system and should always be fixed first."
+      ]
+    },
+    {
+      "h2": "Efflorescence, mold and humidity",
+      "paragraphs": [
+        "White crusty salt on a basement wall is efflorescence. It means water moved through the masonry and evaporated, leaving minerals behind. It does not mean the wall is failing, but it does mean water is getting in. Mold on stored boxes, a musty smell and condensation on cold pipes in summer point to high humidity, which can exist without any leak. A hygrometer in the basement for a couple of weeks tells you which problem you have.",
+        "For humidity, a dehumidifier with a hose to a drain, sealed duct joints and closed windows in humid weather help. For water through walls, drainage and sealing do."
+      ]
+    },
+    {
+      "h2": "Finishing a basement after waterproofing",
+      "paragraphs": [
+        "Once the walls are dry, people want to finish the space. A few habits keep it dry: leave a gap behind framing, use moisture-resistant board low on the walls, avoid carpet laid directly on the slab, and leave access to the sump and cleanouts. Whether a cellar can legally be used as living space depends on ceiling height, egress and other rules; that question belongs with an architect before you build."
+      ],
+      "list": [
+        {
+          "label": "Framing",
+          "text": "Keep wood off the slab with a sill gasket or treated plate."
+        },
+        {
+          "label": "Board",
+          "text": "Moisture-resistant board near the floor."
+        },
+        {
+          "label": "Floor",
+          "text": "Tile or vinyl over the slab rather than carpet."
+        },
+        {
+          "label": "Access",
+          "text": "Panels at sump pits, cleanouts and valves."
+        }
+      ]
+    },
+    {
+      "h2": "Power outages and sump backup",
+      "paragraphs": [
+        "A sump pump does nothing during a blackout, which is often when the heaviest storms hit. Battery backup pumps or a water-powered backup (where the building's water pressure allows) cover those hours. A high-water alarm is a small add-on that tells you the pump is losing. For a finished basement, a backup is worth serious consideration."
+      ]
+    },
+    {
+      "h2": "Old coal chutes, vault spaces and sidewalk cellars",
+      "paragraphs": [
+        "Many Brooklyn and Manhattan rowhouses have a vault under the front stoop or sidewalk, once used for coal. Those vaults sit right under pavement that cracks and lets rain straight through. The old coal chute opening, bricked or boarded decades ago, is often the wettest spot in the cellar. Sealing the vault ceiling from below rarely lasts; the lasting fix usually involves the paving above, and work under a public sidewalk can involve city permits. We tell you which part of the problem is inside the building and which part lives under the sidewalk."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is interior or exterior waterproofing better?",
+      "answer": "Exterior work stops water at the wall; interior drainage manages it. Access usually decides."
+    },
+    {
+      "question": "Will a dehumidifier fix it?",
+      "answer": "It helps with humidity, not with water coming through the walls or floor."
+    },
+    {
+      "question": "Will waterproofing make my basement livable?",
+      "answer": "It is a key step. Legal occupancy depends on other code requirements too."
+    },
+    {
+      "question": "Do I need a backwater valve?",
+      "answer": "If water comes up through floor drains during storms, ask a licensed plumber."
+    },
+    {
+      "question": "How noisy is a sump pump?",
+      "answer": "Modern pumps are fairly quiet."
+    },
+    {
+      "question": "Do sump pumps need maintenance?",
+      "answer": "Test them regularly and clean the pit."
+    },
+    {
+      "question": "Why does water show up where the floor meets the wall?",
+      "answer": "That seam, called the cove joint, is a natural weak spot. Water under pressure from saturated soil comes through it. Perimeter drainage inside is a common fix."
+    },
+    {
+      "question": "Is white powder on my basement wall a problem?",
+      "answer": "It is efflorescence, salt left behind when water evaporates from masonry. It shows water is moving through the wall, so it is worth finding the source."
+    },
+    {
+      "question": "Do sump pumps need backup power?",
+      "answer": "If the basement is finished or stores valuables, a battery or water-powered backup and a high-water alarm are worth having, since storms often bring power outages."
+    },
+    {
+      "question": "Can I finish my basement after waterproofing?",
+      "answer": "Usually, with moisture-aware materials. Whether it can be used as legal living space is a separate question for an architect."
+    },
+    {
+      "question": "Why is the front of my cellar always the wettest?",
+      "answer": "Often there is a vault or old coal chute under the stoop or sidewalk. Rain through cracked paving above reaches it first."
+    },
+    {
+      "question": "Should I keep stored items on the basement floor?",
+      "answer": "Better not. Shelving that holds boxes a few inches off the slab, plastic bins instead of cardboard, and a gap between storage and the walls keep belongings dry while a leak is being sorted out."
+    },
+    {
+      "question": "Can a French drain be added to a finished basement?",
+      "answer": "Yes, but the floor along the walls has to be cut out, so finishes near the perimeter come out and go back afterward. Planning it before finishing saves that work."
+    }
+  ],
+  "related": [
+    {
+      "text": "Foundation work",
+      "href": "/services/concrete-services/foundation-work"
+    },
+    {
+      "text": "Basement renovation",
+      "href": "/services/home-renovation/basement-renovation"
+    },
+    {
+      "text": "Leak detection",
+      "href": "/services/waterproofing/leak-detection"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Owner to confirm methods offered.",
+    "DEP backwater valve guidance: confirm."
+  ]
+}

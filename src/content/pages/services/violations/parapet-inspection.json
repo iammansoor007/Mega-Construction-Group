@@ -1,0 +1,267 @@
+{
+  "path": "/services/violations/parapet-inspection",
+  "parent": {
+    "name": "Violations",
+    "href": "/services/violations"
+  },
+  "seoTitle": "Parapet Inspection NYC | Local Law 126 Compliance",
+  "metaDescription": "Parapet inspections and repairs for NYC buildings, including the annual parapet observation rules, with repairs carried out to code.",
+  "h1": "Parapet Inspection and Repairs in NYC",
+  "primaryKeyword": "parapet inspection nyc",
+  "intro": "NYC requires owners of many buildings with parapets facing a street or public way to have them observed regularly and repaired when unsafe. We inspect, document and repair parapets.",
+  "blocks": [
+    {
+      "h2": "What we look for",
+      "list": [
+        {
+          "text": "Leaning or bulging walls."
+        },
+        {
+          "text": "Cracked or loose copings."
+        },
+        {
+          "text": "Open joints and missing mortar."
+        },
+        {
+          "text": "Failed flashing at the roof side."
+        }
+      ]
+    },
+    {
+      "h2": "Repairs",
+      "paragraphs": [
+        "Repointing, coping replacement, partial and full rebuilds, and bracing."
+      ],
+      "links": [
+        {
+          "text": "Parapet wall repair",
+          "href": "/services/masonry-work/parapet-wall"
+        },
+        {
+          "text": "Parapet repair guide",
+          "href": "/blog/parapet-wall-repair-nyc-guide"
+        }
+      ]
+    },
+    {
+      "h2": "What an observation covers",
+      "paragraphs": [
+        "The observer looks at the parapet from the roof and from the street for cracks, missing or loose brick, loose or cracked copings, leaning or bowed sections, and rusted anchors or railings attached to it. Findings go in a written report with photos, kept by the owner and available to DOB on request. If an unsafe condition is found, the owner must notify DOB right away and install public protection, such as a sidewalk shed, until it is fixed."
+      ]
+    },
+    {
+      "h2": "Why parapets fail sooner than the wall below",
+      "list": [
+        {
+          "text": "Both faces are exposed to rain, sun and freeze-thaw."
+        },
+        {
+          "text": "Roofing tar on the back face traps water in the brick."
+        },
+        {
+          "text": "Rusting steel anchors for copings, cornices and railings split the masonry."
+        },
+        {
+          "text": "Past repointing with hard cement mortar cracks the softer brick."
+        },
+        {
+          "text": "Expansion of the roof slab pushes the base of the wall outward."
+        }
+      ]
+    },
+    {
+      "h2": "From observation to repair",
+      "steps": [
+        {
+          "text": "Book the observation and walk the roof and street side."
+        },
+        {
+          "text": "Photograph and record each condition by location."
+        },
+        {
+          "text": "If anything is unsafe, notify DOB and protect the public that day."
+        },
+        {
+          "text": "Price repairs: repointing, reset or new copings, partial or full rebuild."
+        },
+        {
+          "text": "Repair and update the record for next year's observation."
+        }
+      ]
+    },
+    {
+      "h2": "Parapet pages",
+      "links": [
+        {
+          "text": "Violations services",
+          "href": "/services/violations"
+        },
+        {
+          "text": "Roof flashing repair",
+          "href": "/services/roofing-services/roof-flashing-repair"
+        },
+        {
+          "text": "Parapet repair or rebuild?",
+          "href": "/blog/parapet-repair-vs-rebuild"
+        }
+      ]
+    },
+    {
+      "h2": "The yearly look from the roof",
+      "paragraphs": [
+        "Since January 1, 2024, owners of buildings with parapets facing a public right-of-way have had to have the parapet observed every year by a qualified person and keep a written report. Detached one- and two-family homes are exempt. The report stays with the owner and must be shown to DOB on request. Owners should confirm the current rule text with DOB, since requirements can change.",
+        "The rule is short, but the parapet it covers is often the oldest, most weathered masonry on the building."
+      ]
+    },
+    {
+      "h2": "What we photograph on a parapet walk",
+      "list": [
+        {
+          "label": "Coping stones",
+          "text": "Open joints, rocking units, cracked stone and missing anchors."
+        },
+        {
+          "label": "Mortar joints",
+          "text": "Joints that have eroded deeper than a fingertip, especially on the roof side, which owners rarely see."
+        },
+        {
+          "label": "Lean and bulge",
+          "text": "A wall that tips toward the street is a priority. We sight along it and note how far it is out of line."
+        },
+        {
+          "label": "Flashing and counterflashing",
+          "text": "Gaps where water gets behind the brick and freezes."
+        },
+        {
+          "label": "Railings and attachments",
+          "text": "Old antenna mounts, sign brackets and pipe supports anchored into the parapet."
+        }
+      ]
+    },
+    {
+      "h2": "The roof side tells you more",
+      "paragraphs": [
+        "The face toward the street gets attention from the sidewalk. The back of the parapet, behind a tar coating or a cap of roof cement, is often where the damage starts. Roofers in past decades sometimes ran the membrane up and over the wall, which traps moisture. When we open that coating we often find soft brick and mortar that rakes out by hand."
+      ]
+    },
+    {
+      "h2": "When the observer finds a problem",
+      "steps": [
+        {
+          "label": "Unsafe",
+          "text": "An unsafe condition is reported to DOB, and public protection such as a shed or barricade goes up promptly. Repairs follow."
+        },
+        {
+          "label": "Needs work, not urgent",
+          "text": "We price repointing, coping reset or partial rebuild, and schedule it outside freezing weather where possible."
+        },
+        {
+          "label": "Next year",
+          "text": "The repaired section is noted so next year's observation can confirm it held."
+        }
+      ]
+    },
+    {
+      "h2": "Parapets on buildings that also file FISP",
+      "paragraphs": [
+        "Taller buildings covered by the facade inspection program have their parapets examined as part of that cycle too. The annual observation does not replace FISP, and FISP does not cancel the annual observation in the years between. Keeping one folder with both sets of reports makes life easier for whoever manages the building next."
+      ]
+    },
+    {
+      "h2": "Who can do the observation",
+      "paragraphs": [
+        "The rule calls for a qualified person to observe the parapet. DOB's rule and guidance spell out who counts; owners should read them or ask DOB rather than take any contractor's word for it. Our crews do the repairs that the report calls for, and we can work alongside whoever writes the report.",
+        "Some owners have their QEWI handle the annual observation for continuity. Others use someone familiar with the building's roof. Either way, the report should be dated, signed and kept where the next manager can find it."
+      ]
+    },
+    {
+      "h2": "Repairs we perform on parapets",
+      "list": [
+        {
+          "label": "Repointing",
+          "text": "Raking out failed mortar and refilling with a mortar matched to the old brick."
+        },
+        {
+          "label": "Coping reset",
+          "text": "Lifting coping stones, setting them on new mortar and flashing, and anchoring where needed."
+        },
+        {
+          "label": "Partial rebuild",
+          "text": "Taking down a leaning or loose section to sound masonry and rebuilding it."
+        },
+        {
+          "label": "Flashing",
+          "text": "New through-wall and counterflashing tied into the roof membrane."
+        }
+      ]
+    },
+    {
+      "h2": "Budgeting for parapet work",
+      "paragraphs": [
+        "Parapet work is priced by length, height, access and how deep the damage goes. A coping reset on a short brownstone front is a small job; rebuilding a long corner parapet on a six-story building with a shed below is not. Rather than quote a range we cannot stand behind, we price from the observation report and our own look at the roof side, with unit prices for brick that turns out to be worse once opened."
+      ]
+    },
+    {
+      "h2": "Railings added on top of old walls",
+      "paragraphs": [
+        "Roof decks have pushed many owners to bolt guardrails into old parapets. A rail anchored into soft mortar or a single wythe of brick can loosen the wall it sits on. When we see that, we suggest the owner's engineer look at how the rail is attached, and whether it should be carried by the roof structure instead."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which buildings need parapet observations?",
+      "answer": "Since January 1, 2024, DOB requires an annual observation of parapets that front a public right-of-way, at any building height. Detached one- and two-family homes are exempt, and a mason or bricklayer may do the observation. Check DOB's parapet page for current rules."
+    },
+    {
+      "question": "Is the parapet observation the same as a Local Law 11 inspection?",
+      "answer": "No. FISP covers buildings over six stories and is done by a QEWI. The parapet observation applies more broadly and can be done by a qualified mason."
+    },
+    {
+      "question": "What happens if the observer finds an unsafe condition?",
+      "answer": "The owner must notify DOB and protect the public, then repair the parapet."
+    },
+    {
+      "question": "Where is the report kept?",
+      "answer": "With the owner, available to DOB on request."
+    },
+    {
+      "question": "How often is it required?",
+      "answer": "Annually, under the current rule."
+    },
+    {
+      "question": "Can you repair what the observation finds?",
+      "answer": "Yes, from repointing to full rebuilds with new copings."
+    },
+    {
+      "question": "Does a low wall around a rooftop deck count as a parapet?",
+      "answer": "Possibly. If it is a wall above the roof line that fronts a street or sidewalk, assume it is covered and ask the person doing the observation."
+    },
+    {
+      "question": "Can repairs be done in winter?",
+      "answer": "Small stabilization can. Repointing and rebuilding go better when mortar can cure above freezing, so larger work is usually planned for spring through fall."
+    },
+    {
+      "question": "Should I remove old coatings on the back of the parapet?",
+      "answer": "Often yes, but only as part of a repair plan. Stripping the coating without repointing can leave the wall more exposed than before."
+    },
+    {
+      "question": "Does a parapet need a permit to rebuild?",
+      "answer": "Some parapet work needs a DOB permit, especially rebuilding. Your engineer or architect will tell you which applies."
+    }
+  ],
+  "related": [
+    {
+      "text": "Local Law 11 repairs",
+      "href": "/services/violations/local-law-11"
+    },
+    {
+      "text": "Sidewalk sheds",
+      "href": "/services/violations/sidewalk-sheds"
+    }
+  ],
+  "checkBeforePublishing": [
+    "Parapet observation rule (LL126 of 2021 / 1 RCNY 103-15): confirm scope with NYC DOB.",
+    "Parapet observation reporting and unsafe-condition notification: confirm with DOB 1 RCNY 103-15."
+  ]
+}
