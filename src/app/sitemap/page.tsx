@@ -13,13 +13,13 @@ export const metadata: Metadata = {
     absolute: "Website Sitemap | Mega Contracting NY Group",
   },
   description:
-    "Complete navigation directory and HTML sitemap of all construction services, borough hubs, technical licensing, and customer service pages for Mega Contracting NY Group.",
+    "HTML sitemap for Mega Contracting NY Group: every construction service, borough page, license and contact page in one list.",
   alternates: {
     canonical: "https://www.megacontractingnyc.com/sitemap",
   },
   openGraph: {
     title: "HTML Website Sitemap & Service Directory | Mega Contracting NY Group",
-    description: "Complete navigation directory and HTML sitemap of all construction services, borough hubs, technical licensing, and customer service pages for Mega Contracting NY Group.",
+    description: "HTML sitemap for Mega Contracting NY Group: every construction service, borough page, license and contact page in one list.",
     url: "https://www.megacontractingnyc.com/sitemap",
     siteName: "Mega Contracting NY Group",
     locale: "en_US",
@@ -214,7 +214,7 @@ export default function SitemapPage() {
           {/* All Construction Service Categories & Subcategories */}
           <div className="space-y-8">
             <h2 className="text-3xl font-bold uppercase tracking-tight font-heading text-gray-950 text-center">
-              Comprehensive Service Divisions
+              Full Service Divisions
             </h2>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               {servicesData.map((service) => (

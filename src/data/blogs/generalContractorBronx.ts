@@ -25,7 +25,7 @@ export const generalContractorBronxPost: BlogPost = {
   featuredImage: "/assets/general-contracting.jpg",
   imageAlt: "Licensed general contractor reviewing construction blueprints on site in the Bronx NY",
   excerpt:
-    "To hire a licensed general contractor bronx ny, property owners must verify active Department of Buildings GC registration and DCA home improvement licensing, demand comprehensive general liability and workers' compensation coverage, secure detailed written contracts with milestones, and avoid unlicensed operators.",
+    "To hire a licensed general contractor bronx ny, property owners must verify active Department of Buildings GC registration and DCA home improvement licensing, demand general liability and workers' compensation coverage, secure detailed written contracts with milestones, and avoid unlicensed operators.",
   author: {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
@@ -129,7 +129,7 @@ export const generalContractorBronxPost: BlogPost = {
         headers: ["Bid Evaluation Factor", "Budget/Unlicensed Operator", "Qualified Licensed General Contractor"],
         rows: [
           ["DOB Licensing", "None or uses borrowed license", "Active DOB GC Registration & DCWP License"],
-          ["Insurance Coverage", "Minimal or missing Action Over clause", "Comprehensive General Liability + Workers' Comp"],
+          ["Insurance Coverage", "Minimal or missing Action Over clause", "Full General Liability + Workers' Comp"],
           ["Contract Detail", "Vague lump-sum figure without allowances", "Fully itemized scope, specs, and materials"],
           ["Permit Handling", "Asks owner to pull permits or skips them", "Full management of DOB plan filing & sign-offs"],
           ["Payment Terms", "Large upfront cash deposit (30%–50%)", "Milestone-based draws tied to documented progress"]
@@ -152,7 +152,7 @@ export const generalContractorBronxPost: BlogPost = {
       title: "Typical Bronx Project Types and Timelines",
       paragraphs: [
         "From historical restoration in Riverdale and City Island to multi-family pre-war updates along Grand Concourse, construction in the Bronx presents unique logistical and structural conditions.",
-        "Standard project timelines vary by scope: a full <a href=\"/services/home-renovation\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">Bronx home renovation</a> spanning a 3-bedroom apartment typically requires 3 to 5 months; a comprehensive gut rehabilitation of a multi-family property spans 6 to 12 months; while high-end <a href=\"/services/masonry-work/reconstruction-rebuilds\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">commercial renovation in the Bronx</a> requires 4 to 8 months depending on DOB plan approvals and mechanical system installations."
+        "Standard project timelines vary by scope: a full <a href=\"/services/home-renovation\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">Bronx home renovation</a> spanning a 3-bedroom apartment typically requires 3 to 5 months; a full gut rehabilitation of a multi-family property spans 6 to 12 months; while high-end <a href=\"/services/masonry-work/reconstruction-rebuilds\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">commercial renovation in the Bronx</a> requires 4 to 8 months depending on DOB plan approvals and mechanical system installations."
       ],
       image: {
         src: "/assets/luxuryfinsh.jpg",
@@ -175,7 +175,7 @@ export const generalContractorBronxPost: BlogPost = {
     {
       question: "How much does a general contractor charge in the Bronx?",
       answer:
-        "General contractors in the Bronx typically bill between 15% and 25% for contractor overhead and profit on cost-plus jobs, or embed these margins into fixed-price proposals. Overall renovation costs vary by scope: standard cosmetic remodeling costs $50 to $120 per square foot, while comprehensive gut renovations range from $150 to $350+ per square foot depending on structural and finish complexity."
+        "General contractors in the Bronx typically bill between 15% and 25% for contractor overhead and profit on cost-plus jobs, or embed these margins into fixed-price proposals. Overall renovation costs vary by scope: standard cosmetic remodeling costs $50 to $120 per square foot, while gut renovations range from $150 to $350+ per square foot depending on structural and finish complexity."
     },
     {
       question: "What is the difference between a general contractor and a construction company?",
@@ -200,7 +200,7 @@ export const generalContractorBronxPost: BlogPost = {
     {
       question: "What should a renovation contract include?",
       answer:
-        "A comprehensive NYC renovation contract must include: full contractor licensing numbers, an itemized scope of work with material specifications, a milestone-based payment schedule, established start and completion dates, a formal written change order procedure, warranty terms, and mandatory partial lien waiver clauses for each progressive payment."
+        "A full NYC renovation contract must include: full contractor licensing numbers, an itemized scope of work with material specifications, a milestone-based payment schedule, established start and completion dates, a formal written change order procedure, warranty terms, and mandatory partial lien waiver clauses for each progressive payment."
     },
     {
       question: "What are the red flags when hiring a contractor?",

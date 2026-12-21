@@ -107,7 +107,7 @@ export const waterDamageBronxPost: BlogPost = {
       title: "Documenting Damage for Insurance Claims",
       paragraphs: [
         "Before cleanup crews dispose of wet carpeting, saturated furniture, or buckled floorboards, property owners must thoroughly document the extent of the loss for their water damage insurance claim.",
-        "Take clear, timestamped wide-angle photographs and videos of every impacted room, capturing standing water levels against baseboards. Photograph individual serial numbers on damaged appliances, mechanical boilers, and electronics. Create a comprehensive spreadsheet inventory listing item descriptions, purchase dates, and replacement values. Retain physical samples of high-value finish materials (such as hardwood planks or custom wallpaper) for the insurance adjuster to inspect."
+        "Take clear, timestamped wide-angle photographs and videos of every impacted room, capturing standing water levels against baseboards. Photograph individual serial numbers on damaged appliances, mechanical boilers, and electronics. Create a full spreadsheet inventory listing item descriptions, purchase dates, and replacement values. Retain physical samples of high-value finish materials (such as hardwood planks or custom wallpaper) for the insurance adjuster to inspect."
       ]
     },
     {
@@ -146,7 +146,7 @@ export const waterDamageBronxPost: BlogPost = {
       title: "Structural Repairs After Water Damage",
       paragraphs: [
         "Once structural drying is certified, the second phase of restoration begins: physical reconstruction. Sustained water exposure causes wood joists to rot, drywall to disintegrate, and subfloors to delaminate.",
-        "Restoring structural integrity involves sistering compromised timber joists, replacing insulation with moisture-resistant rockwool, hanging mold-resistant drywall, and applying comprehensive <a href=\"/services/masonry-work/waterproofing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">waterproofing in the Bronx</a> across basement floor slabs and foundation perimeters. Just as with <a href=\"/services/emergency-service\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">fire damage restoration in NYC</a>, reconstruction must satisfy DOB fire separation codes and structural safety standards."
+        "Restoring structural integrity involves sistering compromised timber joists, replacing insulation with moisture-resistant rockwool, hanging mold-resistant drywall, and applying <a href=\"/services/masonry-work/waterproofing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">waterproofing in the Bronx</a> across basement floor slabs and foundation perimeters. Just as with <a href=\"/services/emergency-service\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">fire damage restoration in NYC</a>, reconstruction must satisfy DOB fire separation codes and structural safety standards."
       ]
     },
     {
@@ -162,7 +162,7 @@ export const waterDamageBronxPost: BlogPost = {
       title: "Emergency Contractor vs Full Restoration General Contractor",
       paragraphs: [
         "Property owners often make the mistake of assuming a water mitigation extraction company can rebuild their home. Water mitigation franchises specialize in water extraction, setting fans, and tearing out drywall—they generally lack the licensing, architectural relationships, and trades to execute permanent structural rebuilds.",
-        "Partnering with a licensed general contractor like Mega Contracting NY Group ensures seamless project delivery: our teams handle both the immediate flood damage repair bronx mitigation and the subsequent high-end carpentry, plumbing, electrical, and finish restoration under a single accountable contract."
+        "Partnering with a licensed general contractor like Mega Contracting NY Group ensures project delivery: our teams handle both the immediate flood damage repair bronx mitigation and the subsequent high-end carpentry, plumbing, electrical, and finish restoration under a single accountable contract."
       ],
       image: {
         src: "/assets/waterproofingmega.jpg",

@@ -1,3 +1,5 @@
+import { addBatch1a } from "./serviceContent/addBatch1a";
+import { addBatch1b } from "./serviceContent/addBatch1b";
 /**
  * Batch 1 page copy from "NYC contractor page copy batch 1.md" (SEO strategy, Nov 2026).
  *
@@ -465,3 +467,194 @@ export const pageCopy: Record<string, PageCopy> = {
 export const getPageCopy = (path: string): PageCopy | undefined => pageCopy[path];
 
 
+
+// ─── Depth pass (Dec 2026): extra sections and FAQs for the batch 1 pages ────────────────
+type PcExtra = { blocks: CopyBlock[]; faqs: [string, string][]; check?: string[] };
+const PC_EXTRA: Record<string, PcExtra> = {
+  [PATIOS]: {
+    blocks: [
+      {
+        h2: "Concrete pavers, bluestone, brick or granite",
+        paragraphs: [
+          "Manufactured concrete pavers are the most forgiving: uniform thickness, many colors, and rated versions for driveways. Bluestone looks right behind a brownstone and stays cooler than dark pavers in summer, but each flag varies in thickness and has to be set individually, which adds labor. Clay brick pavers keep their color for decades and suit older houses; edges can chip if they are set too tight. Granite cobbles are heavy-duty and uneven underfoot, so they are better for borders and driveway aprons than for under a dining table.",
+          "Permeable pavers have wider joints filled with small stone and sit on an open-graded base that holds water while it soaks away. In a yard with no drain and nowhere for runoff to go, that can be the difference between a dry patio and a pond.",
+        ],
+      },
+      {
+        h2: "Problems with old patios we replace",
+        list: [
+          { text: "Pavers rocking or sunk in a line where an old drain trench was backfilled loosely." },
+          { text: "A patio pitched toward the back wall, sending water into the cellar." },
+          { text: "Edges spreading because there was never a restraint." },
+          { text: "Weeds and ants in every joint where plain sand washed out." },
+          { text: "Tree roots lifting a corner." },
+        ],
+      },
+      {
+        h2: "From layout to last sweep",
+        steps: [
+          { text: "Agree the layout, levels at the door, and where water will go." },
+          { text: "Excavate and haul out soil, often by hand through the house." },
+          { text: "Compact crushed stone in lifts to the depth the use calls for." },
+          { text: "Screed bedding, lay pavers in pattern, cut edges with a wet saw." },
+          { text: "Set edge restraints, plate-compact the pavers, sweep in polymeric sand." },
+        ],
+      },
+      { h2: "More on yards and outdoor work", links: [{ text: "Pavers and patios hub", href: "/services/pavers-patios" }, { text: "Yard drainage", href: "/services/masonry-work/yard-drainage" }, { text: "Pavers vs concrete patio", href: "/blog/pavers-vs-concrete-patio" }] },
+    ],
+    faqs: [
+      ["How thick should the base be?", "Thicker for driveways than patios, and thicker again on soft soil. We set it after looking at the ground."],
+      ["Do pavers need sealing?", "Not required. Sealing deepens color and helps resist stains, and needs renewing."],
+      ["Can my old concrete patio stay under new pavers?", "Sometimes, if it is sound and drains, and the extra height works at the door."],
+      ["How do I keep weeds out of the joints?", "Polymeric sand and topping up joints when they wash low."],
+    ],
+  },
+  [BROWNSTONE]: {
+    blocks: [
+      {
+        h2: "Signs a brownstone facade needs work",
+        list: [
+          { text: "Stone flaking off in sheets or crumbling to sand at the bottom of the wall." },
+          { text: "Hollow sound when the surface is tapped." },
+          { text: "Old gray cement patches with cracks around them." },
+          { text: "Carved window heads and sills losing their profiles." },
+          { text: "Stoop treads cracked through or tipping." },
+          { text: "Paint peeling off the stone in patches." },
+        ],
+      },
+      {
+        h2: "Why patches fail",
+        paragraphs: [
+          "Brownstone is a sedimentary sandstone laid down in layers. On many houses it was set with the layers vertical, like pages of a book standing on end, so water gets between them and frost pushes the face off. Hard cement patches from mid-century repairs do not move with the stone and trap water behind them. Restoration mortars made for brownstone are softer, vapor-open and tinted to match, so the repair weathers with the wall rather than against it.",
+        ],
+      },
+      {
+        h2: "Stoops",
+        paragraphs: [
+          "The stoop takes the most abuse: salt, shovels and constant foot traffic. Treads crack, risers spall and cheek walls separate from the house. Depending on condition we patch, reface or rebuild with new brownstone or cast stone, and reset the iron railings in proper grout. In landmark districts the stoop's shape and material are part of the LPC review.",
+        ],
+      },
+      {
+        h2: "How a refacing project runs",
+        steps: [
+          { text: "Sound the facade and mark failed areas." },
+          { text: "Pipe scaffold and sidewalk protection under permits." },
+          { text: "Cut back failed stone and install stainless anchors." },
+          { text: "Build up base coats, then the tinted, tooled finish coat." },
+          { text: "Restore moldings and details, then strike the scaffold." },
+        ],
+      },
+      { h2: "Brownstone guides", links: [{ text: "Why brownstone crumbles", href: "/blog/why-brownstone-crumbles" }, { text: "Patch or reface?", href: "/blog/brownstone-patch-vs-reface" }, { text: "Brownstone renovation", href: "/services/home-renovation/brownstone-renovation" }] },
+    ],
+    faqs: [
+      ["Should I seal my brownstone?", "Usually not. Many sealers trap moisture and speed up flaking."],
+      ["Can a painted brownstone be stripped?", "Often, with tested chemical strippers. The stone underneath may then need repair."],
+      ["How long does refacing last?", "With proper materials and maintenance, many decades."],
+    ],
+  },
+  [POINTING]: {
+    blocks: [
+      {
+        h2: "Brick buildings we work on",
+        paragraphs: [
+          "Most of the city's walk-ups, rowhouses and prewar apartment buildings are solid brick, often three or four wythes thick, laid in lime-rich mortar. Postwar buildings tend to use harder portland cement mortar and cavity walls with steel ties. The mortar used for repointing has to suit the wall: too hard on old brick and the brick spalls; too soft on a modern wall and it erodes quickly.",
+        ],
+      },
+      {
+        h2: "Grinding without damaging the brick",
+        paragraphs: [
+          "Old mortar is removed with grinders or by hand to a depth of about two and a half times the joint width, or until sound mortar is reached. Careless grinding widens joints and chips brick edges, which shows for the life of the wall. Head joints on narrow brick are often cut by hand. Dust control and protection of windows and neighbors matter on every job.",
+        ],
+      },
+      {
+        h2: "Joint profiles",
+        list: [
+          { text: "Concave: the common tooled joint, sheds water well." },
+          { text: "Flush: often on older walls; matched where the original is flush." },
+          { text: "Struck and weathered: angled to shed water off the brick below." },
+          { text: "Raked: recessed, used for appearance, and holds water on the brick ledge." },
+        ],
+      },
+      { h2: "Pointing guides", links: [{ text: "When to repoint brick", href: "/blog/when-to-repoint-brick" }, { text: "Brick pointing cost", href: "/blog/brick-pointing-cost-nyc" }, { text: "Exterior wall waterproofing", href: "/services/waterproofing/exterior-wall-waterproofing" }] },
+    ],
+    faqs: [
+      ["How long does repointing last?", "Properly done, decades. Parapets and chimneys wear faster."],
+      ["Can pointing be done in winter?", "Mortar needs temperatures above freezing to cure; cold-weather work needs protection or waits."],
+      ["Will new mortar match the old?", "Mortar is tinted and sanded to match, and checked on a sample panel."],
+    ],
+  },
+  [STUCCO]: {
+    blocks: [
+      {
+        h2: "Stucco on NYC houses",
+        paragraphs: [
+          "Three-coat portland cement stucco covers many attached and semi-attached houses in Queens, the Bronx and Staten Island, often added over original brick or frame walls in the mid-twentieth century. On frame houses it sits on wire lath over building paper; on masonry it is bonded straight to the brick. The two fail differently: on frame, water behind the stucco rots sheathing; on brick, bond loss shows as hollow, bulging areas.",
+        ],
+      },
+      {
+        h2: "Patching that blends",
+        paragraphs: [
+          "Cracks are cut out to a sound edge rather than smeared over. Patches are built in the same coats as the original wall and the finish texture is copied by hand, whether sand float, dash or smooth. A whole elevation is often given a finish coat or a breathable coating after repairs, because spot patches rarely match weathered stucco perfectly.",
+        ],
+      },
+      { h2: "Stucco reading", links: [{ text: "Stucco vs EIFS", href: "/blog/stucco-vs-eifs" }, { text: "Exterior renovation", href: "/services/exterior-renovation" }, { text: "Exterior painting", href: "/services/painting/exterior-painting" }] },
+    ],
+    faqs: [
+      ["Can stucco be applied over brick?", "Yes, on sound brick with a proper bond coat. It changes how the wall handles moisture."],
+      ["Should stucco be painted?", "With breathable masonry paint if painted at all; elastomeric coatings suit some walls."],
+    ],
+  },
+  [DOB]: {
+    blocks: [
+      {
+        h2: "Common building conditions behind DOB violations",
+        list: [
+          { text: "Loose or missing brick and failed lintels on the facade." },
+          { text: "Defective parapets and copings." },
+          { text: "Retaining walls leaning toward a sidewalk or neighbor." },
+          { text: "Work done without a permit, such as a rear deck or cellar conversion." },
+          { text: "Failure to maintain the building in a code-compliant manner." },
+        ],
+      },
+      {
+        h2: "Documents that get a correction accepted",
+        paragraphs: [
+          "Photos before and after the work, taken from the same angle and dated; invoices describing the repair in the violation's terms; permit numbers and sign-offs where the work needed a permit; and any engineer or architect's statement. Missing or vague documents are the most common reason a certificate of correction is rejected.",
+        ],
+      },
+    ],
+    faqs: [
+      ["Can one repair close several violations?", "Yes, if they cite the same condition. Each is still certified separately."],
+      ["What if DOB rejects my certificate?", "Read the reason, fix the gap in documents or work, and resubmit."],
+    ],
+  },
+  [SIDEWALK]: {
+    blocks: [
+      {
+        h2: "Sidewalk work in winter",
+        paragraphs: [
+          "Concrete can be poured in cold weather with heated water, accelerators and insulated blankets, but many contractors avoid it in deep freeze. If your 75-day window falls in winter, we discuss scheduling early so the repair is done in time.",
+        ],
+      },
+    ],
+    faqs: [
+      ["Does the sidewalk work include the curb?", "Only if the notice or your request includes it; curbs are priced separately."],
+    ],
+  },
+};
+
+for (const [path, x] of Object.entries(PC_EXTRA)) {
+  const page = pageCopy[path];
+  if (!page) continue;
+  page.blocks.push(...x.blocks);
+  page.faqs.push(...x.faqs.map(([question, answer]) => ({ question, answer })));
+  if (x.check) page.checkBeforePublishing.push(...x.check);
+}
+
+// Depth pass 2: more sections for the batch 1 pages (one file per writer).
+for (const [path, x] of Object.entries({ ...addBatch1a, ...addBatch1b })) {
+  const page = pageCopy[path];
+  if (!page) continue;
+  page.blocks.push(...x.blocks);
+  page.faqs.push(...x.faqs);
+}

@@ -404,7 +404,7 @@ export const servicesSeoMap: Record<string, ServiceSeoEntry> = {
     subCategorySlug: "color-matching",
     primaryKeyword: "stucco restoration brooklyn ny",
     seoTitle: "Stucco Restoration Brooklyn NY | Color Matching",
-    metaDescription: "Expert stucco restoration and color matching in Brooklyn NY. Seamless repairs and texture matching. Free estimate!",
+    metaDescription: "Expert stucco restoration and color matching in Brooklyn NY. Smooth repairs and texture matching. Free estimate!",
     h1: "Stucco Restoration and Color Matching in Brooklyn NY",
   },
   "/services/stucco/eifs-systems": {

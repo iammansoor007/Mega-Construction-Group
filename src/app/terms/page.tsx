@@ -10,13 +10,13 @@ export const metadata: Metadata = {
     absolute: "Terms of Service | Mega Contracting NY Group",
   },
   description:
-    "Review the terms and conditions for contracting services with Mega Contracting NY Group, covering project estimates, payment schedules, change orders, and warranties.",
+    "Terms and conditions for Mega Contracting NY Group work: estimates, payment schedules, change orders and warranties.",
   alternates: {
     canonical: "https://www.megacontractingnyc.com/terms",
   },
   openGraph: {
     title: "Terms of Service | Mega Contracting NY Group",
-    description: "Review the terms and conditions for contracting services with Mega Contracting NY Group, covering project estimates, payment schedules, change orders, and warranties.",
+    description: "Terms and conditions for Mega Contracting NY Group work: estimates, payment schedules, change orders and warranties.",
     url: "https://www.megacontractingnyc.com/terms",
     siteName: "Mega Contracting NY Group",
     locale: "en_US",
@@ -90,7 +90,7 @@ export default function TermsPage() {
           <div>
             <h2 className="text-2xl font-bold text-gray-950 uppercase font-heading mb-4">3. Permits, Licensing &amp; NYC Code Compliance</h2>
             <p className="text-gray-700 leading-relaxed">
-              Mega Contracting NY Group holds active NYC General Contractor licenses and carries comprehensive General Liability and Workers&rsquo; Compensation insurance. Contractor will obtain all agreed municipal permits required for legal execution of work under NYC Building Code, FISP/Local Law 11, and DOT Highway rules.
+              Mega Contracting NY Group holds active NYC General Contractor licenses and carries General Liability and Workers&rsquo; Compensation insurance. Contractor will obtain all agreed municipal permits required for legal execution of work under NYC Building Code, FISP/Local Law 11, and DOT Highway rules.
             </p>
           </div>
 

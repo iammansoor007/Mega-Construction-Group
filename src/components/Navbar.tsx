@@ -260,7 +260,7 @@ const Navbar = () => {
                   whileHover={{ y: -1 }}
                   whileTap={{ scale: 0.97 }}
                 >
-                  {/* Premium Square Hover Background */}
+                  {/* Quality Square Hover Background */}
                   <motion.div
                     className="absolute inset-0 transition-opacity duration-300 -z-10 rounded-none bg-white/10"
                     initial={{ opacity: 0 }}
@@ -670,7 +670,7 @@ const Navbar = () => {
                     </motion.a>
                     <div className="flex items-center justify-center space-x-2 text-gray-600 text-sm">
                       <Star className="h-3 w-3 text-primary" />
-                      <span>Premium Construction Service</span>
+                      <span>Quality Construction Service</span>
                     </div>
                   </div>
                 </div>
@@ -686,7 +686,7 @@ const Navbar = () => {
           <Image
             key={`preload-${s.id}`}
             src={getServiceImage(s.id)}
-            alt=""
+            alt={`${s.title} services in NYC`}
             width={10}
             height={10}
             loading="eager"

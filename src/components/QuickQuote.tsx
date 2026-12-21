@@ -203,7 +203,7 @@ ${formData.message}
                     </>
                 )}
 
-                {/* Main button - Premium design */}
+                {/* Main button - Quality design */}
                 <motion.div
                     className="relative w-16 h-16 md:w-20 md:h-20 rounded-full bg-gradient-to-br from-primary via-primary to-primary/90 shadow-2xl flex items-center justify-center cursor-pointer border-2 border-white/30"
                     animate={{
@@ -260,7 +260,7 @@ ${formData.message}
                         }}
                     />
 
-                    {/* Tooltip - Premium */}
+                    {/* Tooltip - Quality */}
                     <AnimatePresence>
                         {isHovered && (
                             <motion.div
@@ -434,7 +434,7 @@ ${formData.message}
                                             </div>
                                         </motion.div>
 
-                                        {/* Step Indicator - Premium */}
+                                        {/* Step Indicator - Quality */}
                                         <motion.div
                                             initial={{ scaleX: 0 }}
                                             animate={{ scaleX: 1 }}
@@ -607,7 +607,7 @@ ${formData.message}
                                                 )}
                                             </AnimatePresence>
 
-                                            {/* Navigation buttons - Premium */}
+                                            {/* Navigation buttons - Quality */}
                                             <div className="flex items-center justify-between pt-6 border-t border-gray-100">
                                                 {step > 1 && (
                                                     <motion.button

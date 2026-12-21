@@ -194,7 +194,7 @@ const ANIMATION_VARIANTS: Record<string, Variants> = {
 };
 
 // ============================================================================
-// Premium Feature Card Component
+// Quality Feature Card Component
 // ============================================================================
 
 interface FeatureCardProps {

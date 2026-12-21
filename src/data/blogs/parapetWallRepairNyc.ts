@@ -62,7 +62,7 @@ export const parapetWallRepairNycPost: BlogPost = {
     },
     {
       title: "100% Watertight Roof Enclosure",
-      description: "Seamless termination bars and stainless steel flashing prevent water from migrating behind roof counter-flashing."
+      description: "Smooth termination bars and stainless steel flashing prevent water from migrating behind roof counter-flashing."
     },
     {
       title: "DOB Code Compliance",
@@ -123,8 +123,8 @@ export const parapetWallRepairNycPost: BlogPost = {
       id: "inspection-requirements",
       title: "Inspection Requirements under NYC Building Codes",
       paragraphs: [
-        "In New York City, parapet wall safety is governed by rigorous municipal inspection frameworks. For buildings taller than six stories, parapet integrity is inspected every five years under the Facade Inspection & Safety Program (FISP / Local Law 11), as detailed in our comprehensive guide on <a href=\"/blog/local-law-11-nyc-fisp-guide\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">Local Law 11 in NYC</a>.",
-        "Furthermore, under recent NYC DOB rules (1 RCNY 103-15 and Local Law 126 of 2021) [VERIFY: DOB annual parapet observation rule details], building owners of all properties with parapets fronting the public right-of-way must ensure an annual observation of parapet walls is performed. Property owners must retain written observation records for at least six years, documenting that parapets are structurally stable and free from public hazard."
+        "In New York City, parapet wall safety is governed by rigorous municipal inspection frameworks. For buildings taller than six stories, parapet integrity is inspected every five years under the Facade Inspection & Safety Program (FISP / Local Law 11), as detailed in our guide on <a href=\"/blog/local-law-11-nyc-fisp-guide\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">Local Law 11 in NYC</a>.",
+        "Also, under recent NYC DOB rules (1 RCNY 103-15 and Local Law 126 of 2021) [VERIFY: DOB annual parapet observation rule details], building owners of all properties with parapets fronting the public right-of-way must ensure an annual observation of parapet walls is performed. Property owners must retain written observation records for at least six years, documenting that parapets are structurally stable and free from public hazard."
       ]
     },
     {
@@ -181,8 +181,8 @@ export const parapetWallRepairNycPost: BlogPost = {
       id: "choosing-parapet-contractor",
       title: "Choosing a Qualified Parapet Contractor in NYC",
       paragraphs: [
-        "Parapet restoration requires a licensed general contractor with dedicated high-elevation rigging experience and comprehensive insurance. Standard handymen cannot legally rig pipe scaffolding or pull DOB commercial masonry permits.",
-        "When selecting a contractor, verify active NYC DOB General Contractor registration, dedicated 'Action Over' scaffolding liability insurance, and proven experience coordinating sidewalk sheds and LPC landmark approvals. At Mega Contracting NY Group, our master masons specialize in comprehensive parapet rebuilding, ensuring total compliance with NYC building codes."
+        "Parapet restoration requires a licensed general contractor with dedicated high-elevation rigging experience and insurance. Standard handymen cannot legally rig pipe scaffolding or pull DOB commercial masonry permits.",
+        "When selecting a contractor, verify active NYC DOB General Contractor registration, dedicated 'Action Over' scaffolding liability insurance, and proven experience coordinating sidewalk sheds and LPC landmark approvals. At Mega Contracting NY Group, our master masons specialize in parapet rebuilding, staying in full compliance with NYC building codes."
       ]
     }
   ],
@@ -205,7 +205,7 @@ export const parapetWallRepairNycPost: BlogPost = {
     {
       question: "Are parapet inspections required in NYC?",
       answer:
-        "Yes. Under NYC DOB rule 1 RCNY 103-15 and Local Law 126 of 2021 [VERIFY], building owners with parapets fronting the public right-of-way must ensure annual parapet observations are performed. Additionally, buildings taller than six stories must undergo comprehensive five-year FISP inspections under Local Law 11."
+        "Yes. Under NYC DOB rule 1 RCNY 103-15 and Local Law 126 of 2021 [VERIFY], building owners with parapets fronting the public right-of-way must ensure annual parapet observations are performed. Buildings taller than six stories must undergo five-year FISP inspections under Local Law 11."
     },
     {
       question: "How often should a parapet be inspected?",

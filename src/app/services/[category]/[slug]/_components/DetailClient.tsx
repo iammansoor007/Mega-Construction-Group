@@ -305,14 +305,14 @@ export default function DetailClient({ categoryId, slug }: { categoryId: string;
             <SectionHeader
               badge="Our Proven Process"
               headline="How <span class='text-red-600'>We Work</span>"
-              description="Our structured 6-stage construction process ensures careful coordination, code compliance, and reliable delivery."
+              description="Six steps, from first site visit to final cleanup. You get a written scope before we start and photos as we go."
             />
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {subCategory.process.map((step, i) => {
                 const title = typeof step === "string" ? step : step.title;
                 const description = typeof step === "string"
-                  ? "Our experienced crews handle every phase with meticulous quality control and rigorous compliance."
+                  ? "Our experienced crews handle every phase with careful quality control and rigorous compliance."
                   : step.description;
                 const stepNum = i + 1 < 10 ? `0${i + 1}` : `${i + 1}`;
 

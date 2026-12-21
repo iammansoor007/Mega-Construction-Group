@@ -120,12 +120,12 @@ export const flatRoofRepairNycPost: BlogPost = {
         "Depending on the condition of the underlying insulation and deck, contractors deploy several targeted restoration techniques:",
         "1. Seam Heat-Welding and Priming: For single-ply TPO roofs, loose seams are mechanically cleaned and hot-air welded. For EPDM rubber, seams are treated with specialized primers and taped with cured EPDM cover strips.",
         "2. Flashings & Penetration Re-Detailing: Rusted metal coping covers, degraded counter-flashings, and cracked pitch pans are resealed using reinforced polyurethane or silicone flashing mastics.",
-        "3. High-Solids Silicone Roof Coatings: When an existing flat roof is structurally sound but reaching the end of its design life, applying a seamless, monolithic 100% silicone fluid-applied coating creates a watertight membrane that resists ponding water and UV degradation."
+        "3. High-Solids Silicone Roof Coatings: When an existing flat roof is structurally sound but reaching the end of its design life, applying a smooth, monolithic 100% silicone fluid-applied coating creates a watertight membrane that resists ponding water and UV degradation."
       ],
       image: {
         src: "/assets/megatporoofing2.jpg",
-        alt: "Technician applying seamless fluid-applied roof coating on commercial flat roof",
-        caption: "Seamless high-solids silicone coatings create a monolithic water barrier that withstands ponding water."
+        alt: "Technician applying fluid-applied roof coating on commercial flat roof",
+        caption: "Smooth high-solids silicone coatings create a monolithic water barrier that withstands ponding water."
       }
     },
     {
@@ -172,7 +172,7 @@ export const flatRoofRepairNycPost: BlogPost = {
       title: "Flat Roofs on Bronx, Brooklyn and Manhattan Buildings",
       paragraphs: [
         "Flat roofing requirements vary significantly across boroughs. In the Bronx and Brooklyn, residential row houses and pre-war multi-family mid-rises feature shared masonry parapets where roof leaks frequently enter through deteriorated mortar joints rather than the roof membrane itself, requiring paired <a href=\"/services/masonry-work/parapet-wall\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">parapet wall repair</a>.",
-        "In Manhattan, dense commercial buildings and high-rises house complex rooftop mechanical units, chillers, and cell towers. Navigating these penetrations requires specialized <a href=\"/services/roofing-services/flat-roofing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">flat roof repair in Manhattan</a> utilizing liquid flashing systems and certified rigging mechanics."
+        "In Manhattan, dense commercial buildings and high-rises house complex rooftop mechanical units, chillers, and cell towers. Navigating these penetrations requires specialized <a href=\"/services/roofing-services/flat-roofing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">flat roof repair in Manhattan</a> using liquid flashing systems and certified rigging mechanics."
       ],
       image: {
         src: "/assets/flatroofingmega.jpg",
@@ -218,7 +218,7 @@ export const flatRoofRepairNycPost: BlogPost = {
     {
       question: "Is a roof coating a good idea?",
       answer:
-        "Yes, provided the underlying substrate is sound and insulation is dry. Applying a 100% silicone or elastomeric roof coating creates a seamless, UV-reflective barrier that eliminates joint vulnerabilities and lowers building cooling costs under NYC Local Law 97."
+        "Yes, provided the underlying substrate is sound and insulation is dry. Applying a 100% silicone or elastomeric roof coating creates a smooth, UV-reflective barrier that eliminates joint vulnerabilities and lowers building cooling costs under NYC Local Law 97."
     },
     {
       question: "What is the best flat roofing material for NYC?",

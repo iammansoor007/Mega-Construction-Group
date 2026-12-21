@@ -62,7 +62,7 @@ export default function NotFound() {
               },
               {
                 title: "All Construction Services",
-                desc: "View our comprehensive 49+ specialized division offerings.",
+                desc: "View our 49+ specialized division offerings.",
                 href: "/services",
                 icon: Search,
               },

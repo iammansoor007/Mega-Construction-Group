@@ -262,7 +262,7 @@ const Footer = () => {
                 { title: "Licensed & Insured", label: "NYC General Contractor" },
                 ...(business.licenseLines.length > 0 ? [{ title: business.licenseLines[0].number, label: "NYC DOB License" }] : []),
                 { title: "Family-Owned", label: "NYC Trades Craftsman" },
-                ...(business.insuranceStatement ? [{ title: business.insuranceStatement, label: "Comprehensive Insurance" }] : [{ title: "Comprehensive", label: "Insurance Coverage" }]),
+                ...(business.insuranceStatement ? [{ title: business.insuranceStatement, label: "Full Insurance" }] : [{ title: "Comprehensive", label: "Insurance Coverage" }]),
               ].map((cert, i) => (
                 <div key={i} className="p-1.5 xs:p-2 sm:p-3 bg-white/5 border border-white/10 text-center">
                   <span className="text-[8px] xs:text-[9px] sm:text-[10px] font-bold block text-white/80">{cert.title}</span>

@@ -43,7 +43,7 @@ const specialistServices = [
   },
   {
     title: "Fire Escape Painting NYC",
-    description: "Full scrap-and-paint services utilizing rust-preventative coatings to satisfy NYC building code requirements.",
+    description: "Full scrap-and-paint services using rust-preventative coatings to satisfy NYC building code requirements.",
     link: "/services/masonry-work",
     icon: Activity
   },
@@ -79,7 +79,7 @@ const specialistServices = [
   },
   {
     title: "Sidewalk Repair NYC",
-    description: "Precision sidewalk pouring and joint repairs ensuring ADA compliance and pedestrian safety.",
+    description: "Precision sidewalk pouring and joint repairs built to ADA and pedestrian-safety standards.",
     link: "/services/concrete-services",
     icon: Wrench
   },
@@ -91,7 +91,7 @@ const specialistServices = [
   },
   {
     title: "Brick Pointing NYC",
-    description: "Meticulous tuckpointing and repointing services to replace deteriorated mortar joints and prevent water entry.",
+    description: "Careful tuckpointing and repointing services to replace deteriorated mortar joints and prevent water entry.",
     link: "/services/masonry-work",
     icon: Hammer
   },
@@ -103,7 +103,7 @@ const specialistServices = [
   },
   {
     title: "Waterproofing Contractor NYC",
-    description: "High-grade basement, roof, terrace, and building envelope waterproofing utilizing premium membrane systems.",
+    description: "High-grade basement, roof, terrace, and building envelope waterproofing using membrane systems.",
     link: "/contact",
     icon: Droplets
   }

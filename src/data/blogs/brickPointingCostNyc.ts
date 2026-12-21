@@ -26,7 +26,7 @@ export const brickPointingCostNycPost: BlogPost = {
   featuredImage: "/assets/stock/blog-brick-pointing-cost-nyc.jpg",
   imageAlt: "Master mason executing precision brick pointing and mortar joint raking in NYC",
   excerpt:
-    "Understanding brick pointing cost nyc requires comparing true repointing versus cosmetic tuckpointing, analyzing scaffolding and access expenses, and selecting vapor-permeable lime mortars tailored to historic New York brownstone and pre-war brick facades.",
+    "Understanding brick pointing cost nyc requires comparing true repointing versus cosmetic tuckpointing, analyzing scaffolding and access expenses, and selecting vapor-permeable lime mortars matched to historic New York brownstone and pre-war brick facades.",
   author: {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
@@ -73,7 +73,7 @@ export const brickPointingCostNycPost: BlogPost = {
     badge: "NYC Historic Masonry Specialists",
     title: "Need Brick Pointing or Chimney Repair in NYC?",
     description:
-      "Mega Contracting NY Group provides expert historic mortar matching, dustless joint raking, brownstone repointing, and comprehensive facade restoration.",
+      "Mega Contracting NY Group provides expert historic mortar matching, dustless joint raking, brownstone repointing, and facade restoration.",
     buttonText: "Request Itemized Masonry Quote",
     buttonHref: "/contact"
   },
@@ -131,7 +131,7 @@ export const brickPointingCostNycPost: BlogPost = {
       id: "brownstone-historic-care",
       title: "Brownstone and Historic Building Considerations",
       paragraphs: [
-        "The single most destructive mistake a <a href=\"/services/masonry-work\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">masonry contractor in New York</a> can make on an older brownstone or pre-1940 brick building is utilizing modern high-strength Portland cement (Type S or M).",
+        "The single most destructive mistake a <a href=\"/services/masonry-work\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">masonry contractor in New York</a> can make on an older brownstone or pre-1940 brick building is using modern high-strength Portland cement (Type S or M).",
         "Modern Portland mortar cures into an extremely hard, impermeable barrier. When the softer historic brick or brownstone expands in summer heat, it cannot compress against the hard mortar, causing the face of the brick to shear off in a destructive process called spalling. Historic structures require softer, vapor-permeable Type N or Type O lime mortar that allows trapped internal moisture to evaporate harmlessly through the joint."
       ],
       image: {
@@ -252,7 +252,7 @@ export const brickPointingCostNycPost: BlogPost = {
       badge: "Chimney Caps & Rebuilds"
     },
     {
-      title: "Comprehensive Facade Restoration",
+      title: "Full Facade Restoration",
       href: "/services/masonry-work/facade-restoration",
       badge: "Facade Restoration"
     },

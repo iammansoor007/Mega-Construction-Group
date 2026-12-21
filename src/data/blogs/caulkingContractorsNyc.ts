@@ -118,7 +118,7 @@ export const caulkingContractorsNycPost: BlogPost = {
       title: "Sealant Types (Silicone, Polyurethane, Hybrid) and Where Each Fits",
       paragraphs: [
         "Professional commercial caulking requires matching the chemical polymer to the specific building substrates and movement requirements:",
-        "1. 100% Neutral-Cure Silicone: The industry gold standard for glass-to-aluminum window perimeters and non-porous surfaces. Silicones (such as Dow Corning 790/795 or Tremco Spectrem) deliver unmatched UV stability, 20+ year lifespans, and handle ±50% to +100% joint expansion. However, standard silicones cannot be painted.",
+        "1. 100% Neutral-Cure Silicone: The industry gold standard for glass-to-aluminum window perimeters and non-porous surfaces. Silicones (such as Dow Corning 790/795 or Tremco Spectrem) deliver the best UV stability of any common sealant, 20+ year lifespans, and handle ±50% to +100% joint expansion. However, standard silicones cannot be painted.",
         "2. Polyurethane Sealants: Exceptional for brick, concrete, and limestone joints (such as SikaFlex or Tremco Dymonic). Polyurethanes offer superior substrate adhesion and can be painted, though they have a shorter lifespan (8 to 15 years) under direct UV exposure.",
         "3. Silyl-Modified Polymers (SMP / Hybrids): Modern hybrid sealants combining the paintability of polyurethanes with the superior weatherability of silicones."
       ],
@@ -138,7 +138,7 @@ export const caulkingContractorsNycPost: BlogPost = {
       paragraphs: [
         "A common mistake made by unqualified handymen is 'skin caulking'—smearing a new layer of silicone directly over old, dirty caulking. New sealant will not bond to aged, oxidized caulk and will peel off within months.",
         "Proper restoration requires 100% mechanical removal of the old sealant using razor knives and oscillating tools. The joint substrate is ground clean to virgin brick or metal using wire wheels, wiped clean with solvent (two-rag wipe method), and primed when required.",
-        "Crucially, mechanics install closed-cell polyethylene foam backer rod into the joint. The backer rod controls sealant depth (ideally a 2:1 width-to-depth ratio) and prevents three-sided adhesion, ensuring the sealant bead stretches like a rubber band from side to side without tearing."
+        "Crucially, mechanics install closed-cell polyethylene foam backer rod into the joint. The backer rod controls sealant depth (ideally a 2:1 width-to-depth ratio) and prevents three-sided adhesion, making sure the sealant bead stretches like a rubber band from side to side without tearing."
       ],
       image: {
         src: "/assets/colormatching.webp",

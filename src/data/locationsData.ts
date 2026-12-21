@@ -99,7 +99,7 @@ export const locationsData: Record<string, BoroughData> = {
     title: "General Contractor Brooklyn | Mega Contracting NY Group",
     metaDesc: "Expert Brooklyn general contractor specializing in brownstone facade restoration, stoop repair, flat roofing, and landmark district masonry. Free estimates.",
     h1: "Licensed Brooklyn General Contractor & Brownstone Restoration",
-    intro: "Brooklyn's architectural heritage requires specialized construction craftsmanship. Mega Contracting NY Group delivers museum-grade brownstone restoration, historic stoop repair, rubber flat roofing, and comprehensive interior remodeling across Brooklyn's landmark and modern residential neighborhoods.",
+    intro: "Brooklyn's architectural heritage requires specialized construction craftsmanship. Mega Contracting NY Group delivers museum-grade brownstone restoration, historic stoop repair, rubber flat roofing, and interior remodeling across Brooklyn's landmark and modern residential neighborhoods.",
     neighborhoods: [
       "Park Slope", "Brooklyn Heights", "Williamsburg", "DUMBO",
       "Bay Ridge", "Carroll Gardens", "Cobble Hill", "Bushwick",
@@ -137,7 +137,7 @@ export const locationsData: Record<string, BoroughData> = {
     faqs: [
       {
         question: "Do you perform work in Brooklyn historic landmark districts?",
-        answer: "Yes. We work routinely with Landmarks Preservation Commission (LPC) requirements, ensuring historical mortar color matching, profile accuracy, and material compliance."
+        answer: "Yes. We work routinely with Landmarks Preservation Commission (LPC) requirements, with historical mortar color matching, profile accuracy, and material compliance."
       },
       {
         question: "How long does a brownstone stoop restoration take in Brooklyn?",
@@ -183,14 +183,14 @@ export const locationsData: Record<string, BoroughData> = {
       {
         title: "Park Avenue Historic Co-op Renovation",
         location: "Upper East Side, Manhattan NY",
-        scope: "Complete structural interior renovation, bespoke millwork, and luxury bathroom suites.",
+        scope: "Complete structural interior renovation, custom millwork, and luxury bathroom suites.",
         href: "/projects"
       }
     ],
     faqs: [
       {
         question: "Can you meet strict Manhattan Co-op insurance requirements?",
-        answer: "Yes. Mega Contracting NY Group maintains comprehensive $5,000,000 commercial liability coverage and naming capabilities for building owners and managing agents."
+        answer: "Yes. Mega Contracting NY Group maintains $5,000,000 commercial liability coverage and naming capabilities for building owners and managing agents."
       },
       {
         question: "Do you handle sidewalk shed permits in Manhattan?",
@@ -219,7 +219,7 @@ export const locationsData: Record<string, BoroughData> = {
       },
       {
         title: "Flat & Pitch Roof Transitions",
-        description: "Queens semi-detached houses frequently pair front shingle dormers with rear flat rubber roofs. We install seamless transitions that eliminate vulnerable seam leaks."
+        description: "Queens semi-detached houses frequently pair front shingle dormers with rear flat rubber roofs. We install transitions that eliminate vulnerable seam leaks."
       },
       {
         title: "Driveway & Sidewalk Concrete Durability",
@@ -228,7 +228,7 @@ export const locationsData: Record<string, BoroughData> = {
     ],
     primaryServices: [
       { title: "Stucco Repair & EIFS Installation", description: "Color-matched crack repair, synthetic stucco, and full exterior insulation cladding.", href: "/services/stucco/stucco-repair" },
-      { title: "Roof Replacement Queens", description: "GAF architectural shingles, flat TPO roofing, and seamless aluminum gutters.", href: "/services/roofing-services" },
+      { title: "Roof Replacement Queens", description: "GAF architectural shingles, flat TPO roofing, and aluminum gutters.", href: "/services/roofing-services" },
       { title: "Concrete Driveways & Sidewalks", description: "DOT violation clearance, curb cuts, rebar reinforcement, and broom finish concrete.", href: "/services/concrete-services" },
       { title: "Basement Waterproofing", description: "French drains, sump pump installations, and hydrostatic crack sealing.", href: "/services/masonry-work/waterproofing" }
     ],

@@ -117,10 +117,10 @@ export default function AboutPage() {
 
   const values = [
     { icon: Scale, title: "Integrity First", desc: "Honest pricing with zero hidden fees. Every quote is transparent, every invoice exact." },
-    { icon: Gem, title: "Quality Craftsmanship", desc: "We treat every project like it's our own home — meticulous attention to detail, always." },
+    { icon: Gem, title: "Quality Craftsmanship", desc: "We treat every project like it's our own home — careful attention to detail, always." },
     { icon: Zap, title: "Fast & Reliable", desc: "On-time, on-budget delivery with rapid emergency response. We never miss a deadline." },
     { icon: Heart, title: "Family Values", desc: "Family-owned. We bring care, trust, and personal accountability to every job." },
-    { icon: BadgeCheck, title: "Fully Licensed", desc: `NYC licensed general contractor ${business.licenseLines[0]?.number || ""}. Comprehensive insurance coverage.` },
+    { icon: BadgeCheck, title: "Fully Licensed", desc: `NYC licensed general contractor ${business.licenseLines[0]?.number || ""}. Full insurance coverage.` },
     { icon: Users, title: "Community Driven", desc: "Proud members of the New York construction community, serving our neighbors across the five boroughs." },
   ];
 
@@ -137,7 +137,7 @@ export default function AboutPage() {
     { num: "01", title: "Free Consultation", desc: "We visit your property, discuss your vision, and assess the scope of work — completely free.", icon: Phone },
     { num: "02", title: "Detailed Estimate", desc: "Receive a transparent, itemized quote promptly. No hidden costs, no surprises.", icon: ClipboardCheck },
     { num: "03", title: "Expert Execution", desc: "Our skilled crews bring your project to life with precision, quality materials, and daily updates.", icon: HardHat },
-    { num: "04", title: "Final Walkthrough", desc: "We inspect every detail together, ensuring complete satisfaction before project sign-off.", icon: CheckCircle2 },
+    { num: "04", title: "Final Walkthrough", desc: "We inspect every detail together, and you sign off only when you are satisfied.", icon: CheckCircle2 },
   ];
 
   const serviceAreas = [
@@ -147,10 +147,10 @@ export default function AboutPage() {
 
   const services = [
     { name: "Roofing", icon: Home, desc: "Complete roof installation, repair & replacement" },
-    { name: "Siding", icon: Layers, desc: "Premium vinyl, fiber cement & wood siding" },
+    { name: "Siding", icon: Layers, desc: "Quality vinyl, fiber cement & wood siding" },
     { name: "Windows & Doors", icon: Eye, desc: "Energy-efficient window & door solutions" },
     { name: "Decking", icon: TreePine, desc: "Custom wood & composite deck building" },
-    { name: "Gutters", icon: Wrench, desc: "Seamless gutter installation & repair" },
+    { name: "Gutters", icon: Wrench, desc: "Smooth gutter installation & repair" },
     { name: "General Contracting", icon: Building, desc: "Full-service commercial & residential" },
   ];
 
@@ -198,7 +198,7 @@ export default function AboutPage() {
                   transition={{ duration: 0.6, delay: 0.2 }}
                   className="text-white/90 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed font-normal"
                 >
-                  Mega Contracting NY Group delivers state-of-the-art engineering, structural restoration, and general contracting across all 5 boroughs with unmatched craftsmanship and transparent integrity.
+                  Mega Contracting NY Group delivers modern engineering, structural restoration, and general contracting across all 5 boroughs with unmatched craftsmanship and transparent integrity.
                 </motion.p>
 
                 {/* Trust Pills */}
@@ -314,7 +314,7 @@ export default function AboutPage() {
                   : [{ title: "Family-Owned", label: "Family-Owned Business", icon: Users }]),
                 { title: "5 Boroughs", label: "Full NYC Service Area", icon: Building },
                 { title: business.licenseLines[0]?.number || "Licensed", label: "NYC DOB General Contractor", icon: Shield },
-                { title: "Licensed & Insured", label: "Comprehensive NYC Coverage", icon: BadgeCheck },
+                { title: "Licensed & Insured", label: "Full NYC Coverage", icon: BadgeCheck },
               ].map((s, i) => {
                 const IconComp = s.icon;
                 return (
@@ -383,9 +383,9 @@ export default function AboutPage() {
                 )}
 
                 <div className="space-y-4 text-gray-500 text-sm sm:text-base leading-relaxed font-normal">
-                  <p>Mega Contracting NY Group provides comprehensive specialty construction services across Greater New York under founder Adil Shamis, maintaining general contractor licensure {business.licenseLines[0]?.number} with corporate headquarters at {business.address.formatted}.</p>
+                  <p>Mega Contracting NY Group provides specialty construction services across Greater New York under founder Adil Shamis, maintaining general contractor licensure {business.licenseLines[0]?.number} with corporate headquarters at {business.address.formatted}.</p>
                   <p>Adil personally oversees project scopes to ensure every building meets rigorous NYC Department of Buildings (DOB) and Department of Transportation (DOT) engineering standards.</p>
-                  <p>Under Adil&apos;s leadership, Mega Contracting NY Group provides comprehensive specialty services across Greater New York: <strong>facade restoration nyc</strong>, <strong>flat roofing nyc</strong>, and emergency <strong>roof leak repair nyc</strong>. Homeowners and property managers trust our expert teams for complex <strong>parapet wall repair nyc</strong>, structural <strong>chimney repair nyc</strong>, <strong>brick pointing nyc</strong>, and certified <strong>fire escape painting nyc</strong> to keep buildings safe and code-compliant.</p>
+                  <p>Under Adil&apos;s leadership, Mega Contracting NY Group provides specialty services across Greater New York: <strong>facade restoration nyc</strong>, <strong>flat roofing nyc</strong>, and emergency <strong>roof leak repair nyc</strong>. Homeowners and property managers trust our expert teams for complex <strong>parapet wall repair nyc</strong>, structural <strong>chimney repair nyc</strong>, <strong>brick pointing nyc</strong>, and certified <strong>fire escape painting nyc</strong> to keep buildings safe and code-compliant.</p>
                   <p>As an established <strong>eifs contractor nyc</strong> and <strong>waterproofing contractor nyc</strong>, we resolve water intrusion and cladding issues on properties of any scale. We also provide professional <strong>stucco repair nyc</strong>, concrete <strong>sidewalk repair nyc</strong>, and structural <strong>foundation repair nyc</strong>. If your building has pending violations, our team performs detailed <strong>building safety assessment nyc</strong> inspections, handling both <strong>dob violation removal nyc</strong> and <strong>dot violation removal nyc</strong> from start to finish.</p>
                 </div>
 
@@ -501,7 +501,7 @@ export default function AboutPage() {
             <SectionHeader
               badge="Our Process"
               headline="How We <span class='text-red-600'>Work</span>"
-              description="From initial consultation to final walkthrough — a seamless, transparent process."
+              description="From initial consultation to final walkthrough — a smooth, transparent process."
             />
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -548,7 +548,7 @@ export default function AboutPage() {
                 <div className="space-y-4">
                   {[
                     { title: "Transparent Pricing", desc: "Detailed, itemized estimates with zero hidden fees or surprise charges." },
-                    { title: "Licensed & Fully Insured", desc: `NYC Licensed contractor ${business.licenseLines[0]?.number || ""} with comprehensive insurance coverage.` },
+                    { title: "Licensed & Fully Insured", desc: `NYC Licensed contractor ${business.licenseLines[0]?.number || ""} with insurance coverage.` },
                     { title: "Quality Workmanship", desc: "Dedicated warranty on labor — we stand behind our work." },
                     ...(business.emergency247 ? [{ title: "24/7 Emergency Response", desc: "Storm damage or urgent repairs? Our emergency team is available." }] : []),
                     { title: "Local, Family-Owned", desc: "Not a franchise — a real family business invested in our community." },
@@ -703,7 +703,7 @@ export default function AboutPage() {
                   rating: 5,
                 },
                 {
-                  quote: "After storm damage, they responded within hours. Their team worked tirelessly to restore our roof and siding. Their comprehensive warranty gave us complete peace of mind.",
+                  quote: "After storm damage, they responded within hours. Their team worked tirelessly to restore our roof and siding. Their warranty gave us complete peace of mind.",
                   name: "Sarah K.",
                   location: "Queens, NY",
                   rating: 5,

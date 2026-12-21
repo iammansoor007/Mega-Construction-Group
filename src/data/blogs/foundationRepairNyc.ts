@@ -73,7 +73,7 @@ export const foundationRepairNycPost: BlogPost = {
     badge: "NYC Licensed Foundation Specialist",
     title: "Concerned About Foundation Cracks or Settlement in NYC?",
     description:
-      "Mega Contracting NY Group performs structural crack injections, carbon fiber wall reinforcement, underpinning, and comprehensive basement waterproofing.",
+      "Mega Contracting NY Group performs structural crack injections, carbon fiber wall reinforcement, underpinning, and basement waterproofing.",
     buttonText: "Schedule Structural Evaluation",
     buttonHref: "/contact"
   },
@@ -140,7 +140,7 @@ export const foundationRepairNycPost: BlogPost = {
       title: "Permits and PE-Stamped Plans",
       paragraphs: [
         "In New York City, any structural foundation alteration is strictly regulated by the Department of Buildings. Under NYC Administrative Code § 28-105.1, underpinning, footing enlargement, or load-bearing wall reinforcement requires an Alteration Type 2 filing with PE-stamped structural calculations.",
-        "Furthermore, if underpinning occurs adjacent to a shared party wall or neighboring building, the project must adhere to DOB Technical Policy and Procedure Notice (TPPN) #10/88. This mandates pre-construction structural surveys of neighboring properties, real-time optical monitoring, vibration seismographs, and mandatory commercial general liability insurance."
+        "Also, if underpinning occurs adjacent to a shared party wall or neighboring building, the project must adhere to DOB Technical Policy and Procedure Notice (TPPN) #10/88. This mandates pre-construction structural surveys of neighboring properties, real-time optical monitoring, vibration seismographs, and mandatory commercial general liability insurance."
       ]
     },
     {
@@ -165,7 +165,7 @@ export const foundationRepairNycPost: BlogPost = {
       id: "waterproofing-after-repair",
       title: "Waterproofing After Repair",
       paragraphs: [
-        "A structural foundation repair is incomplete without comprehensive water management. Water is the underlying catalyst for over 80% of foundation failures. Hydrostatic pressure pushes against basement walls, washing away subsoil and dissolving lime mortar.",
+        "A structural foundation repair is incomplete without water management. Water is the underlying catalyst for over 80% of foundation failures. Hydrostatic pressure pushes against basement walls, washing away subsoil and dissolving lime mortar.",
         "Following structural stabilization, contractors must apply heavy-duty sub-grade <a href=\"/services/masonry-work/waterproofing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">waterproofing in the Bronx</a>. This includes installing interior French drains, perforated sub-slab drainage pipes, vapor barriers, high-capacity dual sump pumps with battery backups, and exterior dimple drainage boards to direct water safely away from foundation footings."
       ],
       image: {
@@ -234,7 +234,7 @@ export const foundationRepairNycPost: BlogPost = {
     {
       question: "Can foundation problems be prevented?",
       answer:
-        "Yes. Foundation failure is heavily driven by poor drainage. Ensuring that roof gutters and downspouts discharge water at least 6 to 10 feet away from the foundation, grading soil away from the building, and maintaining exterior perimeter sidewalks dramatically reduces hydrostatic pressure."
+        "Yes. Foundation failure is heavily driven by poor drainage. Making sure that roof gutters and downspouts discharge water at least 6 to 10 feet away from the foundation, grading soil away from the building, and maintaining exterior perimeter sidewalks dramatically reduces hydrostatic pressure."
     },
     {
       question: "What is the difference between waterproofing and foundation repair?",

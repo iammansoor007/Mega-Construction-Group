@@ -10,14 +10,14 @@ export const metadata: Metadata = {
     absolute: "Licenses and Insurance | Mega Contracting NY Group",
   },
   description:
-    "Verify our full New York City contractor licensing credentials, DOB license #NYC-2005-8942, DOT permit qualifications, and comprehensive commercial liability insurance.",
+    "Verify our full New York City contractor licensing credentials, DOB license #NYC-2005-8942, DOT permit qualifications, and commercial liability insurance.",
   alternates: {
     canonical: "https://www.megacontractingnyc.com/licenses",
   },
   openGraph: {
     title: "Licenses, Certifications & Insurance Credentials | Mega Contracting NY",
     description:
-      "Verify our full New York City contractor licensing credentials, DOB license #NYC-2005-8942, DOT permit qualifications, and comprehensive commercial liability insurance.",
+      "Verify our full New York City contractor licensing credentials, DOB license #NYC-2005-8942, DOT permit qualifications, and commercial liability insurance.",
     url: "https://www.megacontractingnyc.com/licenses",
     siteName: "Mega Contracting NY Group",
     locale: "en_US",
@@ -56,10 +56,10 @@ export default function LicensesPage() {
       badge: "Authorized",
     },
     {
-      title: "Comprehensive General Liability Insurance",
+      title: "Full General Liability Insurance",
       number: "Commercial General Liability",
       issuer: "Licensed Commercial Insurance Carrier",
-      desc: "Full comprehensive general liability and completed operations insurance protecting clients, property owners, and job sites.",
+      desc: "Full general liability and completed operations insurance protecting clients, property owners, and job sites.",
       badge: "Insured",
     },
     {
@@ -110,7 +110,7 @@ export default function LicensesPage() {
           <p className="text-lg md:text-xl text-gray-300 max-w-3xl leading-relaxed">
             Mega Contracting NY Group operates with strict adherence to New York City building codes, 
             Department of Buildings (DOB) regulations, and industry safety standards. Every project is fully bonded, 
-            permitted, and backed by comprehensive multi-million dollar liability insurance.
+            permitted, and backed by multi-million dollar liability insurance.
           </p>
         </div>
       </section>

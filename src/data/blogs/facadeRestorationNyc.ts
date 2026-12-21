@@ -52,7 +52,7 @@ export const facadeRestorationNycPost: BlogPost = {
       text: "Properties within NYC Landmark districts must obtain a Certificate of Appropriateness before altering masonry tooling, mortar color, or ornamental details."
     },
     {
-      label: "Comprehensive Envelope Scope",
+      label: "Full Envelope Scope",
       text: "True facade restoration integrates full joint tuckpointing, lintel replacement, parapet flashing, and breathable elastomeric or silane-siloxane sealing."
     }
   ],
@@ -191,7 +191,7 @@ export const facadeRestorationNycPost: BlogPost = {
     {
       question: "How much does facade restoration cost in NYC?",
       answer:
-        "Facade restoration in NYC typically ranges from $20,000 to $60,000 for localized masonry repairs on mid-rise properties, while comprehensive full-building restorations on large commercial structures or historic brownstones range from $80,000 to over $300,000 depending on scaffolding, height, and landmark requirements."
+        "Facade restoration in NYC typically ranges from $20,000 to $60,000 for localized masonry repairs on mid-rise properties, while full-building restorations on large commercial structures or historic brownstones range from $80,000 to over $300,000 depending on scaffolding, height, and landmark requirements."
     },
     {
       question: "How long does facade restoration take?",
@@ -206,7 +206,7 @@ export const facadeRestorationNycPost: BlogPost = {
     {
       question: "Is facade restoration required by law in NYC?",
       answer:
-        "Yes, for buildings taller than six stories, the NYC Facade Inspection & Safety Program (FISP / Local Law 11) legally mandates comprehensive facade inspections and repairs every five years. Additionally, NYC Housing Maintenance and Building codes require all property owners to maintain exterior walls in safe, watertight condition."
+        "Yes, for buildings taller than six stories, the NYC Facade Inspection & Safety Program (FISP / Local Law 11) legally mandates facade inspections and repairs every five years. NYC Housing Maintenance and Building codes require all property owners to maintain exterior walls in safe, watertight condition."
     },
     {
       question: "Do I need a sidewalk shed or scaffolding?",
@@ -216,7 +216,7 @@ export const facadeRestorationNycPost: BlogPost = {
     {
       question: "What is the difference between facade restoration and brick pointing?",
       answer:
-        "Brick pointing (or repointing) refers specifically to cutting out and replacing deteriorated mortar between bricks. Facade restoration is a comprehensive envelope discipline that includes repointing, structural brick replacement, steel lintel reconstruction, brownstone resurfacing, parapet waterproofing, and architectural cleaning."
+        "Brick pointing (or repointing) refers specifically to cutting out and replacing deteriorated mortar between bricks. Facade restoration is a full envelope discipline that includes repointing, structural brick replacement, steel lintel reconstruction, brownstone resurfacing, parapet waterproofing, and architectural cleaning."
     },
     {
       question: "Can brownstone facades be repaired instead of replaced?",
@@ -236,7 +236,7 @@ export const facadeRestorationNycPost: BlogPost = {
     {
       question: "What does facade restoration include?",
       answer:
-        "Comprehensive facade restoration includes: scaffolding setup, pedestrian protection, brick and stone replacement, mortar joint repointing, steel lintel and shelf angle rehabilitation, parapet rebuilding and flashing, window perimeter caulking, chemical cleaning, and breathable protective water-repellent sealing."
+        "Full facade restoration includes: scaffolding setup, pedestrian protection, brick and stone replacement, mortar joint repointing, steel lintel and shelf angle rehabilitation, parapet rebuilding and flashing, window perimeter caulking, chemical cleaning, and breathable protective water-repellent sealing."
     },
     {
       question: "Does facade work require a permit?",
@@ -246,7 +246,7 @@ export const facadeRestorationNycPost: BlogPost = {
     {
       question: "How long does facade restoration last?",
       answer:
-        "A professionally executed facade restoration utilizing premium lime-based mortars, stainless steel lintels, and proper flashing typically lasts 25 to 50 years. Routine preventative maintenance—such as inspecting window caulking and roof flashing every five years—maximizes envelope longevity."
+        "A professionally executed facade restoration using lime-based mortars, stainless steel lintels, and proper flashing typically lasts 25 to 50 years. Routine preventative maintenance—such as inspecting window caulking and roof flashing every five years—maximizes envelope longevity."
     }
   ],
   relatedServices: [

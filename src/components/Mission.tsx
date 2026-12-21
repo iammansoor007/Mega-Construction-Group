@@ -49,7 +49,7 @@ const Mission = () => {
           <div className="accent-line mb-6 mission-copy" />
           <h2 className="heading-lg text-foreground mb-8 mission-headline">Built on<br />Principle.</h2>
           <div className="space-y-6">
-            <p className="body-lg text-foreground/90 mission-copy">We believe a roof is not merely a covering — it is the structural crown of every building. Our mission is to elevate roofing from trade to discipline, from commodity to craft.</p>
+            <p className="body-lg text-foreground/90 mission-copy">We believe a roof is not merely a covering. It protects everything under it, so we treat roofing as a skilled trade, not a commodity.</p>
             <p className="body-sm text-muted-foreground mission-copy">Founded by experienced builders and master craftsmen, Mega Contracting NY Group combines proven construction methodology with careful attention to detail.</p>
             <p className="body-sm text-muted-foreground mission-copy italic border-l-2 border-foreground/30 pl-4">"We don't cut corners. We engineer them."</p>
           </div>

@@ -75,7 +75,7 @@ export const roofReplacementBronxPost: BlogPost = {
     badge: "Bronx Residential Roofing Contractor",
     title: "Need a Roof Replacement in the Bronx?",
     description:
-      "Mega Contracting NY Group provides full tear-offs, architectural shingle installations, plywood redecking, and comprehensive warranty coverage across NYC.",
+      "Mega Contracting NY Group provides full tear-offs, architectural shingle installations, plywood redecking, and warranty coverage across NYC.",
     buttonText: "Request Free Roof Estimate",
     buttonHref: "/contact"
   },
@@ -111,7 +111,7 @@ export const roofReplacementBronxPost: BlogPost = {
       paragraphs: [
         "Residential homeowners selecting materials for <a href=\"/services/roofing-services/shingle-roofing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">shingle roofing in the Bronx</a> typically choose between traditional 3-tab shingles and modern laminated architectural shingles.",
         "Traditional 3-tab asphalt shingles are economical and lightweight, providing an expected lifespan of 15 to 20 years in NYC weather conditions. However, their wind resistance is generally rated at 60 to 70 mph.",
-        "Architectural (dimensional) shingles are composed of multi-layered fiberglass asphalt mats that create rich shadow lines resembling wood shake or slate. They offer superior wind warranties up to 130 mph and realistic lifespans of 25 to 35+ years. Premium designer shingles provide enhanced impact resistance against falling tree limbs in wooded neighborhoods like Fieldston and City Island."
+        "Architectural (dimensional) shingles are composed of multi-layered fiberglass asphalt mats that create rich shadow lines resembling wood shake or slate. They offer superior wind warranties up to 130 mph and realistic lifespans of 25 to 35+ years. Quality designer shingles provide enhanced impact resistance against falling tree limbs in wooded neighborhoods like Fieldston and City Island."
       ],
       image: {
         src: "/assets/megashinglemaincard.jpeg",
@@ -132,7 +132,7 @@ export const roofReplacementBronxPost: BlogPost = {
           ["Re-Roof Overlay (1 existing layer)", "Install new architectural shingles over 1 clean existing layer", "$3.50 – $5.00 / sq ft [VERIFY]", "$5,250 – $7,500 [VERIFY]"],
           ["Standard Full Tear-Off", "Remove 1 layer, inspect decking, ice & water shield, architectural shingles", "$4.75 – $7.50 / sq ft [VERIFY]", "$7,125 – $11,250 [VERIFY]"],
           ["Complex Tear-Off & Re-Deck", "Tear off 2 layers, replace rotted plywood CDX sheathing, new flashing", "$7.00 – $10.50 / sq ft [VERIFY]", "$10,500 – $15,750 [VERIFY]"],
-          ["Premium Designer / Hip Roof", "Steep-pitch roof, luxury impact-resistant shingles, multiple dormers", "$9.00 – $14.00+ / sq ft [VERIFY]", "$13,500 – $21,000+ [VERIFY]"]
+          ["Quality Designer / Hip Roof", "Steep-pitch roof, luxury impact-resistant shingles, multiple dormers", "$9.00 – $14.00+ / sq ft [VERIFY]", "$13,500 – $21,000+ [VERIFY]"]
         ]
       }
     },

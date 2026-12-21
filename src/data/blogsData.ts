@@ -130,7 +130,7 @@ export const blogsData: Record<string, BlogPost> = {
     slug: "nyc-home-renovation-contractor-guide",
     title: "NYC Home Renovation Contractor Guide: Permits, Structural Work, and How to Choose the Best General Contractor",
     seoTitle: "NYC Home Renovation Contractor Guide | Permits & Costs",
-    metaDescription: "Hiring a home renovation contractor in NYC? Learn DOB permit rules, structural scope, smart home kitchen integration, luxury finishes, and how to verify your GC. Free estimate available.",
+    metaDescription: "Home renovation contractor in NYC: DOB permit rules, structural scope, kitchen and finish choices, and how to check a GC before you sign. Free estimate.",
     publishDate: "2026-10-19",
     editDate: "2026-10-19",
     formattedDate: "October 19, 2026",
@@ -174,7 +174,7 @@ export const blogsData: Record<string, BlogPost> = {
         text: "Whole-home automation and smart kitchen systems require MEP (Mechanical, Electrical, Plumbing) coordination between the GC, licensed electrician, and low-voltage integrator — all under a single permit package."
       },
       {
-        label: "Luxury Finishes & Ultra-Premium Scope",
+        label: "Luxury Finishes & Ultra-Quality Scope",
         text: "High-end renovation timelines run 6–18 months in NYC due to co-op board approvals, landmark commission reviews, and custom material lead times."
       },
       {
@@ -281,7 +281,7 @@ export const blogsData: Record<string, BlogPost> = {
         image: {
           src: "/assets/kitchen-bath.jpg",
           alt: "Smart home kitchen renovation and architectural lighting integration NYC",
-          caption: "Seamless MEP coordination integrates high-amperage induction cooking, hidden low-voltage automation, and architectural ventilation."
+          caption: "Smooth MEP coordination integrates high-amperage induction cooking, hidden low-voltage automation, and architectural ventilation."
         },
         table: {
           headers: ["Integration Scope", "Typical NYC Cost Range", "Lead Time"],
@@ -290,7 +290,7 @@ export const blogsData: Record<string, BlogPost> = {
             ["Sonos architectural audio (5-zone)", "$4,000 – $10,000", "4–6 weeks"],
             ["Control4 or Crestron home automation hub", "$15,000 – $45,000", "8–12 weeks"],
             ["200-amp service upgrade (DOB filed)", "$6,000 – $14,000", "4–8 weeks"],
-            ["Smart appliance package (premium tier)", "$25,000 – $80,000", "8–20 weeks"],
+            ["Smart appliance package (tier)", "$25,000 – $80,000", "8–20 weeks"],
             ["Full smart kitchen renovation (all-in)", "$85,000 – $250,000+", "4–8 months"]
           ]
         }
@@ -345,7 +345,7 @@ export const blogsData: Record<string, BlogPost> = {
         title: "6. How to Choose a General Contractor for Home Renovation in NYC",
         paragraphs: [
           "The lowest bid is not necessarily the lowest-cost project. A proposal that excludes protection, debris removal, engineering coordination, permit support, or finish allowances can appear inexpensive and become substantially more expensive after work starts. Compare bids by scope and assumptions, not just by the final number.",
-          "Use this comprehensive criteria when evaluating a home renovation contractor in New York City:",
+          "Use this criteria when evaluating a home renovation contractor in New York City:",
           "Insurance requirements vary by project and building. Some co-ops, condominiums, and commercial properties impose specific limits or endorsements, but there is no single coverage figure that automatically makes every contractor suitable. Ask the building's managing agent and your insurance professional to confirm the requirements in writing."
         ],
         listItems: [
@@ -453,7 +453,7 @@ export const blogsData: Record<string, BlogPost> = {
       },
       {
         question: "What should a NYC renovation contract include?",
-        answer: "A comprehensive NYC renovation contract must clearly identify the scope of work, reference architectural plans and specifications, outline the total price and milestone-based payment schedule, specify material allowances and explicit exclusions, define the change-order procedure, state responsibility for DOB permits and inspections, require proof of active insurance with Action Over coverage, establish site protection rules, state warranty terms, and establish procedures for resolving disputes."
+        answer: "A full NYC renovation contract must clearly identify the scope of work, reference architectural plans and specifications, outline the total price and milestone-based payment schedule, specify material allowances and explicit exclusions, define the change-order procedure, state responsibility for DOB permits and inspections, require proof of active insurance with Action Over coverage, establish site protection rules, state warranty terms, and establish procedures for resolving disputes."
       },
       {
         question: "How can I check a contractor's NYC registration?",
@@ -465,7 +465,7 @@ export const blogsData: Record<string, BlogPost> = {
       },
       {
         question: "Why do renovation bids vary so much in New York City?",
-        answer: "Bids vary significantly because contractors base estimates on different scopes, material grades, allowance assumptions, labor standards, site logistics, permit responsibilities, and insurance coverage. A contractor carrying comprehensive Action Over liability insurance, employing safety-trained supervisors, and providing in-house MEP coordination will have higher overhead than an uninsured operator. Always ask each contractor to bid on the exact same drawings and finish schedule to compare proposals fairly."
+        answer: "Bids vary significantly because contractors base estimates on different scopes, material grades, allowance assumptions, labor standards, site logistics, permit responsibilities, and insurance coverage. A contractor carrying Action Over liability insurance, employing safety-trained supervisors, and providing in-house MEP coordination will have higher overhead than an uninsured operator. Always ask each contractor to bid on the exact same drawings and finish schedule to compare proposals fairly."
       },
       {
         question: "What should I do if a contractor discovers structural damage during demolition?",
@@ -504,7 +504,7 @@ export const blogsData: Record<string, BlogPost> = {
     slug: "nyc-roof-replacement-dob-code-local-law-97-guide",
     title: "NYC Roof Replacement & Waterproofing Guide: DOB Permits, Energy Codes, and Local Law 97 Compliance",
     seoTitle: "NYC Roof Replacement Guide | DOB Permits & Local Law 97",
-    metaDescription: "Comprehensive 2026 guide to NYC flat roof replacement, waterproofing membranes (TPO vs. EPDM), DOB permit filings, R-30 insulation mandates, and Local Law 97 energy compliance.",
+    metaDescription: "NYC flat roof replacement in 2026: TPO vs. EPDM membranes, DOB permit filings, R-30 insulation rules and what Local Law 97 means for your roof.",
     publishDate: "2026-10-12",
     editDate: "2026-10-19",
     formattedDate: "October 12, 2026",
@@ -554,7 +554,7 @@ export const blogsData: Record<string, BlogPost> = {
         callout: {
           type: "code",
           title: "NYC DOB Regulatory Standard",
-          text: "NYC Administrative Code § 28-105.1 explicitly mandates DOB permits for alterations involving structural substrate modification, changes to fire-rated roof assemblies, and comprehensive insulation retrofits exceeding code thresholds."
+          text: "NYC Administrative Code § 28-105.1 explicitly mandates DOB permits for alterations involving structural substrate modification, changes to fire-rated roof assemblies, and insulation retrofits exceeding code thresholds."
         }
       },
       {
@@ -605,14 +605,14 @@ export const blogsData: Record<string, BlogPost> = {
         image: {
           src: "/assets/megaroofingreal.jpeg",
           alt: "Parapet wall flashing and flat roofing edge detailing NYC",
-          caption: "Comprehensive perimeter flashing tied securely into restored masonry parapet walls ensures 100% moisture barrier continuity."
+          caption: "Full perimeter flashing tied securely into restored masonry parapet walls ensures 100% moisture barrier continuity."
         }
       },
       {
         id: "replacement-workflow",
         title: "5. Step-by-Step NYC Roof Replacement Workflow",
         paragraphs: [
-          "Executing a roof replacement in dense NYC neighborhoods requires meticulous logistics, site safety protection, and OSHA-compliant perimeter tie-offs.",
+          "Executing a roof replacement in dense NYC neighborhoods requires careful logistics, site safety protection, and OSHA-compliant perimeter tie-offs.",
           "Here is the standard workflow followed by our licensed master roofing crews:"
         ],
         listItems: [
@@ -641,7 +641,7 @@ export const blogsData: Record<string, BlogPost> = {
         title: "7. How to Verify a Licensed NYC Roofing Contractor",
         paragraphs: [
           "Before awarding a roofing contract in the five boroughs, verify that your contractor satisfies every mandatory legal and technical prerequisite:",
-          "Always verify: 1) Active NYC DOB General Contractor Registration (#NYC-2005-8942 or equivalent); 2) Comprehensive Commercial General Liability Insurance with comprehensive Action Over / Labor Law coverage; 3) Active Workers' Compensation coverage; 4) supervisory safety certification for on-site crew leaders; and 5) commercial applicator capabilities to deliver genuine manufacturer-backed system warranties. Need a site evaluation? <a href=\"/contact\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">Schedule a free roof inspection and estimate</a> with our project team."
+          "Always verify: 1) Active NYC DOB General Contractor Registration (#NYC-2005-8942 or equivalent); 2) Full Commercial General Liability Insurance with Action Over / Labor Law coverage; 3) Active Workers' Compensation coverage; 4) supervisory safety certification for on-site crew leaders; and 5) commercial applicator capabilities to deliver genuine manufacturer-backed system warranties. Need a site evaluation? <a href=\"/contact\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">Schedule a free roof inspection and estimate</a> with our project team."
         ],
         callout: {
           type: "warning",
@@ -669,7 +669,7 @@ export const blogsData: Record<string, BlogPost> = {
       },
       {
         question: "How do you handle rain during an active roof replacement tear-off?",
-        answer: "Our crews operate in strictly planned sections called 'tie-ins'. At the end of every work day, or if unpredictable weather approaches, the active working section is completely sealed and hot-air welded with watertight temporary tie-offs, ensuring your interior units remain 100% dry and protected throughout the project."
+        answer: "Our crews operate in strictly planned sections called 'tie-ins'. At the end of every work day, or if unpredictable weather approaches, the active working section is completely sealed and hot-air welded with watertight temporary tie-offs, making sure your interior units remain 100% dry and protected throughout the project."
       }
     ],
     relatedServices: [

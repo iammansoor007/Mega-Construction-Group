@@ -60,10 +60,10 @@ export const audiencePages: Record<string, PageCopy> = {
     metaDescription: "An NYC contractor for co-op and condo boards: Local Law 11 repairs, roofs, facades and violations, with bids boards can compare and full documentation.",
     h1: "A Contractor for NYC Co-op and Condo Boards",
     primaryKeyword: "co-op board contractor",
-    intro: "Boards answer to shareholders and unit owners, so every project needs a clear bid, a sound reason and a paper trail. We handle exterior, roofing and compliance work for co-op and condo buildings, working with your managing agent and engineer.",
+    intro: "Boards answer to shareholders and unit owners, so every project needs a clear bid, a sound reason and a paper trail. Our crews take on facade, roof and code-compliance projects for co-op and condo buildings, and we coordinate with your managing agent and engineer from bid to sign-off.",
     blocks: [
       { h2: "What co-op and condo boards need from a contractor", paragraphs: ["Bids that can be compared line by line, insurance that meets the building's requirements, minimal disruption to residents, and close-out documents for the board's records."] },
-      { h2: "Services requested most", links: commonServices },
+      { h2: "Services boards ask us for", links: [3, 0, 4, 1, 5, 2, 6].map((i) => commonServices[i]) },
       paperwork,
       { h2: "Compliance deadlines we help with", list: [
         { label: "Local Law 11 (FISP):", text: "Safe, SWARMP and Unsafe findings each set a different repair timeline." },
@@ -148,3 +148,130 @@ export const audiencePages: Record<string, PageCopy> = {
     checkBeforePublishing: ["Owner to confirm estimates are free and the follow-up process."],
   },
 };
+
+// ─── Depth pass (Dec 2026): page-specific sections replace the shared paperwork block ─────
+type AudBlock = PageCopy["blocks"][number];
+type AudExtra = { blocks: AudBlock[]; faqs: [string, string][]; check?: string[] };
+const AP = (h2: string, ...paragraphs: string[]): AudBlock => ({ h2, paragraphs });
+const AL = (h2: string, items: string[]): AudBlock => ({ h2, list: items.map((text) => ({ text })) });
+const AS = (h2: string, items: string[]): AudBlock => ({ h2, steps: items.map((text) => ({ text })) });
+
+const AUD_EXTRA: Record<string, AudExtra> = {
+  "/property-managers": {
+    blocks: [
+      AL("Paperwork your office gets from us", [
+        "A certificate of insurance naming owner and agent, sent before mobilization rather than on the morning of.",
+        "An itemized proposal the owner can approve line by line, with alternates priced separately.",
+        "Tenant notices drafted for the super to post when work affects entrances, roofs or water.",
+        "Dated photos at each stage, filed by address so they are easy to find at audit time.",
+      ]),
+      AP("Portfolios, not single jobs",
+        "Managers often run twenty or forty buildings with different owners, boards and budgets. Sending us a list of addresses with open violations, FISP cycles and roof ages lets us group work by neighborhood and season. Pointing and sidewalk work cluster in spring and summer; roof drains and gutters need attention before winter. A single walk-through day across several buildings in the same area saves your supers' time."),
+      AS("How a typical managed-building job runs", [
+        "You send the address, the issue and the super's contact.",
+        "We inspect with the super and photograph conditions.",
+        "Proposal goes to you for the owner's approval.",
+        "Insurance, permits and notices are in place before work starts.",
+        "Work is done; photos and closeout documents go to your office.",
+      ]),
+      AP("When residents call you about us",
+        "We keep the super informed daily, keep entrances clear, and clean the work area each evening. If a resident has a complaint, the super or your office can reach the foreman directly."),
+    ],
+    faqs: [
+      ["Can you handle several buildings at once?", "Yes. We schedule by area and priority and report per building."],
+      ["Do you bill each owner entity separately?", "Yes, invoices go to the entity named on the approved proposal."],
+      ["Can our supers call you directly?", "Yes. Supers usually know about a problem first."],
+      ["Do you handle emergencies after hours?", "Ask about emergency service for your buildings."],
+    ],
+  },
+  "/co-op-condo-boards": {
+    blocks: [
+      AL("What lands on the board's table", [
+        "A bid with each repair priced separately, so the board can approve in phases if the reserve fund is limited.",
+        "A short written explanation of why each item is needed, with photos.",
+        "The engineer's specification cross-referenced to our line items.",
+        "Proof of insurance that meets the building's limits.",
+        "A closeout package after the work: permits signed off, photos, and any warranty from material manufacturers.",
+      ]),
+      AP("Assessments and shareholder questions",
+        "Large exterior projects often lead to an assessment or a draw on reserves, and shareholders ask why. A clear scope tied to the engineer's report or the City's violation makes that conversation easier. We can walk the board, or a committee, through the work and answer questions in plain language."),
+      AS("A typical board project", [
+        "Engineer or architect prepares the specification.",
+        "Bids are collected and compared line by line.",
+        "Board approves and the agent issues the contract.",
+        "Work proceeds with notices to residents.",
+        "Engineer signs off; closeout documents to the board.",
+      ]),
+      AP("Shareholder renovations",
+        "When shareholders renovate apartments, the board's interest is protecting the building. We submit complete packages, follow the alteration agreement and close out with the board's architect."),
+    ],
+    faqs: [
+      ["Can you price alternates for the board to choose from?", "Yes. Alternates help boards balance cost and scope."],
+      ["Do you provide references?", "Ask us for references from boards and agents."],
+      ["Can work be phased over two seasons?", "Often, if safety conditions are handled first."],
+      ["Will you coordinate with our engineer?", "Yes, from bid through closeout."],
+    ],
+  },
+  "/landlords": {
+    blocks: [
+      AL("Turnover checklist we work through", [
+        "Patch and paint walls and ceilings, with lead-safe work in older buildings.",
+        "Check windows open, lock and accept window guards.",
+        "Fix doors, locks and smoke and CO detector mounting points.",
+        "Look for leaks under sinks and around tubs.",
+        "Refinish or replace worn floors.",
+      ]),
+      AP("Small buildings, big obligations",
+        "A three- or six-family building in Bushwick, Sunset Park or the Bronx carries many of the same obligations as a large one: HPD maintenance, lead paint rules, window guards, the sidewalk out front, and the roof. Owners who self-manage often learn about these one violation at a time. We help by fixing conditions properly and keeping records you can show an inspector or a tenant's lawyer."),
+      AS("When a violation arrives", [
+        "Send us the notice.",
+        "We inspect and explain what the condition is.",
+        "Repair with any permit needed.",
+        "You get photos and invoices for certification.",
+      ]),
+      AP("Leaks between units",
+        "A leak from one apartment to another is often a failed tub seal, a toilet wax ring, or a roof or facade issue. Finding the actual source stops the repeat calls and the repeat ceiling repairs."),
+    ],
+    faqs: [
+      ["Can you work while a tenant is in place?", "Yes, with notice and access arranged."],
+      ["Do you fix lead-paint violations?", "We do lead-safe repair work with certified workers."],
+      ["Can you price yearly roof checks?", "Yes."],
+      ["Do you install window guards?", "Ask us; some landlords use specialist installers."],
+    ],
+    check: ["Window guard and smoke/CO detector landlord duties: confirm with DOHMH/HPD."],
+  },
+  "/free-estimate": {
+    blocks: [
+      AL("Photos that help us price", [
+        "One wide shot of the whole wall, roof or sidewalk.",
+        "Close-ups of the damage with something for scale.",
+        "The violation notice or inspection sheet, if there is one.",
+        "Inside damage, such as ceiling stains, if it relates to a leak.",
+      ]),
+      AP("Jobs we can price from photos and jobs we cannot",
+        "A few sidewalk flags marked on a DOT sheet, or a single window to caulk, can often be priced from photos and measurements. Roof leaks, facade repairs, structural work and renovations need a visit because the scope depends on what we find up close. We tell you which it is when you call."),
+      AS("After you accept an estimate", [
+        "We confirm schedule and any permits.",
+        "You receive a contract with scope and payment terms.",
+        "Work begins on the agreed date, weather permitting.",
+      ]),
+      AP("Comparing estimates",
+        "When you compare bids, check that each one covers the same scope, access and permits. A lower number that leaves out scaffolding or permit fees is not cheaper."),
+    ],
+    faqs: [
+      ["How quickly will I get the estimate?", "It depends on whether a visit is needed. We will tell you when to expect it."],
+      ["Is there an obligation?", "No."],
+      ["Can I get options?", "Yes, we can price alternatives."],
+      ["Do you estimate insurance claims?", "We provide scopes and photos your adjuster can use."],
+    ],
+  },
+};
+
+for (const [path, x] of Object.entries(AUD_EXTRA)) {
+  const page = audiencePages[path];
+  if (!page) continue;
+  page.blocks = page.blocks.filter((b) => b.h2 !== paperwork.h2);
+  page.blocks.push(...x.blocks);
+  page.faqs.push(...x.faqs.map(([question, answer]) => ({ question, answer })));
+  if (x.check) page.checkBeforePublishing.push(...x.check);
+}

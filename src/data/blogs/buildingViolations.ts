@@ -175,7 +175,7 @@ export const buildingViolationsPost: BlogPost = {
       image: {
         src: "/assets/megaviolationremoved.jpg",
         alt: "Successful violation removal and masonry restoration on NYC building",
-        caption: "Comprehensive remediation transforms open DOB violations into officially dismissed certificates."
+        caption: "Full remediation transforms open DOB violations into officially dismissed certificates."
       }
     }
   ],

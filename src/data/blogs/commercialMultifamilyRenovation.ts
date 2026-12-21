@@ -94,7 +94,7 @@ export const commercialMultifamilyRenovationPost: BlogPost = {
       id: "project-types",
       title: "Project Types: Offices, Retail, Common Areas, and Unit Turnovers",
       paragraphs: [
-        "In New York City’s fast-paced commercial real estate market, landlords, asset managers, and institutional investors must continually modernize spaces to attract premium tenants and retain property value. Engaging an experienced <a href=\"/services/masonry-work/reconstruction-rebuilds\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">commercial renovation in NYC</a> team ensures seamless project delivery across diverse asset classes.",
+        "In New York City’s fast-paced commercial real estate market, landlords, asset managers, and institutional investors must continually modernize spaces to attract tenants and retain property value. Engaging an experienced <a href=\"/services/masonry-work/reconstruction-rebuilds\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">commercial renovation in NYC</a> team ensures project delivery across diverse asset classes.",
         "Core commercial project categories include: Class-A corporate office reconfigurations, ground-floor retail storefront build-outs, modern lobby and corridor capital upgrades, and high-volume multifamily apartment unit turnovers. Each project type presents distinct operational timelines, ADA accessibility standards, and mechanical system demands."
       ]
     },
@@ -103,7 +103,7 @@ export const commercialMultifamilyRenovationPost: BlogPost = {
       title: "Permits and Approvals: DOB, Landlord, and Board Reviews",
       paragraphs: [
         "Commercial alterations in NYC require navigating multi-tiered regulatory approvals before demolition can begin. Altering interior non-load-bearing partitions, relocating plumbing lines, or modifying electrical distribution panels mandates an Alteration Type 2 application through the DOB NOW: Build portal.",
-        "Furthermore, if a commercial project changes the building’s legal use—such as converting a Bronx warehouse into a fitness studio, or converting retail into a high-occupancy restaurant—an Alteration Type 1 filing is legally required to secure an amended Certificate of Occupancy (C of O) [VERIFY: C of O amendment criteria under NYC Administrative Code § 28-118].",
+        "Also, if a commercial project changes the building’s legal use—such as converting a Bronx warehouse into a fitness studio, or converting retail into a high-occupancy restaurant—an Alteration Type 1 filing is legally required to secure an amended Certificate of Occupancy (C of O) [VERIFY: C of O amendment criteria under NYC Administrative Code § 28-118].",
         "In commercial office towers and mixed-use condominium buildings, the general contractor must also submit detailed architectural drawings and logistical plans for formal landlord engineering review and condo board approval."
       ],
       callout: {
@@ -155,7 +155,7 @@ export const commercialMultifamilyRenovationPost: BlogPost = {
       id: "trade-mep-coordination",
       title: "Trade and MEP Subcontractor Coordination",
       paragraphs: [
-        "Commercial renovations require seamless coordination among Mechanical, Electrical, and Plumbing (MEP) trades. A general contractor must manage licensed master plumbers, licensed master electricians, fire sprinkler fitters, HVAC sheet metal installers, and low-voltage structured cabling technicians.",
+        "Commercial renovations require coordination among Mechanical, Electrical, and Plumbing (MEP) trades. A general contractor must manage licensed master plumbers, licensed master electricians, fire sprinkler fitters, HVAC sheet metal installers, and low-voltage structured cabling technicians.",
         "Mega Contracting NY Group develops 3D composite coordination drawings before wall framing begins. This eliminates overhead field collisions between fire sprinkler pipes, commercial HVAC ductwork, and electrical conduit, keeping projects on schedule."
       ]
     },
@@ -164,7 +164,7 @@ export const commercialMultifamilyRenovationPost: BlogPost = {
       title: "Project Closeout: DOB Sign-Offs, As-Builts, and Warranties",
       paragraphs: [
         "A commercial project is not finished when the paint dries; administrative closeout is essential to protect property ownership. The general contractor must coordinate special inspections (such as firestopping, concrete strength, and mechanical ventilation) and secure official DOB Letters of Completion.",
-        "The closeout package provided to ownership includes: approved architectural as-built drawings, signed partial and final lien waivers from all subcontractors, equipment operation and maintenance (O&M) manuals, and comprehensive manufacturer warranties."
+        "The closeout package provided to ownership includes: approved architectural as-built drawings, signed partial and final lien waivers from all subcontractors, equipment operation and maintenance (O&M) manuals, and manufacturer warranties."
       ],
       image: {
         src: "/assets/projectmaangemnt.jpg",
@@ -177,7 +177,7 @@ export const commercialMultifamilyRenovationPost: BlogPost = {
       title: "Choosing a Commercial General Contractor in NYC",
       paragraphs: [
         "Selecting the right commercial builder requires verifying proven experience in commercial building management protocols. Standard residential remodelers lack the commercial bonding, union labor relationships, and safety credentials necessary for high-density commercial construction.",
-        "When vetting a commercial builder, verify active NYC DOB General Contractor registration, comprehensive commercial general liability coverage with 'Action Over' indemnification, and a proven track record delivering projects within Tenant Improvement (TI) allowance schedules. (For vetting guidelines, review our guide on <a href=\"/blog/hire-general-contractor-bronx\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">how to hire a general contractor in the Bronx</a>)."
+        "When vetting a commercial builder, verify active NYC DOB General Contractor registration, commercial general liability coverage with 'Action Over' indemnification, and a proven track record delivering projects within Tenant Improvement (TI) allowance schedules. (For vetting guidelines, review our guide on <a href=\"/blog/hire-general-contractor-bronx\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">how to hire a general contractor in the Bronx</a>)."
       ]
     }
   ],
@@ -235,7 +235,7 @@ export const commercialMultifamilyRenovationPost: BlogPost = {
     {
       question: "How do I vet a commercial general contractor?",
       answer:
-        "Verify active NYC DOB General Contractor registration, demand a Certificate of Insurance with comprehensive commercial liability coverage including 'Action Over' protection, check references from commercial building managers, and review past completed commercial projects in similar asset classes."
+        "Verify active NYC DOB General Contractor registration, demand a Certificate of Insurance with commercial liability coverage including 'Action Over' protection, check references from commercial building managers, and review past completed commercial projects in similar asset classes."
     },
     {
       question: "What insurance should a commercial contractor carry in NYC?",

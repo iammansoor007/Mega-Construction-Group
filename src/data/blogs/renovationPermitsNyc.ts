@@ -142,7 +142,7 @@ export const renovationPermitsNycPost: BlogPost = {
       id: "timeline-what-slows-approval",
       title: "Typical Timeline and What Slows Approval",
       paragraphs: [
-        "Standard plan review through DOB NOW: Build typically requires 3 to 8 weeks for an initial plan examiner objection sheet to be issued. Architects can utilize Professional Certification (Pro-Cert) to bypass plan examination, but Pro-Cert filings are subject to random audits that can halt construction if discrepancies are found [VERIFY].",
+        "Standard plan review through DOB NOW: Build typically requires 3 to 8 weeks for an initial plan examiner objection sheet to be issued. Architects can use Professional Certification (Pro-Cert) to bypass plan examination, but Pro-Cert filings are subject to random audits that can halt construction if discrepancies are found [VERIFY].",
         "Common issues that delay permit approvals include: incomplete energy code calculations under Local Law 97, open structural violations on the building title, missing Landmark Preservation Commission (LPC) approvals for historic properties, and tenant protection plans (TPP) that fail to detail dust containment in occupied multifamily buildings."
       ]
     },
@@ -164,7 +164,7 @@ export const renovationPermitsNycPost: BlogPost = {
       title: "The High Risks of Unpermitted Work",
       paragraphs: [
         "Attempting to bypass the permit process exposes property owners to severe legal, financial, and physical liabilities. If an inspector responds to a neighbor complaint or routine audit, the DOB issues an immediate Stop Work Order and civil penalties ranging from $1,000 to over $10,000 [VERIFY].",
-        "Furthermore, homeowner insurance policies strictly exclude coverage for fires, water leaks, or structural failures caused by unpermitted construction. When selling or refinancing, title companies will discover unpermitted work, halting closings and forcing expensive retrospective legalization filings. (For remediation options, review our guide on <a href=\"/blog/nyc-building-violations-dob-removal\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">how to remove NYC building violations</a>)."
+        "Also, homeowner insurance policies strictly exclude coverage for fires, water leaks, or structural failures caused by unpermitted construction. When selling or refinancing, title companies will discover unpermitted work, halting closings and forcing expensive retrospective legalization filings. (For remediation options, review our guide on <a href=\"/blog/nyc-building-violations-dob-removal\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">how to remove NYC building violations</a>)."
       ]
     },
     {
@@ -230,7 +230,7 @@ export const renovationPermitsNycPost: BlogPost = {
     {
       question: "Who is responsible for permits, the owner or the contractor?",
       answer:
-        "Under NYC law, the property owner is legally liable for ensuring that any construction on their property has valid permits. However, the licensed general contractor is contractually responsible for pulling and maintaining the active physical work permits."
+        "Under NYC law, the property owner is legally liable for making sure that any construction on their property has valid permits. However, the licensed general contractor is contractually responsible for pulling and maintaining the active physical work permits."
     },
     {
       question: "How do I check permits and violations on my building?",

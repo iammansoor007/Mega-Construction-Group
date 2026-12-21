@@ -148,12 +148,12 @@ export const concreteContractorBronxPost: BlogPost = {
       title: "Permits and Rules Near the Public Way under NYC DOT",
       paragraphs: [
         "While private backyard patios and interior garage slabs generally do not require permits from the Department of Buildings, any flatwork that touches or abuts the public street line is strictly regulated. (For public walkway rules, see our dedicated guide on <a href=\"/blog/sidewalk-repair-bronx-who-pays\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">sidewalk repair in the Bronx</a>).",
-        "Modifying driveway curb cuts, sidewalk flags, or aprons requires obtaining a formal permit from the NYC Department of Transportation (DOT). Contractors must hold active DOT bonding, comprehensive commercial liability insurance, and execute pours strictly to municipal slope and expansion specifications."
+        "Modifying driveway curb cuts, sidewalk flags, or aprons requires obtaining a formal permit from the NYC Department of Transportation (DOT). Contractors must hold active DOT bonding, commercial liability insurance, and execute pours strictly to municipal slope and expansion specifications."
       ],
       callout: {
         type: "code",
         title: "NYC DOT Specification Standard",
-        text: "Driveway aprons crossing public sidewalks must be poured to a minimum thickness of 7 inches utilizing 4000 PSI air-entrained concrete reinforced with 6x6 welded wire mesh."
+        text: "Driveway aprons crossing public sidewalks must be poured to a minimum thickness of 7 inches using 4000 PSI air-entrained concrete reinforced with 6x6 welded wire mesh."
       }
     },
     {

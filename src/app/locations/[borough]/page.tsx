@@ -379,7 +379,7 @@ export default async function BoroughLocationPage({ params }: Props) {
                 Dependable Construction Contracting in {data.boroughName}
               </h2>
               <p className="text-sm text-gray-400 leading-relaxed font-normal">
-                {business.name} is an active New York corporation headquartered at {business.address.formatted}, operating under NYC General Contractor License {business.licenseLines[0]?.number}. We serve all residential, commercial, and multi-family property owners throughout {data.boroughName} with comprehensive liability insurance{business.emergency247 ? " and 24/7 emergency dispatch" : ""}.
+                {business.name} is an active New York corporation headquartered at {business.address.formatted}, operating under NYC General Contractor License {business.licenseLines[0]?.number}. We serve all residential, commercial, and multi-family property owners throughout {data.boroughName} with liability insurance{business.emergency247 ? " and 24/7 emergency dispatch" : ""}.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-4 shrink-0">

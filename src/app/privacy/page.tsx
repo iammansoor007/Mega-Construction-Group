@@ -10,13 +10,13 @@ export const metadata: Metadata = {
     absolute: "Privacy Policy | Mega Contracting NY Group",
   },
   description:
-    "Read the privacy policy of Mega Contracting NY Group regarding information collection, client data privacy protection, New York SHIELD Act compliance, and quote requests.",
+    "Privacy policy for Mega Contracting NY Group: what we collect from quote requests, how we protect it, and NY SHIELD Act compliance.",
   alternates: {
     canonical: "https://www.megacontractingnyc.com/privacy",
   },
   openGraph: {
     title: "Privacy Policy | Mega Contracting NY Group",
-    description: "Read the privacy policy of Mega Contracting NY Group regarding information collection, client data privacy protection, New York SHIELD Act compliance, and quote requests.",
+    description: "Privacy policy for Mega Contracting NY Group: what we collect from quote requests, how we protect it, and NY SHIELD Act compliance.",
     url: "https://www.megacontractingnyc.com/privacy",
     siteName: "Mega Contracting NY Group",
     locale: "en_US",

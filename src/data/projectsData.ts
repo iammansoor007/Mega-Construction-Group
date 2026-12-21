@@ -196,12 +196,12 @@ export const projectsData: Record<string, CaseStudyData> = {
     challenge: "Strict Co-op board operating restrictions including rigid 9:00 AM – 4:30 PM working windows, elevator reservation limitations, and stringent building acoustic transmission thresholds.",
     challenges: "Strict Co-op board operating restrictions including rigid 9:00 AM – 4:30 PM working windows, elevator reservation limitations, and stringent building acoustic transmission thresholds.",
     scope: [
-      "Secured building board approval, DOB alteration permits, and comprehensive umbrella insurance binders",
+      "Secured building board approval, DOB alteration permits, and umbrella insurance binders",
       "Installed continuous floor and corridor acoustic protection throughout building common areas",
       "Removed non-bearing partitions to create an expansive, open-concept chef's kitchen and living suite",
       "Rewired complete apartment with new 200-amp subpanel and Lutron smart architectural lighting",
       "Replaced legacy galvanized plumbing lines with sound-insulated cast-iron waste and Type L copper supply",
-      "Installed bespoke inset cabinetry, Calacatta marble slab countertops, and herringbone white oak flooring",
+      "Installed custom inset cabinetry, Calacatta marble slab countertops, and herringbone white oak flooring",
       "Rebuilt two master bathrooms featuring Schluter-KERDI continuous waterproofing and radiant floor heating"
     ],
     workPerformed: [
@@ -267,8 +267,8 @@ export const projectsData: Record<string, CaseStudyData> = {
     year: 2024,
     approvedForPublic: true,
     problem: "An expanding estate residence required an architectural shingle roof replacement paired with a 750 sq ft structural natural stone terrace and outdoor fireplace installation.",
-    challenge: "Seamlessly blending new natural fieldstone masonry and rooflines with the original 1930s estate architecture while managing active surface runoff on a downward-sloping grade.",
-    challenges: "Seamlessly blending new natural fieldstone masonry and rooflines with the original 1930s estate architecture while managing active surface runoff on a downward-sloping grade.",
+    challenge: "blending new natural fieldstone masonry and rooflines with the original 1930s estate architecture while managing active surface runoff on a downward-sloping grade.",
+    challenges: "blending new natural fieldstone masonry and rooflines with the original 1930s estate architecture while managing active surface runoff on a downward-sloping grade.",
     scope: [
       "Stripped aged roof down to tongue-and-groove wood plank decking and reinforced rafter framing",
       "Installed GAF Tiger Paw synthetic underlayment and WinterGuard ice-and-water protection at eaves and valleys",
@@ -306,7 +306,7 @@ export const projectsData: Record<string, CaseStudyData> = {
       "ASTM C109 High-Strength Setting Mortar",
       "Refractory High-Temperature Firebrick & Heat-Resistant Mortar"
     ],
-    result: "Flawless architectural transition between old and new structures, superior storm resistance, and an entertainer's outdoor stone living suite backed by comprehensive warranties.",
+    result: "Flawless architectural transition between old and new structures, superior storm resistance, and an entertainer's outdoor stone living suite backed by warranties.",
     servicesUsed: [
       { title: "Roofing Contractor Services", href: "/services/roofing-services" },
       { title: "Masonry & Stone Construction", href: "/services/masonry-work" },
@@ -341,7 +341,7 @@ export const projectsData: Record<string, CaseStudyData> = {
       "Complete demolition of load-bearing partition to unify kitchen, dining, and family gathering spaces",
       "Full rough-in of commercial gas lines, dedicated 20-amp appliance circuits, and multi-zone LED drivers",
       "Installation of solid wood shaker cabinetry with soft-close Blum hardware and integrated pull-out pantries",
-      "Fabrication and precision seam installation of quartz waterfall island and seamless backsplash",
+      "Fabrication and precision seam installation of quartz waterfall island and backsplash",
       "Installation of commercial-grade ventilation ducting vented directly through the roof deck"
     ],
     workPerformed: [

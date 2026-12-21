@@ -148,7 +148,7 @@ const CompactServiceCard = memo(({ service }: { service: any }) => {
 
 CompactServiceCard.displayName = "CompactServiceCard";
 
-// Optimized Service Card with premium UI and full clickability
+// Optimized Service Card with UI and full clickability
 const ServiceCard = memo(({ service, index }: { service: any; index: number }) => {
   const [isHovered, setIsHovered] = useState(false);
   const ServiceIcon = iconMap[service.icon] || Wrench;

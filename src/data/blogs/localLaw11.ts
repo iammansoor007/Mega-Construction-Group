@@ -118,7 +118,7 @@ export const localLaw11Post: BlogPost = {
       title: "What a Qualified Exterior Wall Inspector (QEWI) Checks",
       paragraphs: [
         "Only a New York State licensed Professional Engineer (PE) or Registered Architect (RA) certified by the DOB as a qualified exterior wall inspector can direct an official facade inspection. A QEWI cannot certify a building from the sidewalk with binoculars; physical hands-on evaluations are legally mandated.",
-        "The QEWI executes close-up examinations using motorized suspended scaffolds, industrial rope drops, or pipe scaffolding. The inspection encompasses comprehensive hammer sounding of masonry units, measuring parapet plumbness, inspecting mortar joints for required <a href=\"/services/masonry-work/brick-grinding-pointing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">brick pointing in the Bronx</a>, evaluating structural steel lintels for rust jacking, and opening physical cavity wall probes to inspect masonry tie spacing.",
+        "The QEWI executes close-up examinations using motorized suspended scaffolds, industrial rope drops, or pipe scaffolding. The inspection encompasses hammer sounding of masonry units, measuring parapet plumbness, inspecting mortar joints for required <a href=\"/services/masonry-work/brick-grinding-pointing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">brick pointing in the Bronx</a>, evaluating structural steel lintels for rust jacking, and opening physical cavity wall probes to inspect masonry tie spacing.",
         "All building appurtenances—including fire escapes, balcony railings, air conditioner brackets, roof cornices, and coping stones requiring <a href=\"/services/masonry-work/parapet-wall\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">parapet wall repair in the Bronx</a>—must be individually documented and rated."
       ],
       image: {
@@ -146,7 +146,7 @@ export const localLaw11Post: BlogPost = {
       ],
       listItems: [
         "Immediately install a pedestrian sidewalk shed along all perimeter frontages within 24 to 48 hours to protect street-level foot traffic.",
-        "Obtain comprehensive architectural and structural repair specifications from your engineering team detailing required masonry repointing, tie replacement, and lintel repairs.",
+        "Obtain architectural and structural repair specifications from your engineering team detailing required masonry repointing, tie replacement, and lintel repairs.",
         "Hire an experienced DOB-licensed general contractor to pull Alteration Type 2 permits and rigging approvals.",
         "Execute physical masonry restoration, structural brick reconstruction, and lintel rehabilitation using skilled mechanics.",
         "Have the QEWI conduct a final close-up verification inspection and submit an amended FISP report to the DOB to upgrade the building to Safe."
@@ -175,8 +175,8 @@ export const localLaw11Post: BlogPost = {
       id: "choosing-contractor-fisp",
       title: "How to Choose a Contractor for FISP Repairs",
       paragraphs: [
-        "Executing exterior facade repairs on an occupied high-rise or mid-rise property requires specialized rigging certifications and comprehensive insurance. Standard residential contractors cannot legally rig suspended scaffolding or pull commercial facade permits in NYC.",
-        "When selecting a contractor for your FISP restoration, verify active DOB General Contractor registration, dedicated 'Action Over' scaffolding liability insurance coverage, and demonstrable experience in <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">NYC facade restoration services</a>. Working with an experienced contractor ensures that public sidewalk sheds, street permits, and engineering sign-offs are handled seamlessly."
+        "Executing exterior facade repairs on an occupied high-rise or mid-rise property requires specialized rigging certifications and insurance. Standard residential contractors cannot legally rig suspended scaffolding or pull commercial facade permits in NYC.",
+        "When selecting a contractor for your FISP restoration, verify active DOB General Contractor registration, dedicated 'Action Over' scaffolding liability insurance coverage, and demonstrable experience in <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">NYC facade restoration services</a>. Working with an experienced contractor ensures that public sidewalk sheds, street permits, and engineering sign-offs are handled."
       ],
       image: {
         src: "/assets/parapetwallmega.webp",
@@ -189,7 +189,7 @@ export const localLaw11Post: BlogPost = {
     {
       question: "What is Local Law 11 in NYC?",
       answer:
-        "Local Law 11 in NYC, officially termed the Facade Inspection & Safety Program (FISP), is a municipal building safety law requiring owners of buildings over six stories to periodically inspect and repair their exterior walls. Enacted by the New York City Council to prevent facade collapses and protect pedestrian safety, the mandate requires comprehensive visual and hands-on examinations of all exterior elevations every five years, with technical reports submitted directly to the NYC Department of Buildings (DOB)."
+        "Local Law 11 in NYC, officially termed the Facade Inspection & Safety Program (FISP), is a municipal building safety law requiring owners of buildings over six stories to periodically inspect and repair their exterior walls. Enacted by the New York City Council to prevent facade collapses and protect pedestrian safety, the mandate requires visual and hands-on examinations of all exterior elevations every five years, with technical reports submitted directly to the NYC Department of Buildings (DOB)."
     },
     {
       question: "Which buildings need a FISP inspection?",

@@ -340,7 +340,7 @@ export default function FAQPage() {
             <SectionHeader
               badge="Helpful Resources"
               headline="Everything You Need <span class='text-red-600'>to Know</span>"
-              description="Explore our comprehensive guides and resources to help you make informed decisions about your construction project."
+              description="Explore our guides and resources to help you make informed decisions about your construction project."
             />
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -438,8 +438,8 @@ export default function FAQPage() {
                   ? [{ icon: Award, value: String(business.foundingYear), label: "Established", sub: "Family-owned & operated" }]
                   : [{ icon: Award, value: "Family", label: "Owned", sub: "Locally operated" }]),
                 ...(business.insuranceStatement
-                  ? [{ icon: ShieldCheck, value: business.insuranceStatement, label: "Insured & Bonded", sub: "Comprehensive coverage" }]
-                  : [{ icon: ShieldCheck, value: "Insured", label: "Fully Bonded", sub: "Comprehensive coverage" }]),
+                  ? [{ icon: ShieldCheck, value: business.insuranceStatement, label: "Insured & Bonded", sub: "Full coverage" }]
+                  : [{ icon: ShieldCheck, value: "Insured", label: "Fully Bonded", sub: "Full coverage" }]),
                 { icon: CheckCircle2, value: "5", label: "NYC Boroughs", sub: "All boroughs served" },
                 { icon: ShieldCheck, value: "Licensed", label: "NYC DOB", sub: business.licenseLines[0]?.number || "GC License" },
               ].map((item, i) => {
@@ -470,7 +470,7 @@ export default function FAQPage() {
             <SectionHeader
               badge="Our Services"
               headline="Expert Construction <span class='text-red-600'>Services</span>"
-              description="Comprehensive construction, renovation, and restoration services across the New York metro area."
+              description="Full construction, renovation, and restoration services across the New York metro area."
             />
 
             {/* Top row: 3 featured cards */}

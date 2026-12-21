@@ -185,7 +185,7 @@ export default async function ProjectCaseStudyPage({ params }: Props) {
                     Contracted Scope
                   </span>
                   <h2 className="text-2xl sm:text-3xl font-bold uppercase tracking-tight text-gray-950 font-heading">
-                    Comprehensive Scope of Work
+                    Full Scope of Work
                   </h2>
                   <div className="space-y-3 pt-2">
                     {project.scope.map((item, idx) => (

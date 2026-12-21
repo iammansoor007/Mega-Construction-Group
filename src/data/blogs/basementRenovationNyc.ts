@@ -184,7 +184,7 @@ export const basementRenovationNycPost: BlogPost = {
       image: {
         src: "/assets/waterproofingmega.jpg",
         alt: "Sub-slab perimeter French drain and vapor barrier installation in NYC basement",
-        caption: "A comprehensive subgrade drainage system guarantees long-term moisture protection for finished basements."
+        caption: "A full subgrade drainage system guarantees long-term moisture protection for finished basements."
       }
     }
   ],

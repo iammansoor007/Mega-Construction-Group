@@ -92,7 +92,7 @@ export default function CategoryClient({ categoryId, moreLinks = [] }: { categor
                 </span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight font-heading mb-6">
-                Comprehensive {service.title} in New York City
+                Full {service.title} in New York City
               </h2>
               <p className="text-base sm:text-lg text-gray-700 leading-relaxed font-normal mb-8">
                 {hubContent.intro}
@@ -278,7 +278,7 @@ export default function CategoryClient({ categoryId, moreLinks = [] }: { categor
           <ServiceCTA
             cta={{
               title: `Expert ${service.tag} Solutions Ready for Deployment`,
-              description: `Our specialized teams are equipped to handle your most complex ${service.tag.toLowerCase()} requirements in NYC. Get an industrial-grade survey and estimate today.`,
+              description: `Our crews handle ${service.tag.toLowerCase()} work across NYC, from small repairs to full jobs. Book a site visit and written estimate.`,
               buttons: [
                 { text: "Request Free Quote", href: "/contact", primary: true },
                 { text: `Call ${business.phone}`, href: `tel:${business.phoneE164}`, primary: false }

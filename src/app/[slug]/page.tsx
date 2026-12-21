@@ -255,7 +255,7 @@ export default async function BronxSeoPage({ params }: Props) {
               <div className="flex flex-wrap gap-4 pt-4 border-t border-white/10 text-xs text-white/80">
                 <div className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-green-400" />
-                  <span>Comprehensive Commercial Liability</span>
+                  <span>Full Commercial Liability</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <Award className="w-4 h-4 text-red-400" />

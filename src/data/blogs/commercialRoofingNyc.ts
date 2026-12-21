@@ -66,7 +66,7 @@ export const commercialRoofingNycPost: BlogPost = {
     },
     {
       title: "Long-Term Capital Protection",
-      description: "Prevent costly interior equipment water damage with comprehensive preventive maintenance programs."
+      description: "Prevent costly interior equipment water damage with preventive maintenance programs."
     }
   ],
   ctaBox: {
@@ -93,7 +93,7 @@ export const commercialRoofingNycPost: BlogPost = {
       id: "common-commercial-roof-types",
       title: "Common Commercial Roof Types in NYC",
       paragraphs: [
-        "Commercial buildings in New York City—including industrial warehouses in the South Bronx, commercial office towers in Midtown Manhattan, and retail centers in Queens—utilize low-slope roofing systems engineered for extreme durability.",
+        "Commercial buildings in New York City—including industrial warehouses in the South Bronx, commercial office towers in Midtown Manhattan, and retail centers in Queens—use low-slope roofing systems engineered for extreme durability.",
         "Unlike residential roofs, commercial building envelopes must support substantial rooftop infrastructure: multi-ton chillers, cooling towers, elevator bulkheads, cell phone antennas, and exhaust ventilation fans. Selecting the proper <a href=\"/services/roofing-services/flat-roofing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">commercial roofing in NYC</a> requires balancing structural load capacities, thermal energy codes, and chemical exposure from rooftop equipment."
       ]
     },
@@ -101,7 +101,7 @@ export const commercialRoofingNycPost: BlogPost = {
       id: "tpo-epdm-modbit-overview",
       title: "TPO, EPDM and Modified Bitumen at a Glance",
       paragraphs: [
-        "Commercial property owners primarily choose between three proven low-slope membranes. (For an exhaustive engineering comparison of single-ply membranes, review our comprehensive guide on <a href=\"/blog/nyc-roof-replacement-dob-code-local-law-97-guide\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">NYC roof replacement and Local Law 97 compliance</a>):",
+        "Commercial property owners primarily choose between three proven low-slope membranes. (For an exhaustive engineering comparison of single-ply membranes, review our guide on <a href=\"/blog/nyc-roof-replacement-dob-code-local-law-97-guide\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">NYC roof replacement and Local Law 97 compliance</a>):",
         "1. Thermoplastic Polyolefin (TPO): A white, solar-reflective single-ply membrane whose seams are fused with 1,000°F hot air into a continuous monolithic sheet. TPO is the most popular choice for cool-roof compliance.",
         "2. Ethylene Propylene Diene Monomer (EPDM): A heavy-duty synthetic black rubber membrane that delivers exceptional elasticity, remaining flexible during sub-zero winter freezes.",
         "3. SBS/APP Modified Bitumen: A multi-ply asphalt system reinforced with fiberglass or polyester mats, installed with cold adhesives or self-adhering sheets for superior puncture resistance."
@@ -117,7 +117,7 @@ export const commercialRoofingNycPost: BlogPost = {
       title: "Replacement vs Restoration or Coating",
       paragraphs: [
         "A full tear-off is not always necessary when a commercial roof reaches 15 to 20 years of age. If infrared moisture scans confirm that the underlying polyisocyanurate insulation is dry and less than 15% of the membrane exhibits distress, applying an elastomeric silicone roof coating provides a cost-effective alternative.",
-        "Fluid-applied silicone coatings create a seamless, monolithic barrier directly over existing EPDM or modified bitumen surfaces, resisting ponding water and providing 10 to 15 years of warranted life at roughly half the cost of a full tear-off."
+        "Fluid-applied silicone coatings create a smooth, monolithic barrier directly over existing EPDM or modified bitumen surfaces, resisting ponding water and providing 10 to 15 years of warranted life at roughly half the cost of a full tear-off."
       ],
       image: {
         src: "/assets/megatporoofing3.jpg",
@@ -164,7 +164,7 @@ export const commercialRoofingNycPost: BlogPost = {
       title: "Scheduling Around Tenants and Occupied Buildings",
       paragraphs: [
         "Replacing a commercial roof on an occupied office building, medical center, or multi-family property requires rigorous logistical planning. Traditional hot-tar asphalt systems generate overpowering odors that trigger tenant complaints.",
-        "Modern commercial roofers utilize low-VOC, cold-applied solvent-free adhesives and schedule crane lifts during early weekend mornings under NYC DOT street closure permits. Coordinating interior notifications, pedestrian street barricades, and dust containment guarantees uninterrupted commercial operations."
+        "Modern commercial roofers use low-VOC, cold-applied solvent-free adhesives and schedule crane lifts during early weekend mornings under NYC DOT street closure permits. Coordinating interior notifications, pedestrian street barricades, and dust containment guarantees uninterrupted commercial operations."
       ],
       image: {
         src: "/assets/commercial-construction.jpg",

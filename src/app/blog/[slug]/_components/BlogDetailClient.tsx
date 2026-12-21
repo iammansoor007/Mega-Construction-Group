@@ -305,7 +305,7 @@ export default function BlogDetailClient({ post }: BlogDetailClientProps) {
                         <span>
                           <strong className="text-white">Parapet Integration:</strong>{" "}
                           Over 80% of building leaks stem from mortar joints and coping
-                          stone ties; comprehensive restoration is essential.
+                          stone ties; restoration is essential.
                         </span>
                       </li>
                     </>

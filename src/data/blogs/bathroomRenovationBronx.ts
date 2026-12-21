@@ -133,7 +133,7 @@ export const bathroomRenovationBronxPost: BlogPost = {
       title: "Plumbing and Waterproofing in Older Buildings",
       paragraphs: [
         "Older buildings across the Bronx and Brooklyn built between 1900 and 1960 frequently conceal galvanized steel water supply lines and cast-iron drain stacks that are near the end of their operational lifespan. During a <a href=\"/services/home-renovation\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">bathroom contractor Bronx</a> project, replacing old lines with modern copper or PEX tubing and cast-iron/PVC drains prevents costly pinhole leaks.",
-        "Furthermore, professional <a href=\"/services/masonry-work/waterproofing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">waterproofing in the Bronx</a> is vital. Shower stalls must feature a continuous sheet membrane (such as Schluter Kerdi) or liquid-applied waterproof barrier and undergo a mandatory 24-hour standing water flood test before tile installation."
+        "Also, professional <a href=\"/services/masonry-work/waterproofing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">waterproofing in the Bronx</a> is vital. Shower stalls must feature a continuous sheet membrane (such as Schluter Kerdi) or liquid-applied waterproof barrier and undergo a mandatory 24-hour standing water flood test before tile installation."
       ],
       image: {
         src: "/assets/megabathroom2.jpg",
@@ -154,7 +154,7 @@ export const bathroomRenovationBronxPost: BlogPost = {
       title: "Choosing Fixtures and Layout for Small Bathrooms",
       paragraphs: [
         "Many NYC pre-war bathrooms measure just 5x7 or 5x8 feet. Executing a successful small bathroom remodel requires maximizing visual space and functional storage.",
-        "Top design strategies include installing wall-hung floating vanities that expose floor tile to make the room appear larger, replacing cumbersome swinging doors with sliding pocket doors, utilizing recessed medicine cabinets and shower niches framed into wall cavities, and opting for clear frameless glass shower panels rather than shower curtains to maintain open sightlines."
+        "Top design strategies include installing wall-hung floating vanities that expose floor tile to make the room appear larger, replacing cumbersome swinging doors with sliding pocket doors, using recessed medicine cabinets and shower niches framed into wall cavities, and opting for clear frameless glass shower panels rather than shower curtains to maintain open sightlines."
       ]
     },
     {
@@ -210,7 +210,7 @@ export const bathroomRenovationBronxPost: BlogPost = {
     {
       question: "What is the best layout for a small bathroom?",
       answer:
-        "For standard 5x8-foot NYC bathrooms, the most space-efficient layout aligns all plumbing fixtures along a single wall: vanity, toilet, and tub/shower. Utilizing a wall-hung vanity, recessed medicine cabinet, pocket door, and frameless glass shower panel maximizes floor space and light."
+        "For standard 5x8-foot NYC bathrooms, the most space-efficient layout aligns all plumbing fixtures along a single wall: vanity, toilet, and tub/shower. Using a wall-hung vanity, recessed medicine cabinet, pocket door, and frameless glass shower panel maximizes floor space and light."
     },
     {
       question: "How do you waterproof a bathroom properly?",
@@ -230,7 +230,7 @@ export const bathroomRenovationBronxPost: BlogPost = {
     {
       question: "What is the difference between a remodel and a gut renovation?",
       answer:
-        "A cosmetic remodel replaces surface fixtures, vanities, and tile while keeping the existing wallboard and plumbing infrastructure intact. A gut renovation strips the bathroom down to the framing studs and subfloor, allowing contractors to inspect structural joists, replace plumbing, and apply comprehensive waterproofing."
+        "A cosmetic remodel replaces surface fixtures, vanities, and tile while keeping the existing wallboard and plumbing infrastructure intact. A gut renovation strips the bathroom down to the framing studs and subfloor, allowing contractors to inspect structural joists, replace plumbing, and apply waterproofing."
     },
     {
       question: "Can I stay in my home during the renovation?",

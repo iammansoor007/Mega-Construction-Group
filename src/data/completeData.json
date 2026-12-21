@@ -84,7 +84,7 @@
       {
         "title": "Stucco Services",
         "id": "stucco",
-        "description": "Premium exterior stucco finishes",
+        "description": "Quality exterior stucco finishes",
         "icon": "PaintBucket",
         "items": [
           "Stucco Repair",
@@ -101,7 +101,7 @@
       {
         "title": "Custom Home",
         "id": "custom-home-building",
-        "description": "Bespoke luxury home building",
+        "description": "Custom luxury home building",
         "icon": "Home",
         "items": [
           "Design-Build",
@@ -383,7 +383,7 @@
         "number": "04",
         "id": "home-renovation",
         "title": "Home Renovation",
-        "description": "Comprehensive home renovation services from kitchens to basements.",
+        "description": "Full home renovation services from kitchens to basements.",
         "icon": "Layout",
         "tag": "Interior",
         "image": "megaservice2",
@@ -398,7 +398,7 @@
         "number": "05",
         "id": "stucco",
         "title": "Stucco Services",
-        "description": "Premium stucco application and repair for modern exterior finishes.",
+        "description": "Quality stucco application and repair for modern exterior finishes.",
         "icon": "PaintBucket",
         "tag": "Exterior",
         "image": "megaservice1",
@@ -413,7 +413,7 @@
         "number": "06",
         "id": "custom-home-building",
         "title": "Custom Home Building",
-        "description": "Bespoke luxury home construction tailored to your exact specifications.",
+        "description": "Custom luxury home construction matched to your exact specifications.",
         "icon": "Home",
         "tag": "Custom",
         "image": "megaservice10",
@@ -527,7 +527,7 @@
         "accent": "from-primary to-primary/80",
         "architect": "Kitchen Design Studio",
         "scope": "Custom Kitchen",
-        "desc": "Complete kitchen transformation with custom cabinetry, quartz countertops, and premium appliances."
+        "desc": "Complete kitchen transformation with custom cabinetry, quartz countertops, and appliances."
       },
       {
         "number": "05",
@@ -814,7 +814,7 @@
         "id": 2,
         "category": "renovation",
         "question": "How long does a kitchen renovation take?",
-        "answer": "A kitchen renovation typically takes several weeks depending on the scope of work, materials selected, and required municipal approvals. We provide a tailored schedule during your initial consultation and maintain clear communication through each project milestone.",
+        "answer": "A kitchen renovation typically takes several weeks depending on the scope of work, materials selected, and required municipal approvals. We provide a custom schedule during your initial consultation and maintain clear communication through each project milestone.",
         "metadata": [
           {
             "label": "Timeline",
@@ -838,7 +838,7 @@
         "id": 3,
         "category": "insurance-estimates",
         "question": "Are you licensed and insured?",
-        "answer": "Yes, Mega Contracting NY Group is fully licensed and insured in the state of New York. We carry comprehensive commercial general liability insurance and NY State statutory workers' compensation coverage for your protection on every job site.",
+        "answer": "Yes, Mega Contracting NY Group is fully licensed and insured in the state of New York. We carry commercial general liability insurance and NY State statutory workers' compensation coverage for your protection on every job site.",
         "metadata": [
           {
             "label": "License",
@@ -934,7 +934,7 @@
         "id": 7,
         "category": "renovation",
         "question": "Can you help with design and permits?",
-        "answer": "Yes, we offer comprehensive design-build and project management services. Our team assists with architectural planning, material selection, and coordinates all necessary NYC Department of Buildings (DOB) and Landmarks Preservation Commission (LPC) permit filings.",
+        "answer": "Yes, we offer design-build and project management services. Our team assists with architectural planning, material selection, and coordinates all necessary NYC Department of Buildings (DOB) and Landmarks Preservation Commission (LPC) permit filings.",
         "metadata": [
           {
             "label": "Services",
@@ -958,7 +958,7 @@
         "id": 8,
         "category": "general",
         "question": "How do I get started with my project?",
-        "answer": "Simply contact our office to schedule an initial consultation. We will discuss your vision, review site conditions, assess project scope, and provide a clear written estimate tailored to your requirements.",
+        "answer": "Simply contact our office to schedule an initial consultation. We will discuss your vision, review site conditions, assess project scope, and provide a clear written estimate matched to your requirements.",
         "metadata": [
           {
             "label": "First Step",
@@ -1030,7 +1030,7 @@
         "id": 11,
         "category": "masonry",
         "question": "Do you provide facade restoration in NYC?",
-        "answer": "Yes, facade restoration is one of our primary masonry services. We perform comprehensive exterior restoration including brick repointing, parapet wall repair, stone restoration, lintel replacement, and exterior waterproofing for residential, multi-family, and commercial properties.",
+        "answer": "Yes, facade restoration is one of our primary masonry services. We perform exterior restoration including brick repointing, parapet wall repair, stone restoration, lintel replacement, and exterior waterproofing for residential, multi-family, and commercial properties.",
         "metadata": [
           {
             "label": "Services",
@@ -1342,7 +1342,7 @@
         "id": 24,
         "category": "roofing",
         "question": "Are you a waterproofing contractor in NYC?",
-        "answer": "Yes, waterproofing is a vital service in New York. We provide comprehensive waterproofing solutions for rooftops, foundations, exterior masonry walls, and below-grade areas to protect properties against chronic water intrusion.",
+        "answer": "Yes, waterproofing is a vital service in New York. We provide waterproofing solutions for rooftops, foundations, exterior masonry walls, and below-grade areas to protect properties against chronic water intrusion.",
         "metadata": [
           {
             "label": "Systems",
@@ -1580,7 +1580,7 @@
     "certifications": [
       {
         "cert": "Insurance",
-        "number": "Comprehensive Coverage",
+        "number": "Full Coverage",
         "icon": "Warranty"
       },
       {
