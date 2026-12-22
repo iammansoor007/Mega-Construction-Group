@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     absolute: "Project Case Studies | Mega Contracting NY Group",
   },
   description:
-    "Explore real construction case studies across NYC. Roofing tear-offs, facade restorations, brownstone repointing, and luxury renovations by Mega Contracting NY Group",
+    "NYC construction case studies: roofing tear-offs, facade restoration, brownstone repointing and luxury renovations by Mega Contracting NY Group.",
   alternates: {
     canonical: "https://www.megacontractingnyc.com/projects",
   },

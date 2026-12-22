@@ -52,7 +52,7 @@ export const commercialRoofingNycPost: BlogPost = {
     },
     {
       label: "Cost Benchmarks",
-      text: "Commercial low-slope roofing in NYC typically ranges from $8.50 to $16.00+ per square foot depending on insulation thickness, crane rigging, and existing layers [VERIFY]."
+      text: "Commercial low-slope roofing in NYC typically ranges from $8.50 to $16.00+ per square foot depending on insulation thickness, crane rigging, and existing layers."
     }
   ],
   keyOutcomes: [
@@ -135,11 +135,11 @@ export const commercialRoofingNycPost: BlogPost = {
       table: {
         headers: ["Commercial Roofing System", "Installation Method", "Estimated Cost per Sq Ft", "Target Service Lifespan"],
         rows: [
-          ["High-Solids Silicone Coating", "Fluid-applied monolithic roller/spray", "$4.50 – $7.50 / sq ft [VERIFY]", "10–15 years"],
-          ["Single-Ply TPO (60-mil)", "Mechanically fastened or fully adhered", "$8.50 – $13.50 / sq ft [VERIFY]", "20–25+ years"],
-          ["Heavy-Duty EPDM Rubber (60-mil)", "Fully adhered with bonded seam tape", "$8.00 – $12.50 / sq ft [VERIFY]", "25–30 years"],
-          ["2-Ply SBS Modified Bitumen", "Cold-applied adhesive with ceramic granules", "$9.50 – $14.50 / sq ft [VERIFY]", "20–25 years"],
-          ["Tear-off + R-30 Tapered Polyiso", "Full deck tear-off, tapered drainage, 60-mil TPO", "$11.00 – $17.50+ / sq ft [VERIFY]", "25–30+ years"]
+          ["High-Solids Silicone Coating", "Fluid-applied monolithic roller/spray", "$4.50 – $7.50 / sq ft", "10–15 years"],
+          ["Single-Ply TPO (60-mil)", "Mechanically fastened or fully adhered", "$8.50 – $13.50 / sq ft", "20–25+ years"],
+          ["Heavy-Duty EPDM Rubber (60-mil)", "Fully adhered with bonded seam tape", "$8.00 – $12.50 / sq ft", "25–30 years"],
+          ["2-Ply SBS Modified Bitumen", "Cold-applied adhesive with ceramic granules", "$9.50 – $14.50 / sq ft", "20–25 years"],
+          ["Tear-off + R-30 Tapered Polyiso", "Full deck tear-off, tapered drainage, 60-mil TPO", "$11.00 – $17.50+ / sq ft", "25–30+ years"]
         ]
       }
     },
@@ -185,7 +185,7 @@ export const commercialRoofingNycPost: BlogPost = {
     {
       question: "How much does commercial roofing cost per square foot in NYC?",
       answer:
-        "Commercial flat roofing in NYC typically ranges from $8.50 to $16.00+ per square foot for a complete installation, depending on membrane type, insulation thickness (R-30 polyiso), roof accessibility, and crane permits. Fluid-applied restorative coatings range from $4.50 to $7.50 per square foot [VERIFY]."
+        "Commercial flat roofing in NYC typically ranges from $8.50 to $16.00+ per square foot for a complete installation, depending on membrane type, insulation thickness (R-30 polyiso), roof accessibility, and crane permits. Fluid-applied restorative coatings range from $4.50 to $7.50 per square foot."
     },
     {
       question: "How long does a commercial roof last?",
@@ -235,7 +235,7 @@ export const commercialRoofingNycPost: BlogPost = {
     {
       question: "Do I need a permit for commercial roofing?",
       answer:
-        "Yes. In NYC, full commercial roof replacements, tear-offs, or structural alterations require an Alteration permit filed with the NYC Department of Buildings. Minor localized patching of existing membranes is classified as ordinary maintenance [VERIFY]."
+        "In most cases, yes. In NYC, full commercial roof replacements, tear-offs, and structural changes generally need a permit from the NYC Department of Buildings, while minor patching of an existing membrane is usually treated as ordinary maintenance. Confirm the filing requirement for your building before work starts."
     },
     {
       question: "How do I compare roofing bids?",

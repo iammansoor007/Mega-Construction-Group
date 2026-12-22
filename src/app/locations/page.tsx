@@ -2,9 +2,8 @@ import { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import SectionHeader from "@/components/SectionHeader";
 import { locationsData } from "@/data/locationsData";
-import { MapPin, ArrowRight, ShieldCheck, Phone } from "lucide-react";
+import { MapPin, ArrowRight } from "lucide-react";
 import { business } from "@/config/business";
 
 export const metadata: Metadata = {
@@ -12,14 +11,14 @@ export const metadata: Metadata = {
     absolute: "NYC Service Areas | Mega Contracting NY Group",
   },
   description:
-    "Explore our licensed general contracting locations across all five NYC boroughs — The Bronx, Brooklyn, Manhattan, Queens, and Staten Island.",
+    "Bronx-based general contractor working in all five NYC boroughs. See the buildings, common problems and services in each borough and neighborhood.",
   alternates: {
     canonical: "https://www.megacontractingnyc.com/locations",
   },
   openGraph: {
-    title: "NYC Construction Locations | Mega Contracting NY Group",
+    title: "NYC Service Areas | Mega Contracting NY Group",
     description:
-      "Licensed general contracting across all 5 NYC boroughs. Roofing, masonry, concrete, and renovation services.",
+      "Bronx-based general contractor working in all five NYC boroughs. See the buildings, common problems and services in each borough and neighborhood.",
     url: "https://www.megacontractingnyc.com/locations",
   },
 };
@@ -27,8 +26,21 @@ export const metadata: Metadata = {
 export default function LocationsIndexPage() {
   const boroughs = Object.values(locationsData);
 
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.megacontractingnyc.com" },
+      { "@type": "ListItem", "position": 2, "name": "Locations", "item": "https://www.megacontractingnyc.com/locations" },
+    ],
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
       <Navbar />
       <main className="min-h-screen bg-white text-gray-900 pt-36 pb-20 selection:bg-red-600 selection:text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-left">
@@ -41,69 +53,104 @@ export default function LocationsIndexPage() {
             <h1 className="text-3xl sm:text-5xl font-bold uppercase tracking-tight text-gray-900 font-heading mb-4">
               NYC Construction Service Areas &amp; Borough Hubs
             </h1>
-            <p className="text-base sm:text-lg text-gray-600 leading-relaxed font-normal">
-              {business.name} is an active NYC corporation headquartered at {business.address.formatted}. We provide licensed, insured, DOB-compliant exterior and interior construction services across every community in New York City.
-            </p>
+            <div className="space-y-4 text-base sm:text-lg text-gray-600 leading-relaxed font-normal">
+              <p>
+                {business.name} is a general contractor based at {business.address.formatted}, working in all five boroughs. The buildings change a lot from one borough to the next: prewar apartment buildings and brick houses in the Bronx, brownstone rowhouses in Brooklyn, co-ops and townhouses in Manhattan, attached and detached houses in Queens, and hillside and shoreline houses on Staten Island.
+              </p>
+              <p>
+                The rules change too. Landmark districts, Local Law 11 facade inspections, FEMA flood zones, DOT sidewalk permits and co-op alteration agreements apply in different places and to different buildings. Each borough page below covers the local housing stock, the problems we see most, the services owners ask for, the neighborhoods we serve and the permits that usually come with the work.
+              </p>
+              <p>
+                If you already know what needs fixing, you can also start from{" "}
+                <Link href="/services" className="text-red-600 font-semibold underline underline-offset-2 hover:text-red-700">our services</Link>{" "}
+                or read{" "}
+                <Link href="/about" className="text-red-600 font-semibold underline underline-offset-2 hover:text-red-700">how we work</Link>.
+              </p>
+            </div>
           </div>
 
-          {/* Borough Cards Grid */}
+          {/* Borough overviews */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
-            {boroughs.map((b) => (
-              <div
-                key={b.slug}
-                className="p-8 rounded-3xl border border-gray-200 bg-white hover:border-red-600/50 hover:shadow-xl transition-all flex flex-col justify-between group"
-              >
-                <div>
-                  <div className="w-12 h-12 rounded-2xl bg-red-50 text-red-600 flex items-center justify-center font-bold mb-5 group-hover:bg-red-600 group-hover:text-white transition-colors">
-                    <MapPin className="w-6 h-6" />
-                  </div>
-                  <h2 className="text-2xl font-bold text-gray-900 mb-2 font-heading group-hover:text-red-600 transition-colors">
-                    {b.boroughName}
-                  </h2>
-                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4 line-clamp-3 font-normal">
-                    {b.intro}
-                  </p>
-
-                  <div className="pt-3 border-t border-gray-100 mb-6">
-                    <p className="text-[10px] uppercase font-bold tracking-wider text-gray-400 mb-2">
-                      Active Neighborhoods:
-                    </p>
-                    <div className="flex flex-wrap gap-1">
-                      {b.neighborhoods.slice(0, 5).map((n, i) => (
-                        <span
-                          key={i}
-                          className="px-2 py-0.5 rounded text-[11px] bg-gray-100 text-gray-700"
-                        >
-                          {n}
-                        </span>
-                      ))}
-                      <span className="text-[11px] text-gray-400 self-center">+more</span>
-                    </div>
-                  </div>
-                </div>
-
-                <Link
-                  href={`/locations/${b.slug}`}
-                  className="inline-flex items-center justify-between w-full p-3.5 rounded-xl bg-gray-50 group-hover:bg-red-600 text-gray-900 group-hover:text-white font-bold text-xs uppercase tracking-wider transition-all"
+            {boroughs.map((b) => {
+              const linkedNeighborhoods = b.neighborhoodNotes.filter((n) => n.href);
+              const topServices = (b.sections.find((s) => s.links && s.links.length > 0)?.links ?? []).slice(0, 4);
+              return (
+                <div
+                  key={b.slug}
+                  className="p-8 rounded-3xl border border-gray-200 bg-white hover:border-red-600/50 hover:shadow-xl transition-all flex flex-col justify-between group"
                 >
-                  <span>Explore {b.boroughName} Services</span>
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
-              </div>
-            ))}
+                  <div>
+                    <div className="w-12 h-12 rounded-2xl bg-red-50 text-red-600 flex items-center justify-center font-bold mb-5 group-hover:bg-red-600 group-hover:text-white transition-colors">
+                      <MapPin className="w-6 h-6" />
+                    </div>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-2 font-heading group-hover:text-red-600 transition-colors">
+                      <Link href={`/locations/${b.slug}`}>{b.boroughName}</Link>
+                    </h2>
+                    <p className="text-sm text-gray-600 leading-relaxed mb-4 font-normal">
+                      {b.summary}
+                    </p>
+
+                    {topServices.length > 0 && (
+                      <div className="pt-3 border-t border-gray-100 mb-4">
+                        <p className="text-[10px] uppercase font-bold tracking-wider text-gray-400 mb-2">
+                          Most requested in {b.boroughName}:
+                        </p>
+                        <ul className="space-y-1">
+                          {topServices.map((s) => (
+                            <li key={s.href}>
+                              <Link href={s.href} className="text-sm text-gray-700 underline underline-offset-2 hover:text-red-600">
+                                {s.text}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+
+                    {linkedNeighborhoods.length > 0 && (
+                      <div className="pt-3 border-t border-gray-100 mb-6">
+                        <p className="text-[10px] uppercase font-bold tracking-wider text-gray-400 mb-2">
+                          Neighborhood pages:
+                        </p>
+                        <ul className="flex flex-wrap gap-1.5">
+                          {linkedNeighborhoods.map((n) => (
+                            <li key={n.href}>
+                              <Link
+                                href={n.href as string}
+                                className="inline-block px-2 py-0.5 rounded text-[11px] bg-gray-100 text-gray-700 hover:bg-red-600 hover:text-white transition-colors"
+                              >
+                                {n.name}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+                  </div>
+
+                  <Link
+                    href={`/locations/${b.slug}`}
+                    className="inline-flex items-center justify-between w-full p-3.5 rounded-xl bg-gray-50 group-hover:bg-red-600 text-gray-900 group-hover:text-white font-bold text-xs uppercase tracking-wider transition-all"
+                  >
+                    <span>Contractor in {b.boroughName}</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                </div>
+              );
+            })}
           </div>
 
           {/* Service Area Statement */}
           <div className="p-8 sm:p-10 rounded-3xl bg-gray-950 text-white flex flex-col md:flex-row items-center justify-between gap-8">
             <div className="space-y-3 max-w-2xl">
               <span className="text-xs uppercase font-bold tracking-widest text-red-500">
-                Official NYC Presence
+                Start With the Address
               </span>
               <h3 className="text-2xl sm:text-3xl font-bold font-heading">
-                Need Licensed Construction in Your Neighborhood?
+                Need Work Done in Your Neighborhood?
               </h3>
               <p className="text-sm text-gray-400 leading-relaxed font-normal">
-                Our estimators visit properties daily across all five boroughs. We provide on-site inspections, photo diagnostics, and transparent itemized estimates promptly.
+                Tell us the address and what you are seeing. We visit, look at the building and give you a written, itemized estimate that lists any permits the job needs.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-4 shrink-0">

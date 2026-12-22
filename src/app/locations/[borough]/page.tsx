@@ -149,7 +149,7 @@ export default async function BoroughLocationPage({ params }: Props) {
               {/* Badge */}
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-red-600/20 border border-red-500/30 text-red-400 text-xs font-bold uppercase tracking-wider">
                 <MapPin className="w-4 h-4 text-red-500" />
-                <span>NYC Licensed General Contractor #NYC-2005-8942</span>
+                <span>{business.licenseLines[0] ? `NYC Licensed General Contractor ${business.licenseLines[0].number}` : "NYC Licensed General Contractor"}</span>
               </div>
 
               {/* H1 */}
@@ -185,27 +185,73 @@ export default async function BoroughLocationPage({ params }: Props) {
                   Neighborhoods We Actively Serve in {data.boroughName}:
                 </p>
                 <div className="flex flex-wrap gap-1.5">
-                  {data.neighborhoods.map((n, i) => (
-                    <span
-                      key={i}
-                      className="px-2.5 py-1 rounded-md bg-white/10 text-white/90 text-xs font-medium"
-                    >
-                      {n}
-                    </span>
-                  ))}
+                  {data.neighborhoods.map((n, i) => {
+                    const linked = data.neighborhoodNotes.find((nb) => nb.href && nb.name.includes(n));
+                    return linked?.href ? (
+                      <Link
+                        key={i}
+                        href={linked.href}
+                        className="px-2.5 py-1 rounded-md bg-white/10 hover:bg-red-600 text-white/90 text-xs font-medium underline underline-offset-2 transition-colors"
+                      >
+                        {n}
+                      </Link>
+                    ) : (
+                      <span
+                        key={i}
+                        className="px-2.5 py-1 rounded-md bg-white/10 text-white/90 text-xs font-medium"
+                      >
+                        {n}
+                      </span>
+                    );
+                  })}
                 </div>
               </div>
             </div>
           </div>
         </section>
 
-        {/* ── LOCAL BUILDING CONSIDERATIONS (Audit Requirement) ───────────── */}
+        {/* ── BOROUGH OVERVIEW: housing stock, problems, services, rules ───── */}
+        <section className="py-16 md:py-20 bg-white border-b border-gray-200">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-left space-y-12">
+            {data.sections.map((sec) => (
+              <div key={sec.heading}>
+                <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 font-heading">
+                  {sec.heading}
+                </h2>
+                <div className="space-y-4">
+                  {sec.paragraphs.map((para, i) => (
+                    <p key={i} className="text-base text-gray-700 leading-relaxed font-normal">
+                      {para}
+                    </p>
+                  ))}
+                </div>
+                {sec.links && sec.links.length > 0 && (
+                  <ul className="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    {sec.links.map((l) => (
+                      <li key={l.href}>
+                        <Link
+                          href={l.href}
+                          className="inline-flex items-center gap-1.5 text-sm font-semibold text-red-600 hover:text-red-700 underline underline-offset-2"
+                        >
+                          <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                          <span>{l.text}</span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* ── LOCAL BUILDING CONSIDERATIONS ───────────────────────────────── */}
         <section className="py-16 md:py-20 bg-gray-50 border-b border-gray-200">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-left">
             <SectionHeader
               badge="Local Expertise"
-              headline={`Architectural & Code Challenges in <span class='text-red-600'>${data.boroughName}</span>`}
-              description={`Every NYC borough presents unique zoning, historic preservation, and climate stresses. Here is how we engineer solutions for ${data.boroughName} properties.`}
+              headline={`What We Plan Around in <span class='text-red-600'>${data.boroughName}</span>`}
+              description={`The conditions that come up most often on ${data.boroughName} jobs, and how we handle them.`}
             />
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -235,7 +281,7 @@ export default async function BoroughLocationPage({ params }: Props) {
             <SectionHeader
               badge="Core Services"
               headline={`Specialized Services We Perform in <span class='text-red-600'>${data.boroughName}</span>`}
-              description={`From urgent structural repairs to turn-key building renovations, our crews deliver licensed craftsmanship across ${data.boroughName}.`}
+              description={`The service categories ${data.boroughName} owners call us about most. Each page explains the work, the process and what affects the price.`}
             />
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -263,6 +309,34 @@ export default async function BoroughLocationPage({ params }: Props) {
           </div>
         </section>
 
+        {/* ── NEIGHBORHOODS SERVED ───────────────────────────────────────── */}
+        <section className="py-16 md:py-20 bg-gray-50 border-t border-gray-200">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-left">
+            <SectionHeader
+              badge="Neighborhoods"
+              headline={`Neighborhoods We Serve in <span class='text-red-600'>${data.boroughName}</span>`}
+              description={`What the buildings are like in each part of ${data.boroughName} and the work they need most. Neighborhoods with their own page are linked.`}
+            />
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+              {data.neighborhoodNotes.map((nb) => (
+                <div key={nb.name} className="p-6 rounded-2xl bg-white border border-gray-200 shadow-sm">
+                  <h3 className="text-lg font-bold text-gray-900 mb-2 flex items-center gap-2">
+                    <MapPin className="w-4 h-4 text-red-600 shrink-0" />
+                    {nb.href ? (
+                      <Link href={nb.href} className="hover:text-red-600 underline underline-offset-2">
+                        {nb.name}
+                      </Link>
+                    ) : (
+                      <span>{nb.name}</span>
+                    )}
+                  </h3>
+                  <p className="text-sm text-gray-600 leading-relaxed font-normal">{nb.note}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* ── RECENT BOROUGH PROJECTS ────────────────────────────────────── */}
         {data.recentProjects.length > 0 && (
           <section className="py-16 bg-gray-50 border-t border-gray-200">
@@ -270,7 +344,7 @@ export default async function BoroughLocationPage({ params }: Props) {
               <SectionHeader
                 badge="Project Case Studies"
                 headline={`Recent Work Completed in <span class='text-red-600'>${data.boroughName}</span>`}
-                description="Real local case studies with itemized scopes of work and DOB sign-offs."
+                description={`Completed work in ${data.boroughName}.`}
               />
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -321,6 +395,10 @@ export default async function BoroughLocationPage({ params }: Props) {
                 ["Property managers", "/property-managers"], ["Co-op and condo boards", "/co-op-condo-boards"],
                 ["Landlords", "/landlords"], ["Free estimate", "/free-estimate"],
               ] },
+              { heading: "Other boroughs", links: [
+                ...Object.values(locationsData).filter((b) => b.slug !== data.slug).map((b) => [b.boroughName, `/locations/${b.slug}`]),
+                ["All NYC service areas", "/locations"], ["All services", "/services"], ["About us", "/about"],
+              ] },
               { heading: "Guides", links: [
                 ["NYC sidewalk violation guide", "/blog/nyc-sidewalk-violation-guide"], ["How to remove a DOB violation", "/blog/how-to-remove-a-dob-violation"],
                 ["How to look up violations", "/blog/nyc-violation-lookup"], ["Why is my wall leaking?", "/blog/why-is-my-wall-leaking"],
@@ -345,7 +423,7 @@ export default async function BoroughLocationPage({ params }: Props) {
             <SectionHeader
               badge="FAQ"
               headline={`Frequently Asked Questions: <span class='text-red-600'>${data.boroughName} Contracting</span>`}
-              description="Common questions about local permits, historical landmarks, insurance, and turnaround times."
+              description={`Questions ${data.boroughName} owners ask us about permits, landmarks, flood zones and sidewalks.`}
             />
 
             <div className="space-y-4">

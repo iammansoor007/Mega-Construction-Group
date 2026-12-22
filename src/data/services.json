@@ -155,8 +155,8 @@
         "id": "flat-roofing",
         "title": "Flat Roofing",
         "image": "/assets/updatedservicesassets/megaflatroofreal1.jpeg",
-        "description": "Specialized waterproof membrane systems for modern commercial and residential flat roofs.",
-        "longDescription": "Expert installation of TPO, EPDM, and modified bitumen membranes designed for maximum longevity and water resistance in urban environments. Our certified <a href=\"/services/roofing-services/flat-roofing\" class=\"text-red-600 hover:underline font-semibold\">flat roofing NYC</a> solutions are engineered to withstand NY's freeze-thaw cycles. We often couple this with our <a href=\"/services/masonry-work/waterproofing\" class=\"text-red-600 hover:underline font-semibold\">waterproofing contractor NYC</a> sealing methods to completely protect building envelopes from water intrusion.",
+        "description": "Flat roof installation, repair and replacement in NYC: TPO, EPDM and modified bitumen.",
+        "longDescription": "<p>Most of New York City is covered by flat roofs: rowhouses, walk-ups, mixed-use buildings, garages and stores. A flat roof is really a low-slope roof, and it lives or dies on two things: how well water drains off it and how well the edges and openings are flashed. We install, repair and replace flat roofs across the five boroughs, and we look at both before recommending anything.</p><p>We work with single-ply membranes (<a href=\"/services/roofing-services/tpo-roofing\" class=\"text-red-600 hover:underline font-semibold\">TPO</a> and EPDM), modified bitumen and roof coatings, and we pair roofing with <a href=\"/services/masonry-work/waterproofing\" class=\"text-red-600 hover:underline font-semibold\">waterproofing</a> and parapet repairs when the leak is coming through the walls rather than the roof.</p>",
         "features": [
           "Heat-Welded Seams",
           "UV Reflective Coating",
@@ -179,81 +179,238 @@
         ],
         "benefits": [
           {
-            "title": "Superior Thermal Efficiency",
-            "description": "White reflective membranes significantly reduce cooling costs by reflecting up to 87% of UV radiation.",
+            "title": "Reflective Surfaces",
+            "description": "White and light-colored membranes and coatings reflect sunlight and keep top floors cooler in summer.",
             "icon": "Sun"
           },
           {
-            "title": "Watertight Detailing",
-            "description": "Heat-welded seams create a monolithic surface stronger than the membrane material itself.",
+            "title": "Welded and Sealed Seams",
+            "description": "Hot-air welded TPO seams and fully adhered laps, probed and checked before we leave the roof.",
             "icon": "Shield"
           },
           {
-            "title": "Lightweight Structural Design",
-            "description": "Minimal load impact perfect for older NYC buildings with structural limitations.",
+            "title": "Drainage Fixed First",
+            "description": "Tapered insulation and crickets move water to drains and scuppers instead of leaving it to pond.",
+            "icon": "Droplets"
+          },
+          {
+            "title": "Parapet and Bulkhead Flashing",
+            "description": "Base flashing and counterflashing rebuilt at walls, doors and skylights, where most flat roofs leak.",
+            "icon": "Layers"
+          },
+          {
+            "title": "Light on Old Structures",
+            "description": "Single-ply systems add little weight, which matters on older buildings with limited roof capacity.",
             "icon": "Scale"
+          },
+          {
+            "title": "Repair Before Replace",
+            "description": "If a repair will solve the problem, we say so and price the repair.",
+            "icon": "Hammer"
           }
         ],
         "process": [
           {
-            "title": "Roof Surface Cleaning & Prep",
-            "description": "This step is roof surface cleaning & prep. We photograph it so you have a record of the flat roofing work once it is closed in."
+            "title": "Roof Inspection and Core Cut",
+            "description": "We walk the roof, check drains, parapets and flashing, and cut a small core where needed to see how many layers are on the roof and whether the insulation is wet."
           },
           {
-            "title": "Insulation Board Installation",
-            "description": "Insulation Board Installation: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Written Scope: Repair, Recover or Replace",
+            "description": "You get a written recommendation and price. If the roof can be repaired, the scope is a repair; if it needs replacing, we list the system, insulation and flashing work."
           },
           {
-            "title": "Membrane Layout & Cutting",
-            "description": "Here the crew moves to membrane layout & cutting. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Tear-Off and Deck Repair",
+            "description": "Old roofing and wet insulation are removed, and rotted or damaged deck is replaced before new material goes down. The roof is closed up at the end of each day."
           },
           {
-            "title": "Heat Welding Seams",
-            "description": "Heat Welding Seams gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Insulation and Tapered Slope",
+            "description": "Rigid insulation is installed with tapered sections and crickets so water reaches the drains, and the boards are fastened or adhered to the system's requirements."
           },
           {
-            "title": "Perimeter Flashing",
-            "description": "Perimeter Flashing. On a flat roofing job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Membrane and Flashing",
+            "description": "The membrane is installed and seamed, then carried up parapets, bulkheads and curbs as base flashing and finished with counterflashing and new drain and pipe details."
           },
           {
-            "title": "Final Quality Testing",
-            "description": "We handle final quality testing with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Seam Check, Water Test and Cleanup",
+            "description": "Seams are probed, drains are tested with water where practical, debris is removed and you get photos of the finished roof and its details."
           }
         ],
         "faqs": [
           {
-            "question": "What's the best flat roofing material for NYC buildings?",
-            "answer": "TPO is currently the industry leader for energy efficiency, durability, and cost-effectiveness in NYC's climate."
+            "question": "What is the best flat roofing material for NYC buildings?",
+            "answer": "There is no single best one. TPO is a common choice because it is reflective and its seams are heat-welded. EPDM is durable and easy to repair. Modified bitumen stands up well to foot traffic. The right choice depends on the roof's use, drainage, structure and the cool roof rules, and we explain the trade-offs on site."
           },
           {
             "question": "How long does flat roof installation take?",
-            "answer": "A typical flat roof installation takes 3-7 days depending on the size and complexity of your building's roof."
+            "answer": "A typical rowhouse or small building roof is usually a matter of days. Larger roofs, deck repairs, parapet work and weather add time. We give you a schedule with the estimate."
           },
           {
-            "question": "Can flat roofs be walked on for maintenance?",
-            "answer": "Yes, all our flat roofing systems are designed to withstand foot traffic for maintenance, though we recommend designated walkway pads for frequent access."
+            "question": "Can flat roofs be walked on?",
+            "answer": "Yes, for maintenance. For regular traffic to equipment or a roof deck, walkway pads or pavers protect the membrane."
           },
           {
-            "question": "How often should flat roofs be inspected?",
-            "answer": "We recommend professional inspections twice annually (spring and fall) plus after any major storm event."
+            "question": "How often should a flat roof be inspected?",
+            "answer": "Twice a year, usually spring and fall, and after major storms. Most of the problems an inspection finds are at drains and flashing."
           },
           {
-            "question": "What causes flat roof ponding water and is it harmful?",
-            "answer": "Ponding water is caused by inadequate drainage or settling. It accelerates membrane deterioration and can lead to leaks, requiring prompt correction."
+            "question": "What causes ponding water on a flat roof?",
+            "answer": "Usually a sagging deck, drains set too high, or no real slope. Ponding speeds up wear on the membrane and can lead to leaks; it is corrected with tapered insulation and drain work."
           },
           {
-            "question": "How long does a commercial or residential roof last in New York City?",
-            "answer": "Architectural shingles typically last 25 to 30 years, while commercial flat roofing membranes like TPO or multi-ply SBS modified bitumen last 25 to 35 years when maintained with semi-annual inspections."
+            "question": "How long does a flat roof last in New York City?",
+            "answer": "It depends on the system, how well it was installed and how well it drains and is maintained. Manufacturers publish expected service lives for their systems; a poorly drained or poorly flashed roof will fall well short of them."
           },
           {
-            "question": "How do your roofing systems withstand high coastal winds and northeastern storms?",
-            "answer": "Our systems are fastened according to stringent Factory Mutual (FM) 1-90 and 1-120 wind uplift guidelines, featuring reinforced perimeter fastening and 130 MPH rated wind warranties."
+            "question": "Do you repair flat roofs or only replace them?",
+            "answer": "Both. If a repair will solve the problem for a reasonable number of years, we recommend the repair."
+          },
+          {
+            "question": "Can a new flat roof go over the old one?",
+            "answer": "Sometimes. If there is one dry, sound layer, a recover may be allowed. If there are already two layers or the insulation is wet, the old roof has to come off."
           }
         ],
         "galleryImages": [
           "/assets/updatedservicesassets/megaflatroofreal1.jpeg",
           "/assets/updatedservicesassets/megaflatroofreal2.jpeg",
           "/assets/updatedservicesassets/megaflatroofreal3.jpeg"
+        ],
+        "heroHighlight": "Flat roof installation and repair for NYC rowhouses, apartment buildings and commercial roofs: TPO, EPDM and modified bitumen, with the parapets, drains and flashing done right.",
+        "sections": [
+          {
+            "h2": "Flat roof systems we install, and where each fits",
+            "list": [
+              {
+                "label": "TPO.",
+                "text": "A white, heat-welded single-ply membrane. Welded seams and a reflective surface make it a common choice for NYC rowhouses and commercial roofs where the cool roof rules apply."
+              },
+              {
+                "label": "EPDM.",
+                "text": "A rubber membrane with taped or adhered seams. It handles temperature swings well and is easy to repair; on most NYC jobs it needs a white version or a reflective coating to meet cool roof rules."
+              },
+              {
+                "label": "Modified bitumen.",
+                "text": "Multi-ply asphalt sheets, torch-applied, cold-adhered or self-adhered. Tough and forgiving of foot traffic, and familiar to many NYC buildings. Torch work requires an FDNY Certificate of Fitness holder and fire precautions."
+              },
+              {
+                "label": "Roof coatings.",
+                "text": "Silicone or acrylic coatings over a sound existing roof can extend its life and add a reflective surface. They do not fix wet insulation or failed flashing."
+              },
+              {
+                "label": "Roof decks and pavers.",
+                "text": "Pedestal pavers or a deck over a protected membrane, where the structure and building rules allow it."
+              }
+            ],
+            "links": [
+              {
+                "text": "TPO roofing",
+                "href": "/services/roofing-services/tpo-roofing"
+              },
+              {
+                "text": "EPDM roofing",
+                "href": "/services/roofing-services/epdm-roofing"
+              },
+              {
+                "text": "Torch-down roofing",
+                "href": "/services/roofing-services/torch-down-roofing"
+              },
+              {
+                "text": "Roof coating",
+                "href": "/services/roofing-services/roof-coating"
+              }
+            ]
+          },
+          {
+            "h2": "Flat roof installation in NYC, step by step",
+            "paragraphs": [
+              "A new flat roof is only as good as what is under it. We start with the deck, replacing rotted plank or plywood and patching concrete. Then comes insulation, which on a full replacement generally has to meet the current NYC Energy Conservation Code, and tapered insulation to move water to the drains. The membrane goes over that, seamed and checked, and is carried up every wall, curb and penetration as flashing. Last are the drain bodies, scuppers, gutters and metal edge or coping.",
+              "Raising the roof with thicker insulation has side effects that should be planned, not discovered: the flashing height at the parapet, the threshold at the bulkhead door, the height of the skylight curbs and the drain connections all change. We work those out before the tear-off."
+            ]
+          },
+          {
+            "h2": "Flat roof repair: where NYC flat roofs leak",
+            "list": [
+              {
+                "label": "Parapet base flashing",
+                "text": "that has pulled away or cracked, and parapet masonry that lets water into the wall behind the flashing."
+              },
+              {
+                "label": "Drains and scuppers",
+                "text": "that are clogged, have loose clamping rings, or sit higher than the roof around them."
+              },
+              {
+                "label": "Bulkhead doors and skylights,",
+                "text": "where curbs are too low or the flashing has failed."
+              },
+              {
+                "label": "Open seams and blisters",
+                "text": "in older membranes, often where foot traffic is heavy."
+              },
+              {
+                "label": "Penetrations:",
+                "text": "vent pipes, HVAC curbs, satellite mounts and old abandoned equipment bolted through the roof."
+              },
+              {
+                "label": "The joint with the neighbor's roof",
+                "text": "on attached buildings."
+              }
+            ],
+            "paragraphs": [
+              "A good repair finds the actual entry point, which is often not directly above the stain inside. We trace it, fix the cause and tell you whether the rest of the roof has years left or is close to replacement."
+            ],
+            "links": [
+              {
+                "text": "Roof leak repair",
+                "href": "/services/roofing-services/roof-leakage-repair"
+              },
+              {
+                "text": "Roof flashing repair",
+                "href": "/services/roofing-services/roof-flashing-repair"
+              },
+              {
+                "text": "Emergency roof repair",
+                "href": "/services/roofing-services/emergency-roof-repair"
+              }
+            ]
+          },
+          {
+            "h2": "Ponding water and drainage",
+            "paragraphs": [
+              "Water that sits on a flat roof long after rain has stopped is called ponding. It adds weight, collects dirt, and wears out membranes and seams faster than a roof that drains. It usually comes from a deck that has sagged, drains set too high, or a roof with no real slope. The fix is part of the roof: tapered insulation, crickets between drains and walls, and resetting drains at the low points. A coating or patch over ponding water does not solve it."
+            ]
+          },
+          {
+            "h2": "NYC rules that apply to flat roofs",
+            "paragraphs": [
+              "Low-slope roofs in New York carry a few requirements that pitched house roofs mostly do not. In plain terms, and subject to the building and the scope: most new and replaced flat roofs need a reflective surface under the city's cool roof rules; a full replacement down to the deck generally has to bring insulation up to the current energy code; and the building code limits how many roof layers can stay in place, so a third roof over two old ones is generally not allowed.",
+              "When a whole roof deck is replaced, Local Laws 92 and 94 of 2019 can also require solar panels or a green roof unless an exemption applies, which is worth knowing before you plan rooftop equipment or a deck. Torch-applied modified bitumen has to be installed under an FDNY Certificate of Fitness holder. Many flat roof replacements need a DOB permit; repairs usually do not. We confirm which of these apply to your roof before the price is final."
+            ],
+            "links": [
+              {
+                "text": "Guide: NYC roof replacement, DOB code and Local Law 97",
+                "href": "/blog/nyc-roof-replacement-dob-code-local-law-97-guide"
+              }
+            ]
+          },
+          {
+            "h2": "Looking after a flat roof",
+            "paragraphs": [
+              "A flat roof needs a look twice a year and after big storms. Keep drains and scuppers clear of leaves and debris, keep foot traffic to walkway pads, and have any contractor who installs equipment on the roof flash their work properly. Small problems at flashing and drains are cheap to fix when they are caught early. We offer inspections and can give you a written condition report."
+            ],
+            "links": [
+              {
+                "text": "Roof inspection",
+                "href": "/services/roofing-services/roof-inspection"
+              },
+              {
+                "text": "Roof replacement",
+                "href": "/services/roofing-services/roof-replacement"
+              },
+              {
+                "text": "Commercial roofing",
+                "href": "/services/roofing-services/commercial-roofing"
+              }
+            ]
+          }
         ]
       },
       {
@@ -457,7 +614,7 @@
         "title": "Roof Replacement",
         "image": "/assets/roofreplacemntmega.jpg",
         "description": "Complete architectural roof teardown and system reconstruction.",
-        "longDescription": "When an aging residential or commercial roof exhibits widespread membrane deterioration, active moisture saturation, or recurring leaks across multiple interior areas, complete tear-off and replacement provides the only lasting remedy. Mega Contracting NY Group provides roof replacement bronx ny property owners, residential landlords, and business managers trust for dependable weather protection. Operating from our Bronx headquarters at 3044 Radcliff Ave, Bronx NY 10469, our family-owned general contracting firm has served the five boroughs . Whether replacing failing multi-layered asphalt roofing on pre-war apartment buildings in the South Bronx and Kingsbridge, restoring residential pitched roofs in Queens, or installing modern single-ply commercial flat roofs across Brooklyn and Manhattan, our skilled crews execute complete system replacements with careful care. We strip existing roofing materials down to the structural substrate, repair deteriorated wood or concrete decking, install code-compliant thermal insulation boards, and apply commercial roofing membranes with welded seams and reinforced perimeter flashing. A properly executed roof replacement shields your property from harsh weather, lowers building heating costs, and prevents costly structural water damage. Choose dependable roof replacement bronx ny building owners rely on by scheduling a free on-site roof evaluation with Mega Contracting NY Group.",
+        "longDescription": "<p>A roof replacement starts where repairs stop working. When the same roof leaks in different places every season, when the insulation under a flat roof is wet, or when the roof already has two layers on it, patching costs more over a few years than replacing it does. We strip the old roof to the deck, fix what is underneath, and install a new system built for the building.</p><p>Most of our roof replacements are flat roofs on rowhouses, walk-ups and small apartment and commercial buildings in the Bronx, Brooklyn, Queens and Manhattan, plus pitched shingle roofs on one- and two-family houses. For a single leak, start with <a href=\"/services/roofing-services/roof-leakage-repair\" class=\"text-red-600 hover:underline font-semibold\">roof leak repair</a>; we will tell you honestly if a repair will do.</p>",
         "features": [
           "Complete Multi-Layer Existing Roofing Tear-Off",
           "Structural Deck Inspection and Plywood/Concrete Repairs",
@@ -552,6 +709,154 @@
           {
             "question": "Do property owners need municipal permits to replace a commercial or residential flat roof?",
             "answer": "Yes, replacing a complete roofing system requires a municipal work permit issued by the local building department before construction begins. A licensed general contractor must submit project specifications, confirm insulation values, and ensure all fire ratings and wind uplift requirements are met. Mega Contracting NY Group manages all municipal permit filings, coordinates necessary staging, and ensures the installation complies fully with current local building standards."
+          },
+          {
+            "question": "How long does a roof replacement take?",
+            "answer": "The tear-off and new roof on a typical house or small building usually take days rather than weeks, but deck repairs, parapet work, weather and permits can extend that. We give you a schedule with the estimate and keep the roof watertight at the end of each day."
+          },
+          {
+            "question": "Can a roof be replaced in winter in NYC?",
+            "answer": "Often, yes. Many membrane systems can be installed in cold weather using products rated for low temperatures, but some adhesives and coatings have minimum temperatures, and snow and ice stop work. We plan the system around the season."
+          },
+          {
+            "question": "Do I have to replace the roof down to the deck?",
+            "answer": "Not always. If there is only one existing layer and it is dry and sound, a recover may be allowed and may make sense. If there are already two layers, or the insulation is wet, the roof comes off. A core cut answers the question."
+          }
+        ],
+        "heroHighlight": "Full roof replacement for NYC houses, rowhouses and apartment buildings: tear-off to the deck, deck and drain repairs, new insulation and a new flat or shingle roof, with the permit work handled.",
+        "sections": [
+          {
+            "h2": "Repair or replace? Signs the roof is done",
+            "list": [
+              {
+                "label": "Leaks in more than one place,",
+                "text": "or a leak that returns after each repair."
+              },
+              {
+                "label": "Soft spots or wet insulation",
+                "text": "under a flat roof. A core cut or moisture scan shows how much of the roof is wet."
+              },
+              {
+                "label": "Blisters, open seams and cracked membrane",
+                "text": "across large areas, not just at one detail."
+              },
+              {
+                "label": "Two existing layers",
+                "text": "of roofing, which usually rules out laying another roof on top."
+              },
+              {
+                "label": "Curling, missing or granule-bare shingles",
+                "text": "across a pitched roof, and exposed nails or rusted flashing."
+              },
+              {
+                "label": "Rotted or rusted deck",
+                "text": "showing as sagging or as stains on the top-floor ceiling."
+              }
+            ]
+          },
+          {
+            "h2": "What a full roof replacement includes",
+            "list": [
+              {
+                "label": "Tear-off",
+                "text": "of all existing roofing and wet insulation down to the deck, with debris lowered or chuted to a container."
+              },
+              {
+                "label": "Deck repair:",
+                "text": "replacing rotted plank or plywood and patching spalled concrete before anything new goes down."
+              },
+              {
+                "label": "Insulation and slope:",
+                "text": "new rigid insulation, with tapered sections and crickets so water reaches the drains instead of ponding."
+              },
+              {
+                "label": "The new roof:",
+                "text": "TPO, EPDM or modified bitumen on flat roofs; architectural shingles over underlayment on pitched roofs."
+              },
+              {
+                "label": "Flashing:",
+                "text": "new base flashing up the parapets and bulkheads, counterflashing into the masonry, and new pipe and vent boots."
+              },
+              {
+                "label": "Drains, scuppers and gutters",
+                "text": "cleared, reset and tied into the new roof."
+              },
+              {
+                "label": "Cleanup and a final walk",
+                "text": "with you on the roof, with photos of the work."
+              }
+            ]
+          },
+          {
+            "h2": "NYC code items that come up when a roof is replaced",
+            "paragraphs": [
+              "These are the rules that most often change the scope or the price of a roof replacement in New York City. They are summarized here in plain language; the exact requirement for your building depends on its size, use and the scope of work."
+            ],
+            "list": [
+              {
+                "label": "Permits.",
+                "text": "Many roof replacements need a DOB permit, especially when the deck, structure, insulation or drainage changes. Small like-for-like repairs often do not. We confirm what your scope needs before the estimate is final."
+              },
+              {
+                "label": "Layers.",
+                "text": "The building code generally does not allow a new roof to be laid over two or more existing roof coverings, and it does not allow a recover over wet or deteriorated material. In those cases the old roof comes off."
+              },
+              {
+                "label": "Insulation.",
+                "text": "When a roof is replaced down to the deck, the NYC Energy Conservation Code generally requires the new assembly to meet current insulation levels. On a flat roof that usually means thicker rigid insulation, which can raise the roof edge and affect parapet and door flashing heights."
+              },
+              {
+                "label": "Reflective surface.",
+                "text": "NYC's cool roof rules generally require most new and replaced low-slope roofs to have a reflective surface, such as white membrane or a reflective coating, with some exceptions."
+              },
+              {
+                "label": "Solar or green roof.",
+                "text": "Local Laws 92 and 94 of 2019 can require solar panels or a green roof when an entire roof deck is replaced, with exemptions for small or obstructed roof areas and other cases. Your designer confirms whether it applies before filing."
+              },
+              {
+                "label": "Torch work.",
+                "text": "Torch-applied roofing in NYC must be done under an FDNY Certificate of Fitness holder, with fire safety precautions on the roof."
+              }
+            ],
+            "links": [
+              {
+                "text": "Guide: NYC roof replacement, DOB code and Local Law 97",
+                "href": "/blog/nyc-roof-replacement-dob-code-local-law-97-guide"
+              }
+            ]
+          },
+          {
+            "h2": "NYC roof details that decide whether a new roof stays dry",
+            "paragraphs": [
+              "Most flat roof leaks in the city do not start in the middle of the roof. They start at the edges and openings: the base of the parapet wall, the bulkhead door, the skylight curb, the drain, and the joint with the neighbor's roof on attached rowhouses. A replacement that puts a good membrane in the field but reuses tired flashing at those points will leak again. We rebuild those details as part of the job, and if the parapet itself is cracked or the coping is loose, we tell you before the new roof goes on, because masonry leaks show up as roof leaks.",
+              "On attached houses, the new roof has to tie into the neighbor's roof at the property line. We make that joint watertight without damaging the neighbor's roofing, and we tell you if their side is in poor condition."
+            ],
+            "links": [
+              {
+                "text": "Parapet wall repair",
+                "href": "/services/masonry-work/parapet-wall"
+              },
+              {
+                "text": "Flat roofing",
+                "href": "/services/roofing-services/flat-roofing"
+              },
+              {
+                "text": "Shingle roofing",
+                "href": "/services/roofing-services/shingle-roofing"
+              }
+            ]
+          },
+          {
+            "h2": "Roof replacement in the Bronx and across NYC",
+            "paragraphs": [
+              "In the Bronx we see a lot of flat roofs on attached two- and three-family houses and on pre-war walk-ups, often with several old layers, clogged drains and parapets that need pointing. Brooklyn and Manhattan rowhouses add skylights, bulkheads and roof decks. Queens and Staten Island have more pitched shingle roofs on detached houses. The approach is the same in each case: find out what is under the roof, fix the deck and the details, and install a system that suits the building and its drainage."
+            ]
+          },
+          {
+            "h2": "What affects the cost of a roof replacement",
+            "paragraphs": [
+              "The main factors are the roof area, the number of layers to remove, the condition of the deck, how much new insulation the code calls for, how many parapets, bulkheads, skylights and drains have to be flashed, and how materials and debris get up and down. A rowhouse roof reached only through the building is slower to work on than a roof with street access for a hoist. We price after looking at the roof and, where needed, cutting a test core, and the written estimate lists what is included."
+            ]
           }
         ]
       },
@@ -836,7 +1141,7 @@
     "id": "masonry-work",
     "title": "Masonry Work",
     "image": "/assets/updatedservicesassets/megabrickworkgridningpoiting.jpeg",
-    "description": "Expert masonry restoration and exterior repair services for NYC's iconic architectural structures.",
+    "description": "Brick pointing, facade restoration, parapet rebuilds, lintels, chimneys and stoops for NYC rowhouses, walk-ups and apartment buildings in all five boroughs.",
     "icon": "Hammer",
     "tag": "Structural",
     "secondaryImage": "/assets/updatedservicesassets/megabrickwork (1).jpeg",
@@ -2819,10 +3124,10 @@
       },
       {
         "id": "foundation-work",
-        "title": "Foundation Work",
+        "title": "Foundation Repair",
         "image": "/assets/foundationwork.jpg",
-        "description": "Structural concrete foundations and building underpinning services.",
-        "longDescription": "A building's foundation bears its entire structural load, making ongoing stability, settling prevention, and water resistance essential for long-term structural preservation. Mega Contracting NY Group provides specialized foundation repair brooklyn ny property owners, landlords, and facility managers depend on to resolve settlement cracks, bowed masonry walls, and subterranean water seepage. Operating from 3044 Radcliff Ave, Bronx NY 10469, our family-owned construction company has served all five boroughs under general contractor license #NYC-2005-8942. We repair residential stone and poured concrete foundations in Kingsbridge and Soundview in the Bronx, historic rubble and brick foundations across Brooklyn, and settling foundation slabs throughout coastal Queens. Our concrete specialists underpin settling footings, inject high-pressure polyurethane or epoxy resins into structural cracks, and apply exterior elastomeric waterproofing membranes to stop below-grade moisture intrusion. When unaddressed foundation shifting threatens your building's structural integrity, trust the foundation repair brooklyn ny team at Mega Contracting NY Group for strong engineering compliance, careful shoring, and lasting structural stability. We inspect perimeter soils, diagnose hydrostatic pressures, and deliver permanent stabilization solutions matched to challenging urban site conditions.",
+        "description": "Foundation crack repair, settlement repair and concrete underpinning for NYC houses and buildings.",
+        "longDescription": "<p>Foundation problems in New York City rarely look the same twice. A Brooklyn brownstone may sit on a rubble-stone wall with soft lime mortar, a Queens two-family on a poured wall over fill soil, and a Bronx apartment building on brick footings that were never meant to carry a lowered cellar floor. The repair has to fit the building, so every job starts with finding out why it moved.</p><p>We repair foundation cracks, rebuild failed walls, replace footings and carry out <strong>concrete underpinning</strong> for settlement, basement lowering and work next to new excavations. Structural repairs are built to drawings by a licensed professional engineer, filed with the NYC Department of Buildings where required, and inspected as the work goes. For water coming through the walls, see <a href=\"/services/masonry-work/waterproofing\" class=\"text-red-600 hover:underline font-semibold\">foundation waterproofing</a>.</p>",
         "features": [
           "Building Underpinning",
           "Poured Concrete Foundations",
@@ -2920,12 +3225,169 @@
           {
             "question": "Can a sagging or uneven house floor be leveled by repairing the foundation?",
             "answer": "Yes, interior floors can often be leveled by lifting settled foundation footings with hydraulic jacks or installing adjustable steel support columns in the basement. When foundation walls settle or central wooden girders rot from moisture exposure, floors above sag toward the center of the home. By stabilizing the foundation perimeter and lifting central load-bearing girders back to level, we restore structural stability and eliminate sloping floors throughout your residence, re-establishing proper door and window frame clearances. Our carpentry specialists also shim under-dimensioned joists and install supplemental timber beams to reinforce weak spans across wide residential living spaces."
+          },
+          {
+            "question": "Is foundation repair covered by homeowners insurance?",
+            "answer": "Often it is not. Many policies exclude settlement and gradual wear, while some cover damage from a sudden event such as a burst pipe. Read your policy or ask your broker. We can provide photos and a written scope for a claim either way."
+          },
+          {
+            "question": "How long does concrete underpinning take?",
+            "answer": "The physical work depends on how many sections the engineer's sequence calls for and how long each one cures before the next is opened, so even a modest job takes several weeks. Engineering, DOB permitting and neighbor notifications come before that and should be included in the schedule."
+          },
+          {
+            "question": "Do I have to tell my neighbor about foundation work?",
+            "answer": "If the work is next to or under a shared wall, generally yes. NYC Building Code adjoining-property rules usually require advance notice, and the engineer may require a pre-construction survey and monitoring of the neighbor's building. Talking to the neighbor early saves time."
+          },
+          {
+            "question": "Can a foundation be repaired from inside the basement?",
+            "answer": "Many repairs can: crack injection, wall bracing, interior underpinning and footing work are commonly done from inside. Exterior waterproofing and some wall rebuilds need outside excavation. The engineer and the site decide which approach is used."
           }
         ],
         "galleryImages": [
           "/assets/updatedservicesassets/megaconcreteworkreal3.jpeg",
           "/assets/updatedservicesassets/megaconcretesidewalk.jpeg",
           "/assets/updatedservicesassets/megaconcretesidewalk2.jpeg"
+        ],
+        "heroHighlight": "Structural foundation repair across New York City and Brooklyn: crack repair, settled footings, bowed walls and concrete underpinning, done to a licensed engineer's design with the DOB permits the work requires.",
+        "sections": [
+          {
+            "h2": "Signs your foundation needs repair",
+            "list": [
+              {
+                "label": "Cracks that grow.",
+                "text": "Mark the ends of a crack in pencil with the date. If it lengthens or widens over a few months, the building is still moving."
+              },
+              {
+                "label": "Stair-step cracks in brick or block.",
+                "text": "Diagonal cracking along mortar joints, often near corners, usually points to settlement at one end of the wall."
+              },
+              {
+                "label": "Horizontal cracks or a bowed wall.",
+                "text": "Soil or water pressure pushing a basement wall inward. This is the type to call about quickly."
+              },
+              {
+                "label": "Doors and windows that stick or go out of square,",
+                "text": "especially on the floors above a cracked wall."
+              },
+              {
+                "label": "Sloping floors,",
+                "text": "a gap opening between the floor and the baseboard, or a stoop pulling away from the front wall."
+              },
+              {
+                "label": "Crumbling mortar or loose stone",
+                "text": "in an old rubble foundation, often with damp walls and white salt deposits."
+              }
+            ]
+          },
+          {
+            "h2": "Which foundation cracks matter",
+            "paragraphs": [
+              "Thin vertical cracks in a poured concrete wall are common. Concrete shrinks as it cures, and many of these cracks are cosmetic. If they leak, they can be sealed with polyurethane injection from inside. Cracks that are wider at one end, that have one side sitting higher than the other, that run horizontally, or that keep growing are a different matter. Those point to movement in the soil or the structure, and sealing them without finding the cause only hides the problem.",
+              "When the pattern suggests settlement or wall movement, the next step is an engineer's evaluation. We can bring an engineer we work with or work with yours. The engineer decides what the repair should be; we price and build it."
+            ]
+          },
+          {
+            "h2": "Foundation repair methods we use",
+            "list": [
+              {
+                "label": "Crack injection.",
+                "text": "Epoxy where the engineer wants the crack bonded structurally; polyurethane where the goal is to stop water."
+              },
+              {
+                "label": "Concrete underpinning.",
+                "text": "Deepening the existing footing by digging and pouring short sections beneath it, one at a time, down to the bearing level the engineer specifies."
+              },
+              {
+                "label": "Footing and wall replacement.",
+                "text": "Removing a failed section of foundation wall or footing in stages under temporary shoring and rebuilding it in reinforced concrete or block."
+              },
+              {
+                "label": "Wall bracing.",
+                "text": "Steel posts, anchors or reinforcement to stop a bowed basement wall from moving further, where the engineer judges the wall can be kept."
+              },
+              {
+                "label": "Rubble and brick foundation repair.",
+                "text": "Repointing with a compatible lime-based mortar, resetting loose stone and parging, common in brownstones and older frame houses."
+              },
+              {
+                "label": "Piers and helical piles.",
+                "text": "Used when good bearing soil is too deep for conventional underpinning. These are designed by the engineer and installed to the manufacturer's procedures."
+              }
+            ]
+          },
+          {
+            "h2": "Concrete underpinning in New York: how it works and what DOB requires",
+            "paragraphs": [
+              "Underpinning is done in a set sequence so the wall is never left without support. The engineer's drawings divide the wall into short sections, or pins, and set the order they are dug in, so neighboring sections are never open at the same time. Each pit is excavated under the footing, braced, inspected, and filled with concrete; the gap to the old footing is then dry-packed with non-shrink grout. Only once that section has gained strength is the next one in the sequence opened.",
+              "In New York City, underpinning is structural work. As a rule it needs drawings by a licensed professional engineer, a DOB permit, and special inspections carried out by an inspection agency the owner hires. When the work is close to a neighbor's building, the NYC Building Code's adjoining-property protection rules (Chapter 33) generally require advance notice to the neighbor, a pre-construction survey of their building and monitoring while the work goes on. If a neighbor will not give access, a court process under RPAPL 881 can grant a license to enter. Requirements change with the scope and the building, so the engineer confirms what applies to your job before we file.",
+              "Basement lowering for more ceiling height is also underpinning work, and it follows the same rules. It is a common request in Brooklyn and Manhattan rowhouses, and it is not a small job."
+            ],
+            "links": [
+              {
+                "text": "Guide: structural foundation repair in New York",
+                "href": "/blog/structural-foundation-repair-new-york"
+              },
+              {
+                "text": "DOB violation removal",
+                "href": "/services/concrete-services/dob-violation-removal"
+              }
+            ]
+          },
+          {
+            "h2": "Deep foundations: when underpinning is not enough",
+            "paragraphs": [
+              "Some sites have soft fill, organic soil or a high water table for many feet down, which is common near the waterfront in Brooklyn, Queens and Staten Island. There, the bearing layer may be too deep to reach with hand-dug underpinning pits, and the engineer may call for a deep foundation instead: helical piles, drilled micropiles or driven piles, tied into the building with new concrete pile caps or grade beams.",
+              "Deep foundation work starts with a soil boring so the engineer knows what is underground. Pile installation is specialty work done with dedicated rigs; on those jobs the pile contractor installs the piles to the engineer's design, and the remaining concrete, shoring, excavation and restoration work is coordinated with it."
+            ]
+          },
+          {
+            "h2": "Foundation repair in Brooklyn and across NYC: what we usually find",
+            "list": [
+              {
+                "label": "Brooklyn brownstones and rowhouses:",
+                "text": "rubble-stone or brick foundations with soft mortar, shared party walls, and cellars lowered by earlier owners without underpinning."
+              },
+              {
+                "label": "Queens and Staten Island houses:",
+                "text": "poured or block walls on fill, settlement at additions and garages, and groundwater after heavy rain."
+              },
+              {
+                "label": "Bronx and Upper Manhattan apartment buildings:",
+                "text": "brick footings, old boiler room and elevator pit alterations, and cracks next to new construction on the adjoining lot."
+              },
+              {
+                "label": "Any borough:",
+                "text": "leaking water or sewer lines washing out soil under a footing. Fixing the leak is part of the foundation repair."
+              }
+            ]
+          },
+          {
+            "h2": "What affects the cost of foundation repair",
+            "paragraphs": [
+              "We do not quote foundation work over the phone, because the price depends on things that have to be seen: how much wall is affected, how deep the bearing soil is, whether the work is inside a finished basement or outside in a yard, how close the neighbors are, whether utilities are in the way, and what the engineer specifies. Engineering, permits, special inspection and neighbor monitoring are real costs on underpinning jobs and should be in any estimate you compare. After a site visit and the engineer's direction, you get a written estimate that lists each of them."
+            ]
+          },
+          {
+            "h2": "What to have ready before you call",
+            "list": [
+              {
+                "label": "Photos",
+                "text": "of the cracks with a tape measure or coin for scale, and the dates you first noticed them."
+              },
+              {
+                "label": "Any engineer's report,",
+                "text": "survey or prior repair records for the building."
+              },
+              {
+                "label": "Open DOB violations",
+                "text": "or notices, if the building has any."
+              },
+              {
+                "label": "Information on the neighbors,",
+                "text": "including whether there is construction next door."
+              }
+            ]
+          }
         ]
       },
       {
@@ -4070,7 +4532,7 @@
         "title": "Design-Build",
         "image": "/assets/custom-home.jpg",
         "description": "Integrated architectural design and construction under one contract.",
-        "longDescription": "Executing ground-up residential construction or substantial home additions requires unified coordination between architectural design and field construction. Mega Contracting NY Group delivers design-build services, serving as the dependable general contractor bronx ny homeowners and developers rely on for streamlined single-source accountability. Based at 3044 Radcliff Ave, Bronx NY 10469, our family-owned construction company has operated across all five boroughs under general contractor license #NYC-2005-8942. We manage custom home builds and major structural expansions on residential properties in Morris Park, Throggs Neck, and Pelham Bay in the Bronx, suburban-style residential parcels in Queens, and urban infill lots across Brooklyn. Under our design-build delivery model, homeowners collaborate with one integrated team rather than managing independent disputes between architects and outside contractors. We coordinate zoning feasibility reviews, oversee municipal permit filings, execute deep foundation construction, erect structural framing, and complete interior architectural finishing. By unifying planning and construction from day one, we help clients prevent costly design discrepancies, maintain clear project schedules, and construct enduring custom homes. Connect with the general contractor bronx ny counts on for complete design-build construction from conceptual blueprints through final municipal sign-offs.",
+        "longDescription": "<p>Design-build means the people drawing your project and the people building it work for the same contract. You hire one firm. The architect and engineer of record design the job, we price it as the drawings develop, and the same team files it, builds it and closes out the permits. When a design choice would blow the budget or cause a problem in the field, it gets caught while it is still a line on a drawing.</p><p>We use design-build for <a href=\"/services/home-renovation/home-additions\" class=\"text-red-600 hover:underline font-semibold\">home additions</a>, full townhouse and brownstone renovations, new one- and two-family houses and other projects where design, structure and construction have to be worked out together. For apartment-only renovations with drawings already done, we can also simply build from your architect's plans.</p>",
         "features": [
           "Full Architectural Services",
           "Streamlined Workflow",
@@ -4173,6 +4635,18 @@
           {
             "question": "How are changes to the project scope managed during construction?",
             "answer": "Any modifications to project scope or material specifications are documented through written change orders before work on those items proceeds. While the design-build model minimizes surprises by coordinating plans thoroughly up front, clients occasionally wish to upgrade finishes or alter layouts during construction. We provide transparent documentation explaining cost adjustments, material lead times, and schedule implications for client review and signature, so you know where things stand at every stage without surprise billing or unapproved work."
+          },
+          {
+            "question": "Does design-build cost more than hiring an architect and contractor separately?",
+            "answer": "Not by design. Design fees and construction costs are still paid either way. What changes is that the budget is checked as the drawings develop, so you are less likely to pay for a design you cannot afford to build. You do give up a competitive bid on a finished set of drawings."
+          },
+          {
+            "question": "Who owns the drawings on a design-build project?",
+            "answer": "That is set by the contract, and it should be. Ask how ownership and use of the drawings work if the project stops after design. We put this in writing at the start."
+          },
+          {
+            "question": "Can design-build be used for an apartment renovation?",
+            "answer": "Yes, for larger apartment renovations that need drawings and a DOB filing. For smaller cosmetic work, a written scope from a contractor is usually enough and a full design-build agreement is not needed."
           }
         ],
         "galleryImages": [
@@ -4181,14 +4655,114 @@
           "/assets/updatedservicesassets/megafullhousereal (3).jpeg",
           "/assets/updatedservicesassets/megafullhousereal2.jpeg",
           "/assets/updatedservicesassets/megafullhouserenovation1.jpeg"
+        ],
+        "heroHighlight": "One team and one contract for the design, the DOB filings and the construction of NYC home additions, townhouse gut renovations and new one- and two-family houses.",
+        "sections": [
+          {
+            "h2": "How design-build works on an NYC project",
+            "paragraphs": [
+              "On a design-build job you sign one agreement that covers design and construction. Inside that agreement the licensed professionals still do their own work: a registered architect or professional engineer prepares and seals the drawings, files them with the Department of Buildings and takes responsibility for the design. We act as the builder and run the project: estimates at each design stage, the schedule, the trades, the site, and the inspections.",
+              "The difference from the traditional route is who you manage. In design-bid-build, you hire an architect, wait for finished drawings, put them out to bid, and then hold two separate contracts. When the bids come in high or the drawings miss a site condition, you are in the middle. In design-build, that conversation happens inside one team before you are asked to approve anything."
+            ]
+          },
+          {
+            "h2": "Design-build vs. hiring an architect and contractor separately",
+            "list": [
+              {
+                "label": "One contract, one point of contact.",
+                "text": "Design questions and construction questions go to the same team."
+              },
+              {
+                "label": "Pricing while you design.",
+                "text": "Cost estimates at schematic design, design development and construction documents, so you can change course while it is cheap to do so."
+              },
+              {
+                "label": "Fewer surprises in the field.",
+                "text": "The builder reviews details, structure and site access before drawings are filed."
+              },
+              {
+                "label": "Earlier start.",
+                "text": "Demolition, surveys and long-lead orders can begin while final drawings are finished, where the permit allows."
+              },
+              {
+                "label": "What you give up:",
+                "text": "a competitive bid on a finished set of drawings. Some owners want that, and for them the traditional route is the better fit."
+              }
+            ]
+          },
+          {
+            "h2": "Projects that suit design-build",
+            "list": [
+              {
+                "label": "Rear and vertical additions",
+                "text": "on houses in Queens, Staten Island, Brooklyn and the Bronx, where zoning, structure and the existing house all affect what can be built."
+              },
+              {
+                "label": "Townhouse and brownstone gut renovations,",
+                "text": "where opening walls tends to expose structural and mechanical work that the design has to answer."
+              },
+              {
+                "label": "New one- and two-family houses",
+                "text": "on vacant or teardown lots."
+              },
+              {
+                "label": "Conversions and layout changes",
+                "text": "that touch egress, structure or plumbing risers and need a full DOB filing."
+              }
+            ]
+          },
+          {
+            "h2": "The NYC approvals a design-build team handles",
+            "paragraphs": [
+              "Most of the time on a design-build job is spent before construction. A zoning analysis comes first, because the NYC Zoning Resolution sets how big the building can be, how far it must sit from the lot lines and how high it can go. The drawings are then filed with DOB, reviewed, revised to answer objections and approved before work starts. Depending on the project, other agencies may be involved: the Landmarks Preservation Commission for properties in historic districts, DEP for sewer and water connections, and DOT for curb cuts and work on the sidewalk.",
+              "New houses and changes to a building's use or occupancy usually need a new or amended Certificate of Occupancy at the end. That depends on the inspections, special inspection reports and agency sign-offs being in order, so we track them from the first day of construction rather than at the end. Which approvals your job needs is confirmed by the architect or engineer of record."
+            ],
+            "links": [
+              {
+                "text": "Guide: NYC renovation permits",
+                "href": "/blog/renovation-permits-nyc-dob"
+              },
+              {
+                "text": "Home additions",
+                "href": "/services/home-renovation/home-additions"
+              }
+            ]
+          },
+          {
+            "h2": "How the budget is set on a design-build job",
+            "paragraphs": [
+              "We start with your target budget and an honest early estimate of what that budget buys on your lot or in your house. As the design develops, the estimate is updated at each stage, so you see the cost of each decision before the next one is made. When the construction drawings are complete, the price is set in a written contract with a defined scope, named allowances for items not yet chosen, and a written change-order process for anything added later.",
+              "Things that move NYC design-build budgets the most are usually structural: foundations and underpinning, steel, and the condition of existing walls and floors. Site logistics matter too. A rowhouse with no side yard and no parking is slower and more expensive to build in than a detached house with a driveway, and we price for that."
+            ]
+          },
+          {
+            "h2": "Is design-build right for your project?",
+            "paragraphs": [
+              "Design-build suits owners who want one accountable team and want to see costs while the design is still flexible. If you already have a full set of approved drawings, you do not need design-build; you need a contractor to build them, and we can do that too. If your project is a high-end interior renovation, see our luxury home renovation page. If you need someone to manage a project with your own architect and trades, see project management."
+            ],
+            "links": [
+              {
+                "text": "Luxury home renovation",
+                "href": "/services/custom-home-building/luxury-finishes"
+              },
+              {
+                "text": "Luxury home project management",
+                "href": "/services/custom-home-building/project-management"
+              },
+              {
+                "text": "Gut renovation",
+                "href": "/services/home-renovation/gut-renovation"
+              }
+            ]
+          }
         ]
       },
       {
         "id": "luxury-finishes",
-        "title": "Luxury Finishes",
+        "title": "Luxury Home Renovation",
         "image": "/assets/customhome.jpg",
-        "description": "Artisan interior finishes and material selection for custom homes.",
-        "longDescription": "Specializing in exotic natural stones, custom architectural millwork, Venetian plastering, and hand-applied specialty finishes. Our luxury finish team sources materials globally and employs master craftsmen for installations that achieve museum-quality standards, creating distinctive, heirloom-quality interiors that cannot be replicated by standard production builders.",
+        "description": "High-end renovation of NYC apartments and townhouses: stone, millwork, plaster and full gut work.",
+        "longDescription": "<p>A luxury renovation in New York is mostly a logistics job with very good materials at the end of it. The stone, the millwork and the plaster are what you see. What decides whether the job goes well is everything before that: the co-op or condo board package, the DOB filing when one is needed, the order in which long-lead items are bought, and the protection of a finished building full of neighbors.</p><p>We take on <a href=\"/services/home-renovation/gut-renovation\" class=\"text-red-600 hover:underline font-semibold\">gut renovations</a>, kitchens, bathrooms and whole-floor remodels in apartments and townhouses, and we install the finish work ourselves or with the specialty shops we schedule and supervise. You get one written scope, one schedule and one point of contact for the whole job.</p>",
         "features": [
           "Custom Architectural Millwork",
           "Exotic Natural Stones",
@@ -4211,84 +4785,90 @@
         ],
         "benefits": [
           {
-            "title": "Heirloom Artisan Craftsmanship",
-            "description": "Finishes installed by the world's most skilled craftsmen, creating irreplaceable architectural character.",
-            "icon": "Award"
+            "title": "Board Packages Prepared",
+            "description": "Scope, schedule, insurance certificates and drawings organized the way co-op and condo managing agents ask for them.",
+            "icon": "Building"
           },
           {
-            "title": "Full Turnkey Design-Build Capabilities",
-            "description": "Smooth collaboration between architects, structural engineers, and field craftsmen under one roof.",
-            "icon": "Compass"
+            "title": "Shop Drawings Before Fabrication",
+            "description": "Stone, millwork and metal are drawn and approved before anything is cut, so field surprises are caught on paper.",
+            "icon": "FileCheck"
           },
           {
-            "title": "Deep NYC Zoning & Building Code Mastery",
-            "description": "Maximizing buildable floor area (FAR), structural efficiency, and navigating complex municipal boards.",
-            "icon": "Scale"
-          },
-          {
-            "title": "Architectural Precision Millwork",
-            "description": "Custom in-house cabinetry, architectural steel stairs, and custom material craftsmanship.",
+            "title": "Mockups and Samples",
+            "description": "Plaster, stain and grout samples are made on site and signed off before full rooms are finished.",
             "icon": "Sparkles"
+          },
+          {
+            "title": "Finished-Building Protection",
+            "description": "Hallway runners, elevator pads, dust walls and daily cleanup, because the building is occupied while we work.",
+            "icon": "Shield"
+          },
+          {
+            "title": "Long-Lead Items Tracked",
+            "description": "Appliances, stone slabs, plumbing fixtures and custom glass are ordered early and logged against the schedule.",
+            "icon": "Calendar"
+          },
+          {
+            "title": "Written Change Orders",
+            "description": "Any change in finish or layout is priced and signed before the work is done, not billed afterwards.",
+            "icon": "Scale"
           }
         ],
         "process": [
           {
-            "title": "Material Selection",
-            "description": "Here the crew moves to material selection. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Site Visit and Building Rules",
+            "description": "We walk the apartment or house with you, read the alteration agreement or house rules, and note what the building allows: work hours, wet-over-dry limits, elevator booking and deposit requirements."
           },
           {
-            "title": "Shop Drawings",
-            "description": "Shop Drawings gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Scope, Selections and Budget",
+            "description": "We write a room-by-room scope, separate fixed selections from allowances, and flag every item with a long lead time so the budget reflects what you actually chose."
           },
           {
-            "title": "Mockup Creation",
-            "description": "Mockup Creation. On a luxury finishes job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Drawings, Board Review and Filing",
+            "description": "Your architect or ours prepares the drawings. We assemble the board package and, where the work needs it, the DOB filing, and answer reviewer comments."
           },
           {
-            "title": "Precision Installation",
-            "description": "We handle precision installation with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Demolition, Rough-In and Inspections",
+            "description": "Protected demolition, framing, plumbing and electrical rough-in by licensed trades, and any required inspections before walls are closed."
           },
           {
-            "title": "Final Polishing & Sealing",
-            "description": "Final Polishing & Sealing is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Shop Drawings, Mockups and Installation",
+            "description": "Stone, millwork and plaster go in after shop drawings and samples are approved. We sequence trades so finished surfaces are installed last and protected."
           },
           {
-            "title": "Custom Millwork, Finishes & Certificate of Occupancy",
-            "description": "This step is custom millwork, finishes & certificate of occupancy. We photograph it so you have a record of the luxury finishes work once it is closed in."
+            "title": "Punch List and Close-Out",
+            "description": "We walk every room with you, finish the punch list, hand over warranties and manuals from manufacturers, and close out the building and permit paperwork."
           }
         ],
         "faqs": [
           {
-            "question": "Does your firm source materials internationally?",
-            "answer": "Yes, we source Italian marble, French limestone, exotic African hardwoods, and other global materials for discerning clients."
+            "question": "How long does a high-end apartment renovation take in NYC?",
+            "answer": "It depends on the scope and the building. A kitchen or a bathroom on its own is usually a matter of weeks of construction; a full gut renovation of an apartment is usually several months. Board review, DOB filing and long-lead finishes can add weeks before construction starts, so we give you a schedule after we have read the building's rules and you have made your main selections."
           },
           {
-            "question": "What is Venetian plastering?",
-            "answer": "A high-end wall finish using burnished lime plaster creating polished marble-like depth with subtle color variations impossible to achieve with paint."
+            "question": "Do I need an architect for a luxury renovation?",
+            "answer": "For a co-op or condo, most boards require drawings by a registered architect or engineer for anything beyond cosmetic work. Any work that needs a DOB filing, such as moving plumbing, removing walls or changing gas lines, also needs a registered design professional. For purely cosmetic work, such as new finishes in the same layout, an architect may not be required, though a designer still helps."
           },
           {
-            "question": "How long do luxury finish installations take?",
-            "answer": "Millwork: 4-8 weeks. Stone: 2-4 weeks. Venetian plaster: 1-3 weeks depending on area and complexity of decorative elements."
+            "question": "What makes a renovation high-end rather than standard?",
+            "answer": "Mostly the level of detail and the tolerance for error. Stone is book-matched and laid out on a drawing, millwork is built to the room rather than picked from a catalog, plaster and paint are applied over walls that are flat and true, and lighting is planned with the furniture. That work needs more preparation, more mockups and more supervision, which is where the time and cost go."
           },
           {
-            "question": "Can you match existing architectural details?",
-            "answer": "Yes, we can replicate period moldings, carvings, and decorative elements by creating custom knives and templates for perfect matches."
+            "question": "Can you match existing moldings and period details?",
+            "answer": "Yes. Plaster moldings, wood casings and baseboards can be reproduced by running new profiles from a sample of the original, so new and old match. Tell us early which rooms have details you want to keep, so they are protected during demolition."
           },
           {
-            "question": "What maintenance do luxury finishes require?",
-            "answer": "Natural stone needs periodic sealing, millwork occasional polishing or waxing, Venetian plaster none beyond normal cleaning."
+            "question": "How do you protect stone and millwork once installed?",
+            "answer": "Finished surfaces are covered as soon as they are installed: counters with rigid protection board, floors with breathable floor protection, and millwork with film and corner guards. Finish trades are scheduled last so heavy work is done before the expensive surfaces go in."
           },
           {
-            "question": "What are the advantages of the Design-Build model versus traditional construction?",
-            "answer": "Design-Build consolidates architectural design, engineering, and physical construction under a single contract. This eliminates finger-pointing between architects and contractors, accelerates delivery by 30%, and prevents budget creep."
+            "question": "How do you work around neighbors in an occupied building?",
+            "answer": "We follow the building's work hours, book the service elevator, lay runners in the halls, keep dust inside a sealed work area and clean common areas daily. If the building requires notice to neighbors for loud work, we coordinate it with the managing agent."
           },
           {
-            "question": "How long does it take to design and construct a custom home in NYC?",
-            "answer": "Planning, architectural design, and NYC Department of Buildings plan examination typically require 4 to 8 months. Physical ground-up construction takes approximately 10 to 16 months depending on foundation complexity."
-          },
-          {
-            "question": "How do you maximize Floor Area Ratio (FAR) and zoning allowances?",
-            "answer": "Our zoning specialists analyze NYC Zoning Resolutions, maximum allowable building heights, sky exposure planes, and yard setbacks to optimize every square foot of legally buildable residential space."
+            "question": "What do I need to start a luxury renovation?",
+            "answer": "A copy of your alteration agreement or house rules, any existing drawings, and a list of what you want to change. With that we can visit, tell you what filings the job is likely to need, and give you a written scope and estimate."
           }
         ],
         "galleryImages": [
@@ -4297,6 +4877,114 @@
           "/assets/updatedservicesassets/megafullhousereal (3).jpeg",
           "/assets/updatedservicesassets/megafullhousereal2.jpeg",
           "/assets/updatedservicesassets/megafullhouserenovation1.jpeg"
+        ],
+        "heroHighlight": "High-end renovation for co-ops, condos and townhouses in Manhattan, Brooklyn and across NYC: stone, millwork, plaster and full gut work, run by one contractor from board approval to the last punch-list item.",
+        "sections": [
+          {
+            "h2": "What a luxury renovation in NYC actually involves",
+            "paragraphs": [
+              "Most high-end renovations we price in the city fall into three groups: a full gut of a pre-war or post-war co-op, a kitchen and bath package in a condo, or a floor-by-floor renovation of a brownstone or townhouse. Each has a different set of rules. Co-ops answer to a board and a managing agent. Condos have their own house rules and often an engineer who reviews plans. Townhouses usually have no board, but they bring structure, old plumbing and, in historic districts, the Landmarks Preservation Commission.",
+              "The finishes are the part owners care about, and they should be. But the cost and the schedule are usually decided by the hidden work: how old the risers are, whether the floor joists are level, whether the electrical service can carry a modern kitchen, and how long the building takes to approve the plans. We look for those items on the first visit so the estimate is built on the apartment you have, not the one in the drawings."
+            ]
+          },
+          {
+            "h2": "Co-op and condo renovations: the board comes first",
+            "paragraphs": [
+              "In a co-op, nothing starts until the alteration agreement is signed. Boards commonly ask for architect's drawings, the contractor's insurance certificates naming the building and managing agent, a refundable deposit, and a schedule. Many buildings limit noisy work to weekday daytime hours and restrict moving a kitchen or bathroom over a neighbor's bedroom (the so-called wet-over-dry rule). These rules vary from building to building, so we read yours before we price the job.",
+              "Condos are usually lighter on paperwork, but many still require plan review by the building's engineer and the same insurance and hours rules. In both cases a well-organized package shortens review. We prepare the contractor side of it and coordinate with your architect on the drawings."
+            ]
+          },
+          {
+            "h2": "Townhouse and brownstone renovations",
+            "paragraphs": [
+              "A townhouse renovation often turns into structural and mechanical work once the plaster comes down: sagging joists, undersized beams over old openings, cast-iron waste lines, ungrounded wiring and boilers that are near the end of their life. Opening a wall between rooms, adding a bathroom or changing the stair usually means a DOB filing by a registered architect or professional engineer.",
+              "If the house is in a historic district, exterior changes such as windows, doors, the stoop, the cornice and rear additions generally need a permit from the Landmarks Preservation Commission before DOB will sign off. Interior work in a private house is usually outside LPC's reach, but we confirm the status of your address before work is planned."
+            ],
+            "links": [
+              {
+                "text": "Brownstone renovation",
+                "href": "/services/home-renovation/brownstone-renovation"
+              },
+              {
+                "text": "Structural repairs",
+                "href": "/services/home-renovation/structural-repairs"
+              },
+              {
+                "text": "Co-op and condo renovation",
+                "href": "/services/home-renovation/co-op-condo-renovation"
+              }
+            ]
+          },
+          {
+            "h2": "The finishes we install, and what to decide early",
+            "list": [
+              {
+                "label": "Natural stone.",
+                "text": "Marble, limestone and quartzite for counters, vanities, floors and shower walls. Pick slabs in person, approve the layout of the veining on a shop drawing, and decide on the edge profile and sealer before fabrication. Honed marble etches from acids; polished shows scratches. Both are normal."
+              },
+              {
+                "label": "Custom millwork.",
+                "text": "Kitchen cabinets, built-in bookcases, paneled rooms and closets. Shop drawings come first, and lead times are often measured in months, so millwork is ordered as soon as the layout is fixed."
+              },
+              {
+                "label": "Plaster finishes.",
+                "text": "Venetian and lime plaster give depth that paint cannot. They need a flat, dry substrate and a sample panel approved in the room's own light before the walls are done."
+              },
+              {
+                "label": "Wood floors.",
+                "text": "Wide-plank, herringbone and chevron patterns, site-finished or prefinished. Old buildings rarely have level subfloors, so leveling is priced up front."
+              },
+              {
+                "label": "Tile and waterproofing.",
+                "text": "Large-format porcelain and stone tile over a bonded waterproofing membrane, with the shower flood-tested before tile goes on."
+              },
+              {
+                "label": "Lighting and controls.",
+                "text": "Recessed and linear lighting, dimming scenes, motorized shades and audio are wired during rough-in, which costs far less than adding them later. See our smart home page."
+              }
+            ],
+            "links": [
+              {
+                "text": "Smart home installation",
+                "href": "/services/custom-home-building/smart-homes"
+              },
+              {
+                "text": "Kitchen renovation",
+                "href": "/services/home-renovation/kitchen-renovation"
+              },
+              {
+                "text": "Bathroom renovation",
+                "href": "/services/home-renovation/bathroom-renovation"
+              }
+            ]
+          },
+          {
+            "h2": "How we keep a high-end budget under control",
+            "paragraphs": [
+              "High-end jobs go over budget for predictable reasons: allowances that were too low, selections made after the work was priced, and changes made in the field without a price attached. We deal with each one in writing. Items you have already chosen are priced as fixed selections. Items you have not chosen get a realistic allowance, and we tell you which allowances are the riskiest. Every change after signing is written up, priced and signed before the crew does it.",
+              "We also order long-lead items early. A late range hood or a backordered shower valve can hold up a whole kitchen or bathroom, and stalled trades cost money even when nothing is being built."
+            ]
+          },
+          {
+            "h2": "Luxury renovation or luxury home construction?",
+            "paragraphs": [
+              "If the plan involves an addition, a new floor, a rear extension or a new house on a lot, the job is new construction or a major alteration rather than a renovation, and it is usually run as a design-build project with an architect and engineer from day one. If you are not sure which side of that line your project falls on, describe it on the phone and we will tell you what filings and professionals it is likely to need."
+            ],
+            "links": [
+              {
+                "text": "Design-build",
+                "href": "/services/custom-home-building/design-build"
+              },
+              {
+                "text": "Luxury home project management",
+                "href": "/services/custom-home-building/project-management"
+              },
+              {
+                "text": "Custom and luxury home construction",
+                "href": "/services/custom-home-building"
+              }
+            ]
+          }
         ]
       },
       {
@@ -4853,10 +5541,10 @@
       },
       {
         "id": "emergency-24-7",
-        "title": "24/7 Emergency Services",
+        "title": "24/7 Emergency Contractor",
         "image": "/assets/247emergencyservice.webp",
-        "description": "Round-the-clock construction and repair response for any emergency.",
-        "longDescription": "When sudden disasters strike residential properties or commercial buildings, prompt stabilization is vital to protect structural stability and prevent secondary collapse. Mega Contracting NY Group provides immediate response for fire damage restoration nyc property owners and building managers require around the clock. Operating from 3044 Radcliff Ave, Bronx NY 10469, our family-owned contracting company has served all five boroughs under general contractor license #NYC-2005-8942. We respond rapidly to structural emergencies, severe roof blow-offs, vehicle impacts, and fire emergencies in the Bronx, across dense urban districts in Brooklyn, and throughout high-rise neighborhoods in Manhattan. Our emergency crews secure damaged properties with heavy-duty exterior board-up enclosures, install temporary weather-tight roof tarps, shore up compromised load-bearing framing, and extract standing water from firefighting efforts. We clear hazardous charred debris, decontaminate soot-damaged framing, and coordinate make-safe structural work to eliminate hazards before long-term reconstruction begins. Call our emergency response team at (914) 804-3000 for dependable fire damage restoration nyc property owners rely on during critical situations to safeguard real estate assets.",
+        "description": "Emergency building repairs in NYC: make-safe work, board-up, shoring, tarping and permanent repairs.",
+        "longDescription": "<p>A building emergency has two parts. The first is making the building safe and closed to weather tonight. The second is the permanent repair, which usually needs drawings, permits and insurance approval and takes longer. We handle both, and we keep the first part limited to what is needed so it does not get in the way of the second.</p><p>Our emergency calls include storm and wind damage, roof blow-offs and active leaks, vehicle impacts, fire and water damage, collapsed ceilings, cracked or leaning walls, and loose brick or stone on a facade or parapet. For fire and flood work specifically, see <a href=\"/services/emergency-service/fire-damage-restoration\" class=\"text-red-600 hover:underline font-semibold\">fire damage restoration</a> and <a href=\"/services/emergency-service/water-damage-restoration\" class=\"text-red-600 hover:underline font-semibold\">water damage restoration</a>.</p>",
         "features": [
           "24/7 Call Availability",
           "Experienced Craftsmen",
@@ -4954,6 +5642,135 @@
           {
             "question": "How do you coordinate with insurance adjusters during emergency restoration?",
             "answer": "We document all visible damage through extensive photo catalogs, thermal moisture imaging, and itemized structural stabilization summaries for your insurance claim. When adjusters arrive to inspect the property, having detailed initial condition records and clear physical scopes of work accelerates claim processing. We provide adjusters with itemized documentation of emergency shoring, board-up materials, and extraction labor to support a smooth claim settlement without procedural delays. Our coordinators maintain detailed daily equipment and labor distribution logs across all affected property sectors."
+          },
+          {
+            "question": "What does 'make safe' mean?",
+            "answer": "Make-safe work is the minimum temporary work needed to stop a building from getting worse or hurting anyone: shoring, board-up, tarping, shutting down leaks and removing loose material. It is not the permanent repair, which follows once the damage is assessed and approved."
+          },
+          {
+            "question": "Do you handle emergency roof leaks?",
+            "answer": "Yes. During or after a storm we can tarp or patch the roof and clear drains to stop water coming in, then come back for a proper repair or replacement once the roof is dry."
+          },
+          {
+            "question": "Can you take down a dangerous parapet or piece of facade?",
+            "answer": "Where it can be done safely, yes, with the sidewalk protected and under an engineer's direction where the structure requires it. If DOB has issued an order, the work follows that order."
+          },
+          {
+            "question": "Do you work nights, weekends and holidays?",
+            "answer": "Emergency calls are taken around the clock, including weekends and holidays. Call (914) 804-3000 and describe what happened; we will tell you what we can do and when."
+          }
+        ],
+        "heroHighlight": "Call any time for emergency building work in NYC: make-safe shoring, board-up, roof tarping, active leaks, storm and fire damage and loose facade or parapet masonry, followed by the permanent repair.",
+        "sections": [
+          {
+            "h2": "What to do first in a building emergency",
+            "list": [
+              {
+                "label": "If anyone is in danger, call 911.",
+                "text": "If you smell gas, leave the building and call 911 and your gas utility from outside."
+              },
+              {
+                "label": "Keep people away",
+                "text": "from cracked or leaning walls, sagging ceilings, and the sidewalk under loose masonry."
+              },
+              {
+                "label": "Shut off water",
+                "text": "at the main if a pipe has burst, and turn off power to wet areas only if you can do it safely."
+              },
+              {
+                "label": "Take photos and video",
+                "text": "of the damage before anything is moved. Your insurer will want them."
+              },
+              {
+                "label": "Call your insurance company",
+                "text": "to open a claim, then call us for make-safe work. Insurers generally expect owners to take reasonable steps to prevent further damage."
+              }
+            ]
+          },
+          {
+            "h2": "What we do on an emergency call",
+            "list": [
+              {
+                "label": "Assess the hazard",
+                "text": "and set up a safe perimeter, including the sidewalk if there is a risk of falling material."
+              },
+              {
+                "label": "Shore",
+                "text": "sagging floors, beams, roofs and walls with temporary posts and bracing until an engineer specifies the permanent repair."
+              },
+              {
+                "label": "Board up",
+                "text": "broken windows, doors and storefronts so the building is secure and closed to weather."
+              },
+              {
+                "label": "Tarp and patch roofs",
+                "text": "to stop active leaks, and clear clogged drains that are backing water into the building."
+              },
+              {
+                "label": "Remove loose material",
+                "text": "from facades and parapets that is in danger of falling, where it can be done safely."
+              },
+              {
+                "label": "Document everything",
+                "text": "with photos and a written list of the emergency work, for your insurer and for the permanent repair."
+              }
+            ],
+            "links": [
+              {
+                "text": "Emergency board-up",
+                "href": "/services/emergency-service/board-up-service"
+              },
+              {
+                "text": "Emergency roof repair",
+                "href": "/services/roofing-services/emergency-roof-repair"
+              }
+            ]
+          },
+          {
+            "h2": "Emergency work and the NYC Department of Buildings",
+            "paragraphs": [
+              "NYC rules allow certain emergency work to begin before a permit is issued when there is an immediate danger to life or property, on the condition that DOB is notified promptly and the required permits are filed afterward. The details, including how quickly notice must be given, are set by DOB, so we confirm them for each job.",
+              "DOB may also act on its own. After an incident it can issue violations, a vacate order, or an emergency declaration for a building it considers unsafe, and it can order an owner to make the building safe. If your building has received one of these, send us a copy. The order defines what has to be done and by when, and the work has to be carried out by properly licensed contractors, often with an engineer's direction."
+            ],
+            "links": [
+              {
+                "text": "Building safety and Local Law 11 repairs",
+                "href": "/services/emergency-service/safety-assessment"
+              },
+              {
+                "text": "DOB violation removal",
+                "href": "/services/concrete-services/dob-violation-removal"
+              }
+            ]
+          },
+          {
+            "h2": "Emergency demolition and unsafe facades",
+            "paragraphs": [
+              "Sometimes the safe answer is to take something down: a parapet that is leaning toward the street, a cracked chimney, a bulging section of brick, a fire-damaged rear extension. Partial demolition of an unsafe element is done under an engineer's direction where the structure requires it, with the sidewalk protected and debris lowered, not dropped. The demolition is kept to the unsafe part so the permanent rebuild is as small as possible.",
+              "For loose facade material on taller buildings, a sidewalk shed is often the first step. It protects the public while the facade is inspected and repaired."
+            ],
+            "links": [
+              {
+                "text": "Parapet wall repair",
+                "href": "/services/masonry-work/parapet-wall"
+              },
+              {
+                "text": "Demolition",
+                "href": "/services/home-renovation/demolition"
+              }
+            ]
+          },
+          {
+            "h2": "From make-safe to permanent repair",
+            "paragraphs": [
+              "Once the building is secure, the job changes pace. The permanent repair needs a scope, often an engineer's drawings, permits, and your insurer's approval. We prepare a written scope and estimate for the permanent work, coordinate with the adjuster, file what needs filing and then do the repair: structural framing, masonry, roofing, interior rebuild and finishes. Keeping the same contractor from the emergency through the rebuild means the person pricing the repair has already seen what is behind the walls."
+            ]
+          },
+          {
+            "h2": "Who we work for",
+            "paragraphs": [
+              "Homeowners, landlords, property managers, co-op and condo boards, and business owners with storefronts in all five boroughs. For managed buildings, we can work through the managing agent and report to the board."
+            ]
           }
         ]
       }

@@ -40,19 +40,19 @@ export const basementRenovationNycPost: BlogPost = {
     },
     {
       label: "Basement vs Cellar Distinction",
-      text: "Under NYC Housing Maintenance Code, a basement has at least 50% of its height above curb level; a cellar has more than 50% below curb level and cannot legally be occupied as living space [VERIFY]."
+      text: "Under NYC rules, a basement has at least half of its height above curb level; a cellar has more than half below curb level and generally cannot be occupied as living space."
     },
     {
       label: "Ceiling Height Minimums",
-      text: "Habitable finished basement rooms require a minimum clear ceiling height of 7 feet (or 7 feet 6 inches for legal apartments) [VERIFY: NYC Building Code ceiling requirements]."
+      text: "Habitable finished basement rooms must meet a minimum clear ceiling height under the NYC Building Code, and legal apartments face stricter rules; your architect confirms the current figure."
     },
     {
       label: "Emergency Egress Rules",
-      text: "Sleeping rooms in finished basements require a dedicated secondary emergency escape window or exterior walk-out door leading directly to a yard or street [VERIFY]."
+      text: "Sleeping rooms in finished basements need a code-compliant emergency escape route, such as an egress window or an exterior door to a yard or street."
     },
     {
       label: "Cost Benchmarks",
-      text: "Finishing a residential basement in NYC typically ranges from $35,000 to $85,000+ for recreation rooms, and $75,000 to $160,000+ for fully legalized accessory apartments with kitchens and baths [VERIFY]."
+      text: "Finishing a residential basement in NYC typically ranges from $35,000 to $85,000+ for recreation rooms, and $75,000 to $160,000+ for fully legalized accessory apartments with kitchens and baths."
     }
   ],
   keyOutcomes: [
@@ -114,26 +114,26 @@ export const basementRenovationNycPost: BlogPost = {
       id: "ceiling-egress-light-rules",
       title: "Ceiling Height, Egress and Light Rules under NYC Code",
       paragraphs: [
-        "The NYC Department of Buildings and Housing Maintenance Code enforce strict life-safety parameters for habitable below-grade spaces [VERIFY]:",
-        "1. Ceiling Height: Habitable recreation rooms require a minimum clear ceiling height of 7 feet 0 inches from finished floor to finished ceiling. For legal apartment conversions, the minimum clear height is 7 feet 6 inches [VERIFY].",
-        "2. Emergency Egress: Any finished space intended for sleeping must have at least two independent paths of egress: the primary interior stairwell and an exterior walk-out door or an approved egress window well measuring at least 5.7 square feet of clear opening [VERIFY].",
-        "3. Natural Light and Ventilation: Habitable rooms must provide natural light and ventilation equal to at least 10% of the room's floor area through exterior windows [VERIFY]."
+        "The NYC Department of Buildings and Housing Maintenance Code enforce strict life-safety parameters for habitable below-grade spaces:",
+        "1. Ceiling Height: Habitable rooms must meet a minimum clear ceiling height from finished floor to finished ceiling, and legal apartment conversions face stricter rules than a recreation room. Confirm the current figure with your architect before framing.",
+        "2. Emergency Egress: Any finished space intended for sleeping needs a second way out besides the interior stair, usually an exterior walk-out door or an approved egress window well with a code-sized clear opening.",
+        "3. Natural Light and Ventilation: Habitable rooms need natural light and ventilation through exterior windows sized in proportion to the room's floor area."
       ]
     },
     {
       id: "legal-basement-vs-cellar",
       title: "Legal Basement or Cellar Apartments: What Is Required",
       paragraphs: [
-        "Many property owners hope to create a rental apartment to offset mortgage costs. However, under NYC Multiple Dwelling Law and Zoning Regulations, there is a profound legal distinction between a basement and a cellar [VERIFY]:",
+        "Many property owners hope to create a rental apartment to offset mortgage costs. However, under NYC housing and zoning rules, there is a major legal distinction between a basement and a cellar:",
         "A 'Basement' has at least 50% of its height above the adjoining street curb level. A basement can legally be converted into a habitable apartment if ceiling height, egress, and zoning lot coverage rules are met.",
-        "A 'Cellar' has more than 50% of its height below the street curb level. In New York City, it is strictly illegal to occupy or rent a cellar as a residential apartment [VERIFY]. Attempting to rent an illegal cellar apartment leads to immediate DOB vacate orders, severe ECB violations, and complete liability for tenant injuries."
+        "A 'Cellar' has more than 50% of its height below the street curb level. In New York City, a cellar generally cannot be occupied or rented as a residential apartment. Renting an illegal cellar unit can lead to DOB vacate orders, violations, and liability for tenant injuries."
       ],
       table: {
         headers: ["Space Classification", "Height Relative to Curb Level", "Legal Residential Use Permitted", "DOB Conversion Requirements"],
         rows: [
-          ["Basement", "50% or more of height ABOVE curb", "Habitable rooms, rec rooms, or legal apartment [VERIFY]", "Alteration Type 1, egress windows, fire separation [VERIFY]"],
-          ["Cellar", "More than 50% of height BELOW curb", "Strictly non-habitable: storage, laundry, utilities [VERIFY]", "Cannot legally be converted into an apartment [VERIFY]"],
-          ["Walk-Out Basement", "Rear elevation 100% exposed to grade", "Full residential living permitted [VERIFY]", "Standard Alteration permit with proper egress [VERIFY]"]
+          ["Basement", "50% or more of height ABOVE curb", "Habitable rooms, rec rooms, or a legal apartment if all code rules are met", "DOB alteration filing, egress windows, fire separation"],
+          ["Cellar", "More than 50% of height BELOW curb", "Generally non-habitable: storage, laundry, utilities", "Generally cannot be converted into an apartment"],
+          ["Walk-Out Basement", "Rear elevation 100% exposed to grade", "Depends on curb-level classification; confirm with your architect", "DOB alteration filing with proper egress"]
         ]
       }
     },
@@ -162,15 +162,15 @@ export const basementRenovationNycPost: BlogPost = {
       id: "cost-ranges-timelines",
       title: "Cost Ranges (Labeled Estimates) and Realistic Timelines",
       paragraphs: [
-        "The cost to finish an NYC basement varies based on waterproofing scope, bathroom additions, structural ceiling dig-outs, and legalization filings [VERIFY: current basement renovation market costs]:"
+        "The cost to finish an NYC basement varies based on waterproofing scope, bathroom additions, structural ceiling dig-outs, and legalization filings. The ranges below are rough estimates, not quotes:"
       ],
       table: {
         headers: ["Renovation Tier", "Scope of Work Included", "Estimated Price Range", "Typical Project Duration"],
         rows: [
-          ["Basic Open Rec Room", "Perimeter drainage, insulation, drywall, LVP floor, recessed lighting", "$35,000 – $60,000 [VERIFY]", "4–6 weeks"],
-          ["Full Suite with Bath & Bar", "Rec room, 3-piece bathroom with ejector pump, wet bar, laundry closet", "$65,000 – $95,000 [VERIFY]", "6–10 weeks"],
-          ["Legal Apartment Conversion", "Alt-1 DOB filing, egress window wells, fire-rated ceiling, full kitchen/bath", "$95,000 – $160,000+ [VERIFY]", "3–6 months"],
-          ["Basement Dig-Out & Underpinning", "Lowering concrete slab 18–36\" to achieve 8' ceiling height", "$60,000 – $140,000+ [VERIFY]", "2–4 months"]
+          ["Basic Open Rec Room", "Perimeter drainage, insulation, drywall, LVP floor, recessed lighting", "$35,000 – $60,000", "4–6 weeks"],
+          ["Full Suite with Bath & Bar", "Rec room, 3-piece bathroom with ejector pump, wet bar, laundry closet", "$65,000 – $95,000", "6–10 weeks"],
+          ["Legal Apartment Conversion", "Alt-1 DOB filing, egress window wells, fire-rated ceiling, full kitchen/bath", "$95,000 – $160,000+", "3–6 months"],
+          ["Basement Dig-Out & Underpinning", "Lowering concrete slab 18–36\" to achieve 8' ceiling height", "$60,000 – $140,000+", "2–4 months"]
         ]
       }
     },
@@ -192,27 +192,27 @@ export const basementRenovationNycPost: BlogPost = {
     {
       question: "How much does it cost to finish a basement in NYC?",
       answer:
-        "Finishing a standard 600 to 1,000 square foot basement in NYC typically costs between $35,000 and $65,000 for an open recreation space. Adding a full bathroom, laundry room, and luxury finishes ranges from $65,000 to $95,000, while legal accessory apartment conversions range from $95,000 to $160,000+ [VERIFY]."
+        "Finishing a standard 600 to 1,000 square foot basement in NYC typically costs between $35,000 and $65,000 for an open recreation space. Adding a full bathroom, laundry room, and luxury finishes ranges from $65,000 to $95,000, while legal accessory apartment conversions range from $95,000 to $160,000+."
     },
     {
       question: "Do I need a permit to finish a basement?",
       answer:
-        "Yes. Constructing interior partition walls, running new electrical circuits, installing plumbing fixtures, or adding HVAC heating in a basement requires an Alteration permit from the NYC Department of Buildings filed by a licensed architect and executed by a registered contractor [VERIFY]."
+        "In most cases, yes. Building interior partition walls, running new electrical circuits, installing plumbing fixtures, or adding heating in a basement usually requires a permit from the NYC Department of Buildings, with plans filed by a licensed design professional and the work done by licensed trades."
     },
     {
       question: "Can I turn my basement into a legal apartment?",
       answer:
-        "Yes, but only if the space qualifies as a legal 'Basement' (more than 50% of its height above curb level) under NYC zoning. You must have a minimum ceiling height of 7 feet 6 inches, compliant egress windows, and file an Alteration Type 1 application for an amended Certificate of Occupancy [VERIFY]."
+        "Possibly, but only if the space qualifies as a legal 'basement' (at least half of its height above curb level). The space must meet minimum ceiling height, egress, light, and ventilation rules, and the conversion needs a DOB filing that updates the Certificate of Occupancy."
     },
     {
       question: "What ceiling height is required for a finished basement?",
       answer:
-        "For private recreation or storage use, the NYC Building Code mandates a minimum clear ceiling height of 7 feet 0 inches. If you are converting the basement into a legal independent rental apartment, the minimum clear height is 7 feet 6 inches [VERIFY]."
+        "The NYC Building Code sets a minimum clear ceiling height for habitable rooms, and a legal rental apartment must meet stricter rules than a private recreation room. Have your architect confirm the current figure for your planned use before you budget for a dig-out."
     },
     {
       question: "What is the difference between a basement and a cellar in NYC?",
       answer:
-        "In NYC code, a 'Basement' has at least 50% of its total vertical height above the adjacent street curb level and can be legalized for living space. A 'Cellar' has more than 50% of its height below curb level and cannot legally be used for sleeping or rental living [VERIFY]."
+        "In NYC code, a 'basement' has at least half of its height above the adjacent street curb level and may be legalized for living space. A 'cellar' has more than half of its height below curb level and generally cannot be used for sleeping or as a rental unit."
     },
     {
       question: "Do I need to waterproof before finishing?",
@@ -232,7 +232,7 @@ export const basementRenovationNycPost: BlogPost = {
     {
       question: "Do basements need egress windows?",
       answer:
-        "Yes. Under NYC Building Code, any basement space containing habitable rooms or designated sleeping areas must have at least one emergency escape and rescue opening (an egress window well or direct exterior walk-out door) leading to public way [VERIFY]."
+        "Generally, yes. Basement sleeping rooms need an emergency escape route, such as an egress window well or a direct exterior door. Your architect confirms the exact requirement for your building."
     },
     {
       question: "What flooring works in a damp basement?",
@@ -247,7 +247,7 @@ export const basementRenovationNycPost: BlogPost = {
     {
       question: "Can I rent out a basement in NYC?",
       answer:
-        "You can only legally rent out a basement in NYC if the building has an approved Certificate of Occupancy designating the lower level as a legal residential dwelling unit. Renting out an unpermitted basement or illegal cellar is a serious misdemeanor subject to heavy fines and vacate orders [VERIFY]."
+        "You can only legally rent out a basement in NYC if the building has an approved Certificate of Occupancy designating the lower level as a legal residential dwelling unit. Renting out an unpermitted basement or illegal cellar can lead to violations, fines, and vacate orders."
     },
     {
       question: "What heating and ventilation does a basement need?",

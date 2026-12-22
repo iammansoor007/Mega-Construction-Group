@@ -40,7 +40,7 @@ export const parapetWallRepairNycPost: BlogPost = {
     },
     {
       label: "Annual Observation Mandate",
-      text: "Under NYC DOB rules (1 RCNY 103-15 / Local Law 126), all building owners must conduct annual parapet observations regardless of height [VERIFY: annual parapet observation rule specifics]."
+      text: "Under NYC DOB rules (1 RCNY 103-15 / Local Law 126), owners of buildings with parapets facing a street or other public right-of-way must have them observed every year, with limited exceptions; check the current rule for your building."
     },
     {
       label: "Major Leak Catalyst",
@@ -52,7 +52,7 @@ export const parapetWallRepairNycPost: BlogPost = {
     },
     {
       label: "Cost Benchmarks",
-      text: "Parapet repointing and coping resealing costs $45 to $95 per linear foot; full masonry tear-down and rebuild ranges from $180 to $350+ per linear foot [VERIFY]."
+      text: "Parapet repointing and coping resealing costs $45 to $95 per linear foot; full masonry tear-down and rebuild ranges from $180 to $350+ per linear foot."
     }
   ],
   keyOutcomes: [
@@ -124,7 +124,7 @@ export const parapetWallRepairNycPost: BlogPost = {
       title: "Inspection Requirements under NYC Building Codes",
       paragraphs: [
         "In New York City, parapet wall safety is governed by rigorous municipal inspection frameworks. For buildings taller than six stories, parapet integrity is inspected every five years under the Facade Inspection & Safety Program (FISP / Local Law 11), as detailed in our guide on <a href=\"/blog/local-law-11-nyc-fisp-guide\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">Local Law 11 in NYC</a>.",
-        "Also, under recent NYC DOB rules (1 RCNY 103-15 and Local Law 126 of 2021) [VERIFY: DOB annual parapet observation rule details], building owners of all properties with parapets fronting the public right-of-way must ensure an annual observation of parapet walls is performed. Property owners must retain written observation records for at least six years, documenting that parapets are structurally stable and free from public hazard."
+        "Also, under recent NYC DOB rules (1 RCNY 103-15 and Local Law 126 of 2021), owners of buildings with parapets fronting the public right-of-way must have an annual observation of those parapet walls performed, with limited exceptions. Owners must keep written observation records showing the parapets are stable and free from public hazard; check the current rule for how long records must be kept."
       ]
     },
     {
@@ -156,16 +156,16 @@ export const parapetWallRepairNycPost: BlogPost = {
       title: "Cost Drivers and Access: Scaffolds and Sidewalk Sheds",
       paragraphs: [
         "Parapet restoration pricing is dictated by wall linear footage, access height, structural stability, and required public safety protections.",
-        "Under NYC DOB safety regulations, repairing or rebuilding an exterior parapet wall fronting a sidewalk requires erecting a heavy-duty pedestrian sidewalk shed and pipe scaffolding to protect pedestrians below. The table below outlines typical project cost drivers [VERIFY: current parapet repair cost estimates]:"
+        "Under NYC DOB safety regulations, repairing or rebuilding an exterior parapet wall fronting a sidewalk usually requires a pedestrian sidewalk shed and pipe scaffolding to protect people below. The table below outlines typical project cost drivers, with rough estimates rather than quotes:"
       ],
       table: {
         headers: ["Scope Division", "Technical Description", "Estimated NYC Cost", "Typical Duration"],
         rows: [
-          ["Parapet Mortar Repointing", "100% joint rake out, lime repointing, coping reseal", "$45 – $95 / linear foot [VERIFY]", "3–7 days"],
-          ["Coping Stone Replacement", "Remove terracotta coping, install new stone & waterproof membrane", "$85 – $160 / linear foot [VERIFY]", "4–8 days"],
-          ["Complete Teardown & Rebuild", "Demo to roof line, rebuild 8-12\" brick wythe, ties, and coping", "$180 – $350+ / linear foot [VERIFY]", "2–4 weeks"],
-          ["Structural Diagonal Bracing", "Install galvanized steel tieback anchors into roof beams", "$1,200 – $2,500 / brace point [VERIFY]", "1–2 days"],
-          ["Sidewalk Shed & Scaffold Mobilization", "Street canopy and pipe scaffold rental/erection", "$12,000 – $35,000+ [VERIFY]", "Project duration"]
+          ["Parapet Mortar Repointing", "100% joint rake out, lime repointing, coping reseal", "$45 – $95 / linear foot", "3–7 days"],
+          ["Coping Stone Replacement", "Remove terracotta coping, install new stone & waterproof membrane", "$85 – $160 / linear foot", "4–8 days"],
+          ["Complete Teardown & Rebuild", "Demo to roof line, rebuild 8-12\" brick wythe, ties, and coping", "$180 – $350+ / linear foot", "2–4 weeks"],
+          ["Structural Diagonal Bracing", "Install galvanized steel tieback anchors into roof beams", "$1,200 – $2,500 / brace point", "1–2 days"],
+          ["Sidewalk Shed & Scaffold Mobilization", "Street canopy and pipe scaffold rental/erection", "$12,000 – $35,000+", "Project duration"]
         ]
       }
     },
@@ -200,17 +200,17 @@ export const parapetWallRepairNycPost: BlogPost = {
     {
       question: "How much does parapet repair cost in NYC?",
       answer:
-        "Parapet repointing and coping resealing costs between $45 and $95 per linear foot. Complete demolition and structural rebuilding ranges from $180 to $350+ per linear foot. Mobilizing pipe scaffolding and required DOB pedestrian sidewalk sheds typically adds $12,000 to $35,000+ to total project costs [VERIFY]."
+        "Parapet repointing and coping resealing costs between $45 and $95 per linear foot. Complete demolition and structural rebuilding ranges from $180 to $350+ per linear foot. Mobilizing pipe scaffolding and required DOB pedestrian sidewalk sheds typically adds $12,000 to $35,000+ to total project costs."
     },
     {
       question: "Are parapet inspections required in NYC?",
       answer:
-        "Yes. Under NYC DOB rule 1 RCNY 103-15 and Local Law 126 of 2021 [VERIFY], building owners with parapets fronting the public right-of-way must ensure annual parapet observations are performed. Buildings taller than six stories must undergo five-year FISP inspections under Local Law 11."
+        "Yes. Under NYC DOB rule 1 RCNY 103-15 and Local Law 126 of 2021, building owners with parapets fronting the public right-of-way must ensure annual parapet observations are performed. Buildings taller than six stories also need periodic FISP inspections under Local Law 11 (historically every five years; Local Law 49 of 2025 lets DOB set a 6- to 12-year cycle by rule)."
     },
     {
       question: "How often should a parapet be inspected?",
       answer:
-        "Parapet walls should be observed annually under NYC Department of Buildings rules [VERIFY]. Property managers should also conduct visual inspections following major windstorms and nor'easters to ensure coping stones and flashing have not shifted."
+        "Parapet walls fronting a public right-of-way must be observed annually under NYC Department of Buildings rules. Property managers should also conduct visual inspections following major windstorms and nor'easters to ensure coping stones and flashing have not shifted."
     },
     {
       question: "What causes parapet walls to crack or lean?",
@@ -250,7 +250,7 @@ export const parapetWallRepairNycPost: BlogPost = {
     {
       question: "Who can inspect a parapet?",
       answer:
-        "For annual observations under 1 RCNY 103-15 [VERIFY], inspections can be performed by an experienced bricklayer, contractor, architect, engineer, or building superintendent familiar with parapet structures. For buildings over six stories under Local Law 11, inspections must be directed by a DOB-certified Qualified Exterior Wall Inspector (QEWI)."
+        "For annual observations under 1 RCNY 103-15, the DOB rule sets out who may perform the observation; experienced contractors, architects, and engineers commonly do this work. Check the current rule for the exact qualifications. For buildings over six stories under Local Law 11, inspections must be directed by a DOB-certified Qualified Exterior Wall Inspector (QEWI)."
     }
   ],
   relatedServices: [

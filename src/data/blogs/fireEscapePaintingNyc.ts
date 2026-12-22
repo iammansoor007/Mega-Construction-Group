@@ -35,7 +35,7 @@ export const fireEscapePaintingNycPost: BlogPost = {
   keyTakeaways: [
     {
       label: "Legal Maintenance Duty",
-      text: "Under NYC Housing Maintenance Code § 27-2005, property owners are legally required to keep exterior fire escapes painted, structurally sound, and free from rust [VERIFY]."
+      text: "NYC property owners are responsible for keeping exterior fire escapes in good repair, and rust or peeling paint can lead to violations."
     },
     {
       label: "Mechanical Prep Priority",
@@ -51,7 +51,7 @@ export const fireEscapePaintingNycPost: BlogPost = {
     },
     {
       label: "Cost Benchmarks",
-      text: "Scraping, priming, and painting an NYC fire escape typically costs $600 to $1,400 per story/tier, with structural steel repairs adding to the contract [VERIFY]."
+      text: "Scraping, priming, and painting an NYC fire escape typically costs $600 to $1,400 per story/tier, with structural steel repairs adding to the contract."
     }
   ],
   keyOutcomes: [
@@ -97,8 +97,8 @@ export const fireEscapePaintingNycPost: BlogPost = {
       ],
       callout: {
         type: "code",
-        title: "NYC Housing Maintenance Code § 27-2005",
-        text: "The owner of a multiple dwelling shall keep all fire escapes in good repair and well-painted with two coats of good paint, the second coat of a different color or shade from the first [VERIFY]."
+        title: "Owner Responsibility",
+        text: "Owners of multiple dwellings must keep fire escapes in good repair. Check the current Housing Maintenance Code and DOB rules for the exact painting and inspection requirements that apply to your building."
       }
     },
     {
@@ -163,8 +163,8 @@ export const fireEscapePaintingNycPost: BlogPost = {
       id: "cost-drivers",
       title: "Cost Drivers and Estimated Price Ranges",
       paragraphs: [
-        "Fire escape restoration costs are primarily dictated by building height (number of tiers or stories), current rust severity, drop ladder type, and structural repair requirements [VERIFY: current fire escape restoration pricing]:",
-        "Standard scraping, spot priming, and painting for a typical 4- to 6-story residential fire escape typically costs $600 to $1,400 per tier, with total contracts ranging from $3,500 to $9,500. If structural steel step replacement, welding, or drop-ladder rebuilds are required, total project costs generally range from $6,000 to $18,000+ [VERIFY]."
+        "Fire escape restoration costs are primarily dictated by building height (number of tiers or stories), current rust severity, drop ladder type, and structural repair requirements. The figures below are rough estimates, not quotes:",
+        "Standard scraping, spot priming, and painting for a typical 4- to 6-story residential fire escape typically costs $600 to $1,400 per tier, with total contracts ranging from $3,500 to $9,500. If structural steel step replacement, welding, or drop-ladder rebuilds are required, total project costs generally range from $6,000 to $18,000+."
       ]
     },
     {
@@ -180,17 +180,17 @@ export const fireEscapePaintingNycPost: BlogPost = {
     {
       question: "How often should a fire escape be painted?",
       answer:
-        "Under NYC Housing Maintenance Code, fire escapes should be scraped and painted at least once every 3 to 5 years, or whenever peeling paint and surface rust appear. Regular painting halts oxidation and extends the structural lifespan of carbon steel by decades [VERIFY]."
+        "Many owners have fire escapes scraped and repainted every few years, and sooner whenever peeling paint and surface rust appear. Regular painting slows oxidation and extends the life of the steel."
     },
     {
       question: "How much does fire escape painting cost in NYC?",
       answer:
-        "Fire escape painting in NYC typically costs between $600 and $1,400 per story/tier for thorough wire-brush scraping, chemical rust treatment, priming, and two coats of enamel. A full 5-story fire escape generally costs between $3,500 and $8,500 depending on rust severity [VERIFY]."
+        "Fire escape painting in NYC typically costs between $600 and $1,400 per story/tier for thorough wire-brush scraping, chemical rust treatment, priming, and two coats of enamel. A full 5-story fire escape generally costs between $3,500 and $8,500 depending on rust severity."
     },
     {
       question: "Is fire escape maintenance required?",
       answer:
-        "Yes. NYC Housing Maintenance Code § 27-2005 and NYC Building Codes legally mandate that building owners keep all exterior fire escapes in safe operating condition, painted with two coats of paint, and free from structural rust and mechanical defects [VERIFY]."
+        "Yes. NYC building owners are responsible for keeping exterior fire escapes safe, in good repair, and free from structural rust and mechanical defects. Check the current Housing Maintenance Code and DOB rules for the exact requirements for your building."
     },
     {
       question: "Who is responsible for the fire escape, the owner or the tenant?",
@@ -220,7 +220,7 @@ export const fireEscapePaintingNycPost: BlogPost = {
     {
       question: "Do I need a permit for fire escape repair?",
       answer:
-        "Standard scraping and repainting is considered ordinary maintenance and does not require a DOB permit. However, structural steel welding, replacing load-bearing wall anchor brackets, or replacing cantilever drop ladders requires an Alteration permit from the NYC DOB [VERIFY]."
+        "Standard scraping and repainting is considered ordinary maintenance and does not require a DOB permit. However, structural steel welding, replacing load-bearing wall anchor brackets, or replacing cantilever drop ladders generally requires a permit from the NYC DOB."
     },
     {
       question: "How do I know if a fire escape is unsafe?",

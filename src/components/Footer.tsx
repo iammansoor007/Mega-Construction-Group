@@ -187,7 +187,7 @@ const Footer = () => {
               </div>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed font-medium">
-              Family-owned and operated, Mega Contracting NY Group delivers exceptional construction and renovation services across New York. From residential remodeling to commercial build-outs, we bring quality craftsmanship and integrity to every project.
+              Family-owned general contractor based in the Bronx. Roofing, masonry, facades, sidewalks, waterproofing, renovation and violation repairs for houses and buildings across New York City.
             </p>
             <div className="flex gap-4">
               {[
@@ -262,7 +262,7 @@ const Footer = () => {
                 { title: "Licensed & Insured", label: "NYC General Contractor" },
                 ...(business.licenseLines.length > 0 ? [{ title: business.licenseLines[0].number, label: "NYC DOB License" }] : []),
                 { title: "Family-Owned", label: "NYC Trades Craftsman" },
-                ...(business.insuranceStatement ? [{ title: business.insuranceStatement, label: "Full Insurance" }] : [{ title: "Comprehensive", label: "Insurance Coverage" }]),
+                ...(business.insuranceStatement ? [{ title: business.insuranceStatement, label: "Full Insurance" }] : [{ title: "Insured", label: "Insurance Coverage" }]),
               ].map((cert, i) => (
                 <div key={i} className="p-1.5 xs:p-2 sm:p-3 bg-white/5 border border-white/10 text-center">
                   <span className="text-[8px] xs:text-[9px] sm:text-[10px] font-bold block text-white/80">{cert.title}</span>
@@ -276,6 +276,51 @@ const Footer = () => {
           </div>
 
         </div>
+
+        {/* Company & Service Area links (plain crawlable links to hub pages) */}
+        <nav aria-label="Company and service areas" className="pb-10 md:pb-12 grid gap-6 sm:grid-cols-2">
+          <div>
+            <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary border-l-4 border-primary pl-4 mb-4">
+              Company
+            </h4>
+            <ul className="flex flex-wrap gap-x-6 gap-y-2">
+              {[
+                { label: "About Us", href: "/about" },
+                { label: "All Services", href: "/services" },
+                { label: "Licenses", href: "/licenses" },
+                { label: "FAQ", href: "/faq" },
+                { label: "Contact", href: "/contact" },
+              ].map((link) => (
+                <li key={link.href}>
+                  <Link href={link.href} className="text-sm text-gray-400 hover:text-white transition-colors">
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary border-l-4 border-primary pl-4 mb-4">
+              Service Areas
+            </h4>
+            <ul className="flex flex-wrap gap-x-6 gap-y-2">
+              {[
+                { label: "All NYC Locations", href: "/locations" },
+                { label: "Bronx", href: "/locations/bronx" },
+                { label: "Brooklyn", href: "/locations/brooklyn" },
+                { label: "Manhattan", href: "/locations/manhattan" },
+                { label: "Queens", href: "/locations/queens" },
+                { label: "Staten Island", href: "/locations/staten-island" },
+              ].map((link) => (
+                <li key={link.href}>
+                  <Link href={link.href} className="text-sm text-gray-400 hover:text-white transition-colors">
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </nav>
 
         {/* Dynamic Legacy Marquee (Grounded) */}
         <div className="py-12 border-y border-white/5 bg-[#080808] group/marquee">

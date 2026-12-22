@@ -116,12 +116,12 @@ export default function AboutPage() {
   const heroY = useTransform(scrollYProgress, [0, 1], [0, 80]);
 
   const values = [
-    { icon: Scale, title: "Integrity First", desc: "Honest pricing with zero hidden fees. Every quote is transparent, every invoice exact." },
-    { icon: Gem, title: "Quality Craftsmanship", desc: "We treat every project like it's our own home — careful attention to detail, always." },
-    { icon: Zap, title: "Fast & Reliable", desc: "On-time, on-budget delivery with rapid emergency response. We never miss a deadline." },
-    { icon: Heart, title: "Family Values", desc: "Family-owned. We bring care, trust, and personal accountability to every job." },
-    { icon: BadgeCheck, title: "Fully Licensed", desc: `NYC licensed general contractor ${business.licenseLines[0]?.number || ""}. Full insurance coverage.` },
-    { icon: Users, title: "Community Driven", desc: "Proud members of the New York construction community, serving our neighbors across the five boroughs." },
+    { icon: Scale, title: "Itemized Estimates", desc: "Each estimate lists the work, the materials and any permits, so you can compare it line by line with other bids." },
+    { icon: Gem, title: "Repairs Matched to the Building", desc: "Mortar, stone, roofing and stucco are chosen for how your building was built, not one product for every job." },
+    { icon: Zap, title: "Clear Schedules", desc: "Before work starts we tell you what the schedule depends on, such as permits, weather or landmark review, and we update you when it changes." },
+    { icon: Heart, title: "Family-Owned", desc: "A family business based in the Bronx, not a franchise or a lead-referral service." },
+    { icon: BadgeCheck, title: "Licensed", desc: `NYC licensed general contractor ${business.licenseLines[0]?.number || ""}. Ask for license and insurance documents with your estimate.` },
+    { icon: Users, title: "Permits Included", desc: "When a job needs DOB, DOT or Landmarks approval, we include it in the scope and the estimate instead of leaving it to you." },
   ];
 
   const certs = [
@@ -134,24 +134,30 @@ export default function AboutPage() {
   ];
 
   const processSteps = [
-    { num: "01", title: "Free Consultation", desc: "We visit your property, discuss your vision, and assess the scope of work — completely free.", icon: Phone },
-    { num: "02", title: "Detailed Estimate", desc: "Receive a transparent, itemized quote promptly. No hidden costs, no surprises.", icon: ClipboardCheck },
-    { num: "03", title: "Expert Execution", desc: "Our skilled crews bring your project to life with precision, quality materials, and daily updates.", icon: HardHat },
-    { num: "04", title: "Final Walkthrough", desc: "We inspect every detail together, and you sign off only when you are satisfied.", icon: CheckCircle2 },
+    { num: "01", title: "Site Visit", desc: "We look at the building, the problem and any violation notices, and find where the damage or the water actually starts.", icon: Phone },
+    { num: "02", title: "Written Estimate", desc: "An itemized estimate that lists the work, the materials and the permits the job needs.", icon: ClipboardCheck },
+    { num: "03", title: "Permits & Work", desc: "Permits are pulled, the site and sidewalk are protected, and the work is done in the order the estimate lays out.", icon: HardHat },
+    { num: "04", title: "Walkthrough & Close-Out", desc: "We walk the finished work with you and hand over permit sign-offs and paperwork where the job had them.", icon: CheckCircle2 },
   ];
 
-  const serviceAreas = [
-    "Manhattan", "Brooklyn", "Queens", "Bronx", "Staten Island",
-    "Westchester", "Long Island", "New Jersey"
+  const serviceAreas: { name: string; href?: string }[] = [
+    { name: "Manhattan", href: "/locations/manhattan" },
+    { name: "Brooklyn", href: "/locations/brooklyn" },
+    { name: "Queens", href: "/locations/queens" },
+    { name: "Bronx", href: "/locations/bronx" },
+    { name: "Staten Island", href: "/locations/staten-island" },
+    { name: "Westchester" },
+    { name: "Long Island" },
+    { name: "New Jersey" },
   ];
 
   const services = [
-    { name: "Roofing", icon: Home, desc: "Complete roof installation, repair & replacement" },
-    { name: "Siding", icon: Layers, desc: "Quality vinyl, fiber cement & wood siding" },
-    { name: "Windows & Doors", icon: Eye, desc: "Energy-efficient window & door solutions" },
-    { name: "Decking", icon: TreePine, desc: "Custom wood & composite deck building" },
-    { name: "Gutters", icon: Wrench, desc: "Smooth gutter installation & repair" },
-    { name: "General Contracting", icon: Building, desc: "Full-service commercial & residential" },
+    { name: "Roofing", icon: Home, desc: "Flat and shingle roofs, leaks, flashing and replacement", href: "/services/roofing-services" },
+    { name: "Masonry & Facades", icon: Layers, desc: "Brick pointing, brownstone, parapets and chimneys", href: "/services/masonry-work" },
+    { name: "Sidewalks & Concrete", icon: Wrench, desc: "DOT sidewalk violations, driveways and steps", href: "/services/sidewalk" },
+    { name: "Waterproofing", icon: Eye, desc: "Basements, foundations, walls and terraces", href: "/services/waterproofing" },
+    { name: "Renovation", icon: TreePine, desc: "Kitchens, bathrooms, basements and apartments", href: "/services/home-renovation" },
+    { name: "Violation Repairs", icon: Building, desc: "DOB, HPD, OATH and Local Law 11 repairs", href: "/services/violations" },
   ];
 
   return (
@@ -198,7 +204,7 @@ export default function AboutPage() {
                   transition={{ duration: 0.6, delay: 0.2 }}
                   className="text-white/90 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed font-normal"
                 >
-                  Mega Contracting NY Group delivers modern engineering, structural restoration, and general contracting across all 5 boroughs with unmatched craftsmanship and transparent integrity.
+                  Mega Contracting NY Group is a family-owned general contractor based in the Bronx. We repair roofs, masonry, facades and sidewalks, fix the conditions behind building violations, and renovate homes and apartments in all five boroughs.
                 </motion.p>
 
                 {/* Trust Pills */}
@@ -383,10 +389,10 @@ export default function AboutPage() {
                 )}
 
                 <div className="space-y-4 text-gray-500 text-sm sm:text-base leading-relaxed font-normal">
-                  <p>Mega Contracting NY Group provides specialty construction services across Greater New York under founder Adil Shamis, maintaining general contractor licensure {business.licenseLines[0]?.number} with corporate headquarters at {business.address.formatted}.</p>
-                  <p>Adil personally oversees project scopes to ensure every building meets rigorous NYC Department of Buildings (DOB) and Department of Transportation (DOT) engineering standards.</p>
-                  <p>Under Adil&apos;s leadership, Mega Contracting NY Group provides specialty services across Greater New York: <strong>facade restoration nyc</strong>, <strong>flat roofing nyc</strong>, and emergency <strong>roof leak repair nyc</strong>. Homeowners and property managers trust our expert teams for complex <strong>parapet wall repair nyc</strong>, structural <strong>chimney repair nyc</strong>, <strong>brick pointing nyc</strong>, and certified <strong>fire escape painting nyc</strong> to keep buildings safe and code-compliant.</p>
-                  <p>As an established <strong>eifs contractor nyc</strong> and <strong>waterproofing contractor nyc</strong>, we resolve water intrusion and cladding issues on properties of any scale. We also provide professional <strong>stucco repair nyc</strong>, concrete <strong>sidewalk repair nyc</strong>, and structural <strong>foundation repair nyc</strong>. If your building has pending violations, our team performs detailed <strong>building safety assessment nyc</strong> inspections, handling both <strong>dob violation removal nyc</strong> and <strong>dot violation removal nyc</strong> from start to finish.</p>
+                  <p>Mega Contracting NY Group is a family-owned general contractor run by founder Adil Shamis, with its office at {business.address.formatted}.{business.licenseLines[0] ? ` We work under NYC general contractor license ${business.licenseLines[0].number}.` : ""}</p>
+                  <p>Most of our work is on the outside of New York buildings: <Link href="/services/roofing-services/flat-roofing" className="text-red-600 underline underline-offset-2">flat roofs</Link> and shingle roofs, <Link href="/services/masonry-work/brick-grinding-pointing" className="text-red-600 underline underline-offset-2">brick pointing</Link>, <Link href="/services/masonry-work/facade-restoration" className="text-red-600 underline underline-offset-2">facade repair</Link>, <Link href="/services/masonry-work/parapet-wall" className="text-red-600 underline underline-offset-2">parapets</Link> and chimneys, <Link href="/services/stucco" className="text-red-600 underline underline-offset-2">stucco</Link>, <Link href="/services/sidewalk" className="text-red-600 underline underline-offset-2">sidewalks</Link> and <Link href="/services/waterproofing" className="text-red-600 underline underline-offset-2">waterproofing</Link>. We also renovate kitchens, bathrooms, basements and apartments, and we repair the conditions behind DOB, HPD and DOT violations so owners can get them closed.</p>
+                  <p>Our clients are homeowners, <Link href="/landlords" className="text-red-600 underline underline-offset-2">landlords</Link>, <Link href="/co-op-condo-boards" className="text-red-600 underline underline-offset-2">co-op and condo boards</Link> and <Link href="/property-managers" className="text-red-600 underline underline-offset-2">property managers</Link>. The buildings range from one-family houses in Queens and Staten Island to prewar apartment buildings in the Bronx and Manhattan and brownstones in Brooklyn and Harlem, and a repair that works on one is often wrong for another. So each job starts with how the building is put together and where the problem begins, before anything is priced.</p>
+                  <p>Adil reviews the scope of each job before it is priced, including which permits it needs from the Department of Buildings, the Department of Transportation or the Landmarks Preservation Commission. See the <Link href="/locations" className="text-red-600 underline underline-offset-2">areas we serve</Link> for what that looks like borough by borough.</p>
                 </div>
 
                 {(() => {
@@ -428,7 +434,7 @@ export default function AboutPage() {
             <SectionHeader
               badge="Core Values"
               headline="What We <span class='text-red-600'>Stand For</span>"
-              description="Our principles guide every decision, every project, and every relationship we build."
+              description="How we run jobs, in plain terms."
             />
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -468,20 +474,20 @@ export default function AboutPage() {
 
                 <div className="relative p-8 sm:p-12 md:p-16 flex flex-col lg:flex-row items-center justify-between gap-10">
                   <div className="text-center lg:text-left space-y-4 max-w-2xl">
-                    <p className="text-red-500 text-[11px] font-bold tracking-[0.3em] uppercase">Our Mission</p>
+                    <p className="text-red-500 text-[11px] font-bold tracking-[0.3em] uppercase">Our Approach</p>
                     <h3 className="text-3xl sm:text-4xl text-white leading-tight font-bold">
-                      To Revolutionize<br />
-                      <span className="text-red-500">New York Construction</span>
+                      Fix the Cause,<br />
+                      <span className="text-red-500">Not Just the Stain</span>
                     </h3>
                     <p className="text-gray-400 text-sm sm:text-base leading-relaxed font-normal">
-                      We put people first — restoring trust through transparent pricing, exceptional craftsmanship, and an unwavering commitment to doing what's right, every single time.
+                      A stain on a ceiling can come from the roof, a parapet, a window, a terrace or a pipe. We trace where the water or the damage starts before we price the repair, so you pay for the work that stops it rather than a patch over the symptom.
                     </p>
                   </div>
                   <div className="grid grid-cols-3 gap-3 sm:gap-4 shrink-0 w-full lg:w-auto">
                     {[
-                      { v: "100%", l: "Customer First" },
-                      { v: "0%", l: "Hidden Fees" },
-                      { v: "∞", l: "Commitment" },
+                      { v: "01", l: "Inspect" },
+                      { v: "02", l: "Estimate" },
+                      { v: "03", l: "Repair" },
                     ].map((s, i) => (
                       <div key={i} className="text-center px-4 py-5 border border-white/10 bg-white/[0.04]">
                         <div className="text-2xl sm:text-3xl font-bold text-white mb-1">{s.v}</div>
@@ -501,7 +507,7 @@ export default function AboutPage() {
             <SectionHeader
               badge="Our Process"
               headline="How We <span class='text-red-600'>Work</span>"
-              description="From initial consultation to final walkthrough — a smooth, transparent process."
+              description="The four steps every job goes through, from the first visit to the paperwork at the end."
             />
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -541,17 +547,17 @@ export default function AboutPage() {
                 <SectionHeader
                   badge="Why Choose Us"
                   headline="Dedicated NYC <span class='text-red-600'>General Contracting</span>"
-                  description="When you choose Mega Contracting NY Group, you're choosing dedicated trades craftsmanship, transparent pricing, and a team that treats your property like their own. Here's what sets us apart:"
+                  description="What working with us looks like in practice:"
                   center={false}
                 />
 
                 <div className="space-y-4">
                   {[
-                    { title: "Transparent Pricing", desc: "Detailed, itemized estimates with zero hidden fees or surprise charges." },
-                    { title: "Licensed & Fully Insured", desc: `NYC Licensed contractor ${business.licenseLines[0]?.number || ""} with insurance coverage.` },
-                    { title: "Quality Workmanship", desc: "Dedicated warranty on labor — we stand behind our work." },
-                    ...(business.emergency247 ? [{ title: "24/7 Emergency Response", desc: "Storm damage or urgent repairs? Our emergency team is available." }] : []),
-                    { title: "Local, Family-Owned", desc: "Not a franchise — a real family business invested in our community." },
+                    { title: "Itemized Estimates", desc: "The estimate breaks out labor, materials and permits, so you can see what each part of the job costs." },
+                    { title: "Licensed & Insured", desc: `NYC licensed contractor ${business.licenseLines[0]?.number || ""}. Certificates of insurance are available on request.` },
+                    ...(business.warrantyStatement ? [{ title: "Warranty", desc: business.warrantyStatement }] : []),
+                    ...(business.emergency247 ? [{ title: "Emergency Calls", desc: "Call any time for urgent leaks, storm damage or unsafe conditions." }] : []),
+                    { title: "Local, Family-Owned", desc: "Not a franchise: a family business with its office in the Bronx." },
                   ].map((item, i) => (
                     <motion.div
                       key={i}
@@ -579,17 +585,18 @@ export default function AboutPage() {
                     {services.map((svc, i) => {
                       const IconComp = svc.icon;
                       return (
-                        <motion.div
-                          key={i}
-                          whileHover={{ y: -3, scale: 1.02 }}
-                          className="group p-5 rounded-2xl bg-white border border-gray-200 hover:border-red-500/40 hover:shadow-md transition-all duration-300"
-                        >
-                          <div className="w-10 h-10 rounded-none mb-3 flex items-center justify-center bg-red-600/[0.06] group-hover:bg-red-600 transition-colors duration-300">
-                            <IconComp className="w-5 h-5 text-red-600 group-hover:text-white transition-colors" />
-                          </div>
-                          <h4 className="text-sm font-bold text-gray-900 mb-1">{svc.name}</h4>
-                          <p className="text-xs text-gray-400 font-normal leading-relaxed">{svc.desc}</p>
-                        </motion.div>
+                        <Link key={i} href={svc.href} className="block">
+                          <motion.div
+                            whileHover={{ y: -3, scale: 1.02 }}
+                            className="group h-full p-5 rounded-2xl bg-white border border-gray-200 hover:border-red-500/40 hover:shadow-md transition-all duration-300"
+                          >
+                            <div className="w-10 h-10 rounded-none mb-3 flex items-center justify-center bg-red-600/[0.06] group-hover:bg-red-600 transition-colors duration-300">
+                              <IconComp className="w-5 h-5 text-red-600 group-hover:text-white transition-colors" />
+                            </div>
+                            <h4 className="text-sm font-bold text-gray-900 mb-1 group-hover:text-red-600 transition-colors">{svc.name}</h4>
+                            <p className="text-xs text-gray-400 font-normal leading-relaxed">{svc.desc}</p>
+                          </motion.div>
+                        </Link>
                       );
                     })}
                   </div>
@@ -604,8 +611,8 @@ export default function AboutPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <SectionHeader
               badge="Credentials & Certifications"
-              headline="Licensed, Certified <span class='text-red-600'>& Trusted</span>"
-              description="Every certification we hold represents our commitment to industry excellence and your peace of mind."
+              headline="Licenses <span class='text-red-600'>& Insurance</span>"
+              description="The license and coverage we work under. Ask for copies with your estimate."
             />
 
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
@@ -626,6 +633,10 @@ export default function AboutPage() {
                 );
               })}
             </div>
+            <p className="text-center text-sm text-gray-500 mt-8">
+              License details and how to verify them are on our{" "}
+              <Link href="/licenses" className="text-red-600 font-semibold underline underline-offset-2">licenses page</Link>.
+            </p>
           </div>
         </section>
 
@@ -637,26 +648,37 @@ export default function AboutPage() {
                 <SectionHeader
                   badge="Service Areas"
                   headline="Proudly Serving <span class='text-red-600'>Greater New York</span>"
-                  description="From the heart of Manhattan to the neighborhoods of all five boroughs and beyond, Mega Contracting NY Group delivers expert construction services wherever you need us."
+                  description="Our office is in the northeast Bronx and we work in all five boroughs. Each borough page covers the local buildings, the problems we see most and the permits that usually apply."
                   center={false}
                 />
 
                 <div className="flex flex-wrap gap-2.5">
-                  {serviceAreas.map((area, i) => (
-                    <motion.div
-                      key={i}
-                      initial={{ opacity: 0, scale: 0.9 }}
-                      whileInView={{ opacity: 1, scale: 1 }}
-                      viewport={{ once: true }}
-                      transition={{ delay: i * 0.05 }}
-                      whileHover={{ scale: 1.05 }}
-                      className="flex items-center gap-2 px-4 py-2 bg-white border border-gray-200 shadow-sm hover:shadow-md hover:bg-red-50 hover:border-red-500/50 transition-all duration-300 cursor-default"
-                    >
-                      <MapPin className="w-3.5 h-3.5 text-red-600" />
-                      <span className="text-sm font-bold text-gray-700">{area}</span>
-                    </motion.div>
-                  ))}
+                  {serviceAreas.map((area, i) => {
+                    const chip = (
+                      <motion.div
+                        initial={{ opacity: 0, scale: 0.9 }}
+                        whileInView={{ opacity: 1, scale: 1 }}
+                        viewport={{ once: true }}
+                        transition={{ delay: i * 0.05 }}
+                        whileHover={{ scale: 1.05 }}
+                        className={`flex items-center gap-2 px-4 py-2 bg-white border border-gray-200 shadow-sm hover:shadow-md hover:bg-red-50 hover:border-red-500/50 transition-all duration-300 ${area.href ? "cursor-pointer" : "cursor-default"}`}
+                      >
+                        <MapPin className="w-3.5 h-3.5 text-red-600" />
+                        <span className="text-sm font-bold text-gray-700">{area.name}</span>
+                      </motion.div>
+                    );
+                    return area.href ? (
+                      <Link key={i} href={area.href} aria-label={`Contractor in ${area.name}`}>
+                        {chip}
+                      </Link>
+                    ) : (
+                      <div key={i}>{chip}</div>
+                    );
+                  })}
                 </div>
+                <p className="mt-5 text-sm text-gray-600">
+                  <Link href="/locations" className="text-red-600 font-semibold underline underline-offset-2">See all service areas and neighborhoods</Link>
+                </p>
               </FadeIn>
 
               <FadeIn delay={0.2}>
@@ -686,62 +708,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* ── TESTIMONIALS ───────────────────────────────────────── */}
-        <section className="py-16 md:py-24 bg-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <SectionHeader
-              badge="Client Testimonials"
-              headline="What Our Clients <span class='text-red-600'>Say</span>"
-            />
-
-            <div className="grid md:grid-cols-3 gap-6">
-              {[
-                {
-                  quote: "Mega Contracting completely transformed our home. From the initial consultation to the final walkthrough, every step was professional and transparent. Couldn't recommend them more!",
-                  name: "Michael R.",
-                  location: "Brooklyn, NY",
-                  rating: 5,
-                },
-                {
-                  quote: "After storm damage, they responded within hours. Their team worked tirelessly to restore our roof and siding. Their warranty gave us complete peace of mind.",
-                  name: "Sarah K.",
-                  location: "Queens, NY",
-                  rating: 5,
-                },
-                {
-                  quote: "We've used Mega for three projects now — roofing, windows, and a full kitchen renovation. Consistently excellent work, fair pricing, and they always finish on time.",
-                  name: "David L.",
-                  location: "Manhattan, NY",
-                  rating: 5,
-                },
-              ].map((t, i) => (
-                <FadeIn key={i} delay={i * 0.1}>
-                  <motion.div
-                    whileHover={{ y: -4 }}
-                    className="group relative p-7 border border-gray-250 rounded-2xl bg-white hover:shadow-lg hover:border-red-500/40 transition-all duration-300"
-                  >
-                    <div className="flex items-center gap-0.5 mb-4">
-                      {[...Array(t.rating)].map((_, j) => (
-                        <Star key={j} className="w-4 h-4 text-amber-400 fill-amber-400" />
-                      ))}
-                    </div>
-                    <Quote className="w-8 h-8 text-red-600/10 mb-3" />
-                    <p className="text-gray-600 text-sm leading-relaxed font-normal mb-6">{t.quote}</p>
-                    <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 bg-red-600/[0.06] border border-red-500/10 flex items-center justify-center">
-                        <span className="text-sm font-bold text-red-600">{t.name[0]}</span>
-                      </div>
-                      <div className="text-left">
-                        <p className="text-sm font-bold text-gray-900">{t.name}</p>
-                        <p className="text-xs text-gray-400">{t.location}</p>
-                      </div>
-                    </div>
-                  </motion.div>
-                </FadeIn>
-              ))}
-            </div>
-          </div>
-        </section>
+        {/* Testimonials section removed: the three quotes were not verifiable. Add real, attributable reviews here (or link to the Google Business Profile) once the owner supplies them. */}
 
         {/* ── CTA ────────────────────────────────────────────────── */}
         <section className="py-16 md:py-24 bg-white">
@@ -755,11 +722,11 @@ export default function AboutPage() {
 
                 <p className="text-red-500 text-[11px] font-bold tracking-[0.3em] uppercase mb-4">Start Your Project</p>
                 <h2 className="text-3xl sm:text-4xl md:text-5xl text-white mb-6 leading-tight font-bold">
-                  Ready to Build<br />
-                  <span className="text-red-500">Something Great?</span>
+                  Have a Building<br />
+                  <span className="text-red-500">Problem to Solve?</span>
                 </h2>
                 <p className="text-gray-400 text-base sm:text-lg mb-10 max-w-2xl mx-auto leading-relaxed font-normal">
-                  Get your free, no-obligation estimate today. Our team will visit your property, discuss your vision, and deliver a detailed quote promptly.
+                  Call, or send the address and a few photos of what you are seeing. We will set up a visit and send a written estimate.
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

@@ -37,11 +37,11 @@ export const commercialMultifamilyRenovationPost: BlogPost = {
   keyTakeaways: [
     {
       label: "Regulatory Permitting Tiers",
-      text: "Commercial renovations modifying partition layouts, egress doors, or mechanical MEP risers require DOB Alteration Type 2 filings with architectural approvals [VERIFY]."
+      text: "Commercial renovations that change partition layouts, egress doors, or MEP risers generally need DOB alteration filings prepared by a licensed design professional."
     },
     {
       label: "Certificate of Occupancy Thresholds",
-      text: "Altering building use (e.g., converting ground-floor retail to medical or restaurant use) or increasing occupant load requires an Alteration Type 1 filing and an amended C of O [VERIFY]."
+      text: "Altering building use (e.g., converting ground-floor retail to medical or restaurant use) or increasing occupant load generally requires a DOB filing and an amended C of O."
     },
     {
       label: "Turnkey vs Phased Execution",
@@ -53,7 +53,7 @@ export const commercialMultifamilyRenovationPost: BlogPost = {
     },
     {
       label: "Cost Benchmarks",
-      text: "NYC commercial interior fit-outs typically range from $75 to $225+ per square foot depending on structural MEP modifications, acoustic requirements, and finish luxury tiers [VERIFY]."
+      text: "NYC commercial interior fit-outs typically range from $75 to $225+ per square foot depending on structural MEP modifications, acoustic requirements, and finish luxury tiers."
     }
   ],
   keyOutcomes: [
@@ -103,7 +103,7 @@ export const commercialMultifamilyRenovationPost: BlogPost = {
       title: "Permits and Approvals: DOB, Landlord, and Board Reviews",
       paragraphs: [
         "Commercial alterations in NYC require navigating multi-tiered regulatory approvals before demolition can begin. Altering interior non-load-bearing partitions, relocating plumbing lines, or modifying electrical distribution panels mandates an Alteration Type 2 application through the DOB NOW: Build portal.",
-        "Also, if a commercial project changes the building’s legal use—such as converting a Bronx warehouse into a fitness studio, or converting retail into a high-occupancy restaurant—an Alteration Type 1 filing is legally required to secure an amended Certificate of Occupancy (C of O) [VERIFY: C of O amendment criteria under NYC Administrative Code § 28-118].",
+        "Also, if a commercial project changes the building’s legal use—such as converting a Bronx warehouse into a fitness studio, or converting retail into a high-occupancy restaurant—a DOB filing is generally required to secure an amended Certificate of Occupancy (C of O).",
         "In commercial office towers and mixed-use condominium buildings, the general contractor must also submit detailed architectural drawings and logistical plans for formal landlord engineering review and condo board approval."
       ],
       callout: {
@@ -117,7 +117,7 @@ export const commercialMultifamilyRenovationPost: BlogPost = {
       title: "Phased vs Turnkey Project Delivery",
       paragraphs: [
         "Property managers must select the delivery model that best aligns with their building occupancy and cash-flow objectives.",
-        "Turnkey delivery provides complete, single-source accountability: the general contractor manages design coordination, procurement, DOB permitting, construction, and final punch-list sign-off. This approach is standard for vacant unit turnovers, commercial white-box spaces, and rapid retail tenant improvements where speed to lease commencement is paramount.",
+        "Turnkey delivery provides complete, single-source accountability: the general contractor manages design coordination, procurement, DOB permitting, construction, and final punch-list sign-off. This approach is standard for vacant unit turnovers, commercial white-box spaces, and rapid retail tenant improvements where speed to lease commencement matters most.",
         "Phased delivery is deployed when renovating occupied commercial offices or active multifamily residential complexes. Construction is compartmentalized into discrete zones or floor-by-floor phases, allowing ongoing commercial operations to continue safely while neighboring zones undergo renovation."
       ]
     },
@@ -139,15 +139,15 @@ export const commercialMultifamilyRenovationPost: BlogPost = {
       title: "Budget and Schedule Drivers in NYC Commercial Work",
       paragraphs: [
         "Commercial renovation budgets are heavily influenced by building infrastructure age, mechanical capacity, and acoustic ratings. In older Bronx and Manhattan commercial buildings, updating undersized electrical services, replacing asbestos-wrapped piping, and bringing fire sprinkler coverage to current NFPA standards add significant scope.",
-        "Below are realistic market cost ranges for typical NYC commercial interior fit-outs [VERIFY: current commercial renovation estimates]:"
+        "Below are rough cost estimates for typical NYC commercial interior fit-outs; every project is priced after a site visit:"
       ],
       table: {
         headers: ["Project Type", "Scope of Work Included", "Estimated Cost per Sq Ft", "Typical Build Timeline"],
         rows: [
-          ["Commercial White-Box / Vanilla Shell", "Perimeter drywall, basic lighting, concrete floor prep, code-compliant restrooms", "$45 – $85 / sq ft [VERIFY]", "4–8 weeks"],
-          ["Standard Office Tenant Fit-Out", "Conference rooms, private offices, carpet/LVT, LED troffers, standard HVAC ducting", "$85 – $145 / sq ft [VERIFY]", "8–14 weeks"],
-          ["High-End Executive / Creative Space", "Architectural glass walls, custom millwork, open acoustic ceilings, dedicated pantry", "$150 – $250+ / sq ft [VERIFY]", "12–20 weeks"],
-          ["Multifamily Apartment Unit Turnover", "Full gut kitchen, bathroom, new flooring, paint, trim (turnkey package)", "$25,000 – $55,000 / unit [VERIFY]", "3–6 weeks / unit"]
+          ["Commercial White-Box / Vanilla Shell", "Perimeter drywall, basic lighting, concrete floor prep, code-compliant restrooms", "$45 – $85 / sq ft", "4–8 weeks"],
+          ["Standard Office Tenant Fit-Out", "Conference rooms, private offices, carpet/LVT, LED troffers, standard HVAC ducting", "$85 – $145 / sq ft", "8–14 weeks"],
+          ["High-End Executive / Creative Space", "Architectural glass walls, custom millwork, open acoustic ceilings, dedicated pantry", "$150 – $250+ / sq ft", "12–20 weeks"],
+          ["Multifamily Apartment Unit Turnover", "Full gut kitchen, bathroom, new flooring, paint, trim (turnkey package)", "$25,000 – $55,000 / unit", "3–6 weeks / unit"]
         ]
       }
     },
@@ -185,7 +185,7 @@ export const commercialMultifamilyRenovationPost: BlogPost = {
     {
       question: "How much does commercial renovation cost per square foot in NYC?",
       answer:
-        "Commercial renovation in NYC typically costs between $75 and $225+ per square foot. Basic white-box fit-outs range from $45 to $85 per square foot, standard commercial office renovations range from $85 to $145 per square foot, and high-end luxury executive suites range from $150 to $250+ per square foot [VERIFY]."
+        "Commercial renovation in NYC typically costs between $75 and $225+ per square foot. Basic white-box fit-outs range from $45 to $85 per square foot, standard commercial office renovations range from $85 to $145 per square foot, and high-end luxury executive suites range from $150 to $250+ per square foot."
     },
     {
       question: "What permits does a commercial renovation need in NYC?",
@@ -220,7 +220,7 @@ export const commercialMultifamilyRenovationPost: BlogPost = {
     {
       question: "When does a renovation affect a certificate of occupancy?",
       answer:
-        "A renovation affects the Certificate of Occupancy (C of O) when it alters the building’s legal use classification (e.g., converting office space into a restaurant or medical facility), changes the number of residential units, or alters the maximum legal occupant load [VERIFY]."
+        "A renovation affects the Certificate of Occupancy (C of O) when it alters the building’s legal use classification (e.g., converting office space into a restaurant or medical facility), changes the number of residential units, or alters the maximum legal occupant load."
     },
     {
       question: "How do multifamily unit renovations differ from single-family work?",

@@ -7,9 +7,9 @@ export const flatRoofRepairNycPost: BlogPost = {
   metaDescription:
     "Flat roof leaking in NYC? Find the usual failure points, when a repair is enough, when to replace, and how to pick a flat roof repair contractor.",
   publishDate: "2026-10-25",
-  editDate: "2026-10-25",
+  editDate: "2026-12-23",
   formattedDate: "October 25, 2026",
-  formattedEditDate: "October 25, 2026",
+  formattedEditDate: "December 23, 2026",
   readTime: "12 min read",
   category: "Flat Roofing & Waterproofing",
   categorySlug: "roofing-services",
@@ -54,7 +54,7 @@ export const flatRoofRepairNycPost: BlogPost = {
     },
     {
       label: "Repair Cost Benchmarks",
-      text: "Minor seam patching and flashing repairs range from $650 to $2,500; full membrane replacements typically cost $7.50 to $14.00 per square foot [VERIFY]."
+      text: "Minor seam patching and flashing repairs range from $650 to $2,500; full membrane replacements typically cost $7.50 to $14.00 per square foot."
     }
   ],
   keyOutcomes: [
@@ -138,7 +138,7 @@ export const flatRoofRepairNycPost: BlogPost = {
       listItems: [
         "Age of the Roof: If the flat roof is under 12 years old and leaks are isolated, repair is cost-effective. If the membrane is over twenty years old and brittle, replacement is necessary.",
         "Insulation Saturation: If infrared moisture scans show that less than 15% of the polyiso insulation is wet, localized repairs suffice. If more than 25% is saturated, the entire roof must be torn off.",
-        "Existing Layers: If your building already has two layers of roofing, NYC building code prohibits a third layer—a complete tear-off is legally mandated [VERIFY].",
+        "Existing Layers: If your building already has two layers of roofing, NYC building code generally does not allow a third layer, so expect a complete tear-off.",
         "Frequency of Repairs: If you have called a roofer more than three times in the past 12 months for different leak locations, the membrane has reached systemic failure."
       ]
     },
@@ -147,15 +147,15 @@ export const flatRoofRepairNycPost: BlogPost = {
       title: "Cost Drivers and Typical Estimates",
       paragraphs: [
         "Flat roof repair and replacement pricing in New York City is driven by height, access (crane vs interior stair carry), substrate condition, and membrane type.",
-        "The table below outlines typical budget ranges [VERIFY: current NYC flat roofing market costs]:"
+        "The table below outlines rough budget ranges (estimates, not quotes):"
       ],
       table: {
         headers: ["Scope Division", "Technical Description", "Estimated NYC Cost Range", "Expected Lifespan"],
         rows: [
-          ["Emergency Patch Repair", "Repairing isolated tears, pipe boot flashing, or open seams", "$650 – $2,200 [VERIFY]", "2–5 years"],
-          ["Restorative Silicone Coating", "Washing, seam reinforcement, and high-solids silicone coating", "$4.50 – $8.00 / sq ft [VERIFY]", "10–15 years"],
-          ["Recover (Single-Ply Overlay)", "1/2\" HD cover board and 60-mil TPO/EPDM over 1 sound layer", "$6.50 – $9.50 / sq ft [VERIFY]", "20–25 years"],
-          ["Full Tear-Off & Polyiso Insulation", "Complete tear-off, tapered R-30 insulation, new 60-mil TPO membrane", "$9.50 – $15.00+ / sq ft [VERIFY]", "25–30+ years"]
+          ["Emergency Patch Repair", "Repairing isolated tears, pipe boot flashing, or open seams", "$650 – $2,200", "2–5 years"],
+          ["Restorative Silicone Coating", "Washing, seam reinforcement, and high-solids silicone coating", "$4.50 – $8.00 / sq ft", "10–15 years"],
+          ["Recover (Single-Ply Overlay)", "1/2\" HD cover board and 60-mil TPO/EPDM over 1 sound layer", "$6.50 – $9.50 / sq ft", "20–25 years"],
+          ["Full Tear-Off & Polyiso Insulation", "Complete tear-off, tapered R-30 insulation, new 60-mil TPO membrane", "$9.50 – $15.00+ / sq ft", "25–30+ years"]
         ]
       }
     },
@@ -171,7 +171,7 @@ export const flatRoofRepairNycPost: BlogPost = {
       id: "flat-roofs-boroughs",
       title: "Flat Roofs on Bronx, Brooklyn and Manhattan Buildings",
       paragraphs: [
-        "Flat roofing requirements vary significantly across boroughs. In the Bronx and Brooklyn, residential row houses and pre-war multi-family mid-rises feature shared masonry parapets where roof leaks frequently enter through deteriorated mortar joints rather than the roof membrane itself, requiring paired <a href=\"/services/masonry-work/parapet-wall\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">parapet wall repair</a>.",
+        "Flat roofing requirements vary significantly across boroughs. In the Bronx and Brooklyn, residential row houses and pre-war multi-family mid-rises feature shared masonry parapets where roof leaks frequently enter through deteriorated mortar joints rather than the roof membrane itself, requiring paired <a href=\"/services/masonry-work/parapet-wall\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">parapet wall repair</a>. If a leak has already soaked ceilings or walls below, our <a href=\"/blog/water-damage-restoration-bronx\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">water damage restoration guide</a> covers drying, insurance photos and repairs.",
         "In Manhattan, dense commercial buildings and high-rises house complex rooftop mechanical units, chillers, and cell towers. Navigating these penetrations requires specialized <a href=\"/services/roofing-services/flat-roofing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">flat roof repair in Manhattan</a> using liquid flashing systems and certified rigging mechanics."
       ],
       image: {
@@ -198,7 +198,7 @@ export const flatRoofRepairNycPost: BlogPost = {
     {
       question: "How much does flat roof repair cost in NYC?",
       answer:
-        "A localized flat roof patch or flashing repair in NYC typically costs between $650 and $2,200. Restoring an entire roof with a seamless silicone coating costs $4.50 to $8.00 per square foot, while a complete tear-off and replacement ranges from $9.50 to $15.00+ per square foot [VERIFY]."
+        "A localized flat roof patch or flashing repair in NYC typically costs between $650 and $2,200. Restoring an entire roof with a fluid-applied silicone coating costs $4.50 to $8.00 per square foot, while a complete tear-off and replacement ranges from $9.50 to $15.00+ per square foot."
     },
     {
       question: "How long does a flat roof last?",
@@ -228,7 +228,7 @@ export const flatRoofRepairNycPost: BlogPost = {
     {
       question: "Do I need a permit to repair a flat roof?",
       answer:
-        "Minor patching of existing roofing membranes is generally categorized as an ordinary repair not requiring a permit. However, full roof tear-offs, insulation thickness alterations, or structural re-decking require an Alteration permit filed with the NYC Department of Buildings [VERIFY]."
+        "Minor patching of existing roofing membranes is generally categorized as an ordinary repair not requiring a permit. However, full roof tear-offs, insulation thickness alterations, or structural re-decking generally require a permit from the NYC Department of Buildings."
     },
     {
       question: "How do I find where a flat roof leak is coming from?",
@@ -248,7 +248,7 @@ export const flatRoofRepairNycPost: BlogPost = {
     {
       question: "Can I use a flat roof as a deck?",
       answer:
-        "Direct foot traffic ruins standard roofing membranes. To use a flat roof as an outdoor deck, you must install an engineered floating paver pedestal system or structural wood decking that elevates foot traffic above the waterproof membrane and file for DOB approval."
+        "Direct foot traffic ruins standard roofing membranes. To use a flat roof as an outdoor deck, you must install an engineered floating paver pedestal system or structural wood decking that raises foot traffic above the waterproof membrane and file for DOB approval."
     },
     {
       question: "How long does a flat roof repair take?",

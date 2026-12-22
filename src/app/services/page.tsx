@@ -1,12 +1,13 @@
 import { Metadata } from "next";
 import ServicesClient from "./_components/ServicesClient";
+import ServicesIntro from "./_components/ServicesIntro";
 import { business } from "@/config/business";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Construction Services Bronx NY | All Services",
+    absolute: "NYC Contractor Services | Roofing, Masonry, Violations",
   },
-  description: "Full range of construction services in the Bronx NY. Roofing, masonry, renovation, sidewalks, waterproofing, violations & more. Licensed. Free estimate!",
+  description: "Contractor services across all 5 NYC boroughs: roofing, masonry, facades, sidewalks, waterproofing, renovation and violation removal. Free estimate.",
   alternates: {
     canonical: "https://www.megacontractingnyc.com/services",
   },
@@ -97,7 +98,9 @@ export default function ServicesPage() {
           __html: JSON.stringify(schema),
         }}
       />
-      <ServicesClient />
+      <ServicesClient>
+        <ServicesIntro />
+      </ServicesClient>
     </>
   );
 }

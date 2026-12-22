@@ -7,9 +7,9 @@ export const roofReplacementBronxPost: BlogPost = {
   metaDescription:
     "Roof replacement in the Bronx: shingle options, typical costs, permits, timelines and how to compare roofers. Free estimate.",
   publishDate: "2026-10-25",
-  editDate: "2026-10-25",
+  editDate: "2026-12-23",
   formattedDate: "October 25, 2026",
-  formattedEditDate: "October 25, 2026",
+  formattedEditDate: "December 23, 2026",
   readTime: "12 min read",
   category: "Residential Roofing",
   categorySlug: "roofing-services",
@@ -46,11 +46,11 @@ export const roofReplacementBronxPost: BlogPost = {
     },
     {
       label: "Permit Requirements",
-      text: "A complete tear-off and re-decking on 1- to 3-family homes requires an Alteration permit from the NYC DOB; recovering within code limits may qualify as an ordinary repair [VERIFY]."
+      text: "A complete tear-off and re-decking on 1- to 3-family homes generally needs a permit from the NYC DOB; recovering within code limits may qualify as an ordinary repair."
     },
     {
       label: "Cost Benchmarks",
-      text: "Residential asphalt shingle replacement in the Bronx typically costs $4.50 to $8.50 per square foot, averaging $7,500 to $18,000 for standard detached and semi-detached homes [VERIFY]."
+      text: "Residential asphalt shingle replacement in the Bronx typically costs $4.50 to $8.50 per square foot, averaging $7,500 to $18,000 for standard detached and semi-detached homes."
     },
     {
       label: "Ice & Water Shield Protection",
@@ -95,9 +95,9 @@ export const roofReplacementBronxPost: BlogPost = {
       id: "repair-or-replace",
       title: "Repair or Replace: Signs Your Bronx Roof Is at the End of Its Life",
       paragraphs: [
-        "Determining whether your home needs localized <a href=\"/services/roofing-services/roof-leakage-repair\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">bronx roof repair</a> or a complete <a href=\"/services/roofing-services\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">roof replacement in the Bronx</a> depends on the age of your roof and the extent of material degradation.",
+        "Deciding if your home needs localized <a href=\"/services/roofing-services/roof-leakage-repair\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">bronx roof repair</a> or a complete <a href=\"/services/roofing-services\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">roof replacement in the Bronx</a> depends on the age of your roof and the extent of material degradation.",
         "In residential neighborhoods like Throggs Neck, Pelham Bay, Riverdale, and Woodlawn, homes endure heavy winter snow, coastal gale winds from the Long Island Sound, and intense summer UV radiation. If your asphalt shingles are curling at the edges, cupping in the center, or missing significant mineral granule coating (accumulating in gutters like black sand), the shingles have lost their waterproofing oils.",
-        "When leaks occur in multiple rooms or when more than 30% of the roof surface exhibits missing or cracked tabs, continuing to pay for patch repairs is financially counterproductive compared to a full roof replacement."
+        "When leaks occur in multiple rooms or when more than 30% of the roof surface exhibits missing or cracked tabs, continuing to pay for patch repairs is financially counterproductive compared to a full roof replacement. If those leaks have already damaged ceilings or walls, read our <a href=\"/blog/water-damage-restoration-bronx\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">water damage restoration guide</a> before the inside repairs start."
       ],
       callout: {
         type: "warning",
@@ -124,15 +124,15 @@ export const roofReplacementBronxPost: BlogPost = {
       title: "What Drives the Cost (Estimated Figures)",
       paragraphs: [
         "The cost of a residential roof replacement in the Bronx is influenced by roof square footage (measured in roofing squares of 100 sq ft), pitch steepness, accessibility, and the condition of the underlying wooden deck.",
-        "All figures below represent typical market estimates [VERIFY: current Bronx residential roofing prices]:"
+        "All figures below are rough market estimates, not quotes:"
       ],
       table: {
         headers: ["Roofing Scope Tier", "Typical Material & Labor Description", "Estimated Cost per Square Foot", "Total Cost for 1,500 Sq Ft Roof"],
         rows: [
-          ["Re-Roof Overlay (1 existing layer)", "Install new architectural shingles over 1 clean existing layer", "$3.50 – $5.00 / sq ft [VERIFY]", "$5,250 – $7,500 [VERIFY]"],
-          ["Standard Full Tear-Off", "Remove 1 layer, inspect decking, ice & water shield, architectural shingles", "$4.75 – $7.50 / sq ft [VERIFY]", "$7,125 – $11,250 [VERIFY]"],
-          ["Complex Tear-Off & Re-Deck", "Tear off 2 layers, replace rotted plywood CDX sheathing, new flashing", "$7.00 – $10.50 / sq ft [VERIFY]", "$10,500 – $15,750 [VERIFY]"],
-          ["Quality Designer / Hip Roof", "Steep-pitch roof, luxury impact-resistant shingles, multiple dormers", "$9.00 – $14.00+ / sq ft [VERIFY]", "$13,500 – $21,000+ [VERIFY]"]
+          ["Re-Roof Overlay (1 existing layer)", "Install new architectural shingles over 1 clean existing layer", "$3.50 – $5.00 / sq ft", "$5,250 – $7,500"],
+          ["Standard Full Tear-Off", "Remove 1 layer, inspect decking, ice & water shield, architectural shingles", "$4.75 – $7.50 / sq ft", "$7,125 – $11,250"],
+          ["Complex Tear-Off & Re-Deck", "Tear off 2 layers, replace rotted plywood CDX sheathing, new flashing", "$7.00 – $10.50 / sq ft", "$10,500 – $15,750"],
+          ["Quality Designer / Hip Roof", "Steep-pitch roof, luxury impact-resistant shingles, multiple dormers", "$9.00 – $14.00+ / sq ft", "$13,500 – $21,000+"]
         ]
       }
     },
@@ -140,7 +140,7 @@ export const roofReplacementBronxPost: BlogPost = {
       id: "permits-layer-rules",
       title: "Permits and Existing-Layer Rules under NYC Code",
       paragraphs: [
-        "Under New York City Building Code § 1511.3 [VERIFY], no roof covering shall be installed over an existing roof where the existing roof has two or more applications of any type of roof covering. If your Bronx home already has two layers of shingles, a third layer is strictly illegal.",
+        "Under the reroofing rules in the New York City Building Code, a new roof covering generally cannot be installed over an existing roof that already has two or more layers. If your Bronx home already has two layers of shingles, plan on a full tear-off.",
         "A full tear-off down to the rafters or plywood deck is required to prevent excessive structural dead load on historic roof framing. For major structural timber replacements or full tear-offs involving plywood replacement, your licensed <a href=\"/services/roofing-services\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">roof contractor in the Bronx</a> must pull a DOB work permit to ensure municipal compliance and protect insurance coverage."
       ]
     },
@@ -192,7 +192,7 @@ export const roofReplacementBronxPost: BlogPost = {
     {
       question: "How much does roof replacement cost in the Bronx?",
       answer:
-        "A standard residential asphalt shingle roof replacement in the Bronx typically costs between $7,500 and $18,000 for an average 1,500 to 2,200 square foot home. Costs depend on pitch steepness, number of existing layers to tear off, plywood deck repairs, and selected shingle grade [VERIFY]."
+        "A standard residential asphalt shingle roof replacement in the Bronx typically costs between $7,500 and $18,000 for an average 1,500 to 2,200 square foot home. Costs depend on pitch steepness, number of existing layers to tear off, plywood deck repairs, and selected shingle grade."
     },
     {
       question: "How long does a roof replacement take?",
@@ -202,7 +202,7 @@ export const roofReplacementBronxPost: BlogPost = {
     {
       question: "Do I need a permit to replace a roof in NYC?",
       answer:
-        "Yes, full roof replacements involving the removal and replacement of sheathing, structural rafters, or complete tear-offs typically require an Alteration permit filed with the NYC Department of Buildings. Minor non-structural re-shingling within single-layer limits may be classified as ordinary maintenance [VERIFY]."
+        "Yes, full roof replacements involving the removal and replacement of sheathing, structural rafters, or complete tear-offs typically require an Alteration permit filed with the NYC Department of Buildings. Minor non-structural re-shingling within single-layer limits may be classified as ordinary maintenance."
     },
     {
       question: "How do I know if I need a repair or a full replacement?",
@@ -217,7 +217,7 @@ export const roofReplacementBronxPost: BlogPost = {
     {
       question: "Can a new roof go over old shingles?",
       answer:
-        "Under NYC Building Code, you can only install a new roof over an existing layer if there is currently only ONE layer on the building and the decking is structurally sound. If your roof already has two layers, code strictly mandates a 100% tear-off down to the decking [VERIFY]."
+        "Under NYC Building Code, you can only install a new roof over an existing layer if there is currently only ONE layer on the building and the decking is structurally sound. If your roof already has two layers, code requires a full tear-off down to the decking."
     },
     {
       question: "What is included in a free roof estimate?",
@@ -252,7 +252,7 @@ export const roofReplacementBronxPost: BlogPost = {
     {
       question: "What is the difference between roof repair and roof replacement costs?",
       answer:
-        "A localized roof repair in the Bronx typically costs between $450 and $1,800 to fix pipe boot flashing, chimney leaks, or replace blown-off shingles. In contrast, a full roof replacement costs $7,500 to $18,000+ but provides a completely new 30-year waterproof roofing system [VERIFY]."
+        "A localized roof repair in the Bronx typically costs between $450 and $1,800 to fix pipe boot flashing, chimney leaks, or replace blown-off shingles. In contrast, a full roof replacement costs $7,500 to $18,000+ but provides a completely new 30-year waterproof roofing system."
     }
   ],
   relatedServices: [

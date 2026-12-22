@@ -30,6 +30,7 @@ import {
   Layout,
   AlertTriangle,
   PaintBucket,
+  MapPin,
 } from "lucide-react";
 import logo from "../assets/Mega-Contracting-Logo-small.webp";
 import logo2nd from "../assets/Mega-Contracting-Logo-small.webp";
@@ -49,6 +50,7 @@ const iconMap = {
   Star: () => <Star className="h-3.5 w-3.5 text-red-500/90 group-hover:text-red-400 shrink-0 transition-colors duration-300" />,
   Clock: () => <Clock className="h-3.5 w-3.5 text-red-500/90 group-hover:text-red-400 shrink-0 transition-colors duration-300" />,
   Shield: () => <Shield className="h-3.5 w-3.5 text-red-500/90 group-hover:text-red-400 shrink-0 transition-colors duration-300" />,
+  MapPin: () => <MapPin className="h-3.5 w-3.5 text-red-500/90 group-hover:text-red-400 shrink-0 transition-colors duration-300" />,
 };
 
 const serviceIconMap = {
@@ -110,15 +112,19 @@ const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
   const [hoveredService, setHoveredService] = useState<string | null>(null);
 
-  const servicesButtonRef = useRef<HTMLButtonElement>(null);
+  const servicesButtonRef = useRef<HTMLAnchorElement>(null);
   const megaMenuRef = useRef<HTMLDivElement>(null);
   const timeoutRef = useRef<NodeJS.Timeout | null>(null);
   const isHoveringMegaMenuRef = useRef(false);
 
   const { services, companyLinks, stats, cta } = completeData.navbar;
-  const desktopLinks = companyLinks
-    .slice(1)
-    .filter((link) => link.href !== "/contact");
+  // Service-area hub link, added here so it is in the server-rendered desktop nav
+  const locationsLink = { label: "Locations", href: "/locations", icon: "MapPin" };
+  const desktopLinks = [
+    ...companyLinks.slice(1).filter((link) => link.href !== "/contact"),
+    locationsLink,
+  ];
+  const mobileLinks = [...companyLinks, locationsLink];
 
   useEffect(() => {
     const handleScroll = () => {
@@ -252,13 +258,14 @@ const Navbar = () => {
 
             <div className="hidden lg:flex items-center space-x-0.5 xl:space-x-1 shrink-0">
               <div className="relative shrink-0">
-                <motion.button
+                {/* Plain link to /services so crawlers can follow it; hovering still opens the mega menu */}
+                <Link
                   ref={servicesButtonRef}
+                  href="/services"
+                  onClick={handleLinkClick}
                   onMouseEnter={handleServicesMouseEnter}
                   onMouseLeave={handleServicesMouseLeave}
-                  className="flex items-center space-x-1.5 px-2 xl:px-3 py-2 xl:py-2.5 font-bold rounded-none relative group transition-all duration-300 overflow-hidden text-white/90 hover:text-white whitespace-nowrap"
-                  whileHover={{ y: -1 }}
-                  whileTap={{ scale: 0.97 }}
+                  className="flex items-center space-x-1.5 px-2 xl:px-3 py-2 xl:py-2.5 font-bold rounded-none relative group transition-all duration-300 overflow-hidden text-white/90 hover:text-white hover:-translate-y-px whitespace-nowrap"
                 >
                   {/* Quality Square Hover Background */}
                   <motion.div
@@ -281,7 +288,7 @@ const Navbar = () => {
                   >
                     <ChevronDown className="h-3.5 w-3.5 ml-0.5 opacity-70 group-hover:opacity-100 transition-colors" />
                   </motion.span>
-                </motion.button>
+                </Link>
               </div>
 
               <div className="flex items-center space-x-0.5 xl:space-x-1 shrink-0">
@@ -632,7 +639,7 @@ const Navbar = () => {
                         Quick Links
                       </h3>
                       <div className="space-y-2">
-                        {companyLinks.map((link) => {
+                        {mobileLinks.map((link) => {
                           const LinkIcon =
                             iconMap[link.icon as keyof typeof iconMap] ||
                             iconMap.Home;

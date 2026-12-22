@@ -48,11 +48,11 @@ export const concreteContractorBronxPost: BlogPost = {
     },
     {
       label: "Public Way Permits",
-      text: "Pours abutting the public walkway or driveway curb cuts require permits from the NYC Department of Transportation (DOT) and bonded contractors [VERIFY]."
+      text: "Work on the public sidewalk or at driveway curb cuts generally needs city permits, such as from the NYC Department of Transportation (DOT), pulled by a properly licensed and insured contractor."
     },
     {
       label: "Cost Benchmarks",
-      text: "Standard residential concrete slabs in the Bronx cost $12 to $22 per square foot; polymer-modified resurfacing runs $6 to $12 per square foot [VERIFY]."
+      text: "Standard residential concrete slabs in the Bronx cost $12 to $22 per square foot; polymer-modified resurfacing runs $6 to $12 per square foot."
     }
   ],
   keyOutcomes: [
@@ -107,10 +107,10 @@ export const concreteContractorBronxPost: BlogPost = {
       table: {
         headers: ["Defect / Condition", "Recommended Solution", "Estimated Cost per Sq Ft", "Expected Lifespan"],
         rows: [
-          ["Cosmetic Spalling / Salt Pits", "Polymer-modified resurfacing overlay", "$6.00 – $11.00 / sq ft [VERIFY]", "8–12 years"],
-          ["Sunken Slab (<2\" settlement)", "Polyurethane foam slab leveling (mudjacking)", "$5.00 – $9.00 / sq ft [VERIFY]", "5–10 years"],
-          ["Deep Structural Cracks (>1/4\")", "Full demolition, gravel re-base, 4000 PSI pour", "$12.00 – $22.00 / sq ft [VERIFY]", "25–35+ years"],
-          ["Heavy Commercial Loading Area", "6–8\" reinforced pour with #4 rebar grid", "$16.00 – $28.00 / sq ft [VERIFY]", "30+ years"]
+          ["Cosmetic Spalling / Salt Pits", "Polymer-modified resurfacing overlay", "$6.00 – $11.00 / sq ft", "8–12 years"],
+          ["Sunken Slab (<2\" settlement)", "Polyurethane foam slab leveling (mudjacking)", "$5.00 – $9.00 / sq ft", "5–10 years"],
+          ["Deep Structural Cracks (>1/4\")", "Full demolition, gravel re-base, 4000 PSI pour", "$12.00 – $22.00 / sq ft", "25–35+ years"],
+          ["Heavy Commercial Loading Area", "6–8\" reinforced pour with #4 rebar grid", "$16.00 – $28.00 / sq ft", "30+ years"]
         ]
       }
     },
@@ -140,7 +140,7 @@ export const concreteContractorBronxPost: BlogPost = {
       title: "What Affects Cost (Labeled Estimates)",
       paragraphs: [
         "Concrete pricing in NYC is influenced by project scale, site access, excavation depth, reinforcement grade, and disposal logistics. Because ready-mix concrete trucks must navigate congested Bronx streets within strict 90-minute batching windows, tight delivery logistics impact labor fees.",
-        "Demolition of existing thick reinforced concrete typically costs $3.00 to $6.00 per square foot for jackhammering and debris carting, while pouring and finishing a new reinforced slab ranges from $12.00 to $22.00 per square foot [VERIFY: current concrete pricing estimates]."
+        "Demolition of existing thick reinforced concrete typically costs $3.00 to $6.00 per square foot for jackhammering and debris carting, while pouring and finishing a new reinforced slab ranges from $12.00 to $22.00 per square foot (rough estimates, not quotes)."
       ]
     },
     {
@@ -182,7 +182,7 @@ export const concreteContractorBronxPost: BlogPost = {
     {
       question: "How much does concrete cost per square foot in the Bronx?",
       answer:
-        "Pouring a new exterior concrete slab in the Bronx typically costs between $12 and $22 per square foot, including excavation, gravel base, rebar, and finishing. Concrete resurfacing overlays cost between $6 and $11 per square foot, while demolition of old slabs adds $3 to $6 per square foot [VERIFY]."
+        "Pouring a new exterior concrete slab in the Bronx typically costs between $12 and $22 per square foot, including excavation, gravel base, rebar, and finishing. Concrete resurfacing overlays cost between $6 and $11 per square foot, while demolition of old slabs adds $3 to $6 per square foot."
     },
     {
       question: "What is concrete resurfacing?",
@@ -202,7 +202,7 @@ export const concreteContractorBronxPost: BlogPost = {
     {
       question: "Do I need a permit for a concrete slab or patio in NYC?",
       answer:
-        "Pouring a private on-grade concrete patio or backyard slab generally does not require a DOB permit. However, if the concrete work abuts a public street, modifies a driveway curb cut, or involves structural retaining walls exceeding 4 feet, permits from the NYC DOT or DOB are required [VERIFY]."
+        "Pouring a private on-grade concrete patio or backyard slab generally does not require a DOB permit. However, if the concrete work abuts a public street, modifies a driveway curb cut, or involves structural retaining walls, permits from the NYC DOT or DOB may be required."
     },
     {
       question: "Can concrete be poured in winter?",

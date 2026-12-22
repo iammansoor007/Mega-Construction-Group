@@ -13,10 +13,10 @@ import MarqueeSection from "@/components/MarqueeSection";
 import { bronxSeoPages } from "@/data/bronxSeoPages";
 import { bronxSlugRedirectMap } from "@/lib/servicesResolver";
 import { business } from "@/config/business";
-import { useState } from "react";
+import type { ReactNode } from "react";
 
-export default function ServicesClient() {
-
+/** `children` is server-rendered content (the services intro and hub links) shown below the hero. */
+export default function ServicesClient({ children }: { children?: ReactNode }) {
 
   return (
     <main className="min-h-screen bg-white selection:bg-red-600 selection:text-white font-body overflow-x-hidden relative">
@@ -50,11 +50,11 @@ export default function ServicesClient() {
             </div>
 
             <h1 className="heading-lg text-white leading-none tracking-tight">
-              Construction Services in the Bronx NY — <span className="text-red-500">All Services</span>
+              Contractor Services Across NYC — <span className="text-red-500">All Services</span>
             </h1>
 
             <p className="text-base md:text-xl text-white/95 leading-relaxed max-w-2xl font-normal">
-              Professional general contracting, certified roofing, masonry restoration, and luxury interior renovation across New York City.
+              Roofing, masonry, facades, sidewalks, waterproofing, renovation and violation repairs for houses and buildings across New York City.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2">
@@ -77,6 +77,8 @@ export default function ServicesClient() {
 
       {/* Dynamic Marquee */}
       <MarqueeSection text="NYC Licensed Contractor • Fully Licensed & Insured • Professional Workmanship • Dedicated Service •" />
+
+      {children}
 
       {/* Services Grid Section */}
       <section className="py-8 md:py-12 bg-white relative">
@@ -177,7 +179,7 @@ export default function ServicesClient() {
               All 45+ Specialized <span className="text-red-600">Contracting Services</span>
             </h2>
             <p className="text-sm sm:text-base text-gray-600 mt-3 leading-relaxed">
-              Explore our full directory of certified commercial and residential services across the Bronx, Brooklyn, Queens, Manhattan, and Staten Island. Every project is executed by licensed crews under full NYC DOB compliance.
+              Individual service pages for the Bronx, Brooklyn, Queens, Manhattan and Staten Island, grouped by trade. Each one explains the work, the permits involved and what affects the price.
             </p>
           </div>
 
@@ -323,8 +325,8 @@ export default function ServicesClient() {
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <ServiceCTA
             cta={{
-              title: "Need Custom Construction Solutions in NYC?",
-              description: "Our certified engineers and project managers are ready to consult on your residential or commercial requirements. Schedule an onsite inspection today.",
+              title: "Not Sure Which Service You Need?",
+              description: "Tell us about the building and what you are seeing. We will visit, inspect and send a written estimate that explains the work.",
               buttons: [
                 { text: "Request Free Estimate", href: "/contact", primary: true },
                 { text: "Contact Office", href: "/contact", primary: false }

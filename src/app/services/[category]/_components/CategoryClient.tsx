@@ -14,11 +14,13 @@ import MarqueeSection from "@/components/MarqueeSection";
 import SectionHeader from "@/components/SectionHeader";
 import { business } from "@/config/business";
 import { useRef } from "react";
+import { DetailSections, type DetailSection } from "../[slug]/_components/DetailClient";
 
 export default function CategoryClient({ categoryId, moreLinks = [] }: { categoryId: string; moreLinks?: { text: string; href: string }[] }) {
   const service = resolveCategory(categoryId);
   const seo = getServiceCategorySeo(categoryId);
   const hubContent = getHubContent(categoryId);
+  const hubSections = (hubContent as (NonNullable<typeof hubContent> & { sections?: DetailSection[] }) | undefined)?.sections;
   const containerRef = useRef(null);
 
   return (
@@ -127,6 +129,13 @@ export default function CategoryClient({ categoryId, moreLinks = [] }: { categor
               </div>
             </div>
           </div>
+        </section>
+      )}
+
+      {/* LONG-FORM HUB COPY (hubsContent.json `sections`) */}
+      {hubSections && hubSections.length > 0 && (
+        <section className="bg-white border-b border-gray-100">
+          <DetailSections sections={hubSections} />
         </section>
       )}
 

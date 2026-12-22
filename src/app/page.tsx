@@ -167,12 +167,7 @@ export default function Home() {
       "@context": "https://schema.org",
       "@type": "WebSite",
       "url": BASE_URL,
-      "name": business.name,
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": `${BASE_URL}/services?q={search_term_string}`,
-        "query-input": "required name=search_term_string",
-      },
+      "name": business.name
     },
 
     // ── 3. Organization schema (sitewide authority) ────────────────────────────

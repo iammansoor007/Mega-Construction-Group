@@ -56,6 +56,48 @@ const Counter = memo(({ value, suffix = "" }: { value: number; suffix: string })
 
 Counter.displayName = "Counter";
 
+/** Optional long-form copy stored on a subcategory in services.json (`sections`). */
+export type DetailSection = {
+  h2: string;
+  paragraphs?: string[];
+  list?: { label?: string; text: string }[];
+  links?: { text: string; href: string }[];
+};
+
+export function DetailSections({ sections }: { sections: DetailSection[] }) {
+  return (
+    <article className="max-w-3xl mx-auto px-4 sm:px-6 py-12 text-gray-800 leading-relaxed text-left">
+      {sections.map((s) => (
+        <section key={s.h2} className="mt-10 first:mt-0">
+          <h2 className="text-2xl font-bold text-gray-900 tracking-tight">{s.h2}</h2>
+          {s.paragraphs?.map((p, k) => (
+            <p key={k} className="mt-4">{p}</p>
+          ))}
+          {s.list && (
+            <ul className="mt-4 list-disc pl-6 space-y-2">
+              {s.list.map((i, k) => (
+                <li key={k}>
+                  {i.label && <strong>{i.label} </strong>}
+                  {i.text}
+                </li>
+              ))}
+            </ul>
+          )}
+          {s.links && (
+            <p className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
+              {s.links.map((l) => (
+                <Link key={l.href} href={l.href} className="font-semibold text-red-600 underline underline-offset-2 hover:text-red-700">
+                  {l.text}
+                </Link>
+              ))}
+            </p>
+          )}
+        </section>
+      ))}
+    </article>
+  );
+}
+
 export default function DetailClient({ categoryId, slug }: { categoryId: string; slug: string }) {
   const copy = getPageCopy(`/services/${categoryId}/${slug}`);
   const service = resolveCategory(categoryId);
@@ -89,6 +131,7 @@ export default function DetailClient({ categoryId, slug }: { categoryId: string;
   const recommendedServices = service.subcategories.filter((sub) => sub.id !== slug).slice(0, 3);
   const recentProjects = getProjectsByService(categoryId, slug);
   const relatedGuides = getRelatedGuidesForService(categoryId, slug);
+  const sections = (subCategory as typeof subCategory & { sections?: DetailSection[] }).sections;
   const serviceAreas = subCategory.boroughsServed && subCategory.boroughsServed.length > 0 ? subCategory.boroughsServed : null;
 
   return (
@@ -234,6 +277,13 @@ export default function DetailClient({ categoryId, slug }: { categoryId: string;
           </div>
         </div>
       </section>
+
+      {/* LONG-FORM PAGE COPY (services.json `sections`) */}
+      {sections && sections.length > 0 && (
+        <section className="bg-white border-t border-gray-100">
+          <DetailSections sections={sections} />
+        </section>
+      )}
 
       {/* MARQUEE */}
       <MarqueeSection text={`${subCategory.title} • Free Estimates • NYC Licensed • Quality Workmanship • Professional Construction •`} />

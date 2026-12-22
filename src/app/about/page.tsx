@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     absolute: "About Our Licensed Construction Company | Bronx NY",
   },
   description:
-    "Licensed & insured construction company serving the Bronx, Brooklyn, Queens, Manhattan & Staten Island. Family-owned. All services. Free estimates.",
+    "Family-owned general contractor based in the Bronx: roofs, masonry, facades, sidewalks, waterproofing, renovation and violation repairs in all 5 boroughs.",
 
   alternates: {
     canonical: "https://www.megacontractingnyc.com/about",

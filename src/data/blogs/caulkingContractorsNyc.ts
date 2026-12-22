@@ -53,7 +53,7 @@ export const caulkingContractorsNycPost: BlogPost = {
     },
     {
       label: "Cost Benchmarks",
-      text: "Exterior window recaulking in NYC typically costs $6 to $14 per linear foot, with high-rise access rigging adding to commercial building scopes [VERIFY]."
+      text: "Exterior window recaulking in NYC typically costs $6 to $14 per linear foot, with high-rise access rigging adding to commercial building scopes."
     }
   ],
   keyOutcomes: [
@@ -158,8 +158,8 @@ export const caulkingContractorsNycPost: BlogPost = {
       id: "cost-drivers",
       title: "Cost Drivers and Estimated Figures",
       paragraphs: [
-        "Caulking costs are primarily dictated by total linear footage, joint width, height, and access rigging complexity [VERIFY: current commercial caulking market pricing]:",
-        "Ground-level residential window caulking typically costs $6 to $12 per linear foot. Commercial high-rise projects requiring suspended swing stages or rope access typically range from $10 to $22+ per linear foot, with total building recaulking contracts running between $15,000 and $75,000+ depending on window counts and joint depth [VERIFY]."
+        "Caulking costs are primarily dictated by total linear footage, joint width, height, and access rigging complexity. The figures below are rough estimates, not quotes:",
+        "Ground-level residential window caulking typically costs $6 to $12 per linear foot. Commercial high-rise projects requiring suspended swing stages or rope access typically range from $10 to $22+ per linear foot, with total building recaulking contracts running between $15,000 and $75,000+ depending on window counts and joint depth."
       ]
     },
     {
@@ -188,7 +188,7 @@ export const caulkingContractorsNycPost: BlogPost = {
     {
       question: "How much does window caulking cost in NYC?",
       answer:
-        "Window recaulking typically costs between $6 and $14 per linear foot for standard residential townhouses. For commercial high-rises requiring suspended swing stages or rope access rigging, costs range from $10 to $22+ per linear foot [VERIFY]."
+        "Window recaulking typically costs between $6 and $14 per linear foot for standard residential townhouses. For commercial high-rises requiring suspended swing stages or rope access rigging, costs range from $10 to $22+ per linear foot."
     },
     {
       question: "What is the best caulk for exterior windows?",
@@ -208,7 +208,7 @@ export const caulkingContractorsNycPost: BlogPost = {
     {
       question: "What is the difference between silicone and polyurethane sealant?",
       answer:
-        "Silicone offers unmatched UV resistance, longer lifespans (20–30 years), and superior flexibility on smooth surfaces like aluminum and glass, but cannot be painted. Polyurethane adheres exceptionally well to porous masonry and can be painted, but degrades faster under UV light (10–15 years)."
+        "Silicone offers excellent UV resistance, longer lifespans (20–30 years), and superior flexibility on smooth surfaces like aluminum and glass, but cannot be painted. Polyurethane adheres exceptionally well to porous masonry and can be painted, but degrades faster under UV light (10–15 years)."
     },
     {
       question: "How long does commercial caulking last?",

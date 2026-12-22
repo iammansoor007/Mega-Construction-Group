@@ -14,7 +14,7 @@
         "id": "flat-roofing",
         "title": "Flat Roofing",
         "href": "/services/roofing-services/flat-roofing",
-        "description": "Multi-ply modified bitumen and built-up assemblies for low-slope drainage efficiency."
+        "description": "Flat roof installation, repair and replacement: TPO, EPDM and modified bitumen, with drains and parapet flashing."
       },
       {
         "id": "tpo-roofing",
@@ -75,7 +75,7 @@
   "masonry-work": {
     "id": "masonry-work",
     "title": "Masonry Work",
-    "intro": "Masonry construction forms the structural framework and exterior architectural appearance of multi-family buildings, commercial structures, and residential townhomes across New York City. Exterior facades, structural brick piers, window lintels, parapet walls, and mortar assemblies must withstand decades of thermal movement, environmental exposure, and moisture penetration. Mortar joints gradually deteriorate over time due to rainwater infiltration and seasonal freeze-thaw cycles, requiring mechanical grinding, raking, and repointing using properly matched compressive strength mortars. Structural elements such as steel shelf angles, window lintels, and roofline parapets require ongoing maintenance to prevent corrosion, outward wall displacement, and loose masonry units. Professional masonry restoration stabilizes exterior building envelopes by replacing spalled brick units, anchoring stone facades, resetting coping stones, and applying breathable penetrating water repellents. Consistent masonry maintenance preserves structural wall alignment and prevents exterior moisture from migrating into interior building cavities across all urban properties throughout the year, ensuring long-term facade stability and neighborhood safety.",
+    "intro": "Most New York City buildings are brick or stone on the outside, and most of the exterior repairs they need are masonry work. We repoint and replace brick, restore facades, rebuild parapets and chimneys, replace rusted lintels, and repair stoops and retaining walls on rowhouses, brownstones, walk-ups, apartment buildings and storefronts in all five boroughs. Every job starts on site, because the right repair depends on the wall: how old it is, what mortar it was laid in, where the water is getting in, and whether the problem is the surface or the structure behind it. You get a written scope that says what will be done to which wall, with what materials, and what permits or sidewalk protection the job needs.",
     "childServices": [
       {
         "id": "brick-replacement",
@@ -159,7 +159,7 @@
     "faqs": [
       {
         "question": "Why is mortar type selection critical during brick repointing?",
-        "answer": "Selecting the correct mortar formulation ensures that the mortar remains slightly more flexible and vapor-permeable than adjacent brick units. Using excessively hard mortar on vintage brickwork causes thermal expansion stresses to concentrate inside the brick faces, resulting in spalling and surface fracturing. Standard historic restoration utilizes low-compressive lime mortars that permit normal building movement and moisture evaporation without damaging historic clay surfaces."
+        "answer": "Selecting the correct mortar formulation ensures that the mortar remains slightly more flexible and vapor-permeable than adjacent brick units. Using excessively hard mortar on vintage brickwork causes thermal expansion stresses to concentrate inside the brick faces, resulting in spalling and surface fracturing. Historic restoration work uses low-compressive lime mortars that permit normal building movement and moisture evaporation without damaging historic clay surfaces."
       },
       {
         "question": "What causes structural steel lintels over windows to fail?",
@@ -172,6 +172,158 @@
       {
         "question": "What is the difference between tuckpointing and complete brick rebuilding?",
         "answer": "Tuckpointing involves cutting out degraded mortar to a uniform depth, typically three-quarters of an inch, and packing fresh mortar into existing joints while keeping bricks in place. Complete rebuilding is required when masonry units have shifted, cracked internally, or separated from backing walls, demanding full dismantling of loose sections, substrate preparation, and re-laying bricks with fresh structural mortar across the assembly."
+      },
+      {
+        "question": "Do I need a permit for brick pointing in NYC?",
+        "answer": "Routine pointing often does not need a DOB permit, but the sidewalk shed or scaffold used to reach the wall may, and landmarked buildings generally need LPC approval for mortar and brick work. Structural rebuilding usually needs a permit. We confirm for your building before work starts."
+      },
+      {
+        "question": "How often do parapets have to be checked in NYC?",
+        "answer": "Many buildings with parapets facing a street or public way must have them observed every year, with records kept, under NYC rules adopted in recent years. Some buildings, such as many detached one- and two-family houses, are exempt. Check DOB's current parapet rule for your building."
+      },
+      {
+        "question": "Does my building need a FISP facade inspection?",
+        "answer": "FISP applies to buildings taller than six stories. Smaller buildings are not in the program, though owners are still responsible for keeping facades safe."
+      },
+      {
+        "question": "How do I find a good masonry contractor near me in NYC?",
+        "answer": "Get at least two written scopes for the same work, check insurance and who handles permits, ask about mortar matching and test panels, and look at recent work on buildings like yours. A contractor who visits the wall before pricing it is a good sign."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "What a masonry contractor does on NYC buildings",
+        "list": [
+          {
+            "label": "Brick pointing and repointing.",
+            "text": "Grinding out failed mortar joints and packing new mortar, the most common masonry repair in the city."
+          },
+          {
+            "label": "Brick replacement and rebuilding.",
+            "text": "Cutting out spalled or cracked brick, and rebuilding sections that have bulged or come loose from the backup wall."
+          },
+          {
+            "label": "Facade restoration.",
+            "text": "Brick, brownstone, limestone and terra cotta repair, cleaning and anchoring, including work filed under the city's facade inspection program."
+          },
+          {
+            "label": "Parapet walls and coping.",
+            "text": "Repointing, resetting coping stones, new through-wall flashing, and partial or full rebuilds of leaning parapets."
+          },
+          {
+            "label": "Lintels and shelf angles.",
+            "text": "Replacing rusted steel over windows and doors before rust jacking cracks the brick above."
+          },
+          {
+            "label": "Chimneys, stoops and retaining walls.",
+            "text": "Rebuilds and repairs of the brick and stone elements that take the worst weather."
+          }
+        ],
+        "links": [
+          {
+            "text": "Brick pointing",
+            "href": "/services/masonry-work/brick-grinding-pointing"
+          },
+          {
+            "text": "Facade restoration",
+            "href": "/services/masonry-work/facade-restoration"
+          },
+          {
+            "text": "Parapet wall repair",
+            "href": "/services/masonry-work/parapet-wall"
+          },
+          {
+            "text": "Lintel replacement",
+            "href": "/services/masonry-work/lintel-replacement"
+          }
+        ]
+      },
+      {
+        "h2": "Facade restoration in New York City and FISP",
+        "paragraphs": [
+          "Buildings taller than six stories fall under the Facade Inspection and Safety Program (FISP), often still called Local Law 11. A Qualified Exterior Wall Inspector examines the facade on a set cycle and files a report classifying it as safe, safe with a repair and maintenance program, or unsafe. Unsafe conditions generally require prompt protection of the public, usually a sidewalk shed, and repairs. FISP has run on five-year cycles; Local Law 49 of 2025 lets DOB set the cycle length by rule between six and twelve years starting October 1, 2026, so check DOB for your building's current cycle.",
+          "We carry out the repairs that FISP reports call for, working from the inspector's report and drawings, and coordinate with the inspector so the repairs can be verified and the filing can move forward. Smaller buildings are not in FISP, but the same failures happen on them: loose brick, cracked lintels, open joints and failing parapets."
+        ],
+        "links": [
+          {
+            "text": "Guide: Local Law 11 and FISP",
+            "href": "/blog/local-law-11-nyc-fisp-guide"
+          },
+          {
+            "text": "Local Law 11 repairs",
+            "href": "/services/emergency-service/safety-assessment"
+          }
+        ]
+      },
+      {
+        "h2": "Parapet wall contractors in NYC: the annual observation rule",
+        "paragraphs": [
+          "A parapet is the short wall that runs above the roof line, and it takes weather from both sides. It is often the first part of a building to crack, lean or lose its coping. New York City now requires owners of many buildings with parapets facing a street or other public way to have them observed every year and keep a record of the result, with exemptions for some buildings, such as many detached one- and two-family houses. If the observation finds an unsafe condition, the owner must protect the public and make the repair.",
+          "Parapet repairs range from repointing and resetting coping to rebuilding the top courses or the whole wall with new through-wall flashing. A leaning parapet should be looked at quickly; we can install protection, take down loose sections and rebuild."
+        ]
+      },
+      {
+        "h2": "Pointing, replacement or rebuild: choosing the right repair",
+        "paragraphs": [
+          "If the bricks are sound and the joints are open or crumbling, the wall needs pointing. If individual bricks are cracked, spalled or soft, those bricks are cut out and replaced with matching units. If a section of wall has bulged, separated from the wall behind it, or moved with the lintel below, pointing will not hold it; that section is taken down and rebuilt, tied back to the backup wall with new anchors where the design calls for them.",
+          "Mortar matters as much as brick. Older New York brick is softer than modern brick, and a mortar that is too hard traps water and forces the brick face to spall. On older walls we match the mortar to the brick, usually with a lime-based mix, and match the joint profile and color to the existing work."
+        ]
+      },
+      {
+        "h2": "Permits, sidewalk sheds and scaffolding",
+        "paragraphs": [
+          "Some masonry repairs need a DOB permit, particularly structural rebuilding and work that the FISP filing covers, while routine pointing often does not. Sidewalk sheds, supported scaffolds above certain heights, and suspended scaffolds have their own DOB permit and safety rules. Work on the sidewalk may need DOT permits. Buildings in a historic district or individually landmarked need Landmarks Preservation Commission approval for most visible facade work, including mortar and brick replacement. We tell you which apply to your job before the estimate is final."
+        ]
+      },
+      {
+        "h2": "Choosing a masonry contractor near you in NYC",
+        "list": [
+          {
+            "label": "Ask for a written scope",
+            "text": "that names the walls, the repair method, the mortar type, and the access equipment."
+          },
+          {
+            "label": "Check the insurance certificate",
+            "text": "and make sure it names you, your building and your managing agent where required."
+          },
+          {
+            "label": "Ask who pulls the permits",
+            "text": "for sheds, scaffolds and structural work, and who files with LPC if the building is landmarked."
+          },
+          {
+            "label": "Ask how they will match the mortar and brick",
+            "text": "and whether they will do a test panel first."
+          },
+          {
+            "label": "Get the schedule in writing,",
+            "text": "including how long a sidewalk shed or scaffold will stay up."
+          }
+        ],
+        "paragraphs": [
+          "We work on rowhouses, apartment buildings, churches and storefronts in Manhattan, Brooklyn, Queens, the Bronx and Staten Island. Borough pages are listed below."
+        ],
+        "links": [
+          {
+            "text": "Masonry in Brooklyn",
+            "href": "/services/masonry-work/masonry-brooklyn"
+          },
+          {
+            "text": "Masonry in the Bronx",
+            "href": "/services/masonry-work/masonry-bronx"
+          },
+          {
+            "text": "Masonry in Queens",
+            "href": "/services/masonry-work/masonry-queens"
+          },
+          {
+            "text": "Masonry in Manhattan",
+            "href": "/services/masonry-work/masonry-manhattan"
+          },
+          {
+            "text": "Masonry in Staten Island",
+            "href": "/services/masonry-work/masonry-staten-island"
+          }
+        ]
       }
     ]
   },
@@ -218,9 +370,9 @@
       },
       {
         "id": "foundation-work",
-        "title": "Foundation Work",
+        "title": "Foundation Repair & Underpinning",
         "href": "/services/concrete-services/foundation-work",
-        "description": "Excavation, formwork, reinforcement, and pouring of structural concrete footings, grade beams, and basement foundation walls."
+        "description": "Foundation crack repair, settled footings, bowed walls and concrete underpinning to an engineer's design."
       },
       {
         "id": "backyard-concrete",
@@ -365,9 +517,9 @@
       },
       {
         "id": "luxury-finishes",
-        "title": "Luxury Finishes",
+        "title": "Luxury Home Renovation",
         "href": "/services/custom-home-building/luxury-finishes",
-        "description": "Installation of high-grade architectural woodwork, imported stone slabs, custom cabinetry, and precision artisan trim detailing."
+        "description": "High-end renovation of NYC apartments and townhouses: stone, custom millwork, plaster and full gut work."
       },
       {
         "id": "project-management",
@@ -426,9 +578,9 @@
       },
       {
         "id": "emergency-24-7",
-        "title": "24/7 Emergency Services",
+        "title": "24/7 Emergency Contractor",
         "href": "/services/emergency-service/emergency-24-7",
-        "description": "Around-the-clock emergency structural response, water intrusion mitigation, and overhead hazard containment across NYC."
+        "description": "Make-safe shoring, board-up, roof tarping and loose facade work, followed by the permanent repair."
       }
     ],
     "faqs": [
