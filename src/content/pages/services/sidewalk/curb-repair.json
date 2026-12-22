@@ -1,5 +1,6 @@
 {
   "path": "/services/sidewalk/curb-repair",
+  "lastUpdated": "2026-12-21",
   "parent": {
     "name": "Sidewalk",
     "href": "/services/sidewalk"

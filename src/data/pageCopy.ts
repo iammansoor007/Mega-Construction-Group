@@ -24,6 +24,7 @@ export interface PageCopy {
   intro: string;
   shortAnswer?: boolean; // render intro as "Short answer" (guides)
   lastChecked?: string; // ISO date the regulatory facts were last checked
+  lastUpdated?: string; // ISO date the copy was last changed; used as the sitemap lastmod
   blocks: CopyBlock[];
   faqs: { question: string; answer: string }[];
   related: { text: string; href: string }[];

@@ -1,5 +1,6 @@
 {
   "path": "/services/violations/pipe-scaffolding",
+  "lastUpdated": "2026-12-21",
   "parent": {
     "name": "Violations",
     "href": "/services/violations"
