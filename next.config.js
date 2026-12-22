@@ -35,6 +35,10 @@ const nextConfig = {
       { source: '/masonry', destination: '/services/masonry-work', permanent: true },
       { source: '/renovation', destination: '/services/home-renovation', permanent: true },
       { source: '/concrete-services', destination: '/services/concrete-services', permanent: true },
+      // Old URLs Google still reports as 404 (Search Console, Dec 2026)
+      { source: '/services/dob-violation-removal', destination: '/services/concrete-services/dob-violation-removal', permanent: true },
+      { source: '/services/masonry/parapet-wall-repair', destination: '/services/masonry-work/parapet-wall', permanent: true },
+      { source: '/general-contracting', destination: '/services/custom-home-building/design-build', permanent: true },
       { source: '/waterproofing', destination: '/services/waterproofing', permanent: true },
       { source: '/violations', destination: '/services/violations', permanent: true },
       { source: '/roof-replacement-bronx-ny', destination: '/services/roofing-services/roof-replacement', permanent: true },
