@@ -1,6 +1,6 @@
 {
   "path": "/services/painting/painting-manhattan",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "manhattan",
   "parent": {
     "name": "Painting",
@@ -83,6 +83,13 @@
       ]
     },
     {
+      "h2": "Should a Manhattan apartment be painted before or after the floors are refinished?",
+      "paragraphs": [
+        "On a renovation, the painting contractor in Manhattan usually works in two visits, not one. The first visit happens after the electrician and plumber have closed their wall openings: plaster repair, skim coat, primer and the first finish coat on ceilings and walls. Then the floor crew sands and seals. Sanding throws fine dust onto every ledge, and a drum sander or edger will nick baseboards no matter how careful the operator is.",
+        "The second visit comes once the last coat of floor finish has cured enough to walk on in socks. That is when baseboards, shoe molding and door bottoms get their final coat, and any wall scuffs from the floor crew are touched up. Doing it in this order avoids painting trim twice. If your co-op limits the number of alteration days, tell us early so both visits fit inside the window the board approved."
+      ]
+    },
+    {
       "h2": "Painting Contractor in other boroughs",
       "links": [
         {
@@ -136,6 +143,10 @@
     {
       "question": "Do you do skim coating, or just painting?",
       "answer": "Both. Skim coating is quoted separately because it takes several coats and drying time. Walls that are only cracked in a few places may not need it."
+    },
+    {
+      "question": "Can you paint over wallpaper in a prewar apartment?",
+      "answer": "Sometimes, but removal is usually the better job. Paint over vinyl paper tends to lift at the seams, and water-based paint can loosen old paste. In prewar units, paper stripped carelessly can pull the face off the plaster, so we test a small area first and skim any damaged sections before priming."
     }
   ],
   "related": [

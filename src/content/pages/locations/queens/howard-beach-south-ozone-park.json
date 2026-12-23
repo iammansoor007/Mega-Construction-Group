@@ -1,6 +1,6 @@
 {
   "path": "/locations/queens/howard-beach-south-ozone-park",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "queens",
   "parent": {
     "name": "Queens",
@@ -67,6 +67,14 @@
       "h2": "Building for the next flood",
       "paragraphs": [
         "Flood-zone houses that undergo major renovation may have to meet flood-resistant construction standards for the whole building. Your architect or engineer decides whether a project crosses that threshold. Even below it, there are sensible choices: keeping mechanical equipment up off the basement floor, installing a backwater valve on the sewer line through a licensed plumber, using materials below the old water line that can be hosed down and dried, and leaving room in the plan for flood vents where required."
+      ]
+    },
+    {
+      "h2": "Front steps and railings near Jamaica Bay",
+      "paragraphs": [
+        "Concrete front steps with iron railings are standard on houses in Howard Beach, Hamilton Beach, Lindenwood and much of South Ozone Park. Near the bay they take more abuse than inland: salt in the air, salt from winter sidewalks, and in the lower streets, flood water that sat on them during Sandy.",
+        "The weak point is where the railing posts go into the concrete. Water collects around the base of the post, rusts it, and the rust swells and cracks the step from inside. You see a crack running out from the post or a chunk of concrete broken off the edge. Steps also pull away from the house wall as the ground under them settles, which on soft fill near the water is common.",
+        "Fixing a cracked step without dealing with the post only buys a season or two. The repair cuts out the damaged concrete, cleans or replaces the post base, sets it in a non-shrink grout sloped to shed water, and rebuilds the step edge. Railings get wire-brushed to sound metal and repainted with a rust-inhibiting primer. Where the whole set of steps has dropped or separated, replacing it on a proper footing is usually the better call."
       ]
     },
     {

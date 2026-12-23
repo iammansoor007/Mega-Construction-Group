@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/pavers-patios-bronx",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "bronx",
   "parent": {
     "name": "Masonry",
@@ -79,6 +79,15 @@
       ]
     },
     {
+      "h2": "Fixing a sunken or heaved paver patio in the Bronx",
+      "paragraphs": [
+        "Most paver problems we see on Bronx patios and walks in Throgs Neck, Pelham Bay and Morris Park come down to what is underneath. Before choosing between repair and replacement, find out why the surface moved.",
+        "A dip in one spot, often under a downspout or where the patio meets the house, usually means water washed out the bedding sand or the base was never compacted there. Those areas can be lifted, the base rebuilt and compacted, and the same pavers relaid. A wavy surface across the whole patio points to a thin or uncompacted base. Spot fixes rarely last on that kind of job; the patio needs taking up and rebuilding on a proper gravel base.",
+        "Pavers lifted near a tree are being pushed by roots. Cutting large roots can harm or kill the tree, so the fix may be rerouting the edge of the patio away from the trunk or bridging the root zone. Pavers that have spread apart and rows that drift outward mean the edge restraint failed or was never installed.",
+        "If the pavers themselves are sound, reusing them keeps the repair cheaper and the color consistent."
+      ]
+    },
+    {
       "h2": "Paver Patios in other boroughs",
       "links": [
         {
@@ -128,6 +137,10 @@
     {
       "question": "Will a paver driveway extend over the sidewalk?",
       "answer": "No. Paving ends at your lot line, and the public walk and apron remain concrete."
+    },
+    {
+      "question": "Can a single cracked paver be replaced?",
+      "answer": "Yes. One of the advantages of pavers is that a cracked or stained unit can be pried out, the bedding sand leveled, and a new one set in place. Keep a few spare pavers from the original job, since colors change between production runs."
     }
   ],
   "related": [

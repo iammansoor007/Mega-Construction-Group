@@ -1,6 +1,6 @@
 {
   "path": "/services/violations/local-law-11-manhattan",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "manhattan",
   "parent": {
     "name": "Violations",
@@ -81,6 +81,14 @@
       "h2": "Access equipment",
       "paragraphs": [
         "How we reach a condition drives cost as much as the repair itself. Low-rise elevations can be done from pipe scaffold. Tall street facades usually call for a suspended scaffold or a mast climber, and rear courtyards sometimes need a hanging rig from the roof with outrigger beams. Each setup has its own permits, its own engineered drawings in some cases, and its own neighbor issues when a rig sits over an adjoining roof. We pick the access method per elevation, price it as a separate line, and coordinate neighbor access agreements through the owner's team when we need to land equipment next door."
+      ]
+    },
+    {
+      "h2": "Curtain walls and sealant joints on Midtown and Downtown towers",
+      "paragraphs": [
+        "Not every Manhattan facade is brick and terra cotta. Office and residential towers from the postwar decades onward often have metal-and-glass curtain walls, precast concrete panels or stone cladding hung on steel. These walls depend on sealant joints, gaskets and anchors, and a Manhattan Local Law 11 report on such a building tends to focus there.",
+        "Sealant dries out, loses adhesion and splits under sun and the constant expansion and contraction of large panels. Open joints let water reach the anchors and the back of the panel. Replacement means cutting out the old sealant completely, cleaning and priming both sides of the joint, setting new backer rod at the right depth and tooling fresh sealant. Older sealants on some buildings can contain PCBs, so testing before removal is worth asking about.",
+        "Precast and stone panels get checked for cracks near their anchors and for movement. Where an anchor has corroded, the panel may need temporary support while the connection is replaced. Much of this work is done from swing stages, and because each drop covers a single vertical strip, scheduling the drops in sequence keeps the time any one tenant's windows are blocked short."
       ]
     },
     {

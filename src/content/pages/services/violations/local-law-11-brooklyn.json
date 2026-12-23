@@ -1,6 +1,6 @@
 {
   "path": "/services/violations/local-law-11-brooklyn",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "brooklyn",
   "parent": {
     "name": "Violations",
@@ -83,6 +83,14 @@
       "h2": "Access and neighbors",
       "paragraphs": [
         "Brooklyn FISP buildings often sit tight against lower neighbors, so a rig or scaffold may need to land on or hang over someone else's roof. That calls for an access agreement, protection of the neighbor's roof and sometimes a license from the neighbor before DOB issues permits. Early contact with adjoining owners saves weeks. On wide avenues, a pipe scaffold may be more practical than swing stages; on deep rear courtyards, a hanging rig from the roof is usually the answer."
+      ]
+    },
+    {
+      "h2": "Salt air on Shore Road, Brighton Beach and Coney Island facades",
+      "paragraphs": [
+        "Brooklyn's oceanfront apartment buildings age differently from those inland. Along Shore Road in Bay Ridge, the boardwalk blocks of Brighton Beach and the towers of Coney Island, wind carries salt onto every facade that faces the water. Salt speeds up rust on steel lintels, balcony railings, shelf angles and window anchors, and it draws moisture into brick and concrete.",
+        "On these buildings a Brooklyn Local Law 11 report often lists balcony slab edges with exposed, rusted rebar, railing posts that have cracked the concrete they sit in, and painted steel that has started to bubble. Patching concrete without cleaning and coating the steel behind it does not last near the ocean. We cut back to sound concrete, clean or replace the reinforcing, apply a corrosion-inhibiting coat and rebuild with a repair mortar suited to exterior exposure.",
+        "Coatings also matter more by the water. Railings get stripped to bare metal at the base, where rust starts, rather than painted over. Ask your QEWI whether the water-facing elevations should be checked between cycles, since conditions there move faster."
       ]
     },
     {

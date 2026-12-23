@@ -1,6 +1,6 @@
 {
   "path": "/services/roofing-services/roofing-manhattan",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "manhattan",
   "parent": {
     "name": "Roofing",
@@ -85,6 +85,31 @@
       ]
     },
     {
+      "h2": "Which flat roof membrane suits a Manhattan building?",
+      "list": [
+        {
+          "label": "Modified bitumen:",
+          "text": "two-ply SBS or APP sheets, either torch-applied by a certified worker or cold-adhered and self-adhered where torching is not allowed or not wise. Familiar to most roofers and forgiving around old, irregular details."
+        },
+        {
+          "label": "EPDM:",
+          "text": "a rubber sheet with few seams, good on large open roofs, but the seams and flashings need careful work around dunnage and fan curbs."
+        },
+        {
+          "label": "TPO and PVC:",
+          "text": "heat-welded thermoplastic sheets with a white reflective surface. PVC handles grease from restaurant exhaust better than TPO."
+        },
+        {
+          "label": "Fluid-applied systems:",
+          "text": "liquid membranes reinforced with fabric, useful around crowded mechanical areas and under terrace pavers where sheet goods are hard to detail."
+        }
+      ],
+      "paragraphs": [
+        "Most Manhattan roofs end up with one of these four systems, and the right one depends on what sits on top and how the roof is used. Choosing a flat roof replacement material in Manhattan is less about brand than about detailing around everything that pierces the roof: dunnage legs, tank supports, fan curbs, conduit and terrace doors.",
+        "New York City's building code generally requires a reflective surface on most low-slope roof replacements, so a black membrane usually gets a white cap sheet or coating. Check current DOB rules before choosing a finish, and ask whether the insulation will be brought up to the energy code at the same time."
+      ]
+    },
+    {
       "h2": "Roofing Contractor in other boroughs",
       "links": [
         {
@@ -138,6 +163,10 @@
     {
       "question": "Can my townhouse roof deck stay in place during a reroof?",
       "answer": "Rarely. Decking fastened through the membrane has to come off; decks on pedestals can be lifted in sections and set back once the new roof is down."
+    },
+    {
+      "question": "Does a new flat roof in Manhattan have to be white?",
+      "answer": "Generally yes. The city's code calls for a reflective, cool roof surface on most low-slope roof replacements, with limited exceptions such as areas covered by green roofs, solar or terraces. A white membrane or a reflective coating over a dark one usually meets it. Confirm current DOB requirements for your building."
     }
   ],
   "related": [

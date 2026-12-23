@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/pavers-patios-brooklyn",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "brooklyn",
   "parent": {
     "name": "Masonry",
@@ -83,6 +83,14 @@
       ]
     },
     {
+      "h2": "Can you put pavers on a rear extension or cellar roof in Brooklyn?",
+      "paragraphs": [
+        "Yes, but it is a roof first and a patio second. Plenty of Brooklyn rowhouses in Park Slope, Bed-Stuy and Greenpoint have a one-story rear extension or a cellar that projects under the yard, and owners want to use the top as a terrace off the parlor floor. A paver patio in Brooklyn built over a roof cannot be set on gravel the way a yard patio is.",
+        "The structure has to carry the weight of the pavers, the people and any planters, so an engineer or architect should check it. The membrane underneath must be in good shape and protected, because finding a leak later means lifting the whole surface. The usual build is a waterproofing membrane, a protection board or drainage mat, then pavers on adjustable plastic pedestals that hold them level while water runs off below. Pedestals keep the pavers off the membrane and make it easy to lift a section to reach a drain.",
+        "A rooftop terrace in New York City generally needs a DOB filing, and guard rails at the edges have to meet code height. In a historic district, anything visible from the street also goes to LPC."
+      ]
+    },
+    {
       "h2": "Paver Patios in other boroughs",
       "links": [
         {
@@ -132,6 +140,10 @@
     {
       "question": "How long does a backyard patio take?",
       "answer": "Small yards take a few days, longer when every material passes through the house."
+    },
+    {
+      "question": "What are paver pedestals?",
+      "answer": "Adjustable plastic supports that sit under the corners of large pavers on a roof or terrace. They hold the pavers level over a sloped membrane, leave a gap for water to drain underneath, and let you lift a paver to reach a drain or check the membrane."
     }
   ],
   "related": [

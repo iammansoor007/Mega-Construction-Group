@@ -1,6 +1,6 @@
 {
   "path": "/services/painting/painting-staten-island",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "staten-island",
   "parent": {
     "name": "Painting",
@@ -85,6 +85,13 @@
       ]
     },
     {
+      "h2": "Repainting a newer Staten Island house: what builder paint leaves behind",
+      "paragraphs": [
+        "Many houses in Tottenville, Charleston, Eltingville and Great Kills were built in the past few decades with the same interior finish: one coat of flat builder-grade paint over primer on new drywall. It looks fine on the day of closing, then shows every hand print and will not survive scrubbing. Owners who hire a painting contractor on Staten Island for these houses are usually upgrading that first finish, not fixing failed paint.",
+        "The prep is different from an older house. Nail and screw pops in the drywall get reset and spotted. Corner bead that has cracked at the stair or the high foyer gets re-taped. Walls are washed where the flat paint has been touched, then finished in eggshell or matte enamel that can be wiped. Garage-entry doors, the stair stringer and the baseboards in a hallway take the most wear, so those usually move up to a satin or semi-gloss enamel at the same time."
+      ]
+    },
+    {
       "h2": "Painting Contractor in other boroughs",
       "links": [
         {
@@ -134,6 +141,10 @@
     {
       "question": "Can you paint my high foyer ceiling?",
       "answer": "Yes, with staging or tall ladders, and with the floor and stair protected."
+    },
+    {
+      "question": "Why do cracks open where my walls meet the ceiling every winter?",
+      "answer": "In many newer houses this is truss uplift: roof trusses bow slightly upward in cold, dry weather and pull the ceiling away from interior walls, then settle back in summer. Re-taping the corner rarely holds. A flexible caulk joint or a small crown molding fastened only to the ceiling hides the movement."
     }
   ],
   "related": [

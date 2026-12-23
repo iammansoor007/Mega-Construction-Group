@@ -1,6 +1,6 @@
 {
   "path": "/services/roofing-services/roofing-bronx",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "bronx",
   "parent": {
     "name": "Roofing",
@@ -79,6 +79,33 @@
       ]
     },
     {
+      "h2": "How often should a Bronx apartment building roof be checked?",
+      "list": [
+        {
+          "text": "Drains and strainers clear, and water not standing more than a day after rain."
+        },
+        {
+          "text": "Base flashing at parapets and bulkheads tight, with no splits at the corners."
+        },
+        {
+          "text": "Coping stones and their joints intact, with no open gaps letting water into the parapet core."
+        },
+        {
+          "text": "Pitch pockets and boots around vent stacks, fan curbs and gas lines sealed."
+        },
+        {
+          "text": "Brackets for satellite dishes, window AC supports and antenna mounts not screwed straight through the membrane."
+        },
+        {
+          "text": "Bulkhead door closing fully, with its threshold flashed and the sweep in place."
+        }
+      ],
+      "paragraphs": [
+        "Twice a year is a sensible minimum for a walk-up or elevator building roof in the Bronx: once in late fall after the leaves drop from the trees along the Concourse and around Van Cortlandt and Pelham Bay parks, and once in spring after the freeze-thaw season. A super can check most of the list above; anything torn, blistered or loose calls for a roofer.",
+        "Writing down the date and a few photos each visit gives an owner a record that helps when HPD inspects after a leak complaint, and it shows a roofer how fast a problem is moving."
+      ]
+    },
+    {
       "h2": "Roofing Contractor in other boroughs",
       "links": [
         {
@@ -136,6 +163,10 @@
     {
       "question": "Do you give separate prices for the setback roofs?",
       "answer": "Always. Each level is listed on its own line so the owner can phase the work over more than one season if the budget calls for it."
+    },
+    {
+      "question": "Can a satellite dish cause a roof leak?",
+      "answer": "Yes. Installers often bolt the mount straight through the membrane and dab sealant on top, which cracks within a season or two. The fix is a weighted, non-penetrating mount or a properly flashed curb, and patching every old screw hole in the roof."
     }
   ],
   "related": [

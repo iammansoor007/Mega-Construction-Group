@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/masonry-staten-island",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "staten-island",
   "parent": {
     "name": "Masonry",
@@ -86,6 +86,15 @@
       ]
     },
     {
+      "h2": "Brick porch columns and piers on Staten Island houses",
+      "paragraphs": [
+        "Colonials and high ranches in Eltingville, Bulls Head and Westerleigh often have a front porch roof held up by brick columns, or brick piers at the corners of a raised porch slab. Those columns crack in a few repeating ways, and each has a different repair.",
+        "A vertical crack running up the middle of a column usually means there is a steel pipe or post inside it that has rusted and swollen. Rust takes up more space than the steel it came from, and it splits the brick from the inside. The fix is to take the column down, replace or clean and coat the steel, and rebuild the brick around it with room for the post.",
+        "A column that leans or has dropped often sits on a footing that is too shallow. Frost reaches deeper than many of the original porch footings, so the ground heaves the column each winter. That needs a new footing below the frost line before the brick goes back.",
+        "Cracks at the top, where the column meets the porch beam, usually come from water running down off a roof with no gutter. Cap the column, flash the beam, and add a gutter before repointing."
+      ]
+    },
+    {
       "h2": "Masonry Contractor in other boroughs",
       "links": [
         {
@@ -139,6 +148,10 @@
     {
       "question": "Do you need a permit for a garden wall?",
       "answer": "Low garden walls generally do not, while retaining walls of greater height or ones near the street can. We check the specific wall before starting."
+    },
+    {
+      "question": "Why is the brick column on my porch cracking straight up the middle?",
+      "answer": "Most often a steel post inside the column has rusted. The rust expands and splits the brick. Patching the crack will not hold. The column needs to come apart so the steel can be replaced or treated, then the brick is relaid around it."
     }
   ],
   "related": [

@@ -1,6 +1,6 @@
 {
   "path": "/services/sidewalk/sidewalk-queens",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "queens",
   "parent": {
     "name": "Sidewalk",
@@ -78,6 +78,13 @@
       ]
     },
     {
+      "h2": "Concrete, pavers or brick in front of a Queens house?",
+      "paragraphs": [
+        "Most sidewalk contractors in Queens pour standard gray concrete because that is what DOT specifications call for on residential blocks. Owners in Douglaston, Sunnyside Gardens or Forest Hills sometimes ask about brick, bluestone or pavers to match a front walk or garden. Those materials are possible in some places, especially in historic districts where they were original, but they generally need specific approval and have their own installation standards. Ask before ordering material.",
+        "Concrete is the easiest to inspect, repair and match later. A broom finish across the walk gives traction in rain and ice. Control joints cut or tooled at regular spacing let the slab crack where it is supposed to. If you want something more than plain gray, the better place for it is your own front walk and driveway, on private property, where you can use pavers or stamped concrete without involving DOT at all."
+      ]
+    },
+    {
       "h2": "Sidewalk Contractor in other boroughs",
       "links": [
         {
@@ -127,6 +134,10 @@
     {
       "question": "Will the new concrete match the driveway?",
       "answer": "Sidewalk concrete is standard gray. Your private driveway can be a different material, but the public walk stays gray concrete."
+    },
+    {
+      "question": "Can I stamp or color the public sidewalk in front of my house?",
+      "answer": "Usually not without approval. The public sidewalk is generally expected to be standard concrete with a non-slip broom finish, and decorative finishes need DOT sign-off. Coloring or stamping your private front walk and driveway apron behind the property line is a different matter and is your choice."
     }
   ],
   "related": [

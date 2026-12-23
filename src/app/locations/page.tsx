@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { locationsData } from "@/data/locationsData";
 import { MapPin, ArrowRight } from "lucide-react";
 import { business } from "@/config/business";
+import BoroughGuide from "./_components/BoroughGuide";
 
 export const metadata: Metadata = {
   title: {
@@ -139,6 +140,8 @@ export default function LocationsIndexPage() {
               );
             })}
           </div>
+
+          <BoroughGuide />
 
           {/* Service Area Statement */}
           <div className="p-8 sm:p-10 rounded-3xl bg-gray-950 text-white flex flex-col md:flex-row items-center justify-between gap-8">

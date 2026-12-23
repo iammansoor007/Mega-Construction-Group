@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/brownstone-restoration-brooklyn",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "brooklyn",
   "parent": {
     "name": "Masonry",
@@ -79,6 +79,33 @@
       ]
     },
     {
+      "h2": "Buying a brownstone in Brooklyn: what to check on the front before you close",
+      "list": [
+        {
+          "text": "Stand at an angle to the front and look for faces that bulge or peel in sheets, especially at window sills, lintels and the stoop."
+        },
+        {
+          "text": "Ask whether the facade has been refaced and when. Old patches that have turned pink, gray or chalky will need redoing."
+        },
+        {
+          "text": "Look at the stoop treads and the cheek walls for cracks, missing pieces and loose iron railings set in the stone."
+        },
+        {
+          "text": "Check whether the brownstone is painted. Paint can hide failed stone and may need to come off."
+        },
+        {
+          "text": "Look at the cornice and the top of the wall for stains running down the front, a sign water is getting behind the stone."
+        },
+        {
+          "text": "Find out if the house is in a historic district, which means LPC review for most facade work."
+        }
+      ],
+      "paragraphs": [
+        "A standard home inspection looks at the facade from the sidewalk and notes \"some deterioration.\" Before buying in Park Slope, Bed-Stuy, Clinton Hill or Crown Heights, it pays to walk through the checks above yourself, because brownstone restoration in Brooklyn can be a large cost that is easy to miss on a sunny viewing day.",
+        "A mason who walks the front with you, sounding the stone with a mallet, can give you a rough scope to factor into the price before you sign."
+      ]
+    },
+    {
       "h2": "Brownstone Restoration in other boroughs",
       "links": [
         {
@@ -120,6 +147,10 @@
     {
       "question": "How long does refacing a typical front take?",
       "answer": "Usually several weeks to a few months, depending on size, the amount of carving and the weather. Cold-weather work needs heat and enclosure."
+    },
+    {
+      "question": "Will a home inspector catch brownstone problems?",
+      "answer": "Only the obvious ones. Most inspectors view the front from the street and do not sound the stone for hollow spots or check old patches. For a brownstone purchase, have a mason or restoration contractor look at the front, stoop and cornice before closing."
     }
   ],
   "related": [

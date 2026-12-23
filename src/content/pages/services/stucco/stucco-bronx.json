@@ -1,6 +1,6 @@
 {
   "path": "/services/stucco/stucco-bronx",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "bronx",
   "parent": {
     "name": "Stucco",
@@ -85,6 +85,13 @@
       ]
     },
     {
+      "h2": "Fire escape brackets, signs and dish mounts drilled through Bronx stucco",
+      "paragraphs": [
+        "Every bolt through a stucco wall is a hole for water. On Bronx apartment buildings and mixed-use buildings along Fordham Road, Westchester Avenue and Arthur Avenue, the stucco is pierced by fire escape brackets, old sign mounts, satellite dish brackets, cable lines and abandoned awning hardware. Water follows the bolt in, rusts it, and the rust swells and pops the stucco off around it in a ring.",
+        "When a stucco contractor in the Bronx repairs one of these walls, the penetrations are part of the scope. Unused brackets and anchors are removed and the holes filled solid. Anchors that stay, like fire escape connections, get the cracked stucco cut back, the steel cleaned of rust and primed, and the opening patched and sealed with a flexible sealant around the metal. Fire escape anchors that are badly corroded are a structural and safety question for an engineer, not something to stucco over."
+      ]
+    },
+    {
       "h2": "Stucco Contractor in other boroughs",
       "links": [
         {
@@ -142,6 +149,10 @@
     {
       "question": "How do I know if old paint on my stucco contains lead?",
       "answer": "Houses painted before 1978 often do. A certified renovator or lead inspector can test it before any scraping begins."
+    },
+    {
+      "question": "Should cracks in stucco be caulked?",
+      "answer": "Hairline cracks are better bridged by a breathable finish coat or elastomeric coating than caulked, because caulk shows on textured stucco. Cracks that keep moving, like where stucco meets a wood porch or window frame, need a proper sealant joint. Wide or growing cracks need the cause found first."
     }
   ],
   "related": [

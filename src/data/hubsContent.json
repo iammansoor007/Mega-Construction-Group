@@ -69,6 +69,50 @@
       {
         "question": "What preparation occurs before applying a new commercial roof membrane?",
         "answer": "Substrate preparation involves stripping all degraded gravel, loose coatings, and failed membranes down to the load-bearing deck. Any compromised plywood panels, timber planks, or concrete decking must be structurally repaired or replaced. The surface is thoroughly swept, dried, and checked for sharp fasteners before laying vapor barriers, mechanically fastening rigid insulation boards, and rolling out the new membrane across the roof."
+      },
+      {
+        "question": "How long does a roof last in New York City?",
+        "answer": "It depends on the system and upkeep. Architectural shingle roofs often last two decades or more, and well-installed single-ply and modified bitumen flat roofs commonly last a similar span. Clogged drains, ponding water, foot traffic and neglected flashing shorten that. Twice-yearly checks of drains and flashing are the cheapest way to get the full life out of a roof."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Which roofing service do you need? A quick guide for NYC property owners",
+        "list": [
+          {
+            "label": "Water is coming in now.",
+            "text": "Start with roof leak repair. The first job is finding the entry point and stopping it, then deciding whether the leak is a one-off defect or a sign the roof is at the end of its life."
+          },
+          {
+            "label": "The roof is old but dry.",
+            "text": "A roof inspection gives you a written condition report, so you can plan repairs, a coating, or a replacement on your timeline instead of during a storm."
+          },
+          {
+            "label": "The roof leaks in several places or keeps getting patched.",
+            "text": "Look at roof replacement. On flat roofs that usually means TPO, EPDM or modified bitumen over new tapered insulation; on pitched roofs, architectural shingles."
+          },
+          {
+            "label": "You are building new or adding a floor.",
+            "text": "Roof installation covers new assemblies built to the architect's drawings, including cool roof and sustainable roofing requirements."
+          },
+          {
+            "label": "You have a terrace, setback or crowded rooftop.",
+            "text": "Liquid-applied roof waterproofing is often the better fit for detailed areas that sheet membranes handle poorly."
+          }
+        ]
+      },
+      {
+        "h2": "Roofing across NYC's building types: brownstones, walk-ups and detached homes",
+        "paragraphs": [
+          "Most of the city's older housing has flat or nearly flat roofs hidden behind parapets: Brooklyn and Harlem brownstones, Bronx and Upper Manhattan walk-ups, and the attached two-family houses common across Queens. On these buildings, many leaks begin where the roof meets the masonry, at coping stones, parapet joints and through-wall flashing, so a roofer who also understands brick work saves you from chasing the same leak twice. Detached and semi-detached homes on Staten Island and in eastern Queens neighborhoods like Bayside and Douglaston usually have pitched shingle roofs, where valleys, step flashing, chimneys and attic ventilation drive most problems.",
+          "Permits depend on the scope. A full tear-off and replacement often needs a DOB permit, while like-for-like repairs usually do not; torch-applied roofing requires an FDNY Certificate of Fitness holder on site. In landmarked historic districts, roofing changes visible from the street may need Landmarks Preservation Commission approval. Check current rules for your building before signing a contract."
+        ]
+      },
+      {
+        "h2": "Best time of year to repair or replace a roof in New York City",
+        "paragraphs": [
+          "Late spring through early autumn gives the widest range of materials and the most reliable cure times for adhesives and coatings. Autumn is the busiest season because owners want leaks fixed before winter, so booking an inspection in late summer helps. Winter roofing is possible with heat-welded membranes and mechanically fastened systems, but liquid products and shingle seal strips have temperature limits, and short days slow everything down. Emergency repairs happen whenever they are needed; planned replacements are best scheduled away from the depth of winter."
+        ]
       }
     ]
   },
@@ -397,6 +441,49 @@
       {
         "question": "What is the process for dismissing a municipal sidewalk violation notice?",
         "answer": "Resolving a municipal sidewalk violation involves pulling required street work permits, saw-cutting the designated broken flags, and grading the sub-base. Crews pour concrete to municipal specifications, tool the joints, and broom-finish the surface. Once curing is complete, a formal inspection request and documentation package are filed with the agency to inspect the site and issue an official dismissal of the notice."
+      },
+      {
+        "question": "When is the best time to pour concrete in NYC?",
+        "answer": "Spring and early autumn are ideal: moderate temperatures help concrete cure evenly. Summer pours need shade, early starts and moist curing to prevent fast drying and cracking. Winter pours are possible with heated mixes and insulated blankets, but new concrete must not freeze in its first days, and salt should be avoided during the first winter."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Who is responsible for sidewalk and driveway concrete in NYC?",
+        "paragraphs": [
+          "In New York City, the owner of the property next to a sidewalk is generally responsible for keeping it in good repair, including the flags in front of the building and the driveway crossing. The Department of Transportation inspects sidewalks and can issue a violation when it finds defects like raised or broken flags, wide cracks or trip hazards. Owners can repair the condition themselves with a licensed contractor under a DOT permit, or the city may eventually do the work and bill the owner. Concrete on your own lot, such as a backyard patio, walkway or private section of a driveway, is outside DOT's sidewalk rules, though structural work like foundations and retaining walls can involve DOB."
+        ]
+      },
+      {
+        "h2": "Choosing the right concrete service for your property",
+        "list": [
+          {
+            "label": "A few cracked or raised flags.",
+            "text": "Sidewalk repair replaces just the damaged flags, matched to the surrounding grade and joint pattern."
+          },
+          {
+            "label": "Most of the sidewalk is broken or sunk.",
+            "text": "Sidewalk replacement removes the full frontage and rebuilds it on a new compacted base, which avoids uneven old and new sections."
+          },
+          {
+            "label": "You received a DOT or DOB notice.",
+            "text": "Violation removal covers the repair plus the permits and paperwork needed to have the violation dismissed, not just the concrete."
+          },
+          {
+            "label": "Cracks in the basement or a settling stoop.",
+            "text": "Foundation work starts with finding out whether movement has stopped; some cracks need sealing, others need an engineer."
+          },
+          {
+            "label": "Driveway, patio or yard slab.",
+            "text": "Driveway replacement and backyard concrete are private-lot work where slope, drainage and base preparation matter most."
+          }
+        ]
+      },
+      {
+        "h2": "How NYC weather and street trees damage concrete",
+        "paragraphs": [
+          "Concrete in the city takes a beating from three sources. Freeze-thaw cycles push water into small cracks, freeze it, and widen them each winter. De-icing salt causes surface scaling, where the top layer flakes away, especially on concrete that was over-troweled or poured without air entrainment. Street trees, common on blocks across Brooklyn, Queens and the Bronx, lift flags as their roots grow. Work that affects a street tree, including root pruning, generally needs a permit from NYC Parks, so a contractor should plan around the tree rather than cutting roots without approval. Good base compaction, proper joints and sealing every few years address the first two; the third needs coordination."
+        ]
       }
     ]
   },
@@ -446,6 +533,58 @@
       {
         "question": "How are plumbing and electrical upgrades handled during full interior renovations?",
         "answer": "Full interior renovations provide direct access to exposed wall framing, allowing legacy galvanized supply pipes to be replaced with copper or cross-linked polyethylene, and cast-iron waste lines to be evaluated. Electrical work involves running dedicated home-run circuits, installing sub-panels, updating outlets to ground-fault protection, and wiring energy-efficient architectural lighting systems across all living spaces for modern convenience, operational reliability, and long-term household safety."
+      },
+      {
+        "question": "How long does a co-op board take to approve a renovation in NYC?",
+        "answer": "It varies by building, but several weeks is common, and longer for work involving plumbing, kitchens over another unit's bedroom, or structural changes. The clock usually starts only once the package is complete: plans, insurance certificates, the signed alteration agreement and the contractor's licenses. Missing paperwork is the most common cause of delay."
+      },
+      {
+        "question": "Can I live in my house during a renovation?",
+        "answer": "For a single room, usually yes, with dust walls and a clear path out. For a full-floor gut or work that shuts off the only kitchen or bathroom, most owners move out for at least part of the job. Also consider noise, the lead and asbestos work schedule, and whether gas or water will be off for days."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Planning a home renovation in NYC: house, co-op or condo",
+        "paragraphs": [
+          "The order of work for a home renovation in NYC depends more on the type of building than on the room. In a one- or two-family house in Queens, Staten Island or the Bronx, the owner deals with DOB directly through a registered architect or engineer when a permit is needed. In a co-op or condo, the board and managing agent come first: the alteration agreement, the architect's plans, the contractor's insurance certificates and often a review by the building's engineer all happen before any DOB filing. That approval process can take weeks, so do not book demolition until the building has signed off.",
+          "Brownstones and rowhouses in Brooklyn and Harlem sit in between. They are owned outright, but many are in historic districts where exterior changes, including window replacements, need LPC approval, and party walls are shared with neighbors whose cooperation matters for some structural work."
+        ]
+      },
+      {
+        "h2": "What turns up when the walls open in older NYC homes",
+        "list": [
+          {
+            "text": "Knob-and-tube or cloth-insulated wiring, and ungrounded two-wire circuits, in pre-war buildings."
+          },
+          {
+            "text": "Galvanized steel supply pipe narrowed by rust, and cast-iron drains cracked at the joints."
+          },
+          {
+            "text": "Floor joists notched or cut by past plumbers, especially under bathrooms."
+          },
+          {
+            "text": "Layers of lead paint on trim and plaster in buildings built before 1978."
+          },
+          {
+            "text": "Old pipe insulation or floor tile that may contain asbestos and has to be tested before it is disturbed."
+          }
+        ],
+        "paragraphs": [
+          "Carry a contingency for these, and agree in writing how hidden conditions will be priced once they are found."
+        ]
+      },
+      {
+        "h2": "Do I need a permit to renovate my house or apartment in NYC?",
+        "paragraphs": [
+          "Painting, new flooring and replacing cabinets in the same layout usually do not need DOB permits. Moving or adding plumbing fixtures, new electrical circuits, removing walls, changing exits and gas work generally do, and have to be filed by a licensed design professional, with licensed plumbers and electricians doing that part of the work. Many renovations also need an asbestos investigation before permits are issued. Unpermitted work tends to surface later as violations when the property is sold or refinanced."
+        ]
+      },
+      {
+        "h2": "How to compare home renovation bids",
+        "paragraphs": [
+          "Compare bids against the same drawings and finish schedule; otherwise you are comparing guesses. Check that each includes demolition and debris removal, protection of common areas, permit and filing fees, who supplies fixtures, and the allowance amounts for tile, lighting and hardware. An unrealistically low allowance makes a bid look cheaper than it really is. For residential work, confirm the contractor holds a Home Improvement Contractor license from the city's Department of Consumer and Worker Protection."
+        ]
       }
     ]
   },
@@ -476,7 +615,7 @@
         "id": "californian-stucco",
         "title": "Californian Stucco",
         "href": "/services/stucco/californian-stucco",
-        "description": "Smooth and lightly troweled architectural stucco finishes offering a modern, clean aesthetic for exterior building facades."
+        "description": "Hand-applied, heavily textured stucco finish for house exteriors, laid over a properly cured base coat."
       },
       {
         "id": "eifs-systems",
@@ -501,6 +640,73 @@
       {
         "question": "How are custom colors and textured finishes maintained during stucco repairs?",
         "answer": "Repair technicians take physical wall samples to analyze aggregate size, base binder type, and existing pigment tones. Acrylic polymer finish coats are custom formulated to replicate the existing color and texture, whether sand float, dash, heavy lace, or smooth troweled finish, allowing patched sections to integrate with surrounding wall surfaces cleanly across the entire facade plane without obvious demarcation lines."
+      },
+      {
+        "question": "How long does stucco last in New York City?",
+        "answer": "Well-installed three-coat cement stucco can last many decades here, but its life depends more on the details around it than on the plaster itself. Walls with working weep screeds, flashed sills and sealed parapet caps age slowly. Walls where water gets behind the coat can fail within a few winters, however good the mix was."
+      },
+      {
+        "question": "Can stucco be applied over brick in NYC?",
+        "answer": "Yes. Clean, sound, unpainted brick can take stucco with a bonding agent or dash coat; painted, crumbling or salt-stained brick needs metal lath fastened through to solid masonry. Before covering brick, consider whether trapped moisture could become a problem, and in a landmarked district get LPC approval first, since covering brick changes the facade."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Where stucco shows up on NYC buildings, and why it fails",
+        "paragraphs": [
+          "Most stucco in the five boroughs is not on new construction. It covers the side and rear walls of attached houses in Queens and Brooklyn, the parged foundations of detached Staten Island homes, the ground-floor fronts of Bronx two-families that were refaced decades ago, and the EIFS skins on newer low-rise commercial buildings. Each of those substrates behaves differently, so a stucco contractor in NYC has to start with two questions: what is the stucco attached to, and how does water leave the wall?",
+          "Freeze-thaw is the main enemy. Water gets in at a hairline crack, a window sill without a drip edge, or a parapet cap with open joints. In winter it freezes, expands and pushes the coat off the lath or masonry. By spring the area sounds hollow when tapped, and eventually a section lets go. Road salt splashed onto the bottom few feet of street-facing walls speeds up the damage and rusts any lath or corner bead that is not galvanized or stainless."
+        ]
+      },
+      {
+        "h2": "Which stucco system fits your building?",
+        "list": [
+          {
+            "label": "Three-coat Portland cement stucco:",
+            "text": "hard and non-combustible, suited to masonry and to framed walls with proper lath. The usual choice when repairs have to match older walls."
+          },
+          {
+            "label": "EIFS:",
+            "text": "foam insulation board with a reinforced base coat and acrylic finish. Adds insulation and weighs less, but is softer against impact and depends on careful flashing. On taller buildings, fire-test requirements for foam in exterior walls apply."
+          },
+          {
+            "label": "Heavy-texture California finish:",
+            "text": "the same cement base as three-coat, with a hand-troweled top coat chosen for its look."
+          },
+          {
+            "label": "Parging:",
+            "text": "a thin cement coat over foundation block or brick. It is not a full stucco system and should not be relied on as waterproofing."
+          }
+        ]
+      },
+      {
+        "h2": "Do I need a permit for stucco work in NYC?",
+        "paragraphs": [
+          "Patching and recoating a small area on a one- or two-family house is often ordinary repair, but recladding a whole facade, adding EIFS, or work that needs a pipe scaffold or sidewalk shed over the public sidewalk generally needs DOB filings. Buildings taller than six stories fall under the Facade Inspection and Safety Program (Local Law 11), so their stucco and EIFS are surveyed by a qualified exterior wall inspector on a set cycle, and unsafe conditions found there must be repaired under permit. In historic districts such as Park Slope, Fort Greene or Jackson Heights, changing facade material or color needs Landmarks Preservation Commission review first. Check current DOB and LPC rules for your address before agreeing a scope."
+        ]
+      },
+      {
+        "h2": "What to ask a stucco contractor before you hire one",
+        "list": [
+          {
+            "text": "How will you find the edges of the damage? Sounding with a hammer and cutting back to solid material is the norm."
+          },
+          {
+            "text": "What is behind the stucco, and will you replace rusted lath where you find it?"
+          },
+          {
+            "text": "Where are the weep screed, control joints and sill flashings, and are any missing?"
+          },
+          {
+            "text": "How will each coat be cured in the weather forecast for that week?"
+          },
+          {
+            "text": "Will the finish be integrally colored, painted or acrylic, and how will patches be matched?"
+          },
+          {
+            "text": "Who files any permits, and who supplies sidewalk protection if it is needed?"
+          }
+        ]
       }
     ]
   },
@@ -550,6 +756,93 @@
       {
         "question": "How are quality control and trade coordination managed on custom residential builds?",
         "answer": "Project managers maintain daily jobsite supervision and digital schedule tracking across all sub-trades, from excavation and concrete forming through electrical, plumbing, framing, and finish millwork. Milestone inspections are coordinated with structural engineers and municipal inspectors at critical stages before enclosing wall cavities, pouring concrete, or installing finishes throughout the residential structure to maintain complete quality assurance and structural code compliance."
+      },
+      {
+        "question": "How long does it take to build a custom home in NYC?",
+        "answer": "The approval phase alone, from survey and design through DOB, DEP and DOT sign-offs, often takes many months before ground is broken, and longer on lots with special district reviews. Construction then depends on size, foundation conditions and weather. Ask any builder for a schedule broken into design, approvals and construction rather than one total figure."
+      },
+      {
+        "question": "Do I need an architect to build a house in NYC?",
+        "answer": "Yes. New-building plans must be prepared, signed and filed with DOB by a registered architect or licensed professional engineer. In a design-build arrangement, the architect works within the builder's team, but the licensed professional still signs the drawings and is responsible for the design meeting code."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Building a custom home in NYC: where it is actually possible",
+        "paragraphs": [
+          "New single-family houses go up mostly where lots are large enough and zoning allows detached homes: much of Staten Island, northeast Queens neighborhoods such as Douglaston, Bayside and Whitestone, the Riverdale area of the Bronx, and southern Brooklyn areas like Manhattan Beach and Marine Park. Many projects are teardowns that replace an older house on an existing lot. Zoning sets height, yards, floor area and parking, so the first question for any custom home builder in NYC is what the lot's zoning district allows, not what the house will look like.",
+          "Parts of Staten Island carry extra layers, such as the Special Natural Area District on steep, wooded sites like Todt Hill, and the borough's lower-density growth rules that affect parking and yards. On those lots, expect review of tree removal, grading and slopes."
+        ]
+      },
+      {
+        "h2": "Teardown or gut renovation: how to decide",
+        "list": [
+          {
+            "label": "Foundation:",
+            "text": "a cracked, undersized or settling foundation pushes toward rebuilding."
+          },
+          {
+            "label": "Zoning:",
+            "text": "an older house may be bigger than current zoning would allow. Demolishing it can mean losing that extra floor area, while renovating can keep it. Have an architect confirm before deciding."
+          },
+          {
+            "label": "Layout:",
+            "text": "if nearly every wall moves and ceilings are low, new construction may cost about the same and leave fewer compromises."
+          },
+          {
+            "label": "Flood zone:",
+            "text": "in mapped flood areas, a new house or a substantial renovation can trigger elevation and flood-resistant construction requirements."
+          }
+        ]
+      },
+      {
+        "h2": "Steps from empty lot to certificate of occupancy",
+        "list": [
+          {
+            "text": "Property survey and soil borings."
+          },
+          {
+            "text": "Zoning analysis and schematic design."
+          },
+          {
+            "text": "New-building plans filed with DOB by the architect or engineer, plus DEP approvals for sewer and water connections and DOT permits for curb cuts and sidewalk work."
+          },
+          {
+            "text": "Demolition permit if an existing house is coming down, with utilities disconnected first."
+          },
+          {
+            "text": "Foundation, framing and mechanical, electrical and plumbing rough-in, with inspections before the walls close."
+          },
+          {
+            "text": "Building envelope, interior finishes and site work."
+          },
+          {
+            "text": "Final inspections, agency sign-offs and the certificate of occupancy."
+          }
+        ],
+        "paragraphs": [
+          "A new house cannot be legally occupied until the certificate of occupancy is issued, so allow time for sign-offs in any move-in date, lease or sale you are planning around."
+        ]
+      },
+      {
+        "h2": "Questions to ask a custom home builder before signing",
+        "list": [
+          {
+            "text": "Have you built new houses in this borough, and who on your team handles DOB and DEP filings?"
+          },
+          {
+            "text": "Is the contract fixed price, cost-plus, or cost-plus with a guaranteed maximum, and how are change orders priced?"
+          },
+          {
+            "text": "Which items are allowances, and are the allowance amounts realistic for the finishes we discussed?"
+          },
+          {
+            "text": "How will neighboring houses be protected during excavation, and who monitors adjoining structures?"
+          },
+          {
+            "text": "Who will be on site every day, and how will you report progress and problems?"
+          }
+        ]
       }
     ]
   },
@@ -599,6 +892,74 @@
       {
         "question": "What role does emergency stabilization play in municipal compliance and safety notices?",
         "answer": "When municipal building inspectors identify an unsafe structural condition, immediate emergency stabilization is required to mitigate active hazards. Documenting the emergency repairs, installing required sidewalk protection sheds, and submitting engineer inspection reports demonstrate corrective action, paving the way for permanent repair filings and violation dismissals with municipal agencies across the city without unnecessary project delays or municipal administrative penalty notices."
+      },
+      {
+        "question": "Who pays for emergency repairs ordered by DOB?",
+        "answer": "The property owner. If DOB orders an unsafe condition corrected and the owner does not act, the city can do the work through its own contractors and bill the owner, and unpaid charges can become a lien on the property. Acting quickly with your own contractor usually keeps costs and control in your hands."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "What to do first in a building emergency in NYC",
+        "list": [
+          {
+            "text": "Get people out and call 911 for fire, collapse, injuries or a gas smell. Gas odors can also be reported to your gas utility (Con Edison or National Grid, depending on the area), not to a contractor."
+          },
+          {
+            "text": "Keep everyone away from damaged walls, parapets and the sidewalk below loose masonry."
+          },
+          {
+            "text": "Shut off water at the main if a pipe has burst, and turn off power at the panel only if it is dry and safe to reach."
+          },
+          {
+            "text": "Photograph and video everything before cleanup, including serial numbers on damaged equipment."
+          },
+          {
+            "text": "Call your insurer to open a claim, and ask what they need before temporary repairs begin."
+          },
+          {
+            "text": "Then call an emergency contractor for make-safe work."
+          }
+        ]
+      },
+      {
+        "h2": "Make-safe work vs. permanent repair",
+        "paragraphs": [
+          "Emergency work has one goal: stop the damage from getting worse and remove hazards to people. That can mean taking down loose brick from a parapet, shoring a sagging lintel, tarping a roof, boarding openings or putting up a sidewalk shed. It does not mean rebuilding. Keep the two separate in your paperwork, because insurers generally expect owners to take reasonable steps against further damage and usually want to inspect before the permanent repair starts."
+        ]
+      },
+      {
+        "h2": "DOB, HPD and violations after a building emergency",
+        "paragraphs": [
+          "If DOB inspectors find an unsafe condition, they can issue a violation, an order to make the condition safe or, in serious cases, a vacate order for part or all of the building. HPD can also act in rental buildings. Stabilization done under DOB's emergency procedures still has to be followed by proper permits for the permanent repair, and the violation has to be corrected and certified before it clears. Keep every photo, invoice and engineer's letter from day one."
+        ]
+      },
+      {
+        "h2": "Common NYC emergencies by building type",
+        "list": [
+          {
+            "label": "Brownstones and rowhouses:",
+            "text": "parapet and cornice failures, rear walls bulging, and roof leaks at hatches and skylights."
+          },
+          {
+            "label": "Pre-war walk-ups and apartment buildings:",
+            "text": "burst risers, facade spalling, and corroded fire escapes and steel lintels."
+          },
+          {
+            "label": "Detached homes on Staten Island and in Queens:",
+            "text": "trees falling on roofs, basement flooding, and wind damage to siding and gutters."
+          },
+          {
+            "label": "Storefronts and mixed-use buildings:",
+            "text": "vehicle strikes, broken glazing and damaged roll-down gates."
+          }
+        ]
+      },
+      {
+        "h2": "Preparing a building for storms and freezing weather",
+        "paragraphs": [
+          "Many emergency calls in NYC follow the same few events: a nor'easter or summer thunderstorm, a deep freeze, or a heavy snow load. Most of the damage is preventable with routine checks in the fall. Clear roof drains, scuppers and gutters so water cannot pond. Check parapet caps and loose coping stones before winter winds. Insulate or drain pipes in unheated cellars, crawl spaces and exterior walls, and know where the main water shutoff is. Trim dead limbs hanging over the roof. On flat roofs, watch snow depth after a big storm, especially where drifts build against parapets and bulkheads."
+        ]
       }
     ]
   }

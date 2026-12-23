@@ -1,6 +1,6 @@
 {
   "path": "/services/painting/painting-bronx",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "bronx",
   "parent": {
     "name": "Painting",
@@ -85,6 +85,13 @@
       ]
     },
     {
+      "h2": "Painting over water stains and smoke damage in Bronx apartments",
+      "paragraphs": [
+        "Brown rings on a ceiling under a bathroom, or yellow film after a kitchen fire, are two of the most common reasons a Bronx landlord calls a painting contractor between leases. Latex paint alone does not cover either. Water stains bleed through within days, and smoke residue keeps its smell and stops new paint from bonding.",
+        "For water stains, the first question is whether the leak upstairs has been fixed and the plaster has dried out. Painting a ceiling that is still wet only hides the next HPD complaint. Once it is dry, loose material gets scraped, cracks get taped, and the stain gets a shellac-based or oil-based stain-blocking primer before the finish coat. For smoke and grease, walls and ceilings are washed with a degreasing cleaner first, then sealed with a primer rated for odor and smoke. Skipping the wash is why some fire-damaged units smell again after the first humid week."
+      ]
+    },
+    {
       "h2": "Painting Contractor in other boroughs",
       "links": [
         {
@@ -134,6 +141,10 @@
     {
       "question": "Will you tell us about problems you find?",
       "answer": "Yes. Leaks, loose plaster and damaged steel get written up in the closeout instead of painted over."
+    },
+    {
+      "question": "Can you paint the steel apartment entrance doors in our building?",
+      "answer": "Yes. Steel doors are degreased, scuff-sanded, and spot-primed with a rust-inhibiting primer wherever bare metal shows, then finished in a hard enamel that resists scuffs and cleaning. Fire-rated labels on the door edge and frame are masked and left unpainted, because a painted-over label can be cited at inspection."
     }
   ],
   "related": [

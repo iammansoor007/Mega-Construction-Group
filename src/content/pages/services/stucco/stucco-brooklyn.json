@@ -1,6 +1,6 @@
 {
   "path": "/services/stucco/stucco-brooklyn",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "brooklyn",
   "parent": {
     "name": "Stucco",
@@ -85,6 +85,13 @@
       ]
     },
     {
+      "h2": "Stucco or parging? What Brooklyn contractors mean by each",
+      "paragraphs": [
+        "The two words get mixed up on estimates. Stucco is a cement-based finish applied in two or three coats over lath or masonry to cover an entire wall, like the rear facade of a Sunset Park rowhouse or the side of a Gravesend frame house. Parging is a single thin coat of cement mortar troweled over a foundation or the exposed lower part of a wall, mostly to smooth rough block or stone and shed some water. Neither one is a waterproofing membrane on its own.",
+        "When a stucco contractor in Brooklyn quotes parging for a cellar wall or foundation, ask whether the surface will be cleaned to sound masonry first, whether a bonding agent goes on, and how the top edge is finished so water does not get behind it. When the quote says stucco, ask about the number of coats, whether lath is replaced, and the cure time between coats. Parging over flaking paint or soft brick falls off within a few winters."
+      ]
+    },
+    {
       "h2": "Stucco Contractor in other boroughs",
       "links": [
         {
@@ -142,6 +149,10 @@
     {
       "question": "Is there a best side of the house to start with?",
       "answer": "The wall in the worst shape, usually the one facing south or east, where driving rain hits hardest."
+    },
+    {
+      "question": "Can new stucco be applied over old stucco?",
+      "answer": "Only if the old coat is sound, tightly bonded and free of paint and coatings. We sound it with a hammer, cut out hollow sections, clean the surface, apply a bonding agent, then the new coats. Watch the added thickness at windows and door frames, where extra stucco can bury trim and flashing."
     }
   ],
   "related": [

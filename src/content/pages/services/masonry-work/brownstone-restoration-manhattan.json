@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/brownstone-restoration-manhattan",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "manhattan",
   "parent": {
     "name": "Masonry",
@@ -84,6 +84,14 @@
       ]
     },
     {
+      "h2": "Replacing windows in a Manhattan brownstone without damaging the stone surround",
+      "paragraphs": [
+        "Window replacement and brownstone restoration in Manhattan overlap more than most owners expect. The old wood sash on an Upper West Side or Harlem rowhouse sits in a frame set tight against stone sills and lintels, and pulling it out carelessly breaks the edges of the stone. Ask the window installer how the old frames come out. Cutting them into pieces from inside is slower but safer than prying against the stone.",
+        "With the frames out is the best time to repair the openings. Sills should slope away from the house; many have worn flat or even back toward the window, which sends water into the wall below. A cracked sill can be patched, pinned or replaced with new stone. The joint between the new frame and the masonry should be a backer rod and a sealant chosen for stone, not mortar packed hard against the frame, which cracks when the wood or metal moves.",
+        "On a landmarked block, LPC reviews replacement windows on the front, including material, profile and how many panes, so get that approval sorted before ordering. Coordinating the mason and the window installer on the same schedule avoids paying for the scaffold twice."
+      ]
+    },
+    {
       "h2": "Brownstone Restoration in other boroughs",
       "links": [
         {
@@ -125,6 +133,10 @@
     {
       "question": "Can the work be done with the house occupied?",
       "answer": "Yes. Facade work is outside, though windows near the scaffold are covered and the front door may be routed through the areaway on some days while the stoop is being repaired."
+    },
+    {
+      "question": "Should the gap between my window frame and the brownstone be caulked or mortared?",
+      "answer": "Caulked, with a backer rod and a sealant suited to stone. The frame and the stone move at different rates, and rigid mortar cracks and lets water in. Old mortar packed around frames is a common source of leaks into the wall below the sill."
     }
   ],
   "related": [

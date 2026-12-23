@@ -1,6 +1,6 @@
 {
   "path": "/services/sidewalk/sidewalk-manhattan",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "manhattan",
   "parent": {
     "name": "Sidewalk",
@@ -82,6 +82,13 @@
       ]
     },
     {
+      "h2": "Sidewalk repair when a sidewalk shed comes down after facade work",
+      "paragraphs": [
+        "Manhattan buildings going through Local Law 11 facade work often have a sidewalk shed up for months or years. When it finally comes down, the sidewalk underneath tends to show cracked flags at the post footings, stains, and settled areas where deliveries were staged. That is also the moment many owners find a DOT violation that was issued while the shed blocked any repair. Sidewalk contractors in Manhattan can usually start soon after the shed contractor clears out.",
+        "Plan the two jobs together. Ask the shed contractor in advance what condition they will leave the sidewalk in, and photograph it before the shed goes up if it is not up yet. Schedule the sidewalk pour for right after removal, so the frontage is closed once rather than twice. If the facade work also replaced vault lights or cellar doors, the new concrete has to meet those edges cleanly, so confirm the finished heights with the facade contractor first."
+      ]
+    },
+    {
       "h2": "Sidewalk Contractor in other boroughs",
       "links": [
         {
@@ -135,6 +142,10 @@
     {
       "question": "Can you match tinted or special sidewalk concrete?",
       "answer": "Where a district uses a special finish, we match it to the DOT specification for that location."
+    },
+    {
+      "question": "Does sidewalk repair in Manhattan need a DOT permit?",
+      "answer": "Yes. Repairing or replacing a public sidewalk in NYC generally requires a DOT sidewalk permit, pulled by the property owner or the contractor doing the work. Work on vaults or curbs may need extra approvals. Ask your contractor whose name the permit will be under and to send you a copy."
     }
   ],
   "related": [

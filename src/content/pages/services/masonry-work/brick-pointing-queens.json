@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/brick-pointing-queens",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "queens",
   "parent": {
     "name": "Masonry",
@@ -84,6 +84,15 @@
       ]
     },
     {
+      "h2": "Caulk, sealers and other shortcuts that hurt Queens brick",
+      "paragraphs": [
+        "Before calling for brick pointing in Queens, plenty of owners try a quick fix first, and some of those fixes make the job bigger. The most common is caulk smeared into open mortar joints on a chimney or parapet. It seals for a season, then pulls away from one side and holds water against the brick instead of letting it drain. All of it has to be cut out before the joint can be repointed.",
+        "Clear water-repellent sealers sprayed over a whole wall are the second. On a sound wall a breathable silane or siloxane repellent can help, but on a wall with cracked joints, the water still gets in through the cracks and the sealer slows its escape. In a Ridgewood or Glendale row that freezes and thaws dozens of times a winter, that trapped moisture can pop brick faces.",
+        "The third is a skim of cement mortar spread over the joints and the brick edges, sometimes called a slurry or a sack rub. It hides the problem for a while but bonds to the brick faces, and taking it off without damaging them is slow work.",
+        "If you need to buy time, a properly placed tarp or a temporary flashing over the worst spot does less harm than any of these."
+      ]
+    },
+    {
       "h2": "Brick Pointing in other boroughs",
       "links": [
         {
@@ -133,6 +142,10 @@
     {
       "question": "Will the new joints look patchy?",
       "answer": "Fresh mortar is darker at first and lightens as it cures. With a good color match, spot repairs fade into the wall within a season or so."
+    },
+    {
+      "question": "Should I seal my brick after repointing?",
+      "answer": "Usually not right away. New mortar needs weeks to cure, and a sound, freshly pointed wall in Queens rarely needs a sealer. If a wall stays damp because of exposure, use a breathable silane or siloxane repellent, never an acrylic or film-forming coating that traps moisture."
     }
   ],
   "related": [

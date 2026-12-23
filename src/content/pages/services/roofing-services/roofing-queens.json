@@ -1,6 +1,6 @@
 {
   "path": "/services/roofing-services/roofing-queens",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "queens",
   "parent": {
     "name": "Roofing",
@@ -73,6 +73,34 @@
       ]
     },
     {
+      "h2": "What to ask a Queens roofing contractor before you sign",
+      "list": [
+        {
+          "text": "Is the roof stripped to the deck, and how is rotted sheathing priced if they find it (per sheet, per board foot, or not at all)?"
+        },
+        {
+          "text": "Is the step flashing and chimney counterflashing new metal, or are they reusing what is there?"
+        },
+        {
+          "label": "What goes under the shingles:",
+          "text": "synthetic underlayment over the field, plus ice and water membrane at the eaves, valleys and around penetrations?"
+        },
+        {
+          "text": "Does the price include a ridge vent and opening the soffits, or only new shingles?"
+        },
+        {
+          "text": "Who carts the debris, and is a container permit needed if it sits on the street?"
+        },
+        {
+          "text": "Are they carrying liability and workers' compensation insurance, with certificates you can check?"
+        }
+      ],
+      "paragraphs": [
+        "Three estimates for the same Bayside colonial can look wildly different, and the gap is usually in what each one leaves out. The questions above are the ones to get answered in writing before choosing a roofing contractor in Queens, because each covers a cost that otherwise shows up later as a change order.",
+        "A contractor who answers these clearly is easier to hold to the job. One who quotes only a square-foot number for a roof replacement in Queens is leaving room for change orders later."
+      ]
+    },
+    {
       "h2": "Roofing Contractor in other boroughs",
       "links": [
         {
@@ -126,6 +154,10 @@
     {
       "question": "Can you fix the pressed-metal cornice on my Astoria house?",
       "answer": "We can reseal seams, replace rotted blocking and recap the top in sheet metal. Badly rusted sections may need fabricated replacement pieces, which we price separately."
+    },
+    {
+      "question": "What underlayment should go under new shingles in Queens?",
+      "answer": "A synthetic underlayment over the whole deck, with self-adhering ice and water membrane at the eaves, in valleys and around chimneys and skylights. Felt paper still works, but it tears more easily during installation and wrinkles if it gets wet before the shingles go on."
     }
   ],
   "related": [

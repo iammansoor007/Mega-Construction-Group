@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/pavers-patios-queens",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "queens",
   "parent": {
     "name": "Masonry",
@@ -81,6 +81,14 @@
       ]
     },
     {
+      "h2": "Pavers vs stamped concrete for a Queens driveway",
+      "paragraphs": [
+        "Most driveways in Bayside, Whitestone and Middle Village are poured concrete or asphalt, and the usual question when replacing one is whether to go to pavers or stamped concrete. Both can look good on day one. The difference shows after a few winters.",
+        "Stamped concrete is one slab, so when the ground settles or a tree root lifts it, it cracks, and a crack through a stamped pattern is hard to repair invisibly. Road salt and freeze-thaw can also flake the colored surface, and it needs resealing on a schedule to keep its look. Interlocking concrete pavers are many small units on a compacted base. They flex with small movement, and a sunken area or a stained section can be lifted and relaid with the same pavers.",
+        "A paver driveway in Queens usually costs more to install than plain concrete, and its life depends almost entirely on the base underneath. Ask how deep the excavation goes, what gravel is used and how it is compacted in layers, and what edge restraint holds the outer rows. A good base under ordinary pavers beats expensive pavers over a thin base every time."
+      ]
+    },
+    {
       "h2": "Paver Patios in other boroughs",
       "links": [
         {
@@ -134,6 +142,10 @@
     {
       "question": "Can my neighbor and I redo our shared driveway together?",
       "answer": "Yes, and it often looks better. We price each half separately so costs are clear."
+    },
+    {
+      "question": "Do pavers or stamped concrete hold up better against road salt?",
+      "answer": "Dense concrete pavers generally handle salt better, because they are made at higher strength than most poured concrete and any damaged unit can be swapped out. Stamped concrete can scale at the surface under salt. On either, use salt sparingly and shovel early."
     }
   ],
   "related": [

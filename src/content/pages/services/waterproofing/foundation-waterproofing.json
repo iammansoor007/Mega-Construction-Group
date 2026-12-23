@@ -1,6 +1,6 @@
 {
   "path": "/services/waterproofing/foundation-waterproofing",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "parent": {
     "name": "Waterproofing",
     "href": "/services/waterproofing"
@@ -161,6 +161,14 @@
       "h2": "Grading, downspouts and the ground near the house",
       "paragraphs": [
         "Before paying for a foundation system, look at the yard. A patio that tilts toward the house, a flower bed piled against the siding, or a downspout that empties at the corner of the foundation can account for most of the water. Regrading so the ground falls away from the wall and extending leaders well past the foundation cost very little and sometimes stop the leak by themselves. On a narrow rowhouse yard the room to regrade is limited, but even a small fall away from the wall helps."
+      ]
+    },
+    {
+      "h2": "Why does water come in where the basement floor meets the wall?",
+      "paragraphs": [
+        "That seam is called the cove joint, and it is the most common place for groundwater to enter a NYC basement. In most houses the footing, the wall and the floor slab were poured or built at different times, so the joint between them is not bonded. When the soil outside is saturated, water pressure pushes moisture up under the slab and through that gap.",
+        "Sealing the cove joint from inside with caulk or hydraulic cement rarely holds, because the pressure behind it stays the same and simply finds the next weak spot. Lasting fixes relieve the pressure. From inside, that means cutting a channel along the perimeter of the floor, laying a perforated drain in stone, and leading the water to a sump pit. From outside, it means a membrane down to the footing with a footing drain.",
+        "Before any of that, check the simple causes. Downspouts emptying beside the wall, a patio or walk sloped toward the house, or a clogged areaway drain can all put enough water against the foundation to make the cove joint weep after every storm."
       ]
     }
   ],

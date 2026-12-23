@@ -1,6 +1,6 @@
 {
   "path": "/services/stucco/stucco-staten-island",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "staten-island",
   "parent": {
     "name": "Stucco",
@@ -97,6 +97,13 @@
       ]
     },
     {
+      "h2": "What to ask a stucco contractor on Staten Island before signing",
+      "paragraphs": [
+        "Most stucco failures on Staten Island houses trace back to choices made on day one, so the questions you ask before work starts matter more than the finish color. Ask how much of the wall will be opened and what happens if the sheathing behind it is wet or rotted: who decides, and how is it priced. Ask what water-resistive barrier goes behind the new stucco, and whether it is two layers or a drainage mat.",
+        "Then ask about the details: a weep screed at the bottom with clearance above grade, kickout flashing where roofs meet walls, control joints at the spacing the system calls for, and flashing around every window and door lapped in the right order. Ask how long each coat cures before the next and what happens if rain is forecast. A contractor who answers those plainly, in writing, is describing the job you are paying for. Vague answers about \"standard practice\" are worth pressing on."
+      ]
+    },
+    {
       "h2": "Stucco Contractor in other boroughs",
       "links": [
         {
@@ -158,6 +165,10 @@
     {
       "question": "Will you reuse my existing windows during a re-stucco?",
       "answer": "Usually, if they are in good shape. We remove trim, flash the rough opening properly and set the stucco to new casing beads around the frame, with a sealant joint so the window can move."
+    },
+    {
+      "question": "Is stucco a good choice for a new addition on Staten Island?",
+      "answer": "It can be, if it is built as a drained system: a proper water-resistive barrier, a drainage gap or mat, weep screed, and flashed openings. Stucco applied tight over sheathing with no drainage is what caused many local failures. Matching an existing stucco house is easier than blending stucco into siding."
     }
   ],
   "related": [

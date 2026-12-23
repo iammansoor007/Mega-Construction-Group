@@ -1,6 +1,6 @@
 {
   "path": "/services/waterproofing/waterproofing-brooklyn",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "brooklyn",
   "parent": {
     "name": "Waterproofing",
@@ -73,6 +73,13 @@
       ]
     },
     {
+      "h2": "Old coal chutes and cellar windows in Brooklyn rowhouse fronts",
+      "paragraphs": [
+        "Brooklyn rowhouses heated with coal had a chute opening in the front wall of the cellar, usually under the stoop or beside the areaway steps. Most were bricked up or boarded over when the boilers changed to oil or gas, and those patches are a frequent source of front-wall leaks in Fort Greene, Crown Heights and Carroll Gardens houses. The infill was often laid with a different mortar, never tied into the surrounding brick, and left with a sloping gap at the top.",
+        "Cellar windows at the front areaway leak the same way. The wood frame rots at the sill, the areaway pavement is higher than it should be, and rain backs up against the glass. A waterproofing contractor in Brooklyn should look at these openings before quoting interior drainage, because sealing a chute or rebuilding a sill with a proper slope and flashing is a smaller job than draining a whole wall. If the leak stops at the opening, you may not need the larger system."
+      ]
+    },
+    {
       "h2": "Waterproofing Contractor in other boroughs",
       "links": [
         {
@@ -122,6 +129,10 @@
     {
       "question": "How long does an interior drainage job take in a typical brownstone cellar?",
       "answer": "It depends on wall length, floor condition and how much has to be moved out of the way. We give you a schedule in the written proposal after the site visit rather than guess here."
+    },
+    {
+      "question": "Will a backwater valve stop my Brooklyn cellar from flooding?",
+      "answer": "Only if the water is coming back up through the sewer line, like at a floor drain or cellar toilet during heavy rain. It does nothing against groundwater through walls. In NYC, a licensed plumber installs it, it generally needs a plumbing permit, and the flap must be cleaned periodically to keep working."
     }
   ],
   "related": [

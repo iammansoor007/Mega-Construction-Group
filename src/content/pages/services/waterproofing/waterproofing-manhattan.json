@@ -1,6 +1,6 @@
 {
   "path": "/services/waterproofing/waterproofing-manhattan",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "manhattan",
   "parent": {
     "name": "Waterproofing",
@@ -80,6 +80,13 @@
       ]
     },
     {
+      "h2": "Leak into the apartment below: shower pan, tub or exterior wall?",
+      "paragraphs": [
+        "In Manhattan co-ops and condos, the leak that brings a waterproofing contractor in is often not from outside at all. A ceiling stain under a bathroom on the Upper West Side or in a Chelsea condo can come from a failed shower pan, a cracked grout line, a loose tub drain, a supply line behind the wall, or rain entering at the exterior wall and following the floor slab. The repair depends entirely on which one it is.",
+        "Testing goes in steps. Run only the sink, then only the tub fill, then only the shower head aimed at the walls, and have someone watch the ceiling below. A flood test on a shower floor, with the drain plugged and water held for a set period, shows whether the pan membrane holds. If everything inside passes and the stain still grows after rain, the exterior wall or window is the suspect. Plumbing fixes go to a licensed plumber; failed pans and wall leaks are waterproofing work."
+      ]
+    },
+    {
       "h2": "Waterproofing Contractor in other boroughs",
       "links": [
         {
@@ -129,6 +136,10 @@
     {
       "question": "What time of year is best for terrace work?",
       "answer": "Membranes and sealants have temperature limits on their labels, so most full replacements go from spring through fall. Emergency patches can be done in winter to hold until then."
+    },
+    {
+      "question": "Who pays when my bathroom leaks into the unit below?",
+      "answer": "It depends on your proprietary lease or condo bylaws and on where the leak starts. Fixtures and finishes inside a unit are often the owner's responsibility, while building pipes and exterior walls are often the building's. Ask the managing agent for the governing document before agreeing to any split."
     }
   ],
   "related": [

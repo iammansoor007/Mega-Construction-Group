@@ -1,6 +1,6 @@
 {
   "path": "/services/painting/painting-brooklyn",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "brooklyn",
   "parent": {
     "name": "Painting",
@@ -83,6 +83,13 @@
       ]
     },
     {
+      "h2": "How do you paint a four-story stair hall in a Brooklyn brownstone?",
+      "paragraphs": [
+        "The stair hall is the hardest room in a rowhouse to paint. The walls run from the parlor floor to a skylight three or four stories up, the stairs turn at each landing, and there is a carved newel and a long walnut or mahogany banister that nobody wants splattered. We build a work platform on the treads with adjustable stair-ladders and planks, so the crew stands level at every height without leaning ladders against fragile plaster.",
+        "The banister gets wrapped in padded film, and the treads are covered with stair-specific runners that do not slide. Old skylight wells often show water stains and flaking calcimine from past roof leaks; those need the leak confirmed dry, a scrape-back and an oil or shellac stain blocker. Expect the stair hall alone to take as long as two ordinary rooms in a Park Slope or Bed-Stuy brownstone, mostly because of setup and moving the platform."
+      ]
+    },
+    {
       "h2": "Painting Contractor in other boroughs",
       "links": [
         {
@@ -132,6 +139,10 @@
     {
       "question": "What season is best for exterior painting?",
       "answer": "Spring through early fall, when temperatures meet the paint's label minimums and surfaces are dry."
+    },
+    {
+      "question": "Can you match the original paint colors in my Brooklyn rowhouse?",
+      "answer": "We can uncover the layers. Sanding a small, shallow crater in a protected spot on the trim shows each paint layer like rings in a tree, and the bottom layers usually show the earliest colors. For a formal historic color study, a paint conservator does lab analysis. We match whatever color you choose from that."
     }
   ],
   "related": [

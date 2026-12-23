@@ -1,6 +1,6 @@
 {
   "path": "/locations/staten-island/south-beach-willowbrook",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "staten-island",
   "parent": {
     "name": "Staten Island",
@@ -71,6 +71,14 @@
       "paragraphs": [
         "Simple re-roofs and repairs on one- and two-family houses usually don't need Department of Buildings filings. Elevating a house, structural changes, new decks and most plumbing do. Flood-zone requirements apply on the East Shore, and sidewalk or curb work needs a DOT permit. Neither area is a landmark district.",
         "One more thing for East Shore owners: keep copies of everything. Flood insurance ratings, elevation certificates and future resale all go easier when you can show what was done to the house, when and by whom."
+      ]
+    },
+    {
+      "h2": "Brick-faced fronts on Willowbrook and South Beach houses",
+      "paragraphs": [
+        "Many detached and two-family houses in Willowbrook, and newer houses rebuilt in South Beach, have a brick or manufactured stone veneer on the front over a wood frame. The veneer is a rain screen, not a solid wall. Water that soaks through is supposed to run down the back of it and leave through small weep holes near the bottom.",
+        "Problems start when those weep holes are blocked by mulch, soil, a raised patio or mortar droppings from the original build, or when flashing above windows and doors was left out. Signs include efflorescence on the brick, stained or crumbling joints near the base, and rot or musty smells along the sill plate inside. Manufactured stone set directly against the sheathing without a drainage gap is especially prone to trapping water.",
+        "Repair starts by clearing or cutting in new weep holes and lowering soil and mulch below them. Where flashing is missing at openings, a section of veneer comes out, the flashing goes in, and the brick or stone is relaid. Cracked joints get repointed. On the East Shore, check flood-zone rules before rebuilding a large section."
       ]
     },
     {

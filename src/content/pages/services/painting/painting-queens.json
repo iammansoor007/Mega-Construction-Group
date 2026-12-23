@@ -1,6 +1,6 @@
 {
   "path": "/services/painting/painting-queens",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "queens",
   "parent": {
     "name": "Painting",
@@ -85,6 +85,13 @@
       ]
     },
     {
+      "h2": "Fascia, soffits and aluminum trim capping on Queens houses",
+      "paragraphs": [
+        "On many detached and semi-detached houses in Bayside, Whitestone, Howard Beach and Middle Village, the wood fascia and window trim were wrapped in bent aluminum coil decades ago. The capping looks fine from the street while the wood behind it rots, because water runs behind the top edge and has no way out. When a house painting contractor in Queens quotes your exterior, ask whether they plan to probe behind that capping before painting over it.",
+        "We pull back a few sections at gutter ends and corners, where rot starts. Soft wood gets cut out and replaced with primed lumber or PVC trim before anything is painted. Painted aluminum capping holds a finish well once it is washed, scuffed and primed with a bonding primer; chalky factory finishes must be cleaned off first or the new paint wipes away with the chalk. Wood soffits with peeling paint usually need venting checked too, since trapped attic moisture pushes paint off from behind."
+      ]
+    },
+    {
       "h2": "Painting Contractor in other boroughs",
       "links": [
         {
@@ -138,6 +145,10 @@
     {
       "question": "Can you paint my basement walls?",
       "answer": "Yes, once loose paint is removed. If the old coating blistered from water coming through the wall, we suggest fixing the water first or the new paint will fail the same way."
+    },
+    {
+      "question": "Is it worth painting old aluminum gutters?",
+      "answer": "Yes, if they still drain and the seams are tight. Clean off the chalky oxidation, prime with a bonding primer made for metal, then topcoat with exterior acrylic. If gutters leak at the joints or pitch the wrong way, replacing them is a better use of money than painting."
     }
   ],
   "related": [

@@ -1,6 +1,6 @@
 {
   "path": "/services/violations/local-law-11-bronx",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "bronx",
   "parent": {
     "name": "Violations",
@@ -75,6 +75,14 @@
       "h2": "Cost control",
       "paragraphs": [
         "We price each condition by its location in the report, list access separately, and separate Unsafe items from SWARMP items so owners can see what must happen now and what can be scheduled. Doing the SWARMP list on the same mobilization as the Unsafe list usually costs less than coming back."
+      ]
+    },
+    {
+      "h2": "Fire escapes on Bronx FISP buildings",
+      "paragraphs": [
+        "Fire escapes are one of the appurtenances a QEWI looks at, and on prewar elevator buildings along the Concourse, Pelham Parkway and in Kingsbridge they show up in Bronx Local Law 11 reports again and again. The usual findings are rusted brackets, corroded platform bars, loose or missing railing pieces, and drop ladders that no longer slide freely.",
+        "The quieter problem is where the fire escape meets the wall. Each bracket is anchored into the brick, and water running down the steel rusts the anchor inside the masonry. Rust expands, the brick around the anchor cracks, and eventually the anchor loosens. Repair means opening the brick, replacing or resetting the anchor, rebuilding the masonry around it and sealing the connection.",
+        "Once the structural items are fixed, the whole assembly is scraped, primed and painted so the steel stays protected until the next cycle. Fire escape repair on Bronx buildings generally needs a DOB permit, and the inspector will want to see the finished work before signing off. Residents lose use of their window to the fire escape for short periods, so we post a schedule floor by floor."
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "path": "/services/stucco/stucco-manhattan",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "manhattan",
   "parent": {
     "name": "Stucco",
@@ -109,6 +109,13 @@
       ]
     },
     {
+      "h2": "Rebuilding run-in-place stucco moldings, window hoods and cornices",
+      "paragraphs": [
+        "Some Manhattan rowhouses and tenement fronts from Harlem to the East Village have window hoods, sill courses and small cornices formed in cement stucco rather than carved stone. When a piece breaks off, the profile can be rebuilt in place. A stucco contractor in Manhattan traces the surviving molding, cuts a metal template to that exact profile, and pulls it along a rail through wet mortar built up in layers, the same way the originals were made.",
+        "Larger projections need stainless steel pins or armatures drilled into sound masonry so the new material is anchored, not just stuck on. Short missing returns can be hand-modeled. Loose or cracked ornament is a falling hazard over a sidewalk, so on buildings in the facade inspection program it often gets cited as unsafe and needs stabilizing quickly. On landmarked blocks, rebuilding the profile to match generally needs Landmarks Preservation Commission approval before work begins."
+      ]
+    },
+    {
       "h2": "Stucco Contractor in other boroughs",
       "links": [
         {
@@ -174,6 +181,10 @@
     {
       "question": "Who pays for stucco repair on a shared courtyard wall?",
       "answer": "That depends on the property lines and any agreement between the buildings. We can price each owner's portion separately."
+    },
+    {
+      "question": "What temperature does stucco need to cure properly?",
+      "answer": "Most manufacturers call for air and wall temperatures above 40 degrees Fahrenheit during application and for at least a day afterward, without frost. In a Manhattan winter that usually means enclosing the scaffold and heating it, or waiting for spring. Hot, windy days need misting so the coats do not dry too fast."
     }
   ],
   "related": [

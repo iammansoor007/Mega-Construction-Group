@@ -1,6 +1,6 @@
 {
   "path": "/services/waterproofing/waterproofing-queens",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "queens",
   "parent": {
     "name": "Waterproofing",
@@ -79,6 +79,13 @@
       ]
     },
     {
+      "h2": "Sewer backup or groundwater? Reading a wet basement in Queens",
+      "paragraphs": [
+        "Before paying for basement waterproofing in Queens, figure out which kind of water you have, because the fixes have nothing in common. Sewer backup comes up through floor drains, a laundry standpipe, a basement shower or toilet. It shows up during or right after an intense rainstorm, smells like sewage, and often leaves a line of grit around the drain. Neighbors on the same block tend to get it at the same time.",
+        "Groundwater and surface water behave differently. They appear at the joint where the wall meets the floor, at cracks, or along the bottom of block walls, and they can keep seeping for a day or two after the rain ends. The water is usually clear. If you see backup, report it to 311 so DEP has a record, and talk to a plumber about a backwater valve. If you see seepage, that is when membranes, drainage and grading come into it. Some Queens basements have both, and each needs its own fix."
+      ]
+    },
+    {
       "h2": "Waterproofing Contractor in other boroughs",
       "links": [
         {
@@ -132,6 +139,10 @@
     {
       "question": "Do you work in the Rockaways?",
       "answer": "Yes. In flood zones we focus on seepage control and on limiting damage when flooding does happen, and we are clear that no membrane stops a storm surge."
+    },
+    {
+      "question": "Is a French drain the same as an interior drainage system?",
+      "answer": "They work on the same idea: perforated pipe in gravel that collects water and carries it away. A French drain usually means an exterior trench in the yard. An interior drainage system sits under the basement slab along the walls and runs to a sump pump. Which one fits depends on where the water enters."
     }
   ],
   "related": [

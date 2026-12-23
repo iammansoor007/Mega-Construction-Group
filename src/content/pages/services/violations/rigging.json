@@ -1,6 +1,6 @@
 {
   "path": "/services/violations/rigging",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "parent": {
     "name": "Violations",
     "href": "/services/violations"
@@ -191,6 +191,14 @@
       "h2": "Our role",
       "paragraphs": [
         "We plan the work and coordinate it with licensed riggers. Ask to see the rigger's DOB license for your job."
+      ]
+    },
+    {
+      "h2": "Rigging from a neighbor's roof",
+      "paragraphs": [
+        "Sometimes your own roof cannot carry outriggers or counterweights, or the wall you need to reach sits along a lot line where the only practical setup point is the building next door. Rigging from a neighbor's roof is common in NYC, but it starts with permission in writing.",
+        "A roof access agreement should spell out which areas will be used, how the roof surface will be protected under counterweights and outrigger beams, how long equipment will stay, who carries insurance naming the neighbor, and how any damage gets repaired. Neighbors often ask for a pre-work survey with photos of their roof and parapets, and for an engineer to review loads. Both protect everyone.",
+        "If a neighbor refuses access for necessary repairs, New York law lets an owner ask a court for a license to enter the adjoining property, usually on terms such as insurance and a license fee. That route takes time, so start the conversation with the neighbor early, well before the scaffold or swing stage is scheduled. A clear drawing of the proposed rigging layout makes the request much easier to say yes to."
       ]
     }
   ],

@@ -1,6 +1,6 @@
 {
   "path": "/locations/manhattan/upper-west-side",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "manhattan",
   "parent": {
     "name": "Manhattan",
@@ -82,6 +82,14 @@
       "h2": "Logistics on busy streets",
       "paragraphs": [
         "Staging work on the Upper West Side takes planning. Sidewalk sheds, scaffolds and dumpsters on the street need DOT and DOB permits, and parking is scarce. Some work has to fit around school schedules or residents' needs. Good communication with the building, neighbors and the city keeps a project moving."
+      ]
+    },
+    {
+      "h2": "Why does a terrace leak into the apartment below?",
+      "paragraphs": [
+        "Many prewar and postwar buildings on the Upper West Side step back near the top, leaving terraces over the apartments beneath. Those terraces are roofs with tiles or pavers laid on top, and when the membrane under them fails, water shows up on the ceiling of the unit below, often far from where it entered.",
+        "Common causes are a membrane that has simply reached the end of its life, flashing at the door saddle or parapet that is too low, clogged terrace drains, and planters or railings bolted straight through the waterproofing. Patching the tile surface does little, because the water is moving under it.",
+        "A lasting repair lifts the pavers, removes the old membrane down to the deck, corrects slope toward the drains, and installs a new membrane turned up the walls and under the door saddle. Pedestal pavers can then go back down, so the drains stay reachable. In a co-op, the proprietary lease and house rules decide whether the board or the shareholder pays, so check before work starts. Terrace work usually needs board approval and an alteration agreement, and sometimes a DOB permit."
       ]
     },
     {

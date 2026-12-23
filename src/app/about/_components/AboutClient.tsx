@@ -539,6 +539,71 @@ export default function AboutPage() {
           </div>
         </section>
 
+        {/* ── ESTIMATES, PERMITS & CONTACT (detail) ──────────────── */}
+        <section className="pb-16 md:pb-24 bg-white">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            <div>
+              <SectionLabel text="Before the Visit" />
+              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 tracking-tight">
+                What to Send a General Contractor Before the Estimate Visit
+              </h2>
+              <div className="space-y-4 text-gray-600 text-sm sm:text-base leading-relaxed font-normal">
+                <p>
+                  The visit is shorter and the estimate is more accurate when we know what we are walking into. Send the address, a few photos of the problem from inside and outside, and anything the city or your building has already put in writing: a violation notice with its number and issuing agency (DOB, HPD, DOT or an ECB/OATH summons), a FISP report if the building is over six stories, an engineer&apos;s letter, or your co-op or condo alteration agreement.
+                </p>
+                <p>
+                  Tell us about access too. Is there a roof hatch or a bulkhead door, and who has the key? Will we need a neighbor&apos;s permission to reach a party wall or a shared roof? Is the building in a landmark district? These details decide whether scaffolding, a sidewalk shed or LPC review belongs in the scope, and that changes both the price and the schedule.
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <SectionLabel text="The Estimate" />
+              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 tracking-tight">
+                What a Written Construction Estimate From Us Includes
+              </h2>
+              <div className="space-y-4 text-gray-600 text-sm sm:text-base leading-relaxed font-normal">
+                <p>
+                  The estimate names the work by location and method, not by a single lump-sum line. A masonry estimate, for example, says which walls get repointed, how deep the joints are cut out, and what mortar goes back in, since a soft lime mix and a hard Portland cement mix behave very differently on old brick. A roofing estimate says whether the old layers come off, what membrane goes down (modified bitumen, TPO or EPDM), and how the flashing at parapets, bulkheads and drains is handled.
+                </p>
+                <p>
+                  It also lists what is not included and which permits or filings the job needs. That makes it easier to compare bids: if one contractor&apos;s number is much lower, check whether it leaves out the permit, the scaffold, the flashing or the debris removal. If you have questions about any line, ask before you sign, and we will explain it or change it.
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <SectionLabel text="Permits & Filings" />
+              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 tracking-tight">
+                Who Handles the Permits, and How Violations Get Closed
+              </h2>
+              <div className="space-y-4 text-gray-600 text-sm sm:text-base leading-relaxed font-normal">
+                <p>
+                  When a job needs city approval, the filing is part of our scope. Depending on the work, that can mean a Department of Buildings permit for facade, structural or larger renovation work, permits for a sidewalk shed or scaffold, a Department of Transportation permit to open the sidewalk, or Landmarks Preservation Commission approval before exterior work on a designated building. In a co-op or condo, the board&apos;s approval and the insurance certificates it asks for come first.
+                </p>
+                <p>
+                  For violations, the physical repair is only half the job. The issuing agency still has to accept proof that the condition was corrected before the violation is closed or dismissed, and each agency has its own process for that. We tell you at the estimate stage which paperwork your violation needs, and at close-out we hand over the permit sign-offs and correction documents so you have them for your records, your lender or your insurer.
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <SectionLabel text="Contact" />
+              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 tracking-tight">
+                How to Reach Us and Who You Will Talk To
+              </h2>
+              <div className="space-y-4 text-gray-600 text-sm sm:text-base leading-relaxed font-normal">
+                <p>
+                  Call <a href={`tel:${business.phoneE164}`} className="text-red-600 font-semibold underline underline-offset-2">{business.phone}</a> or email <a href={`mailto:${business.email}`} className="text-red-600 font-semibold underline underline-offset-2">{business.email}</a> to set up a visit, or use the <Link href="/contact" className="text-red-600 font-semibold underline underline-offset-2">contact form</Link> to send photos and documents. Our office is at {business.address.formatted}. The same number works once a job is underway, for schedule questions or anything you notice on site. Founder Adil Shamis reviews the scope of each job before it is priced, so questions about what the estimate covers and why can go straight to him.
+                </p>
+                <p>
+                  Not sure which service fits your problem? The <Link href="/faq" className="text-red-600 font-semibold underline underline-offset-2">FAQ</Link> answers common questions about permits, violations and repairs, and the <Link href="/free-estimate" className="text-red-600 font-semibold underline underline-offset-2">free estimate page</Link> explains what the visit covers.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* ── WHY CHOOSE US ──────────────────────────────────────── */}
         <section className="py-16 md:py-24 bg-gray-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

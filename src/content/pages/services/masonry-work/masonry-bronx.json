@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/masonry-bronx",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "bronx",
   "parent": {
     "name": "Masonry",
@@ -87,6 +87,14 @@
       ]
     },
     {
+      "h2": "How masonry repairs are priced on a Bronx apartment building",
+      "paragraphs": [
+        "On a six-story Bronx walk-up, nobody can see every bad joint and cracked lintel until the scaffold or rig is up. That is why masonry proposals for multifamily buildings are usually written as unit prices against estimated quantities: so many linear feet of repointing, so many square feet of brick replacement, a count of lintels to replace, a count of terra cotta pieces to patch or anchor.",
+        "Compare bids line by line, not only the total. A bid that looks cheap may carry low quantities that will grow once the wall is opened, or leave out items an engineer's FISP report calls for. Check the unit prices themselves too, because they decide what the extra work will cost. A fair masonry contractor in the Bronx measures the actual installed quantities with the owner's engineer or super and bills from those, with photos of each area before it is closed up.",
+        "Access usually appears as its own line: sidewalk shed, pipe scaffold, or suspended rig, priced by the month. Long delays from weather or permits add to that line, so it pays to have materials and approvals settled before the shed goes up."
+      ]
+    },
+    {
       "h2": "Masonry Contractor in other boroughs",
       "links": [
         {
@@ -140,6 +148,10 @@
     {
       "question": "Can my building's lot-line wall be reached from my own roof?",
       "answer": "Sometimes, with suspended scaffolding from the roof. Other times we need a neighbor's access agreement, and occasionally a license from the court if the neighbor refuses."
+    },
+    {
+      "question": "Why does the final masonry bill differ from the estimate?",
+      "answer": "On apartment buildings most masonry is priced by unit, and the quantities are estimates until the wall is reached from the scaffold. More cracked brick or more failed lintels than expected raise the total; fewer lower it. Ask for measured quantities and photos for every billed item."
     }
   ],
   "related": [

@@ -1,6 +1,6 @@
 {
   "path": "/services/waterproofing/waterproofing-staten-island",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "staten-island",
   "parent": {
     "name": "Waterproofing",
@@ -80,6 +80,13 @@
       ]
     },
     {
+      "h2": "Leaking outside cellar doors and basement stairwells on Staten Island",
+      "paragraphs": [
+        "Many older houses in West Brighton, Port Richmond and Stapleton, and plenty of newer ones on the South Shore, have a steel bulkhead door over concrete steps that lead down into the basement. That stairwell is a funnel. Rain lands on the door, runs off at the hinge side, and drops into the stairwell, where a small drain at the bottom is supposed to carry it away. Once leaves and sediment clog that drain, water rises against the basement door and comes in under it.",
+        "Before calling for basement waterproofing on Staten Island, clear that drain and run a hose into it. If it backs up, the line may be crushed or full of roots. The steel door also needs a sound seal where its frame meets the foundation; old mastic dries out and lets water run down the inside face of the wall. Raising the threshold of the inner door or adding a curb at the bottom step stops minor overflow while the drain gets repaired."
+      ]
+    },
+    {
       "h2": "Waterproofing Contractor in other boroughs",
       "links": [
         {
@@ -133,6 +140,10 @@
     {
       "question": "Does homeowners insurance cover basement water?",
       "answer": "Policies differ a lot. Flood damage usually needs separate flood insurance, and sewer backup is often a rider. Read your policy or ask your agent; we can document the cause of the water for a claim."
+    },
+    {
+      "question": "Should I run a dehumidifier in my Staten Island basement?",
+      "answer": "In most basements, yes, through the humid months. A dehumidifier controls the damp, musty air that comes from concrete and block walls even when no liquid water enters. Pipe it to a floor drain or sump so it runs without emptying a bucket. It does not fix leaks; it manages moisture after they are fixed."
     }
   ],
   "related": [

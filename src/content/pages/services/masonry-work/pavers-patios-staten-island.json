@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/pavers-patios-staten-island",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "staten-island",
   "parent": {
     "name": "Masonry",
@@ -81,6 +81,35 @@
       ]
     },
     {
+      "h2": "Caring for a paver driveway on Staten Island: snow, salt and settling",
+      "list": [
+        {
+          "label": "Snow:",
+          "text": "plow and snowblower use is fine on a properly built driveway. Set the blade or skid shoes slightly high or use a rubber-edged blade so it does not catch paver edges."
+        },
+        {
+          "label": "Salt:",
+          "text": "use it sparingly. Calcium chloride or magnesium chloride are gentler on concrete pavers than heavy rock salt, and shoveling first means you need less."
+        },
+        {
+          "label": "Joint sand:",
+          "text": "top up joints in spring when you see sand washed out, especially near leaders and along the low edge. Polymeric sand needs the right amount of water to set, so follow the bag instructions closely."
+        },
+        {
+          "label": "Settling:",
+          "text": "a low spot where a car wheel sits or where a leader discharges can be lifted, the base topped up and compacted, and the same pavers relaid."
+        },
+        {
+          "label": "Weeds and moss:",
+          "text": "in shady yards in Todt Hill or Emerson Hill, keeping the joints full and sweeping debris off does more than any spray."
+        }
+      ],
+      "paragraphs": [
+        "A paver patio or driveway on Staten Island needs little upkeep, but the habits above keep it flat and tight for a long time.",
+        "Sealing is optional. It deepens color and makes oil stains easier to clean, but it needs redoing every few years and can turn slippery around a pool."
+      ]
+    },
+    {
       "h2": "Paver Patios in other boroughs",
       "links": [
         {
@@ -130,6 +159,10 @@
     {
       "question": "Can you extend my driveway into the city sidewalk?",
       "answer": "No. Pavers stop at the property line; the sidewalk and apron stay concrete under DOT rules."
+    },
+    {
+      "question": "Can I use a snowblower on a paver driveway?",
+      "answer": "Yes. Pavers set on a compacted base with solid edge restraint handle snowblowers and plows. Raise the scraper bar or skid shoes a little so the steel edge does not catch a slightly raised paver, or fit a rubber or poly blade edge."
     }
   ],
   "related": [

@@ -4,7 +4,7 @@
     "href": "/services/painting"
   },
   "path": "/services/painting/apartment-painting",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "seoTitle": "Apartment Painting NYC | Co-ops, Condos and Rentals",
   "metaDescription": "Apartment painting in NYC co-ops, condos and rentals: building rules, insurance certificates, elevator bookings and lead-safe prep handled.",
   "h1": "Apartment Painting in NYC",
@@ -183,6 +183,35 @@
       "paragraphs": [
         "We leave labeled leftover paint for touch-ups, and take empty cans with us rather than using building trash."
       ]
+    },
+    {
+      "h2": "How to get your NYC apartment ready the week before painters arrive",
+      "list": [
+        {
+          "label": "Empty shelves and closets on painted walls.",
+          "text": "Books, dishes and clothes in rooms being painted should be boxed. Furniture can stay; we move it to the middle and cover it."
+        },
+        {
+          "label": "Take down art, mirrors and TV mounts.",
+          "text": "Leave the hooks or anchors you want reused and tell us which holes to fill."
+        },
+        {
+          "label": "Book the service elevator.",
+          "text": "Most buildings want a reservation for the first day and for removing materials at the end."
+        },
+        {
+          "label": "Decide about window air conditioners.",
+          "text": "Units left in place get painted around. If you want the sleeve and the wall behind it done, have the unit removed beforehand."
+        },
+        {
+          "label": "Plan for pets.",
+          "text": "Cats and dogs get curious about open paint cans and wet trim. A closed bedroom or a sitter for the main days helps."
+        },
+        {
+          "label": "Confirm colors in writing.",
+          "text": "Send the color name, code, brand and sheen for each room so nothing depends on memory."
+        }
+      ]
     }
   ],
   "faqs": [
@@ -225,6 +254,10 @@
     {
       "question": "Why does my bathroom ceiling keep peeling?",
       "answer": "Usually poor ventilation. A mildew-resistant paint helps, but a fan that actually vents is the real fix."
+    },
+    {
+      "question": "Should I paint my apartment ceiling white or the same color as the walls?",
+      "answer": "In small NYC apartments with low ceilings, flat white or a very light tint of the wall color usually makes the room feel taller. Painting the ceiling the wall color works in rooms with high prewar ceilings and good light. Ceilings should almost always be flat, since sheen shows every plaster bump."
     }
   ],
   "related": [

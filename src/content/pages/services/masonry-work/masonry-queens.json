@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/masonry-queens",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "queens",
   "parent": {
     "name": "Masonry",
@@ -73,6 +73,14 @@
       ]
     },
     {
+      "h2": "Foundation wall cracks in Queens houses: which ones need a mason?",
+      "paragraphs": [
+        "Most detached and semi-detached houses in Bayside, Flushing, Queens Village and Howard Beach sit on poured concrete or concrete block foundations, and almost every one has cracks. Knowing which kind you have saves money. Thin vertical cracks in poured concrete are usually shrinkage from when the wall cured; they matter only if water comes through, and they can be sealed with an injection from inside.",
+        "Stair-step cracks following the mortar joints in a block foundation mean one corner has moved. If the crack is narrow and not growing, a mason can repoint and reinforce the joints. A horizontal crack along a block wall, especially with the wall bowing inward, is soil pressure pushing on it, and that calls for a structural engineer before any repair. In southeast Queens around Springfield Gardens, Laurelton and Rosedale, high groundwater adds pressure and water at the same time, so exterior drainage and grading often have to be fixed alongside the masonry.",
+        "Mark the ends of a crack with a pencil and the date. If it runs past the mark within a few months, it is active."
+      ]
+    },
+    {
       "h2": "Masonry Contractor in other boroughs",
       "links": [
         {
@@ -126,6 +134,10 @@
     {
       "question": "What mortar do you use on a Ridgewood row?",
       "answer": "We look at the original first. Ridgewood brick is fairly hard, but the old joints are lime-rich, so we lean toward a Type N or a lime-heavy blend tinted to the existing color rather than a stiff Type S."
+    },
+    {
+      "question": "Should I parge my foundation wall in Queens?",
+      "answer": "Parging, a cement coat over block or rough concrete, protects the wall from weather above grade and looks neater. It does not waterproof a basement. If the old parging is falling off, we remove the loose sections, fix the cause such as a leaking leader, and reapply over a bonding coat."
     }
   ],
   "related": [

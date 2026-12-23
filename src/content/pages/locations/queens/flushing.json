@@ -1,6 +1,6 @@
 {
   "path": "/locations/queens/flushing",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "queens",
   "parent": {
     "name": "Queens",
@@ -73,6 +73,14 @@
       "h2": "Murray Hill and the Victorian streets",
       "paragraphs": [
         "In Murray Hill, north of the LIRR, and on streets near Bowne Park, older frame houses with porches, shingle siding and decorative trim survive among later colonials. These need careful carpentry: rebuilding porch columns and decks, matching trim, replacing rotted clapboard or shingle and painting. Many have slate or older shingle roofs and box gutters built into the eaves that leak if not lined properly."
+      ]
+    },
+    {
+      "h2": "Roof leaks on Flushing apartment buildings and walk-ups",
+      "paragraphs": [
+        "The brick apartment buildings and mixed-use walk-ups around downtown Flushing and along Kissena Boulevard and Parsons Boulevard mostly have flat roofs behind parapets. Leaks on these roofs tend to start at the same few places, and the top-floor tenant usually finds them first.",
+        "Roof drains clog with leaves and debris and water ponds around them, which wears the membrane out early. Parapet walls let water in from above through cracked coping stones and open joints, and it runs down inside the wall to the top-floor ceiling. Rooftop equipment, satellite mounts and old antenna bases punch holes that were sealed once and forgotten. Bulkhead doors and skylights over stairs have their own flashing that fails.",
+        "A good repair starts with finding the actual entry point, which may be the parapet rather than the roof surface. When the membrane itself is done, replacement options include modified bitumen, TPO or EPDM, with new flashing at the parapets and every penetration. Clearing drains every fall and checking the roof after big storms is the cheapest way to make a new roof last its full life."
       ]
     },
     {

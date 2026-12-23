@@ -1,6 +1,6 @@
 {
   "path": "/services/sidewalk/sidewalk-bronx",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "bronx",
   "parent": {
     "name": "Sidewalk",
@@ -81,6 +81,13 @@
       ]
     },
     {
+      "h2": "Hydrants, utility covers and bus stops along a Bronx frontage",
+      "paragraphs": [
+        "Long frontages on the Grand Concourse, Pelham Parkway and Jerome Avenue rarely run clear from one property line to the other. A typical stretch has a fire hydrant, a Con Edison or telecom manhole cover, a water valve box, a light pole, sometimes a bus stop sign or shelter footing. Sidewalk contractors in the Bronx have to form the new concrete around each one, and none of them belong to the property owner.",
+        "Hydrants and water valves are DEP's; utility covers belong to the utility; poles and bus stop fixtures belong to city agencies. We pour tight to them and leave them untouched. If a utility cover is broken or set above or below the new grade, that is reported to the owner of the cover, not fixed by the sidewalk crew, and the area right around it may stay as is. It helps to photograph these items before work so nobody is blamed later for damage that was already there."
+      ]
+    },
+    {
       "h2": "Sidewalk Contractor in other boroughs",
       "links": [
         {
@@ -130,6 +137,10 @@
     {
       "question": "My street in Fieldston is private. Does DOT still inspect it?",
       "answer": "Private streets can follow different rules. We check with the association first."
+    },
+    {
+      "question": "Who fixes a broken utility box lid in my sidewalk?",
+      "answer": "The utility that owns it, not the property owner. Look for the name cast into the lid, such as Con Edison or a telecom company, and report it to them or through 311. Your contractor forms the new sidewalk around it but should not replace or reset another owner's cover."
     }
   ],
   "related": [

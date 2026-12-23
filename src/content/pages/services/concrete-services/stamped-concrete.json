@@ -1,6 +1,6 @@
 {
   "path": "/services/concrete-services/stamped-concrete",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "parent": {
     "name": "Concrete",
     "href": "/services/concrete-services"
@@ -188,6 +188,14 @@
       "h2": "Combining stamped concrete with other materials",
       "paragraphs": [
         "Some owners pair a stamped field with a border of real pavers or a brick edge, or use stamped concrete for the main patio and natural stone for the steps. That mix can look good and keep costs down, but each material moves differently, so joints between them are planned rather than left to chance."
+      ]
+    },
+    {
+      "h2": "Do you need a permit for stamped concrete in NYC?",
+      "paragraphs": [
+        "A stamped concrete patio in a private backyard, poured at grade, generally does not need a DOB permit, though large paving projects and anything that changes drainage, adds a structure or touches a retaining wall can. Check with DOB or your contractor if the job includes steps up to a deck, a new wall or regrading.",
+        "The public sidewalk is different. It belongs to DOT's rules, and standard sidewalk work in front of a house is expected to be plain concrete built to DOT specifications. Decorative finishes like stamped or colored concrete on the public sidewalk generally need separate DOT approval, so most owners keep stamped work inside the property line: front walks from the gate to the stoop, driveways, side yards and patios.",
+        "Front yards in some neighborhoods have their own limits. In landmarked districts, changes to a front areaway or yard paving can need LPC review, and zoning in many residential districts limits how much of a front yard can be paved over. For a stamped concrete driveway or front walk, confirm those rules before choosing a pattern."
       ]
     }
   ],

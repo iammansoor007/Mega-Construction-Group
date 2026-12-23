@@ -1,6 +1,6 @@
 {
   "path": "/locations/manhattan/harlem",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "manhattan",
   "parent": {
     "name": "Manhattan",
@@ -75,6 +75,14 @@
       "h2": "Landmarks Preservation Commission work",
       "paragraphs": [
         "In Harlem's historic districts, exterior work needs an LPC permit before it starts. Matching repairs often get staff-level approval; bigger changes like new windows of a different design, rear additions or rooftop work may need more review. We put together the photographs, drawings and samples LPC asks for and coordinate any Department of Buildings permits needed for structural work."
+      ]
+    },
+    {
+      "h2": "Should you restore or replace the windows on a Harlem rowhouse?",
+      "paragraphs": [
+        "Many Harlem brownstones and brick rowhouses still have their original wood double-hung sash on the parlor floor, sometimes with tall windows and curved tops. Others had them swapped for aluminum or vinyl decades ago. Which way to go depends on condition, budget and, on many blocks, LPC rules.",
+        "Old wood sash is often more repairable than it looks. Loose glazing putty, broken sash cords and rotted bottom rails can be fixed by a carpenter, and adding weatherstripping and good storm windows closes most of the gap in comfort. Where the frame and sill have rotted through, or the sash were replaced with poor units, new windows make sense.",
+        "In the Mount Morris Park, Hamilton Heights, Sugar Hill and Strivers' Row (St. Nicholas) historic districts, among others, replacing front windows generally needs LPC approval. The Commission usually wants new windows to match the historic pattern, material and profile on the street side; rear windows face fewer limits. Window work also opens up brownstone sills and lintels, so it is a good time to repair cracked stone and reseal the perimeter of each opening."
       ]
     },
     {

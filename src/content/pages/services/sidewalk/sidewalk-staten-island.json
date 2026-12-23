@@ -1,6 +1,6 @@
 {
   "path": "/services/sidewalk/sidewalk-staten-island",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "staten-island",
   "parent": {
     "name": "Sidewalk",
@@ -81,6 +81,13 @@
       ]
     },
     {
+      "h2": "Sidewalks on Staten Island streets without storm sewers",
+      "paragraphs": [
+        "Parts of Staten Island still have streets with no storm sewers, where rainwater runs along the gutter, into a swale, or toward one of the DEP Bluebelt wetlands and streams that handle drainage in the southern and central parts of the island. Sidewalk contractors on Staten Island working on these blocks have to think about where the water goes once the new concrete is in.",
+        "A sidewalk poured dead level, or pitched toward the house, sends runoff into your yard and basement. The walk should slope gently toward the street so water reaches the curb line or the shoulder. Where there is no curb, the edge of the new slab needs a firm compacted base so runoff does not undercut it and break the edge. Driveway aprons sometimes channel water across a sidewalk from the street; raising or reshaping the apron lip can stop that. On blocks where neighbors' walks sit at different heights, matching both sides keeps puddles from forming at the joints."
+      ]
+    },
+    {
       "h2": "Sidewalk Contractor in other boroughs",
       "links": [
         {
@@ -130,6 +137,10 @@
     {
       "question": "Does a tree-root violation apply to me?",
       "answer": "If you own and live in a one- to three-family home used only as a residence, the city doesn't issue violations for city tree root damage."
+    },
+    {
+      "question": "Will my new sidewalk crack again if the street tree keeps growing?",
+      "answer": "It can. Roots keep growing, so new concrete may lift again over time. Options include enlarging the tree pit or bridging over roots, but work near a city street tree generally needs NYC Parks approval, and cutting roots without it is not allowed. Ask your contractor to check that first."
     }
   ],
   "related": [

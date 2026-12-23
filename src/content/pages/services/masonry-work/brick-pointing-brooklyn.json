@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/brick-pointing-brooklyn",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "brooklyn",
   "parent": {
     "name": "Masonry",
@@ -84,6 +84,14 @@
       ]
     },
     {
+      "h2": "Repointing vs tuckpointing in Brooklyn: is there a difference?",
+      "paragraphs": [
+        "In Brooklyn the two words get used for the same job, and most owners who ask for tuckpointing want their worn joints raked out and refilled. Strictly speaking they are different. Repointing means removing deteriorated mortar to a set depth and packing new mortar in layers, then tooling the surface to match the original joint. Tuckpointing is an old decorative technique: the joints are filled flush with mortar colored to match the brick, then a thin, raised line of contrasting lime putty is applied along each joint to make rough brickwork look like it was laid with very fine joints.",
+        "True tuckpointing is rare on Brooklyn rowhouses, though it turns up on some nineteenth-century facades in Brooklyn Heights, Cobble Hill and Fort Greene, usually under layers of later pointing or paint. If you suspect your front had it, look closely at protected spots under a cornice or beside a stoop for traces of a raised line. Recreating it takes extra steps and a mason who has done it, and in a historic district LPC staff will want to see a sample.",
+        "For almost every other wall in the borough, what you are buying is repointing, and the questions that matter are depth, mortar mix and joint profile."
+      ]
+    },
+    {
       "h2": "Brick Pointing in other boroughs",
       "links": [
         {
@@ -133,6 +141,10 @@
     {
       "question": "Do I need scaffolding?",
       "answer": "For most three- and four-story fronts, yes, either a pipe scaffold or a rented frame scaffold, plus overhead protection where the public walks below."
+    },
+    {
+      "question": "Is tuckpointing more expensive than repointing?",
+      "answer": "Yes, when it is the real thing. True tuckpointing adds a second, decorative step along every joint after the repointing is done, which takes far more labor. When a Brooklyn contractor quotes tuckpointing for an ordinary brick wall, they usually mean standard repointing."
     }
   ],
   "related": [

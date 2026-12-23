@@ -1,6 +1,6 @@
 {
   "path": "/services/roofing-services/roofing-staten-island",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "staten-island",
   "parent": {
     "name": "Roofing",
@@ -79,6 +79,13 @@
       ]
     },
     {
+      "h2": "Storm-damaged roof on Staten Island: what to do before the adjuster comes",
+      "paragraphs": [
+        "Nor'easters and summer squalls coming off Raritan Bay and the Lower Bay strip shingles from ridges and rakes in Tottenville, Great Kills and Midland Beach more often than inland. If yours lost shingles or a section of flashing, the first job is to stop more water getting in: a tarp fastened with battens, not just rocks on top, or a temporary patch on a flat section.",
+        "Then document. Take photos of the roof from the ground and the yard, the shingles that landed on the lawn, and any ceiling stains or wet insulation in the attic, with dates. Keep receipts for the tarp and any emergency work. Insurers generally treat sudden wind damage differently from wear and age, so a roofer's written description of what failed and why helps the adjuster separate the two. We give you that report and the measurements in writing, so you can pass them straight to your insurer."
+      ]
+    },
+    {
       "h2": "Roofing Contractor in other boroughs",
       "links": [
         {
@@ -132,6 +139,10 @@
     {
       "question": "Can you put a membrane on my flat garage roof at the same time?",
       "answer": "Yes. Doing it with the main reroof means one set of flashings ties both roofs together and one crew handles the transition."
+    },
+    {
+      "question": "Will homeowners insurance pay for a new roof after a storm on Staten Island?",
+      "answer": "It depends on your policy. Most cover sudden wind or storm damage, not a roof that was already worn out. Some pay only for the damaged slopes. Report the damage quickly, keep photos, and get a roofer's written assessment before the adjuster visits."
     }
   ],
   "related": [

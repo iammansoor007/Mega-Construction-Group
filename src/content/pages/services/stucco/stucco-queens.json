@@ -1,6 +1,6 @@
 {
   "path": "/services/stucco/stucco-queens",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "queens",
   "parent": {
     "name": "Stucco",
@@ -85,6 +85,13 @@
       ]
     },
     {
+      "h2": "Stucco patching after window replacement in Queens houses",
+      "paragraphs": [
+        "Replacing windows in a stucco house in Flushing, Kew Gardens or Jackson Heights almost always damages the stucco around them. Installers cut back the return at each opening to remove the old frame, then fill the gap with foam and caulk, or a quick patch of mortar that never bonds to the old coat. A year later there is a crack around the frame and a stain under the sill.",
+        "The fix is to cut the stucco back to a clean square edge a few inches beyond the opening, check that the window has flashing tape lapped in the right order (sill first, then the sides, then the head), then rebuild the return in proper coats with a sealant joint against the frame instead of mortar packed tight to it. If you are about to order new windows, a stucco contractor in Queens can work alongside the installer so the opening is flashed and finished once. Patching afterward costs more and rarely matches the texture."
+      ]
+    },
+    {
       "h2": "Stucco Contractor in other boroughs",
       "links": [
         {
@@ -138,6 +145,10 @@
     {
       "question": "My scored stucco has a broken corner quoin. Can that be rebuilt?",
       "answer": "Yes. We cut a template from an intact quoin, run the new one in place, and match the scoring lines so the repair disappears into the wall from the sidewalk."
+    },
+    {
+      "question": "How thick is traditional three-coat stucco?",
+      "answer": "Traditional three-coat stucco over lath is usually built up to about seven-eighths of an inch: a scratch coat, a brown coat, and a thin finish coat. Over solid masonry, two coats are common and the total is thinner. One-coat stucco systems are thinner again and follow their manufacturer's instructions."
     }
   ],
   "related": [

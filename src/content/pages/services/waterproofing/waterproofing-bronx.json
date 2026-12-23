@@ -1,6 +1,6 @@
 {
   "path": "/services/waterproofing/waterproofing-bronx",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "bronx",
   "parent": {
     "name": "Waterproofing",
@@ -79,6 +79,13 @@
       ]
     },
     {
+      "h2": "Window leaks in Bronx apartment buildings: lintels, sills and caulk joints",
+      "paragraphs": [
+        "In prewar walk-ups and elevator buildings around the Grand Concourse, Mott Haven and Highbridge, a stain below a window is often blamed on the window itself. Usually the window is fine. Water gets in around it: through a failed caulk joint at a replacement window frame, a cracked stone sill with no slope left, or brick above the opening where the steel lintel has rusted and pushed the masonry out.",
+        "A waterproofing contractor in the Bronx should check the opening from outside, not just reseal the interior trim. Caulk joints are cut out fully and redone with backer rod and a sealant suited to masonry. Sills get their cracks routed and sealed, or the slope rebuilt. Rusted lintels are a masonry repair that may involve the facade inspection process on taller buildings, and caulking over them only buys a season. When several apartments on the same line report leaks, that pattern points to the wall, not the units."
+      ]
+    },
+    {
       "h2": "Waterproofing Contractor in other boroughs",
       "links": [
         {
@@ -128,6 +135,10 @@
     {
       "question": "Do you waterproof houses in Throgs Neck and Pelham Bay?",
       "answer": "Yes. Those are mostly block or concrete basements, and outside drainage and crack repair usually do most of the work."
+    },
+    {
+      "question": "Should we re-caulk every window in the building at once?",
+      "answer": "If the caulk is the same age everywhere and failing in several spots, yes. Doing it building-wide is usually cheaper per window than chasing leaks one apartment at a time, and it needs only one round of rigging or scaffold. If only one elevation takes the weather, start with that side."
     }
   ],
   "related": [

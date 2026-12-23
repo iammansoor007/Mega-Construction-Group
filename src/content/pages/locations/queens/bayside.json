@@ -1,6 +1,6 @@
 {
   "path": "/locations/queens/bayside",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "borough": "queens",
   "parent": {
     "name": "Queens",
@@ -81,6 +81,14 @@
       "h2": "Oakland Gardens and the southern blocks",
       "paragraphs": [
         "South of the Long Island Expressway, Oakland Gardens has garden apartments and detached houses near Alley Pond Park and Cunningham Park. The work is similar: roofs, walkways, steps and retaining walls on co-op grounds, and pavers and painting on houses."
+      ]
+    },
+    {
+      "h2": "Chimney repair on Bayside's Tudors and colonials",
+      "paragraphs": [
+        "Most detached houses in Bayside Hills and the streets around Crocheron Park have a brick chimney, and on Tudors it is often a tall, decorative one on the front gable. Chimneys stand fully exposed to wind and freeze-thaw, so they wear faster than the walls below them.",
+        "Start at the top. The concrete crown around the flue cracks, water soaks into the brick, and winter freezing pops the faces off the brick, which is called spalling. A cracked crown is rebuilt with an overhang and a drip edge, and a cap with screen keeps rain and animals out of the flue. Loose or eroded joints get repointed, and badly spalled brick gets replaced with brick matched to the house.",
+        "Where the chimney passes through the roof, step and counter flashing should be let into the mortar joints, not just sealed to the face of the brick. That joint causes most attic leaks around a chimney. If the fireplace or a heating appliance still vents through the flue, have a chimney sweep check the liner as well, since that work belongs to a different trade."
       ]
     },
     {
