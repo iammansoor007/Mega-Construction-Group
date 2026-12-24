@@ -247,11 +247,11 @@
       },
       {
         "question": "How often do parapets have to be checked in NYC?",
-        "answer": "Many buildings with parapets facing a street or public way must have them observed every year, with records kept, under NYC rules adopted in recent years. Some buildings, such as many detached one- and two-family houses, are exempt. Check DOB's current parapet rule for your building."
+        "answer": "Probably, if the parapet fronts a sidewalk, street or other public area: recent NYC rules call for a yearly observation and a written record. Exemptions exist, and many detached houses with one or two units fall outside the rule. Check DOB's current parapet rule for your building."
       },
       {
         "question": "Does my building need a FISP facade inspection?",
-        "answer": "FISP applies to buildings taller than six stories. Smaller buildings are not in the program, though owners are still responsible for keeping facades safe."
+        "answer": "Only if the building is more than six stories tall. Smaller buildings are not in the program, though owners are still responsible for keeping facades safe."
       },
       {
         "question": "How do I find a good masonry contractor near me in NYC?",
@@ -309,7 +309,7 @@
       {
         "h2": "Facade restoration in New York City and FISP",
         "paragraphs": [
-          "Buildings taller than six stories fall under the Facade Inspection and Safety Program (FISP), often still called Local Law 11. A Qualified Exterior Wall Inspector examines the facade on a set cycle and files a report classifying it as safe, safe with a repair and maintenance program, or unsafe. Unsafe conditions generally require prompt protection of the public, usually a sidewalk shed, and repairs. FISP has run on five-year cycles; Local Law 49 of 2025 lets DOB set the cycle length by rule between six and twelve years starting October 1, 2026, so check DOB for your building's current cycle.",
+          "Any NYC building over six stories is covered by FISP, the facade program most owners still know as Local Law 11. On each cycle a licensed architect or engineer (the QEWI) inspects the exterior walls and files one of three ratings with DOB: Safe, SWARMP (repairs needed before the next cycle), or Unsafe. An Unsafe rating generally means a sidewalk shed goes up right away and repairs follow promptly. Historically the cycle was five years; under Local Law 49 of 2025, from October 1, 2026 DOB may set an interval of six to twelve years by rule, so confirm your own building's dates with DOB.",
           "We carry out the repairs that FISP reports call for, working from the inspector's report and drawings, and coordinate with the inspector so the repairs can be verified and the filing can move forward. Smaller buildings are not in FISP, but the same failures happen on them: loose brick, cracked lintels, open joints and failing parapets."
         ],
         "links": [
@@ -326,7 +326,7 @@
       {
         "h2": "Parapet wall contractors in NYC: the annual observation rule",
         "paragraphs": [
-          "A parapet is the short wall that runs above the roof line, and it takes weather from both sides. It is often the first part of a building to crack, lean or lose its coping. New York City now requires owners of many buildings with parapets facing a street or other public way to have them observed every year and keep a record of the result, with exemptions for some buildings, such as many detached one- and two-family houses. If the observation finds an unsafe condition, the owner must protect the public and make the repair.",
+          "A parapet is the short wall that runs above the roof line, and it takes weather from both sides. It is often the first part of a building to crack, lean or lose its coping. Under a newer city rule, an owner whose parapet borders a sidewalk or street generally has to get it looked at once a year and file away the findings; some properties, including many freestanding single- and two-unit homes, are exempt. If the observation finds an unsafe condition, the owner must protect the public and make the repair.",
           "Parapet repairs range from repointing and resetting coping to rebuilding the top courses or the whole wall with new through-wall flashing. A leaning parapet should be looked at quickly; we can install protection, take down loose sections and rebuild."
         ]
       },
@@ -364,7 +364,7 @@
           },
           {
             "label": "Get the schedule in writing,",
-            "text": "including how long a sidewalk shed or scaffold will stay up."
+            "text": "including the date the shed or scaffold should come down."
           }
         ],
         "paragraphs": [
@@ -984,7 +984,7 @@
     ],
     "sections": [
       {
-        "h2": "What to do first in a building emergency in NYC",
+        "h2": "First steps after a leak, fire or facade failure in NYC",
         "list": [
           {
             "text": "Get people out and call 911 for fire, collapse, injuries or a gas smell. Gas odors can also be reported to your gas utility (Con Edison or National Grid, depending on the area), not to a contractor."
@@ -993,7 +993,7 @@
             "text": "Keep everyone away from damaged walls, parapets and the sidewalk below loose masonry."
           },
           {
-            "text": "Shut off water at the main if a pipe has burst, and turn off power at the panel only if it is dry and safe to reach."
+            "text": "For a burst pipe, close the main water valve; kill the electricity at the breaker panel only when you can reach it without standing in water."
           },
           {
             "text": "Photograph and video everything before cleanup, including serial numbers on damaged equipment."
@@ -1009,7 +1009,7 @@
       {
         "h2": "Make-safe work vs. permanent repair",
         "paragraphs": [
-          "Emergency work has one goal: stop the damage from getting worse and remove hazards to people. That can mean taking down loose brick from a parapet, shoring a sagging lintel, tarping a roof, boarding openings or putting up a sidewalk shed. It does not mean rebuilding. Keep the two separate in your paperwork, because insurers generally expect owners to take reasonable steps against further damage and usually want to inspect before the permanent repair starts."
+          "Emergency work has one goal: stop the damage from getting worse and remove hazards to people. That can mean taking down loose brick from a parapet, shoring a sagging lintel, tarping a roof, boarding openings or putting up a sidewalk shed. It does not mean rebuilding. Keep the two separate in your paperwork, because most insurance policies require the owner to limit further loss and usually want to inspect before the permanent repair starts."
         ]
       },
       {

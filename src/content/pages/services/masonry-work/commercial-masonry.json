@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/commercial-masonry",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-25",
   "parent": {
     "name": "Masonry",
     "href": "/services/masonry-work"
@@ -88,7 +88,7 @@
     {
       "h2": "City programs that usually apply",
       "paragraphs": [
-        "Buildings over six stories fall under the Facade Inspection and Safety Program (Local Law 11), and unsafe items it finds must be repaired and re-inspected. Sheds and scaffolds need DOB permits. Landmarks need LPC approval. Swing stages must be rigged under a licensed rigger, and anyone on a supported scaffold needs DOB-required training."
+        "Any building above six stories is part of FISP (Local Law 11), and unsafe items it finds must be repaired and re-inspected. Sheds and scaffolds need DOB permits. Landmarks need LPC approval. Swing stages must be rigged under a licensed rigger, and anyone on a supported scaffold needs DOB-required training."
       ]
     },
     {
@@ -120,7 +120,7 @@
     {
       "h2": "Before and after a Local Law 11 filing",
       "paragraphs": [
-        "Most commercial masonry calls on taller buildings start with a FISP report. The qualified exterior wall inspector classifies conditions as safe, safe with a repair and maintenance program, or unsafe. Unsafe conditions trigger sidewalk protection and a correction deadline, while items flagged for repair need fixing before the next cycle. For a contractor, the report is the scope. Our proposal lists each report item by location and drop, with quantities, so the inspector can confirm completion. When we open the wall and find more damage than the report predicted, the inspector or engineer is called before extra work goes ahead, so the owner is not surprised by quantities.",
+        "Most commercial masonry calls on taller buildings start with a FISP report. The QEWI rates each condition Safe, SWARMP or Unsafe. An Unsafe rating triggers sidewalk protection and a correction deadline, while items flagged for repair need fixing before the next cycle. For a contractor, the report is the scope. Our proposal lists each report item by location and drop, with quantities, so the inspector can confirm completion. When we open the wall and find more damage than the report predicted, the inspector or engineer is called before extra work goes ahead, so the owner is not surprised by quantities.",
         "After repairs, the inspector files an amended report, and the sidewalk shed can come down once the unsafe condition is corrected and accepted. Every extra month the shed stays up costs the owner rent."
       ]
     },

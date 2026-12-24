@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/pavers-patios-staten-island",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-25",
   "borough": "staten-island",
   "parent": {
     "name": "Masonry",
@@ -97,7 +97,7 @@
         },
         {
           "label": "Settling:",
-          "text": "a low spot where a car wheel sits or where a leader discharges can be lifted, the base topped up and compacted, and the same pavers relaid."
+          "text": "a low spot where a car wheel sits or where a leader discharges is fixed by pulling up that section, adding and tamping more base, then setting the original pavers back down."
         },
         {
           "label": "Weeds and moss:",
@@ -134,7 +134,7 @@
     },
     {
       "question": "Do I need a permit for a retaining wall?",
-      "answer": "Small garden walls usually don't. Taller walls may need an engineer and a DOB filing."
+      "answer": "Small garden walls usually don't. Higher retaining walls, especially those holding back a slope near a driveway, can require engineered plans filed with DOB."
     },
     {
       "question": "My yard floods after heavy rain. Can pavers help?",

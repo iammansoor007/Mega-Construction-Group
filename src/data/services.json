@@ -267,7 +267,7 @@
           },
           {
             "title": "Tear-Off and Deck Repair",
-            "description": "Old roofing and wet insulation are removed, and rotted or damaged deck is replaced before new material goes down. The roof is closed up at the end of each day."
+            "description": "Old roofing and wet insulation are removed, and rotted or damaged deck is replaced before new material goes down. Nothing is left open overnight: each evening the exposed area is sealed watertight."
           },
           {
             "title": "Insulation and Tapered Slope",
@@ -289,7 +289,7 @@
           },
           {
             "question": "How long does flat roof installation take?",
-            "answer": "A typical rowhouse or small building roof is usually a matter of days. Larger roofs, deck repairs, parapet work and weather add time. We give you a schedule with the estimate."
+            "answer": "A typical rowhouse or small building roof is usually a matter of days. Larger roofs, deck repairs, parapet work and weather add time. The written estimate states the expected number of working days."
           },
           {
             "question": "Can flat roofs be walked on?",
@@ -313,7 +313,7 @@
           },
           {
             "question": "Can a new flat roof go over the old one?",
-            "answer": "Sometimes. If there is one dry, sound layer, a recover may be allowed. If there are already two layers or the insulation is wet, the old roof has to come off."
+            "answer": "Sometimes. One dry, well-bonded layer can sometimes take a new roof on top of it. Two existing layers, or insulation that core cuts show is wet, means a full tear-off."
           }
         ],
         "galleryImages": [
@@ -328,15 +328,15 @@
             "list": [
               {
                 "label": "TPO.",
-                "text": "A white, heat-welded single-ply membrane. Welded seams and a reflective surface make it a common choice for NYC rowhouses and commercial roofs where the cool roof rules apply."
+                "text": "A white, heat-welded single-ply membrane. Hot-air fused laps and a light-colored top sheet make it a common choice for NYC rowhouses and commercial roofs where the cool roof rules apply."
               },
               {
                 "label": "EPDM.",
-                "text": "A rubber membrane with taped or adhered seams. It handles temperature swings well and is easy to repair; on most NYC jobs it needs a white version or a reflective coating to meet cool roof rules."
+                "text": "A rubber membrane with taped or adhered seams. It handles temperature swings well and is easy to repair; standard black EPDM usually has to be swapped for white sheet, or coated, to satisfy the city's reflectivity requirement."
               },
               {
                 "label": "Modified bitumen.",
-                "text": "Multi-ply asphalt sheets, torch-applied, cold-adhered or self-adhered. Tough and forgiving of foot traffic, and familiar to many NYC buildings. Torch work requires an FDNY Certificate of Fitness holder and fire precautions."
+                "text": "Multi-ply asphalt sheets, torch-applied, cold-adhered or self-adhered. Tough and forgiving of foot traffic, and familiar to many NYC buildings. Open-flame application calls for a crew member holding the FDNY torch certificate, plus a fire watch and extinguishers on the roof."
               },
               {
                 "label": "Roof coatings.",
@@ -369,7 +369,7 @@
           {
             "h2": "Flat roof installation in NYC, step by step",
             "paragraphs": [
-              "A new flat roof is only as good as what is under it. We start with the deck, replacing rotted plank or plywood and patching concrete. Then comes insulation, which on a full replacement generally has to meet the current NYC Energy Conservation Code, and tapered insulation to move water to the drains. The membrane goes over that, seamed and checked, and is carried up every wall, curb and penetration as flashing. Last are the drain bodies, scuppers, gutters and metal edge or coping.",
+              "A new flat roof is only as good as what is under it. We start with the deck: soft boards and delaminated plywood are cut out, and broken concrete is filled. Then comes insulation, which on a full replacement generally has to meet the current NYC Energy Conservation Code, with sloped boards laid so rain runs toward the drains instead of ponding. The membrane goes over that, seamed and checked, and is carried up every wall, curb and penetration as flashing. Last are the drain bodies, scuppers, gutters and metal edge or coping.",
               "Raising the roof with thicker insulation has side effects that should be planned, not discovered: the flashing height at the parapet, the threshold at the bulkhead door, the height of the skylight curbs and the drain connections all change. We work those out before the tear-off."
             ]
           },
@@ -397,7 +397,7 @@
                 "text": "vent pipes, HVAC curbs, satellite mounts and old abandoned equipment bolted through the roof."
               },
               {
-                "label": "The joint with the neighbor's roof",
+                "label": "The party-wall seam where your roof meets next door",
                 "text": "on attached buildings."
               }
             ],
@@ -428,12 +428,12 @@
           {
             "h2": "NYC rules that apply to flat roofs",
             "paragraphs": [
-              "Low-slope roofs in New York carry a few requirements that pitched house roofs mostly do not. In plain terms, and subject to the building and the scope: most new and replaced flat roofs need a reflective surface under the city's cool roof rules; a full replacement down to the deck generally has to bring insulation up to the current energy code; and the building code limits how many roof layers can stay in place, so a third roof over two old ones is generally not allowed.",
-              "When a whole roof deck is replaced, Local Laws 92 and 94 of 2019 can also require solar panels or a green roof unless an exemption applies, which is worth knowing before you plan rooftop equipment or a deck. Torch-applied modified bitumen has to be installed under an FDNY Certificate of Fitness holder. Many flat roof replacements need a DOB permit; repairs usually do not. We confirm which of these apply to your roof before the price is final."
+              "Low-slope roofs in New York carry a few requirements that pitched house roofs mostly do not. In plain terms, and subject to the building and the scope: most new and replaced flat roofs need a light, reflective top surface; a full replacement down to the deck generally has to bring insulation up to the current energy code; and stacking a third roof on top of two old ones is generally not permitted.",
+              "If the entire deck is being replaced, the city's 2019 sustainable roofing laws (Local Laws 92 and 94) may call for a solar array or vegetated roof area unless an exemption applies, so plan rooftop equipment and decks with that in mind. Torched modified bitumen must be applied by, or under, a crew member with FDNY torch certification. A permit from DOB is common for a full flat roof replacement; small repairs usually go ahead without one. We confirm which of these apply to your roof before the price is final."
             ],
             "links": [
               {
-                "text": "Guide: NYC roof replacement, DOB code and Local Law 97",
+                "text": "Flat roof permits, energy code and Local Law 97 explained",
                 "href": "/blog/nyc-roof-replacement-dob-code-local-law-97-guide"
               }
             ]
@@ -1547,11 +1547,15 @@
           },
           {
             "question": "What is NYC Local Law 11 (FISP) and does my building require it?",
-            "answer": "Local Law 11 mandates that all NYC buildings taller than six stories must have their exterior walls and appurtenances inspected by a Qualified Exterior Wall Inspector (QEWI) every five years."
+            "answer": "Under Local Law 11 (FISP), any NYC building over six stories gets a periodic facade inspection by a QEWI, who must hold an architecture or engineering license. The interval was five years for decades, and a 2025 law (Local Law 49) now gives DOB room to lengthen it, so look up the current filing window for your address. Loose or cracked brick found in that report must be repaired."
           },
           {
             "question": "Should I seal brick after spalled bricks are replaced?",
             "answer": "Usually not with a film-forming sealer, because it holds moisture inside the wall and can cause new spalling. If a water repellent is needed on an exposed wall, a breathable silane or siloxane product is the safer choice. Fixing joints, sills and leaders does more than any coating."
+          },
+          {
+            "question": "Can brick replacement be done in winter?",
+            "answer": "Small repairs can, with care. Mortar must not freeze before it cures, so cold-weather work is enclosed and heated and stops in hard freezes. For larger areas or visible facades, spring and fall give more reliable results and better color matching, since mortar that cures in cold weather can dry to a different shade."
           }
         ],
         "galleryImages": [
@@ -1593,6 +1597,37 @@
             "h2": "Finding brick that matches on a pre-war building",
             "paragraphs": [
               "The best match is often brick from the same building, taken from a hidden spot such as a rear wall being rebuilt or a bulkhead. Salvage yards are the next option, and a small sample panel laid up with the proposed mortar lets you see the color before the whole wall is done. In a landmarked district, replacement brick and mortar color on a visible facade generally need Landmarks Preservation Commission approval, so allow time for that."
+            ]
+          },
+          {
+            "h2": "Brick replacement in NYC: how a damaged brick is cut out and reset",
+            "list": [
+              {
+                "label": "Cut the joints.",
+                "text": "The mortar around the brick is cut out with a narrow blade, keeping off the faces of the neighboring bricks."
+              },
+              {
+                "label": "Remove the unit.",
+                "text": "The brick is broken up with a chisel and taken out in pieces, and the pocket is cleaned of old mortar and dust."
+              },
+              {
+                "label": "Wet and butter.",
+                "text": "The pocket and the new brick are dampened, mortar is laid on the bed and the surrounding faces, and the brick is pushed in."
+              },
+              {
+                "label": "Pack and tool.",
+                "text": "Joints are packed full and tooled to match the profile of the wall around them."
+              },
+              {
+                "label": "Ties where needed.",
+                "text": "If the outer layer has separated from the backup, stainless steel ties are added as part of the repair."
+              }
+            ]
+          },
+          {
+            "h2": "Mortar for replacement brick: strength and color",
+            "paragraphs": [
+              "Old NYC brick is softer than modern brick, and the mortar around a replacement should be softer still. Type O or Type N mortar, or a lime-rich mix on very old walls, lets the joint take the stress instead of the brick face. Wet mortar dries noticeably lighter, so judge color from a small test panel that has cured for several days, not from the mixing tub."
             ]
           }
         ]
@@ -2013,8 +2048,8 @@
             "answer": "Minor cracking and leaning can often be repaired, but severely compromised walls typically require complete replacement for safety."
           },
           {
-            "question": "What causes parapet walls to lean or bow outward on NYC brownstones?",
-            "answer": "Thermal expansion and freeze-thaw cycles cause the roof-facing masonry to expand faster than the cold street side, creating cumulative eccentric pressure that tilts the wall toward the street."
+            "question": "Why is my retaining wall bulging or leaning toward the yard?",
+            "answer": "Almost always water pressure. When soil behind the wall stays saturated because weep holes are clogged or there is no gravel drainage layer, the load on the wall rises sharply, and each winter freeze adds more push. Extra weight near the top, such as a parked car, makes it worse. Lean that keeps growing needs an engineer's look."
           },
           {
             "question": "Is a leaning retaining wall dangerous?",
@@ -2032,7 +2067,7 @@
             "h2": "Why retaining walls in Staten Island, Queens and the Bronx lean or bulge",
             "paragraphs": [
               "Hilly neighborhoods such as Todt Hill, Grymes Hill and Riverdale have a lot of retaining walls, as do sloped lots in northeast Queens. Almost every failing wall comes back to water. Soil behind the wall gets saturated, weep holes clog with silt or were never installed, and the pressure of wet soil pushes the wall outward. In winter, water in that soil freezes and adds more push.",
-              "Other causes are load and roots. A driveway or parking pad near the top of the wall adds weight the original design may never have considered. Tree roots wedge into joints and pry stones apart. Older dry-laid stone walls and unreinforced block walls are the most vulnerable because nothing ties them back into the hill."
+              "Other causes are load and roots. A driveway or parking pad close to the upper edge adds weight the original design may never have considered. Tree roots wedge into joints and pry stones apart. Older dry-laid stone walls and unreinforced block walls are the most vulnerable because nothing ties them back into the hill."
             ]
           },
           {
@@ -2052,7 +2087,7 @@
               },
               {
                 "label": "Cap and top course.",
-                "text": "Displaced capstones let water straight into the core of the wall."
+                "text": "Displaced capstones let rain soak straight down into the fill behind and between the stones."
               },
               {
                 "label": "Hairline cracks.",
@@ -2259,6 +2294,10 @@
           {
             "question": "Is rock salt bad for concrete and stone steps?",
             "answer": "Yes, it speeds up surface scaling and spalling. Salt water soaks into the material, and freeze-thaw cycles then break off the surface. Use sand for grip, or a de-icer labeled safe for concrete, and clear snow before it is packed down. Sealing new concrete steps with a breathable penetrating sealer also helps."
+          },
+          {
+            "question": "Can a brownstone stoop be rebuilt in concrete instead of stone?",
+            "answer": "Often yes. A concrete or cast-stone stoop with a tinted, textured finish costs less than new brownstone and stands up well to freeze-thaw. In a historic district, LPC generally reviews the material and finish on a visible stoop, so a sample is usually prepared for approval before work begins."
           }
         ],
         "galleryImages": [
@@ -2299,6 +2338,33 @@
               {
                 "label": "Sidewalk work.",
                 "text": "If the job opens or blocks the public sidewalk, separate DOT permits may apply on top of any DOB filing."
+              }
+            ]
+          },
+          {
+            "h2": "Stoop repair NYC owners often overlook: the room under the stoop",
+            "paragraphs": [
+              "Many brownstones and rowhouses have a garden-level entrance or storage space beneath the stoop. When the stoop treads crack or their joints open, rain runs straight through to that space, and the damage shows up as wet ceilings, rusted door frames and crumbling plaster below. Stoop repair should include sealing the joints between treads, pitching each tread slightly forward so it sheds water, and checking the condition of the iron or steel that supports the landing. Patching the ceiling underneath without fixing the treads above only buys a season."
+            ]
+          },
+          {
+            "h2": "Planning front step work around weather and access",
+            "list": [
+              {
+                "label": "Season.",
+                "text": "Repair mortars and new concrete need temperatures above freezing while they cure, so spring through fall is the normal window."
+              },
+              {
+                "label": "Getting in and out.",
+                "text": "During a rebuild the main entrance may be closed for a period. Ask how tenants and deliveries will get in, whether through the garden door or a temporary stair."
+              },
+              {
+                "label": "Stone lead time.",
+                "text": "New brownstone, bluestone or cast-stone treads are cut to order. Measuring early keeps the stoop from sitting half-finished while pieces are made."
+              },
+              {
+                "label": "Protection.",
+                "text": "The sidewalk and areaway below are protected from falling debris, and the work area is barricaded at the end of each day."
               }
             ]
           }
@@ -2388,6 +2454,10 @@
           {
             "question": "Can exterior window caulking be done in winter?",
             "answer": "Only in limited conditions. Each sealant has a minimum application temperature on its data sheet, and the frame and masonry must be dry and free of frost for the sealant to bond. In NYC, spring and fall are the most reliable seasons. Caulk applied to cold, damp surfaces often lets go early."
+          },
+          {
+            "question": "Will new window caulking lower my heating bills?",
+            "answer": "It can reduce drafts at the frame perimeter, which helps comfort and may cut heating use somewhat. How much depends on how leaky the old joints were and on the windows themselves. Caulking does not fix single-pane glass, worn sash weatherstripping or air leaking through the frame, so treat it as one part of draft control."
           }
         ],
         "sections": [
@@ -2424,6 +2494,37 @@
             "paragraphs": [
               "Walk the building and look for sealant that has cracked, hardened, gone chalky, or pulled away from one side of the joint. Inside, stains at the lower corners of the window, peeling paint on the jamb, or a draft along the frame point to the same thing. Caulk that tore down the middle usually means the joint was too thin or too narrow for the movement.",
               "Not every window leak is a caulking leak. Water can come in through a cracked sill, a rusted lintel, open mortar joints above the window, or a missing sill flashing, and fresh sealant will not stop any of those. On co-ops and condos above the first few floors, perimeter caulking is typically done from a suspended scaffold or by rope access, so ask how the contractor plans to reach each elevation and whether the board or managing agent needs to approve access."
+            ]
+          },
+          {
+            "h2": "How window caulking in NYC is done on a multi-story building",
+            "list": [
+              {
+                "label": "Survey and mock-up.",
+                "text": "A few windows are opened up first to see joint widths, old sealant type and the condition of the masonry and frame. That sample sets the method for the rest."
+              },
+              {
+                "label": "Full removal.",
+                "text": "Old sealant is cut out completely, including residue on both faces, because new caulk does not bond to old caulk."
+              },
+              {
+                "label": "Clean and prime.",
+                "text": "Surfaces are cleaned with the solvent the manufacturer specifies, and primer is used where the data sheet calls for it on masonry or metal."
+              },
+              {
+                "label": "Backer rod and tooling.",
+                "text": "Rod is set to the right depth, sealant is applied in one pass and tooled so it presses against both sides."
+              },
+              {
+                "label": "Pull test.",
+                "text": "After curing, a short cut and pull of a sealant tab shows whether it is bonding or peeling cleanly off the substrate."
+              }
+            ]
+          },
+          {
+            "h2": "Caulking around AC sleeves, louvers and storefront frames",
+            "paragraphs": [
+              "Through-wall air conditioner sleeves are found in many NYC apartment buildings and are a common leak point. The sleeve should pitch slightly to the outside, and the joint between sleeve and brick should be sealed like a window perimeter, with a gap left at the bottom of any drip path. Louvers and exhaust vents need the same treatment. On storefronts, the joint where an aluminum frame meets masonry or a stone base moves a lot with temperature and sun, so it needs a wider joint and a sealant rated for that movement."
             ]
           }
         ]
@@ -2666,6 +2767,10 @@
           {
             "question": "How often should a fire escape be painted in NYC?",
             "answer": "There is no single fixed interval. Repaint when the coating chalks, peels or shows rust, particularly at connections and bracket bases, because rust left alone thins the steel. Exposed elevations facing south and west usually need it sooner. In a landmarked district, changing the paint color may need Landmarks Preservation Commission review."
+          },
+          {
+            "question": "What if rust has eaten through a fire escape bracket or tread?",
+            "answer": "Paint will not fix it. Section loss at brackets, treads or ladder rails is a structural repair for a fire escape fabricator, and an engineer may need to evaluate it first. Until it is repaired, the defect can be cited by DOB or HPD, and tenants should not rely on a damaged section."
           }
         ],
         "sections": [
@@ -2705,6 +2810,33 @@
                 "label": "Records.",
                 "text": "Photos before and after help when a facade inspector reviews fire escape condition on a FISP report."
               }
+            ]
+          },
+          {
+            "h2": "Fire escape painting in NYC: choosing the coating system",
+            "list": [
+              {
+                "label": "Primer.",
+                "text": "A rust-inhibiting primer, often zinc-rich or an alkyd metal primer, goes on bare and cleaned steel the same day."
+              },
+              {
+                "label": "Finish coats.",
+                "text": "Alkyd enamel and direct-to-metal acrylics are both used on fire escapes. Two finish coats outlast one heavy coat."
+              },
+              {
+                "label": "Compatibility.",
+                "text": "A new coating can lift old layers. A test patch on the existing paint shows whether it wrinkles or peels before the whole escape is done."
+              },
+              {
+                "label": "Color.",
+                "text": "Black is the usual choice, and it hides rust staining longer. In a historic district, check whether a color change needs review."
+              }
+            ]
+          },
+          {
+            "h2": "Painting a fire escape in an occupied building",
+            "paragraphs": [
+              "A fire escape is a required exit, so it cannot simply be taken out of service for days. The work is usually done in sections, so a usable path always stays open, and tenants are told when windows onto the landings should stay closed and when paint is wet. Painting needs dry steel and temperatures within the paint maker's range, which in NYC usually means late spring through early fall. Rain the same evening can ruin fresh alkyd, so crews watch the forecast and stop early when needed."
             ]
           }
         ]
@@ -2754,7 +2886,7 @@
           },
           {
             "title": "Take Down Loose Courses",
-            "description": "Brick above the roofline that is loose or badly spalled is taken down course by course to solid masonry, keeping debris out of the flue."
+            "description": "Brick above the roofline that is loose or badly spalled is taken down course by course to solid masonry, with the flue covered so mortar and brick chips do not fall down it."
           },
           {
             "title": "Flue Liner Inspection",
@@ -2766,7 +2898,7 @@
           },
           {
             "title": "New Crown and Stainless Cap",
-            "description": "A sloped crown with an overhang sheds water off the brick, and a stainless steel cap with mesh keeps rain, birds and debris out of the flue."
+            "description": "The new crown is pitched and projects past the brick face so water drips clear, and a stainless steel cap with a mesh screen stops rain, nesting birds and leaves from entering."
           },
           {
             "title": "Flashing at the Roof Line",
@@ -2783,7 +2915,7 @@
             "answer": "Caps prevent water entry, keep out animals and debris, stop downdrafts, and prevent sparks from escaping—essential fire protection."
           },
           {
-            "question": "How long does a chimney rebuild last?",
+            "question": "What is the lifespan of a rebuilt chimney stack in NYC?",
             "answer": "A properly rebuilt chimney with quality materials and waterproofing should last 50+ years with regular maintenance."
           },
           {
@@ -2821,7 +2953,7 @@
               },
               {
                 "label": "Partial rebuild above the roofline.",
-                "text": "Needed when the top courses rock by hand, the crown has broken up, or bricks have spalled through. The stack is taken down to sound brick and relaid, then a new crown and cap go on."
+                "text": "Needed when the top courses rock by hand, the crown has broken up, or bricks have spalled through. The crew dismantles the stack until they reach firm brick, relays it, then a new crown and cap go on."
               },
               {
                 "label": "Full rebuild.",
@@ -2836,7 +2968,7 @@
           {
             "h2": "What to check on a brownstone or rowhouse chimney before you hire",
             "paragraphs": [
-              "Look at where the chimney meets the roof. Leaks blamed on the chimney often come from failed base flashing or counterflashing, and that is roofing work that should be priced together with the masonry. Ask whether the chimney straddles the party wall, because a shared stack on attached houses in Park Slope, Harlem or Bed-Stuy may need the neighbor's agreement before it is rebuilt. Find out how the crew reaches the roof, whether through a bulkhead, a hatch or by ladder from the street, since that affects scheduling. After a new roof is installed, have the chimney looked at too; new membrane tied into a crumbling stack will not stay watertight for long."
+              "Check the roof-to-chimney junction first. Leaks blamed on the chimney often come from failed base flashing or counterflashing, and that is roofing work that should be priced together with the masonry. Ask whether the chimney straddles the party wall, because a shared stack on attached houses in Park Slope, Harlem or Bed-Stuy may need the neighbor's agreement before it is rebuilt. Find out how the crew reaches the roof, whether through a bulkhead, a hatch or by ladder from the street, since that affects scheduling. After a new roof is installed, have the chimney looked at too; new membrane tied into a crumbling stack will not stay watertight for long."
             ]
           }
         ]
@@ -2929,6 +3061,10 @@
           {
             "question": "Can water in my basement come from my neighbor's property?",
             "answer": "Yes, on attached houses it often does. A neighbor's leaking leader, cracked yard paving sloped toward your wall, or a failed areaway drain can send water through a shared foundation or party wall. Tracing the source may mean looking at the neighbor's side, and the lasting fix sometimes has to happen there."
+          },
+          {
+            "question": "Does efflorescence mean my basement wall is leaking?",
+            "answer": "It means water has moved through the masonry and evaporated, leaving salts behind. That can be a slow seep rather than an active leak. Brush off the white deposits and watch whether they return after rain. Returning salts in one area usually point to a local source, such as a leader or a cracked areaway."
           }
         ],
         "galleryImages": [
@@ -2979,6 +3115,33 @@
             "h2": "Above-grade facade waterproofing: what works on brick",
             "paragraphs": [
               "Above ground, solid brick walls stay dry mostly through sound mortar joints, working flashing at sills, lintels and parapets, and clean gutters and leaders. Water repellents can help on exposed walls, but use breathable silane or siloxane products. Elastomeric coatings and paints over brick tend to trap moisture behind them and lead to spalling, especially in freeze-thaw weather."
+            ]
+          },
+          {
+            "h2": "Before hiring a waterproofing contractor in NYC, rule out these water sources",
+            "list": [
+              {
+                "label": "Condensation or leak?",
+                "text": "Damp walls only in humid summer weather point to condensation. Water that shows up a few hours after rain points to a leak."
+              },
+              {
+                "label": "Leaders and gutters.",
+                "text": "A leader that empties at the foundation, or a gutter overflowing at one corner, can soak a wall on its own. Extend or reconnect it before paying for a membrane."
+              },
+              {
+                "label": "Grade and paving.",
+                "text": "Yard paving or a sidewalk that slopes toward the house sends water straight at the joint between wall and footing."
+              },
+              {
+                "label": "Plumbing.",
+                "text": "A slow drip from a supply line, a sweating cold-water pipe or a failed floor drain can look like groundwater. Rule them out with a dry-weather check."
+              }
+            ]
+          },
+          {
+            "h2": "Leaks under stoops, sidewalk vaults and cellar entrances",
+            "paragraphs": [
+              "Older buildings in Manhattan and brownstone Brooklyn often have vaults that extend under the sidewalk, cellar doors set into the pavement, or a room tucked under the stoop. Water reaches these spaces from above, through cracked sidewalk flags, failed vault-light glass or open joints at the stoop treads, not from groundwater. Coating the inside of a vault rarely stops it. The lasting fix is at the top surface: resealing or rebuilding the sidewalk over the vault, rebuilding the stoop's tread joints, or replacing cellar door frames. Sidewalk and vault work can involve DOT, so ask who pulls the permit."
             ]
           }
         ]
@@ -3071,6 +3234,10 @@
           {
             "question": "What does a DOB unsafe facade violation mean for a masonry rebuild?",
             "answer": "It means the condition has to be made safe promptly and then repaired, usually with protection such as a sidewalk shed in place until it is. The owner typically needs an engineer or inspector, a permit for the repair, and sign-off afterward. Violations can carry penalties at an OATH hearing, so acting early generally costs less."
+          },
+          {
+            "question": "Can masonry be rebuilt in winter in NYC?",
+            "answer": "Yes, with cold-weather precautions. Mortar has to stay above freezing while it cures, so walls are enclosed and heated, materials are kept warm, and work stops in severe cold. It costs more and moves slower than spring or fall work. Emergency make-safe work goes ahead in any season, with the full rebuild sometimes scheduled for warmer weather."
           }
         ],
         "galleryImages": [
@@ -3133,6 +3300,38 @@
               {
                 "label": "Paperwork.",
                 "text": "Structural rebuilds usually need engineered drawings and a DOB permit, and any open violations need to be closed out with the right agency once the work is signed off."
+              }
+            ]
+          },
+          {
+            "h2": "Rebuilding a party wall or shared parapet on attached NYC buildings",
+            "paragraphs": [
+              "On rowhouses in Brooklyn, Harlem and the Bronx, the parapet and side walls are often shared with the house next door. Masonry reconstruction on a shared wall needs the neighbor's cooperation: access to their roof for protection and staging, agreement on who pays for what, and a record of the condition of their side before work starts. A written access agreement, with photos attached, heads off most disputes. When a neighbor refuses access that the work genuinely needs, New York law has a court process for granting it, which takes time, so raise the subject early.",
+              "Shared walls also complicate flashing. The new flashing and coping should lap onto both roofs properly, which means coordinating with the neighbor's roofer or including their side in the scope."
+            ]
+          },
+          {
+            "h2": "How a masonry rebuild is sequenced on site",
+            "list": [
+              {
+                "label": "Protection first.",
+                "text": "Sidewalk shed, netting or roof protection goes up, and shoring is installed where the engineer calls for it."
+              },
+              {
+                "label": "Take-down by hand.",
+                "text": "Brick is removed course by course, sound units are cleaned and stacked for reuse, and the backup wall is checked as it is exposed."
+              },
+              {
+                "label": "Rebuild with ties.",
+                "text": "New work is bonded or tied into the old wall, with flashing and weep vents placed as the courses go up."
+              },
+              {
+                "label": "Weather protection.",
+                "text": "Fresh mortar must not freeze or dry out too fast. In cold months the work is tented and heated; in summer it is misted and shaded."
+              },
+              {
+                "label": "Inspection and sign-off.",
+                "text": "The engineer reviews the finished work so permits and any open violations can be closed."
               }
             ]
           }
@@ -4277,6 +4476,56 @@
           {
             "question": "What does a backyard concrete patio cost in the Bronx and NYC?",
             "answer": "Typical residential backyard concrete patios range from $12 to $25 per square foot depending on site access, demolition of old pavers, stamped decorative finishes, and drainage requirements."
+          },
+          {
+            "question": "Can new concrete be poured over an old backyard patio?",
+            "answer": "Sometimes, if the old slab is solid, drains the right way and leaves room for the added height at door thresholds. A new slab over a cracked or sunken one inherits its movement. The extra thickness can also block weep holes or basement windows, so check those heights before agreeing to an overlay."
+          },
+          {
+            "question": "What time of year is best to pour a backyard slab in NYC?",
+            "answer": "Late spring through early fall is easiest. Concrete should not freeze while it gains strength, so winter pours need warm materials, blankets and a forecast above freezing for several days. Very hot days are workable with early start times and curing compound to keep the surface from drying too fast."
+          }
+        ],
+        "sections": [
+          {
+            "h2": "Backyard concrete patio in NYC: what has to happen before the pour",
+            "paragraphs": [
+              "Many yards behind Brooklyn, Queens and Bronx rowhouses are not natural ground. They are fill: old brick, ash, broken stone and soil dumped there when the block was built. A backyard concrete patio poured over soft fill settles unevenly and cracks along the weak spots, so digging continues until the crew hits firm soil, and the soft pockets are replaced with compacted stone. Old buried footings, abandoned pipes and tree stumps get removed rather than poured over.",
+              "Access shapes the schedule. On attached houses the yard is often reachable only through the house, the basement or a narrow side alley, so ready-mix concrete is pumped through a hose or brought back in wheelbarrows. Ask how the concrete will get to the yard and how floors and hallways will be protected. If a pump truck has to sit at the curb, ask whether street or sidewalk use needs a DOT permit for that day."
+            ]
+          },
+          {
+            "h2": "Plain concrete, stamped concrete or pavers for a small city yard?",
+            "list": [
+              {
+                "label": "Broom-finished slab.",
+                "text": "The simplest and least expensive surface. Good grip when wet, easy to shovel, and repairs are straightforward."
+              },
+              {
+                "label": "Stamped or colored concrete.",
+                "text": "Gives a stone or brick look in one pour. It needs resealing every few years to keep the color, and a crack shows more on a patterned surface than on a plain one."
+              },
+              {
+                "label": "Exposed aggregate.",
+                "text": "The top cream is washed off to show the stone. Rough enough for steps and pool edges, and it hides dirt well."
+              },
+              {
+                "label": "Pavers on a stone base.",
+                "text": "Individual units can be lifted to reach a buried pipe and reset after settlement, which suits yards over old fill. More joints mean more weeding unless polymeric sand is used."
+              }
+            ]
+          },
+          {
+            "h2": "Where should rain from a backyard slab go?",
+            "paragraphs": [
+              "Pitch the slab away from the house, toward a lawn, planting bed or yard drain, and never toward a neighbor's wall or a basement stairwell. Paving the whole yard sends every storm's runoff toward the house drains and the city's combined sewer, so leaving planting strips or a gravel border helps. Connecting a new yard drain to the house sewer line is plumbing work for a licensed plumber, and some connections need DEP approval, so settle that before the forms go in."
+            ]
+          },
+          {
+            "h2": "Cracked old backyard slab: resurface it or tear it out?",
+            "paragraphs": [
+              "A thin resurfacing coat bonds only to concrete that is sound and well supported. If the old slab rocks, has sunk at one corner, or slopes toward the house, an overlay copies those faults within a winter or two. Hairline shrinkage cracks on a flat, solid slab are a fair candidate for resurfacing. Heaved sections, wide cracks with one side higher than the other, and slabs undermined by washout should be broken out and repoured on a new base."
+            ]
           }
         ]
       }
@@ -4643,6 +4892,10 @@
           {
             "question": "How do you protect neighboring units and building common areas during construction?",
             "answer": "We lay heavy Masonite floor runners along building hallways, pad elevators, install airtight plastic zip barriers with negative-air HEPA scrubbers, and vacuum common corridors daily."
+          },
+          {
+            "question": "Can I add a bathroom in my basement in NYC?",
+            "answer": "Usually, if the plumbing can drain. When fixtures sit below the house sewer line, waste has to be pumped up with an ejector pump. The work needs a licensed plumber and a plumbing permit, and the room still has to meet the rules for the space it is in, such as ventilation and ceiling height."
           }
         ],
         "sections": [
@@ -4655,8 +4908,21 @@
           {
             "h2": "Flood risk and sewer backup in NYC basements",
             "paragraphs": [
-              "Many basements in areas flooded by Hurricane Sandy, including Howard Beach, Gerritsen Beach, Midland Beach and the Rockaways, sit in mapped flood zones where rules on finished below-grade space are stricter and flood insurance treats basement contents differently. Even outside those zones, heavy rain can overload the combined sewer and push water up through floor drains. A backwater valve on the house sewer line, installed by a licensed plumber, and a sump pit with a battery-backup pump are the usual defenses.",
+              "Many basements in areas flooded by Hurricane Sandy, including Howard Beach, Gerritsen Beach, Midland Beach and the Rockaways, sit in mapped flood zones where rules on finished below-grade space are stricter and flood insurance treats basement contents differently. Even outside those zones, heavy rain can overload the combined sewer and push water up through floor drains. The standard protection is a check valve on the building's sewer connection, fitted by a licensed plumber, along with a sump and a pump that keeps running on battery when the power fails.",
               "Choose finishes that survive a wetting: tile or vinyl plank instead of carpet, and closed-cell foam or mineral wool instead of fiberglass batts against foundation walls."
+            ]
+          },
+          {
+            "h2": "Keeping a finished basement dry: walls, floor and air",
+            "paragraphs": [
+              "Before framing, tape a square of plastic sheet to the foundation wall and to the slab and leave it for a few days. Moisture under the plastic means water is coming through the masonry; moisture on top means humid air is condensing on cold surfaces. The two problems have different fixes, and a basement renovation that treats only one tends to grow mold behind new drywall.",
+              "Against the foundation, rigid foam board taped at the seams keeps the warm side of the wall away from cold masonry, with framing set slightly off the wall. A dimpled membrane or insulated subfloor panel over the slab gives a small air gap under the floor. A ducted or standalone dehumidifier with a drain line, not a bucket, holds humidity down through August."
+            ]
+          },
+          {
+            "h2": "Low beams, pipes and meters in rowhouse basements",
+            "paragraphs": [
+              "Rowhouse basements often have a main beam, the house sewer line and gas piping running below the joists, which steals ceiling height. Some of that can be rerouted; the sewer line usually cannot, because it has to keep its pitch to the street. Gas and electric meters must stay reachable for the utility, and shutoff valves, cleanouts and the backwater valve need access panels instead of being boxed in. Rooms around the boiler or water heater may need fire-rated walls and combustion air, which your architect should confirm before layout is fixed."
             ]
           }
         ]
@@ -4757,6 +5023,14 @@
           {
             "question": "Can load-bearing walls be removed in pre-war NYC apartments?",
             "answer": "Yes, but it requires structural engineering calculations, DOB plan filings, temporary hydraulic post-shoring, and installing engineered steel W-beams or reinforced structural columns."
+          },
+          {
+            "question": "Can I live in my NYC apartment during an interior remodel?",
+            "answer": "For a room-by-room remodel, often yes, with one area sealed off at a time. Once the only bathroom or the kitchen is out, or floors throughout are being sanded and finished, staying becomes hard. Dust, noise during allowed hours and shutoffs of water and power are the main issues, so plan the order of rooms around them."
+          },
+          {
+            "question": "What should an interior remodeling contract include?",
+            "answer": "A room-by-room scope, the drawings it is priced from, named finish allowances, who files permits, a payment schedule tied to completed stages, and how changes and hidden conditions are priced. It should also list protection and cleanup duties, the building's work hours, and the insurance certificates the board requires."
           }
         ],
         "galleryImages": [
@@ -4778,6 +5052,38 @@
             "paragraphs": [
               "Paint applied before 1978 should be treated as lead paint until tested, and federal lead-safe work practice rules apply to renovation that disturbs it. NYC adds its own lead rules for older apartment buildings where young children live. Plaster, floor tile mastic and pipe wrap in pre-war buildings are tested for asbestos before demolition, and a clean asbestos report is generally needed before DOB issues permits.",
               "Plan for containment with zip walls, HEPA vacuums, sealed vent returns and daily hallway cleanup. The building will require it, and neighbors complain quickly when dust escapes."
+            ]
+          },
+          {
+            "h2": "Interior remodeling in a NYC co-op or condo: the order things happen",
+            "list": [
+              {
+                "label": "Read the alteration agreement.",
+                "text": "It sets work hours, summer rules in some buildings, insurance limits and the deposit. Price the job against those rules, not a generic schedule."
+              },
+              {
+                "label": "Drawings and board review.",
+                "text": "The building's architect or engineer usually reviews your plans. Questions from that review are normal; budget a few rounds."
+              },
+              {
+                "label": "Asbestos survey and DOB filing.",
+                "text": "Work that needs a DOB permit generally needs an asbestos investigation first. Cosmetic work generally skips the filing but still needs board consent."
+              },
+              {
+                "label": "Logistics.",
+                "text": "Reserve the service elevator, confirm where debris leaves the building, and find out who signs off on hallway protection."
+              },
+              {
+                "label": "Close-out.",
+                "text": "Permits are signed off and the board's final inspection is done before the deposit comes back."
+              }
+            ]
+          },
+          {
+            "h2": "What opening the walls of a pre-war apartment usually reveals",
+            "paragraphs": [
+              "Expect older wiring than the outlets suggest: cloth-insulated cable, early armored cable, or circuits spliced together over decades. Supply pipes may be galvanized steel that has narrowed inside, and waste lines are often cast iron with corroded fittings at the bathroom. Plaster sits on wood or metal lath and may hide old gas pipes from a removed range or radiator lines that were capped instead of taken out.",
+              "Floors in walk-ups and pre-war elevator buildings are rarely level. Leveling a whole apartment can raise the floor at doorways and change cabinet heights, so decide early whether you are leveling, feathering, or living with a slope. A remodeling contract should say how hidden conditions are priced once found: a unit rate, a fixed allowance, or a written change order before work continues."
             ]
           }
         ]
@@ -5798,7 +6104,7 @@
           },
           {
             "title": "Finished-Building Protection",
-            "description": "Hallway runners, elevator pads, dust walls and daily cleanup, because the building is occupied while we work.",
+            "description": "Protected corridors and elevator cabs, sealed-off work zones and a broom-clean site every evening, because the building is occupied while we work.",
             "icon": "Shield"
           },
           {
@@ -5844,8 +6150,8 @@
             "answer": "It depends on the scope and the building. A kitchen or a bathroom on its own is usually a matter of weeks of construction; a full gut renovation of an apartment is usually several months. Board review, DOB filing and long-lead finishes can add weeks before construction starts, so we give you a schedule after we have read the building's rules and you have made your main selections."
           },
           {
-            "question": "Do I need an architect for a luxury renovation?",
-            "answer": "For a co-op or condo, most boards require drawings by a registered architect or engineer for anything beyond cosmetic work. Any work that needs a DOB filing, such as moving plumbing, removing walls or changing gas lines, also needs a registered design professional. For purely cosmetic work, such as new finishes in the same layout, an architect may not be required, though a designer still helps."
+            "question": "Is an architect required for a high-end renovation in NYC?",
+            "answer": "For a co-op or condo, boards usually want stamped plans from a licensed architect or PE for anything past surface finishes. Any work that needs a DOB filing, such as moving plumbing, removing walls or changing gas lines, also needs a registered design professional. For purely cosmetic work, such as new finishes in the same layout, an architect may not be required, though a designer still helps."
           },
           {
             "question": "What makes a renovation high-end rather than standard?",
@@ -5887,14 +6193,14 @@
           {
             "h2": "Co-op and condo renovations: the board comes first",
             "paragraphs": [
-              "In a co-op, nothing starts until the alteration agreement is signed. Boards commonly ask for architect's drawings, the contractor's insurance certificates naming the building and managing agent, a refundable deposit, and a schedule. Many buildings limit noisy work to weekday daytime hours and restrict moving a kitchen or bathroom over a neighbor's bedroom (the so-called wet-over-dry rule). These rules vary from building to building, so we read yours before we price the job.",
+              "In a co-op, nothing starts until the alteration agreement is signed. Boards commonly ask for architect's drawings, proof of the contractor's insurance with the co-op and its management company listed as additional insureds, a refundable deposit, and a schedule. Many buildings limit noisy work to weekday daytime hours and bar relocating a kitchen or bath so it sits above the unit downstairs' living space (the so-called wet-over-dry rule). These rules vary from building to building, so we read yours before we price the job.",
               "Condos are usually lighter on paperwork, but many still require plan review by the building's engineer and the same insurance and hours rules. In both cases a well-organized package shortens review. We prepare the contractor side of it and coordinate with your architect on the drawings."
             ]
           },
           {
             "h2": "Townhouse and brownstone renovations",
             "paragraphs": [
-              "A townhouse renovation often turns into structural and mechanical work once the plaster comes down: sagging joists, undersized beams over old openings, cast-iron waste lines, ungrounded wiring and boilers that are near the end of their life. Opening a wall between rooms, adding a bathroom or changing the stair usually means a DOB filing by a registered architect or professional engineer.",
+              "A townhouse renovation often turns into structural and mechanical work once the plaster comes down: sagging joists, undersized beams over old openings, cast-iron waste lines, ungrounded wiring and boilers that are near the end of their life. Opening a wall between rooms, adding a bathroom or changing the stair usually means plans filed with DOB by a licensed architect or PE.",
               "If the house is in a historic district, exterior changes such as windows, doors, the stoop, the cornice and rear additions generally need a permit from the Landmarks Preservation Commission before DOB will sign off. Interior work in a private house is usually outside LPC's reach, but we confirm the status of your address before work is planned."
             ],
             "links": [
@@ -6198,6 +6504,10 @@
           {
             "question": "What is the Matter standard, and should my smart home use it?",
             "answer": "Matter is an industry standard that lets smart devices from different brands work with each other and with the major voice and phone platforms. Choosing Matter-compatible switches, locks and sensors makes it easier to change apps or hubs later. Whole-home lighting and shade systems often still run on their own protocol, with Matter used as a bridge."
+          },
+          {
+            "question": "Does smart home wiring need a permit in NYC?",
+            "answer": "New line-voltage circuits, panel changes and hard-wired fixtures are electrical work for a licensed electrician, and that work is generally filed with DOB. Low-voltage data, speaker and security cabling has its own licensing rules in the city, so ask each installer what license they hold and who files any permit."
           }
         ],
         "galleryImages": [
@@ -6240,6 +6550,19 @@
             "h2": "Retrofitting smart home technology in a brownstone or co-op",
             "paragraphs": [
               "Older homes can take smart devices without opening every wall. Wireless switches that fit standard boxes, battery-powered shades and mesh Wi-Fi cover a lot of ground. Check whether existing switch boxes have a neutral wire; many pre-war boxes do not, which limits which smart switches will work. New circuits or panel work still needs a licensed electrician and, where required, an electrical permit."
+            ]
+          },
+          {
+            "h2": "Smart home installation in NYC co-ops: cameras, doorbells and house rules",
+            "paragraphs": [
+              "Many co-op and condo house rules limit what an owner can mount in the hallway or on the building's exterior, including video doorbells, cameras and keypad locks on the unit door. Check the rules and ask the managing agent before buying hardware. Point any camera at your own door and property, not into a neighbor's unit or a shared space you do not control.",
+              "In a townhouse, wired cameras powered over network cable are more reliable than battery models and keep recording through a Wi-Fi drop. Run the cable during the renovation to soffits, the front door, the rear yard and the roof bulkhead, even if cameras go up later."
+            ]
+          },
+          {
+            "h2": "Power and network backbone: panel capacity, surge protection and backup",
+            "paragraphs": [
+              "Automation hardware draws little power, but a full renovation often adds heat pumps, induction cooking and car charging at the same time, so have the electrician run a load calculation before choosing devices. Give the network closet its own circuit, a battery backup for the router and switch, and a whole-house surge protector at the panel. A power-over-ethernet switch can run access points, cameras and some keypads from one protected location instead of a dozen plug-in adapters."
             ]
           }
         ]
@@ -6622,6 +6945,10 @@
           {
             "question": "Can I board up my own windows after a break-in?",
             "answer": "Yes. An owner can secure their own property, and insurers generally expect reasonable steps to prevent further loss. Photograph the damage first, keep receipts for materials, and fasten through the frame rather than into masonry. For storefronts, check the lease to see whether the landlord or tenant is responsible for glazing and security."
+          },
+          {
+            "question": "What happens to the board-up when the permanent repair is done?",
+            "answer": "The installer or the glazier removes the panels and strongbacks, takes out the bolts, and fills any holes left in the frame. Through-bolted board-up leaves the masonry untouched, which is one reason it is preferred. Ask that the plywood be hauled away rather than left in the basement."
           }
         ],
         "sections": [
@@ -6641,6 +6968,38 @@
             "h2": "How long can a building stay boarded up in NYC?",
             "paragraphs": [
               "Board-up is meant to be temporary. A building left boarded for a long time draws complaints and may be treated as vacant, and DOB and HPD have their own requirements for sealing vacant buildings. Many insurance policies also limit coverage for buildings left vacant beyond a set period, so read the vacancy clause and schedule the permanent glass, door or roof repair as soon as the claim allows."
+            ]
+          },
+          {
+            "h2": "Emergency board-up in NYC: what to document for the insurance claim",
+            "list": [
+              {
+                "label": "Before boarding.",
+                "text": "Photograph every damaged opening from inside and outside, including broken glass, frames and anything stolen or burned."
+              },
+              {
+                "label": "Opening details.",
+                "text": "Record sizes and glazing type of each window and door so replacement can be ordered without removing the panels."
+              },
+              {
+                "label": "Reports.",
+                "text": "Note the police report number after a break-in or the FDNY incident details after a fire."
+              },
+              {
+                "label": "Receipts and invoices.",
+                "text": "Keep the board-up invoice separate from the permanent repair estimate, since policies often treat them differently."
+              },
+              {
+                "label": "Notices.",
+                "text": "Tell the landlord, managing agent or tenants in writing what was secured and when."
+              }
+            ]
+          },
+          {
+            "h2": "Securing roof holes and wall breaches after fire or vehicle impact",
+            "paragraphs": [
+              "A tarp over a roof opening should extend well past the damaged area, be held by wood battens screwed into solid framing, and be lapped so water runs off rather than under it. Loose tarps flap apart in the first strong wind. Where firefighters have vented a roof, the edges of the hole may be charred and weak, so the tarp is anchored back on sound deck.",
+              "After a car or truck strikes a storefront or a house, the opening may be holding up part of the wall above. In that case an engineer should look at it and temporary shoring goes in before boarding, because plywood closes a hole but does not carry weight. Gas, electric and water serving the damaged area should be checked before anyone closes it in."
             ]
           }
         ]
