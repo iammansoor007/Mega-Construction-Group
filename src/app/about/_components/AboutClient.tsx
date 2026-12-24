@@ -66,6 +66,26 @@ const SectionLabel = ({ text }: { text: string }) => (
   </div>
 );
 
+// ─── Detail card (estimate / permits / contact section) ───────────────────────
+const DetailCard = ({ num, label, title, icon: IconComp, delay = 0, children }: { num: string; label: string; title: string; icon: React.ElementType; delay?: number; children: React.ReactNode }) => (
+  <FadeIn delay={delay} className="h-full">
+    <div className="group h-full p-6 sm:p-8 rounded-2xl border border-gray-200 bg-white hover:border-red-500/40 hover:shadow-xl hover:bg-gradient-to-br hover:from-white hover:to-red-50/20 transition-all duration-300 flex flex-col text-left">
+      <div className="flex items-center justify-between mb-6" aria-hidden>
+        <div className="w-12 h-12 rounded-xl flex items-center justify-center text-red-600 bg-red-50 border border-red-100 group-hover:scale-110 group-hover:bg-red-600 group-hover:text-white transition-all duration-300">
+          <IconComp className="w-6 h-6" />
+        </div>
+        <span className="text-4xl font-black text-gray-100 group-hover:text-red-100 transition-colors select-none">{num}</span>
+      </div>
+      <SectionLabel text={label} />
+      <h2 className="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-4 tracking-tight leading-snug group-hover:text-red-600 transition-colors">
+        {title}
+      </h2>
+      <div className="space-y-4 text-gray-600 text-sm sm:text-base leading-relaxed font-normal">{children}</div>
+      <div className="mt-auto pt-6"><div className="w-10 h-[3px] bg-red-600 rounded-full group-hover:w-full transition-all duration-500" /></div>
+    </div>
+  </FadeIn>
+);
+
 // ─── Marquee ──────────────────────────────────────────────────────────────────
 const Marquee = () => {
   const [mounted, setMounted] = useState(false);
@@ -126,7 +146,7 @@ export default function AboutPage() {
 
   const certs = [
     { cert: "Licensed & Insured", icon: Award, color: "from-amber-500/10 to-amber-600/5" },
-    ...(business.licenseLines.length > 0 ? [{ cert: `NY Licensed ${business.licenseLines[0].number}`, icon: Shield, color: "from-blue-500/10 to-blue-600/5" }] : []),
+    ...(business.licenseLines.length > 0 ? [{ cert: `License on file: ${business.licenseLines[0].number}`, icon: Shield, color: "from-blue-500/10 to-blue-600/5" }] : []),
     { cert: "Family-Owned", icon: BadgeCheck, color: "from-green-500/10 to-green-600/5" },
     { cert: "Fully Insured", icon: ShieldCheck, color: "from-purple-500/10 to-purple-600/5" },
     { cert: "Five Boroughs", icon: CheckCircle2, color: "from-teal-500/10 to-teal-600/5" },
@@ -134,17 +154,17 @@ export default function AboutPage() {
   ];
 
   const processSteps = [
-    { num: "01", title: "Site Visit", desc: "We look at the building, the problem and any violation notices, and find where the damage or the water actually starts.", icon: Phone },
+    { num: "01", title: "Site Visit", desc: "We inspect the building, the problem and any violation notices, and find where the damage or the water actually starts.", icon: Phone },
     { num: "02", title: "Written Estimate", desc: "An itemized estimate that lists the work, the materials and the permits the job needs.", icon: ClipboardCheck },
     { num: "03", title: "Permits & Work", desc: "Permits are pulled, the site and sidewalk are protected, and the work is done in the order the estimate lays out.", icon: HardHat },
     { num: "04", title: "Walkthrough & Close-Out", desc: "We walk the finished work with you and hand over permit sign-offs and paperwork where the job had them.", icon: CheckCircle2 },
   ];
 
   const serviceAreas: { name: string; href?: string }[] = [
+    { name: "Bronx", href: "/locations/bronx" },
+    { name: "Queens", href: "/locations/queens" },
     { name: "Manhattan", href: "/locations/manhattan" },
     { name: "Brooklyn", href: "/locations/brooklyn" },
-    { name: "Queens", href: "/locations/queens" },
-    { name: "Bronx", href: "/locations/bronx" },
     { name: "Staten Island", href: "/locations/staten-island" },
     { name: "Westchester" },
     { name: "Long Island" },
@@ -204,7 +224,7 @@ export default function AboutPage() {
                   transition={{ duration: 0.6, delay: 0.2 }}
                   className="text-white/90 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed font-normal"
                 >
-                  Mega Contracting NY Group is a family-owned general contractor based in the Bronx. We repair roofs, masonry, facades and sidewalks, fix the conditions behind building violations, and renovate homes and apartments in all five boroughs.
+                  A family business out of the Bronx, Mega Contracting NY Group repairs roofs, masonry, facades and sidewalks, fixes the conditions behind building violations, and renovates homes and apartments across the five boroughs.
                 </motion.p>
 
                 {/* Trust Pills */}
@@ -389,7 +409,7 @@ export default function AboutPage() {
                 )}
 
                 <div className="space-y-4 text-gray-500 text-sm sm:text-base leading-relaxed font-normal">
-                  <p>Mega Contracting NY Group is a family-owned general contractor run by founder Adil Shamis, with its office at {business.address.formatted}.{business.licenseLines[0] ? ` We work under NYC general contractor license ${business.licenseLines[0].number}.` : ""}</p>
+                  <p>The company is family-owned and run by its founder, Adil Shamis, from an office at {business.address.formatted}{business.licenseLines[0] ? `, and holds ${business.licenseLines[0].number}` : ""}.</p>
                   <p>Most of our work is on the outside of New York buildings: <Link href="/services/roofing-services/flat-roofing" className="text-red-600 underline underline-offset-2">flat roofs</Link> and shingle roofs, <Link href="/services/masonry-work/brick-grinding-pointing" className="text-red-600 underline underline-offset-2">brick pointing</Link>, <Link href="/services/masonry-work/facade-restoration" className="text-red-600 underline underline-offset-2">facade repair</Link>, <Link href="/services/masonry-work/parapet-wall" className="text-red-600 underline underline-offset-2">parapets</Link> and chimneys, <Link href="/services/stucco" className="text-red-600 underline underline-offset-2">stucco</Link>, <Link href="/services/sidewalk" className="text-red-600 underline underline-offset-2">sidewalks</Link> and <Link href="/services/waterproofing" className="text-red-600 underline underline-offset-2">waterproofing</Link>. We also renovate kitchens, bathrooms, basements and apartments, and we repair the conditions behind DOB, HPD and DOT violations so owners can get them closed.</p>
                   <p>Our clients are homeowners, <Link href="/landlords" className="text-red-600 underline underline-offset-2">landlords</Link>, <Link href="/co-op-condo-boards" className="text-red-600 underline underline-offset-2">co-op and condo boards</Link> and <Link href="/property-managers" className="text-red-600 underline underline-offset-2">property managers</Link>. The buildings range from one-family houses in Queens and Staten Island to prewar apartment buildings in the Bronx and Manhattan and brownstones in Brooklyn and Harlem, and a repair that works on one is often wrong for another. So each job starts with how the building is put together and where the problem begins, before anything is priced.</p>
                   <p>Adil reviews the scope of each job before it is priced, including which permits it needs from the Department of Buildings, the Department of Transportation or the Landmarks Preservation Commission. See the <Link href="/locations" className="text-red-600 underline underline-offset-2">areas we serve</Link> for what that looks like borough by borough.</p>
@@ -541,66 +561,42 @@ export default function AboutPage() {
 
         {/* ── ESTIMATES, PERMITS & CONTACT (detail) ──────────────── */}
         <section className="pb-16 md:pb-24 bg-white">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-            <div>
-              <SectionLabel text="Before the Visit" />
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 tracking-tight">
-                What to Send a General Contractor Before the Estimate Visit
-              </h2>
-              <div className="space-y-4 text-gray-600 text-sm sm:text-base leading-relaxed font-normal">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <DetailCard num="01" label="Before the Visit" icon={Eye} title="What to Send a General Contractor Before the Estimate Visit">
                 <p>
                   The visit is shorter and the estimate is more accurate when we know what we are walking into. Send the address, a few photos of the problem from inside and outside, and anything the city or your building has already put in writing: a violation notice with its number and issuing agency (DOB, HPD, DOT or an ECB/OATH summons), a FISP report if the building is over six stories, an engineer&apos;s letter, or your co-op or condo alteration agreement.
                 </p>
                 <p>
                   Tell us about access too. Is there a roof hatch or a bulkhead door, and who has the key? Will we need a neighbor&apos;s permission to reach a party wall or a shared roof? Is the building in a landmark district? These details decide whether scaffolding, a sidewalk shed or LPC review belongs in the scope, and that changes both the price and the schedule.
                 </p>
-              </div>
-            </div>
+            </DetailCard>
 
-            <div>
-              <SectionLabel text="The Estimate" />
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 tracking-tight">
-                What a Written Construction Estimate From Us Includes
-              </h2>
-              <div className="space-y-4 text-gray-600 text-sm sm:text-base leading-relaxed font-normal">
+            <DetailCard num="02" label="The Estimate" icon={ClipboardCheck} delay={0.1} title="What a Written Construction Estimate From Us Includes">
                 <p>
                   The estimate names the work by location and method, not by a single lump-sum line. A masonry estimate, for example, says which walls get repointed, how deep the joints are cut out, and what mortar goes back in, since a soft lime mix and a hard Portland cement mix behave very differently on old brick. A roofing estimate says whether the old layers come off, what membrane goes down (modified bitumen, TPO or EPDM), and how the flashing at parapets, bulkheads and drains is handled.
                 </p>
                 <p>
                   It also lists what is not included and which permits or filings the job needs. That makes it easier to compare bids: if one contractor&apos;s number is much lower, check whether it leaves out the permit, the scaffold, the flashing or the debris removal. If you have questions about any line, ask before you sign, and we will explain it or change it.
                 </p>
-              </div>
-            </div>
+            </DetailCard>
 
-            <div>
-              <SectionLabel text="Permits & Filings" />
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 tracking-tight">
-                Who Handles the Permits, and How Violations Get Closed
-              </h2>
-              <div className="space-y-4 text-gray-600 text-sm sm:text-base leading-relaxed font-normal">
+            <DetailCard num="03" label="Permits & Filings" icon={Scale} title="Who Handles the Permits, and How Violations Get Closed">
                 <p>
                   When a job needs city approval, the filing is part of our scope. Depending on the work, that can mean a Department of Buildings permit for facade, structural or larger renovation work, permits for a sidewalk shed or scaffold, a Department of Transportation permit to open the sidewalk, or Landmarks Preservation Commission approval before exterior work on a designated building. In a co-op or condo, the board&apos;s approval and the insurance certificates it asks for come first.
                 </p>
                 <p>
                   For violations, the physical repair is only half the job. The issuing agency still has to accept proof that the condition was corrected before the violation is closed or dismissed, and each agency has its own process for that. We tell you at the estimate stage which paperwork your violation needs, and at close-out we hand over the permit sign-offs and correction documents so you have them for your records, your lender or your insurer.
                 </p>
-              </div>
-            </div>
+            </DetailCard>
 
-            <div>
-              <SectionLabel text="Contact" />
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 tracking-tight">
-                How to Reach Us and Who You Will Talk To
-              </h2>
-              <div className="space-y-4 text-gray-600 text-sm sm:text-base leading-relaxed font-normal">
+            <DetailCard num="04" label="Contact" icon={Phone} delay={0.1} title="How to Reach Us and Who You Will Talk To">
                 <p>
                   Call <a href={`tel:${business.phoneE164}`} className="text-red-600 font-semibold underline underline-offset-2">{business.phone}</a> or email <a href={`mailto:${business.email}`} className="text-red-600 font-semibold underline underline-offset-2">{business.email}</a> to set up a visit, or use the <Link href="/contact" className="text-red-600 font-semibold underline underline-offset-2">contact form</Link> to send photos and documents. Our office is at {business.address.formatted}. The same number works once a job is underway, for schedule questions or anything you notice on site. Founder Adil Shamis reviews the scope of each job before it is priced, so questions about what the estimate covers and why can go straight to him.
                 </p>
                 <p>
                   Not sure which service fits your problem? The <Link href="/faq" className="text-red-600 font-semibold underline underline-offset-2">FAQ</Link> answers common questions about permits, violations and repairs, and the <Link href="/free-estimate" className="text-red-600 font-semibold underline underline-offset-2">free estimate page</Link> explains what the visit covers.
                 </p>
-              </div>
-            </div>
+            </DetailCard>
           </div>
         </section>
 
@@ -713,7 +709,7 @@ export default function AboutPage() {
                 <SectionHeader
                   badge="Service Areas"
                   headline="Proudly Serving <span class='text-red-600'>Greater New York</span>"
-                  description="Our office is in the northeast Bronx and we work in all five boroughs. Each borough page covers the local buildings, the problems we see most and the permits that usually apply."
+                  description="We cover all five boroughs from the Bronx. Each borough page explains its typical buildings, the repairs we are asked for there and the permits they tend to need."
                   center={false}
                 />
 
@@ -763,7 +759,7 @@ export default function AboutPage() {
                       </div>
                       <div className="text-white text-left">
                         <p className="text-sm font-bold">All 5 Boroughs + Surrounding Areas</p>
-                        <p className="text-xs text-white/80">Manhattan • Brooklyn • Queens • Bronx • Staten Island</p>
+                        <p className="text-xs text-white/80">Bronx • Queens • Manhattan • Brooklyn • Staten Island</p>
                       </div>
                     </div>
                   </div>
@@ -791,7 +787,7 @@ export default function AboutPage() {
                   <span className="text-red-500">Problem to Solve?</span>
                 </h2>
                 <p className="text-gray-400 text-base sm:text-lg mb-10 max-w-2xl mx-auto leading-relaxed font-normal">
-                  Call, or send the address and a few photos of what you are seeing. We will set up a visit and send a written estimate.
+                  Phone us, or email a description and some pictures of the problem. We will arrange a visit and follow up with a written estimate.
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

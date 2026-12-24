@@ -94,28 +94,28 @@
         ],
         "process": [
           {
-            "title": "Initial Consultation & Estimate",
-            "description": "Initial Consultation & Estimate. On a shingle roofing job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Roof and Attic Walkthrough",
+            "description": "We check shingles, flashing and gutters from the roof, then look in the attic for daylight, damp sheathing and blocked vents before writing the estimate."
           },
           {
-            "title": "Complete Tear-off & Deck Inspection",
-            "description": "We handle complete tear-off & deck inspection with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Strip to the Wood Deck",
+            "description": "Old shingles, felt and rusted flashing come off down to the boards or plywood, and any section still open at the end of the day is tarped."
           },
           {
-            "title": "Deck Preparation & Repair",
-            "description": "Deck Preparation & Repair is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Replace Soft Sheathing",
+            "description": "Rotted or delaminated plywood and cupped plank boards are cut out and replaced, and loose sheathing is re-nailed so the shingles sit on a flat, solid base."
           },
           {
-            "title": "Underlayment Installation",
-            "description": "This step is underlayment installation. We photograph it so you have a record of the shingle roofing work once it is closed in."
+            "title": "Ice Barrier and Underlayment",
+            "description": "Self-adhering ice and water membrane goes along the eaves and in the valleys, synthetic underlayment covers the rest, and new drip edge is fitted at the edges."
           },
           {
-            "title": "Shingle Fastening",
-            "description": "Shingle Fastening: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Nail Shingles to the Pattern",
+            "description": "A starter strip goes on first, then each course is nailed inside the manufacturer's nailing zone with the required number of nails, which the wind rating depends on."
           },
           {
-            "title": "Final Sealing & Cleanup",
-            "description": "Here the crew moves to final sealing & cleanup. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Flashing, Ridge and Nail Sweep",
+            "description": "Step flashing and counterflashing are set at walls and chimneys, ridge caps and vents finish the top, and a magnet sweep picks up stray nails around the house."
           }
         ],
         "faqs": [
@@ -271,7 +271,7 @@
           },
           {
             "title": "Insulation and Tapered Slope",
-            "description": "Rigid insulation is installed with tapered sections and crickets so water reaches the drains, and the boards are fastened or adhered to the system's requirements."
+            "description": "Rigid insulation goes down with tapered boards and crickets that steer water toward each drain, fastened or glued as the roof system calls for."
           },
           {
             "title": "Membrane and Flashing",
@@ -505,28 +505,28 @@
         ],
         "process": [
           {
-            "title": "Old Roof Removal",
-            "description": "Old Roof Removal gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Core Cut and Layer Count",
+            "description": "We core the roof to count the layers and check for wet insulation, then remove wet boards and any old roofing the building code will not let us cover over."
           },
           {
-            "title": "Substrate Preparation",
-            "description": "Substrate Preparation. On a tpo roofing job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Deck and Drain Prep",
+            "description": "Damaged deck is repaired, debris is swept off, and drain bodies and scuppers are checked so the TPO system has a clean, sound base to fasten into."
           },
           {
-            "title": "Insulation Attachment",
-            "description": "We handle insulation attachment with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Polyiso and Tapered Boards",
+            "description": "Polyiso boards, tapered where water has to move, are fastened with plates and screws or adhered, with joints staggered between layers so heat cannot escape through them."
           },
           {
-            "title": "TPO Sheet Layout",
-            "description": "TPO Sheet Layout is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Sheet Layout and Laps",
+            "description": "TPO sheets are rolled out so the laps shed water and fastened inside the seam area, laid out to keep seams away from drains and low spots."
           },
           {
-            "title": "Robot Heat Welding",
-            "description": "This step is robot heat welding. We photograph it so you have a record of the tpo roofing work once it is closed in."
+            "title": "Robotic Seam Welding",
+            "description": "An automatic hot-air welder fuses the long field seams at a set heat and speed; test welds are made and peeled first to confirm the settings."
           },
           {
-            "title": "Perimeter & Penetration Detailing",
-            "description": "Perimeter & Penetration Detailing: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Curbs, Pipe Boots and Edge Metal",
+            "description": "Parapets, curbs, pipes and drains are flashed with TPO and hand-welded, edge metal goes on, and every seam is checked with a probe before we leave."
           }
         ],
         "faqs": [
@@ -657,28 +657,28 @@
         ],
         "process": [
           {
-            "title": "Emergency Mitigation",
-            "description": "Emergency Mitigation is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Temporary Leak Control",
+            "description": "If water is coming in now, we tarp or patch the area and protect the ceilings and floors below, so damage stops spreading while the source is found."
           },
           {
-            "title": "FLIR Thermal Scanning",
-            "description": "This step is flir thermal scanning. We photograph it so you have a record of the roof leakage repair work once it is closed in."
+            "title": "Infrared Moisture Scan",
+            "description": "Where conditions allow, a FLIR thermal camera scans the roof after sunset, when wet insulation stays warmer than dry areas and shows up on screen."
           },
           {
-            "title": "Defect Location Isolation",
-            "description": "Defect Location Isolation: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Trace the Water Path",
+            "description": "We follow the stain back to its source at flashing, seams, drains, parapet copings, skylight curbs or the wall, because roof leaks often travel before they drip."
           },
           {
-            "title": "Failed Component Repair",
-            "description": "Here the crew moves to failed component repair. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Repair the Failed Detail",
+            "description": "The failed flashing, split seam or cracked pipe boot is opened, rebuilt and sealed with materials that suit the roof system, rather than smeared over with a surface patch."
           },
           {
-            "title": "Water Testing Verification",
-            "description": "Water Testing Verification gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Hose Test the Repair",
+            "description": "The repaired area is hosed or flooded in sections while someone watches inside, so we know the leak has stopped before the job is closed out."
           },
           {
-            "title": "Final Documentation",
-            "description": "Final Documentation. On a roof leakage repair job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Photos and Written Notes",
+            "description": "You get photos of what failed and what was fixed, plus notes on other weak spots we saw, so maintenance can be planned before the next leak."
           }
         ],
         "faqs": [
@@ -1050,28 +1050,28 @@
         ],
         "process": [
           {
-            "title": "Blueprint & Spec Review",
-            "description": "We handle blueprint & spec review with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Drawing and Spec Review",
+            "description": "We read the architect's roof plan, the insulation values the energy code requires, drain locations and the manufacturer's specs, and flag conflicts before materials are ordered."
           },
           {
-            "title": "Structural Deck Preparation",
-            "description": "Structural Deck Preparation is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Deck Acceptance",
+            "description": "The new deck is checked for fastening, flatness, moisture and slope, and anything the roofing manufacturer would reject is corrected before roofing starts."
           },
           {
-            "title": "Underlayment System Installation",
-            "description": "This step is underlayment system installation. We photograph it so you have a record of the roof installation work once it is closed in."
+            "title": "Vapor Retarder and Insulation",
+            "description": "Where the design calls for one, a vapor retarder goes down first, then insulation boards to the R-value on the drawings, with tapered areas sloped to the outlets."
           },
           {
-            "title": "Primary Roofing Layer",
-            "description": "Primary Roofing Layer: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Membrane or Shingle Field",
+            "description": "The main roofing layer goes on per the specification, whether a single-ply membrane on a low-slope roof or underlayment and shingles on a pitched one."
           },
           {
-            "title": "Detail & Penetration Sealing",
-            "description": "Here the crew moves to detail & penetration sealing. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Penetrations, Curbs and Edges",
+            "description": "Pipes, rooftop unit curbs, hatches and roof edges get their flashing and termination details, the spots on a new roof most likely to leak when rushed."
           },
           {
-            "title": "Final Performance Testing",
-            "description": "Final Performance Testing gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Final Walk and Closeout Papers",
+            "description": "We walk the finished roof with the builder, test the drains, clear the punch list and pass along product data and any manufacturer registration paperwork."
           }
         ],
         "faqs": [
@@ -1186,28 +1186,28 @@
         ],
         "process": [
           {
-            "title": "Exterior Roof Survey",
-            "description": "Exterior Roof Survey: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Roof Surface Walk",
+            "description": "We walk the whole roof and note blisters, splits, open seams, worn granules, ponding marks and loose coping, along with the state of drains and gutters."
           },
           {
-            "title": "Thermal Moisture Analysis",
-            "description": "Here the crew moves to thermal moisture analysis. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Thermal Imaging Pass",
+            "description": "A thermal camera survey, done when the weather allows, helps locate wet insulation under the membrane that cannot be seen from the surface."
           },
           {
-            "title": "Internal Attic Inspection",
-            "description": "Internal Attic Inspection gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Top-Floor and Attic Check",
+            "description": "Inside, we look at top-floor ceilings and the attic or roof bulkhead for stains, rot, rusted deck and ventilation problems that match what was seen outside."
           },
           {
-            "title": "Defect Mapping & Photos",
-            "description": "Defect Mapping & Photos. On a roof inspection job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Core Samples Where Needed",
+            "description": "If the scan or a soft spot suggests trapped water, a small core is cut and patched to confirm the layers and how wet the insulation is."
           },
           {
-            "title": "Full Report Generation",
-            "description": "We handle full report generation with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Defect Map and Report",
+            "description": "Findings are marked on a roof plan with photos and sorted into urgent repairs, near-term repairs and items to watch, with an opinion on remaining roof life."
           },
           {
-            "title": "Final Client Briefing",
-            "description": "Final Client Briefing is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Review Call With You",
+            "description": "We go through the report with you, or with your buyer, insurer or board, and explain which items need action now and which can wait."
           }
         ],
         "faqs": [
@@ -1311,35 +1311,35 @@
             "icon": "Droplets"
           },
           {
-            "title": "Enhanced Property Value",
-            "description": "Official roof health certification for real estate transactions and property valuations.",
-            "icon": "TrendingUp"
+            "title": "Reinforced Flashings and Drains",
+            "description": "Fabric-reinforced coating goes into pipe boots, drains and wall flashings first, because those details leak long before the open field of the roof.",
+            "icon": "Layers"
           }
         ],
         "process": [
           {
-            "title": "Surface Cleaning",
-            "description": "Surface Cleaning. On a roof waterproofing job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Clean and Dry the Roof",
+            "description": "Dirt, loose granules and failed coating are pressure-washed or scraped off, and the surface has to be dry before anything is applied, since coatings will not bond to damp roofing."
           },
           {
-            "title": "Flashing/Joint Prep",
-            "description": "We handle flashing/joint prep with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Fix Blisters and Open Laps",
+            "description": "Blisters are cut and patched, open laps resealed and wet spots replaced, because a liquid membrane laid over a failing roof only hides the problem."
           },
           {
-            "title": "Primer Application",
-            "description": "Primer Application is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Adhesion Test and Primer",
+            "description": "A small test patch shows whether the coating bonds to the existing surface; where it does not, the manufacturer's primer goes down first."
           },
           {
-            "title": "Membrane Coating",
-            "description": "This step is membrane coating. We photograph it so you have a record of the roof waterproofing work once it is closed in."
+            "title": "Fabric at Flashings and Drains",
+            "description": "Polyester fabric is pressed into a wet first coat at seams, flashings, pipes and drains, reinforcing the places that move and crack first."
           },
           {
-            "title": "Topcoat Protection",
-            "description": "Topcoat Protection: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Base Coat and Reflective Top Coat",
+            "description": "Base and top coats are rolled or sprayed to the thickness the manufacturer specifies, checked with a wet-film gauge as the crew works across the roof."
           },
           {
-            "title": "Water Testing",
-            "description": "Here the crew moves to water testing. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Cure and Final Check",
+            "description": "Each coat cures before the next one or before foot traffic, and we check thickness, pinholes and drain details once the system has set."
           }
         ],
         "faqs": [
@@ -1496,28 +1496,28 @@
         ],
         "process": [
           {
-            "title": "Damaged Brick Extraction",
-            "description": "This step is damaged brick extraction. We photograph it so you have a record of the brick replacement work once it is closed in."
+            "title": "Mark the Spalled Brick",
+            "description": "We sound the wall and mark cracked, spalled and loose bricks, and note why they failed, such as hard cement repairs or water coming from above."
           },
           {
-            "title": "Cavity Preparation & Cleaning",
-            "description": "Cavity Preparation & Cleaning: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Cut Out Without Damage",
+            "description": "Mortar around each damaged brick is cut out with hand tools or a small grinder, and the brick is broken out carefully so its neighbors are not loosened."
           },
           {
-            "title": "New Brick Installation",
-            "description": "Here the crew moves to new brick installation. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Source a Matching Brick",
+            "description": "Salvaged or new brick is matched for size, color and texture, and held against the wall in daylight before anything is set."
           },
           {
-            "title": "Mortar Sealing & Finishing",
-            "description": "Mortar Sealing & Finishing gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Set the New Brick",
+            "description": "The opening is cleaned and dampened, then the replacement brick is buttered on every bonding face and pushed into place so the joints are completely full."
           },
           {
-            "title": "Type N Polymer Mortar Trowel Repointing",
-            "description": "Type N Polymer Mortar Trowel Repointing. On a brick replacement job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Tool Joints to Match",
+            "description": "Joints around the new brick are struck to the same profile as the rest of the wall, with mortar tinted to blend with the old color."
           },
           {
-            "title": "Chemical Clean-Down & Silane Breathable Sealant",
-            "description": "We handle chemical clean-down & silane breathable sealant with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Wash Down and Street Check",
+            "description": "Mortar smears are cleaned off once the joints have set, and we look at the repair from the sidewalk to confirm it blends with the surrounding brick."
           }
         ],
         "faqs": [
@@ -1642,28 +1642,28 @@
         ],
         "process": [
           {
-            "title": "Joint Grinding",
-            "description": "Joint Grinding gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Mortar and Brick Survey",
+            "description": "We check how deep the joints have eroded, how hard the brick is and what the old mortar contains, then set the repointing depth and the mix."
           },
           {
-            "title": "Debris Removal & Cleaning",
-            "description": "Debris Removal & Cleaning. On a brick grinding & pointing job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Grind Out the Joints",
+            "description": "Joints are cut out with shrouded grinders hooked to HEPA vacuums, deep enough that the new mortar has something solid to hold onto."
           },
           {
-            "title": "Custom Mortar Application",
-            "description": "We handle custom mortar application with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Rake and Blow Out Dust",
+            "description": "Loose material is raked from corners and head joints by hand and blown out, since dust left in a joint keeps new mortar from bonding."
           },
           {
-            "title": "Joint Finishing & Cleanup",
-            "description": "Joint Finishing & Cleanup is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Pack Mortar in Layers",
+            "description": "Mortar mixed to suit the brick is packed into dampened joints in layers, each one allowed to firm up before the next, instead of one thick fill."
           },
           {
-            "title": "Type N Polymer Mortar Trowel Repointing",
-            "description": "This step is type n polymer mortar trowel repointing. We photograph it so you have a record of the brick grinding & pointing work once it is closed in."
+            "title": "Strike to the Old Profile",
+            "description": "Once the mortar is thumbprint hard, joints are tooled to the existing profile, concave, flush or raked, so repointed areas read the same as the original work."
           },
           {
-            "title": "Chemical Clean-Down & Silane Breathable Sealant",
-            "description": "Chemical Clean-Down & Silane Breathable Sealant: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Brush Down and Protect",
+            "description": "Excess mortar is brushed off, the wall is cleaned once the joints cure, and a breathable water repellent is applied where the scope includes one."
           }
         ],
         "faqs": [
@@ -1701,7 +1701,7 @@
         "title": "Parapet Wall",
         "image": "/assets/updatedservicesassets/megaparapetwallreal1.jpeg",
         "description": "Structural parapet wall repair, brick rebuilding, coping stone replacement, and perimeter counterflashing integration across NYC properties.",
-        "longDescription": "Parapet walls protect building roof perimeters from severe wind uplift and prevent rainwater from entering vulnerable roof-to-wall junctions. Mega Contracting NY Group provides specialized parapet repair bronx ny building owners, property managers, and co-op boards rely upon to resolve masonry displacement, cracked coping stones, and water penetration. Operating from 3044 Radcliff Ave in the Bronx, our family-owned construction company has performed structural masonry restorations across the five boroughs under general contractor license #NYC-2005-8942. From multi-family brick apartment buildings throughout Pelham Parkway and Mott Haven in the Bronx to historic residential brownstones in Brooklyn and commercial properties in Manhattan, exterior parapet walls suffer severe weathering from exposure to rain, snow, and freeze-thaw cycles on both sides of the wall. Our masonry crews rebuild shifting brick courses, install new natural stone or precast coping covers, replace corroded steel wall ties, and integrate durable counterflashing tied into the roof membrane. Rebuilding damaged parapets stops water intrusion before moisture rots roof decking or destabilizes exterior masonry facades below. When your property requires dependable parapet repair bronx ny contractors deliver, contact Mega Contracting NY Group for a full on-site assessment and lasting masonry craftsmanship.",
+        "longDescription": "Parapet walls protect building roof perimeters from severe wind uplift and prevent rainwater from entering vulnerable roof-to-wall junctions. Building owners, property managers and co-op boards bring us in for parapet repair bronx ny work when brick has shifted, coping stones have cracked or water is getting in at the roof edge. We are a family-owned masonry and roofing contractor, and parapets are rebuilt by our own crews. From multi-family brick apartment buildings throughout Pelham Parkway and Mott Haven in the Bronx to historic residential brownstones in Brooklyn and commercial properties in Manhattan, exterior parapet walls suffer severe weathering from exposure to rain, snow, and freeze-thaw cycles on both sides of the wall. Our masonry crews rebuild shifting brick courses, install new natural stone or precast coping covers, replace corroded steel wall ties, and integrate durable counterflashing tied into the roof membrane. Rebuilding damaged parapets stops water intrusion before moisture rots roof decking or destabilizes exterior masonry facades below. If a parapet is leaning, leaking or shedding pieces of coping, book an on-site assessment and we will tell you whether it needs repair or a rebuild.",
         "features": [
           "Structural Parapet Brick Rebuilding and Realignment",
           "Precast Concrete and Bluestone Coping Stone Setting",
@@ -1817,7 +1817,7 @@
         "title": "Facade Restoration",
         "image": "/assets/updatedservicesassets/megafacaderestoreation1.jpeg",
         "description": "Full exterior facade restoration, building envelope masonry repairs, brick repointing, lintel replacement, and structural safety maintenance across NYC properties.",
-        "longDescription": "Exterior building envelopes endure relentless exposure to driving wind-driven rains, ocean salt air, seasonal snowstorms, and wide temperature swings. Mega Contracting NY Group provides detailed facade restoration nyc building owners, co-op boards, and facility managers depend on to maintain structural masonry integrity and weather tightness. Based in the Bronx at 3044 Radcliff Ave, Bronx NY 10469, our family-owned contracting company has served the five boroughs under general contractor license #NYC-2005-8942. We restore multi-family brick apartment complexes along the Grand Concourse and Fordham in the Bronx, historic limestone and brownstone facades across Manhattan, and classic multi-story masonry rowhouses throughout Brooklyn. Our experienced masonry teams repair failing mortar joints, replace fractured bricks, remediate corroded structural steel lintels above window openings, and secure loose ornamental cornices. We carefully match replacement brick colors, aggregate grain sizes, and lime mortar compositions to preserve the architectural appearance of historic properties while stopping water infiltration into interior living spaces. Whether your multi-story building requires exterior repointing, facade crack remediation, or coordinated repairs following condition assessments, our licensed general contractor team coordinates each phase with rigorous safety and careful craftsmanship. Choose facade restoration nyc property managers rely on to preserve architectural beauty and protect valuable real estate assets across the metropolitan area.",
+        "longDescription": "Exterior building envelopes endure relentless exposure to driving wind-driven rains, ocean salt air, seasonal snowstorms, and wide temperature swings. Our facade restoration nyc work is done for building owners, co-op boards and facility managers who need a wall kept sound and watertight between inspections. The company is family-owned, and its masonry crews work on facades in every borough. We restore multi-family brick apartment complexes along the Grand Concourse and Fordham in the Bronx, historic limestone and brownstone facades across Manhattan, and classic multi-story masonry rowhouses throughout Brooklyn. Our experienced masonry teams repair failing mortar joints, replace fractured bricks, remediate corroded structural steel lintels above window openings, and secure loose ornamental cornices. We carefully match replacement brick colors, aggregate grain sizes, and lime mortar compositions to preserve the architectural appearance of historic properties while stopping water infiltration into interior living spaces. Whether your multi-story building requires exterior repointing, facade crack remediation, or coordinated repairs following condition assessments, our licensed general contractor team coordinates each phase with rigorous safety and careful craftsmanship. Choose facade restoration nyc property managers rely on to preserve architectural beauty and protect valuable real estate assets across the metropolitan area.",
         "features": [
           "Full Exterior Masonry Facade Restoration",
           "Precision Diamond-Blade Mortar Grinding and Tuckpointing",
@@ -1960,35 +1960,35 @@
             "icon": "Activity"
           },
           {
-            "title": "Dustless HEPA Grinding Technology",
-            "description": "OSHA Table-1 compliant shrouded vacuum grinding systems protecting tenant health and building interiors.",
-            "icon": "ShieldAlert"
+            "title": "Drainage Behind the Wall",
+            "description": "Gravel backfill, filter fabric and a perforated drain behind the wall relieve the water pressure that pushes retaining walls out of plumb.",
+            "icon": "Droplets"
           }
         ],
         "process": [
           {
-            "title": "Site Excavation",
-            "description": "We handle site excavation with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Markouts and Excavation",
+            "description": "Utility markouts come first, then the failing wall or slope is dug out far enough back to build the footing and the drainage layer behind it."
           },
           {
-            "title": "Foundation Footing Pour",
-            "description": "Foundation Footing Pour is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Pour the Footing",
+            "description": "A reinforced concrete footing is formed and poured on undisturbed soil, sized to the wall height and to the engineer's design when the wall needs one."
           },
           {
-            "title": "Wall Construction",
-            "description": "This step is wall construction. We photograph it so you have a record of the retaining walls work once it is closed in."
+            "title": "Build the Wall",
+            "description": "Block, brick, stone or poured concrete goes up with reinforcing where specified, kept plumb or battered back into the slope as the design calls for."
           },
           {
-            "title": "Backfill & Drainage Installation",
-            "description": "Backfill & Drainage Installation: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Drain Rock and Pipe",
+            "description": "A perforated pipe at the base, wrapped in filter fabric, and clean gravel behind the wall carry groundwater out through weep holes or to daylight."
           },
           {
-            "title": "Type N Polymer Mortar Trowel Repointing",
-            "description": "Here the crew moves to type n polymer mortar trowel repointing. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Backfill in Lifts",
+            "description": "Soil goes back behind the drainage layer in thin lifts and is compacted, keeping heavy machines away from the wall while the mortar or concrete is still young."
           },
           {
-            "title": "Chemical Clean-Down & Silane Breathable Sealant",
-            "description": "Chemical Clean-Down & Silane Breathable Sealant gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Cap and Finish Grade",
+            "description": "Cap stones or a concrete cap are set, the ground above is sloped so surface water runs away from the wall, and the site is cleaned up."
           }
         ],
         "faqs": [
@@ -2107,35 +2107,35 @@
             "icon": "Sun"
           },
           {
-            "title": "Dustless HEPA Grinding Technology",
-            "description": "OSHA Table-1 compliant shrouded vacuum grinding systems protecting tenant health and building interiors.",
-            "icon": "ShieldAlert"
+            "title": "Base Built for Freeze-Thaw",
+            "description": "Digging to firm soil and compacting a crushed-stone base keeps bluestone and pavers from heaving or sinking after an NYC winter.",
+            "icon": "Layers"
           }
         ],
         "process": [
           {
-            "title": "Site Grading",
-            "description": "Site Grading: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Layout and Grade Plan",
+            "description": "We stake out the patio, check elevations against the house and yard, and set a slope that carries rain away from the foundation and door sills."
           },
           {
-            "title": "Sub-base Preparation",
-            "description": "Here the crew moves to sub-base preparation. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Excavate to Firm Soil",
+            "description": "Topsoil and soft fill are dug out deep enough to leave room for the base and the stone, and roots and old debris are removed."
           },
           {
-            "title": "Stone/Paver Setting",
-            "description": "Stone/Paver Setting gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Compact the Stone Base",
+            "description": "Crushed stone base goes down in layers, each one dampened and compacted with a plate compactor so the finished surface does not settle."
           },
           {
-            "title": "Joint Finishing & Sealing",
-            "description": "Joint Finishing & Sealing. On a patios job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Lay Bluestone or Pavers",
+            "description": "Pavers go onto a screeded bedding layer, while wet-set bluestone goes into a mortar bed over a concrete slab, cut to fit edges, steps and drains."
           },
           {
-            "title": "Type N Polymer Mortar Trowel Repointing",
-            "description": "We handle type n polymer mortar trowel repointing with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Edge Restraint and Joints",
+            "description": "Edges are locked with restraint or a mortared border, and joints are filled with polymeric sand or mortar depending on how the patio is built."
           },
           {
-            "title": "Chemical Clean-Down & Silane Breathable Sealant",
-            "description": "Chemical Clean-Down & Silane Breathable Sealant is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Clean and Sealer Advice",
+            "description": "The surface is cleaned of haze and loose sand, and we explain whether a sealer makes sense for your stone and how to look after the joints."
           }
         ],
         "faqs": [
@@ -2204,35 +2204,35 @@
             "icon": "Star"
           },
           {
-            "title": "Dustless HEPA Grinding Technology",
-            "description": "OSHA Table-1 compliant shrouded vacuum grinding systems protecting tenant health and building interiors.",
-            "icon": "ShieldAlert"
+            "title": "Even Risers, Solid Treads",
+            "description": "Loose treads, uneven risers and crumbling nosings are rebuilt so every step is the same height and solid underfoot.",
+            "icon": "Ruler"
           }
         ],
         "process": [
           {
-            "title": "Structural Assessment",
-            "description": "Structural Assessment. On a steps repair & construction job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Check the Stoop Core",
+            "description": "Loose cladding, cracked treads and hollow spots are sounded and opened up to see whether the brick or rubble core under the stoop is still sound."
           },
           {
-            "title": "Formwork Construction",
-            "description": "We handle formwork construction with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Support and Formwork",
+            "description": "Where steps are rebuilt in concrete, forms are built to the new rise and run, and a landing that is settling is supported before demolition."
           },
           {
-            "title": "Masonry Installation",
-            "description": "Masonry Installation is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Rebuild Treads and Risers",
+            "description": "Treads and risers are rebuilt in brick, concrete or cast stone so every step has the same height, with nosings formed to the original profile."
           },
           {
-            "title": "Finish Layer",
-            "description": "This step is finish layer. We photograph it so you have a record of the steps repair & construction work once it is closed in."
+            "title": "Reclad or Patch Brownstone",
+            "description": "On brownstone stoops, failed patches are cut back and the faces are rebuilt with brownstone-colored patching mortar over stainless pins and lath."
           },
           {
-            "title": "Safety Coating",
-            "description": "Safety Coating: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Reset Railings and Anchors",
+            "description": "Railing posts are reset in new sleeves or core-drilled holes with anchoring cement so they are solid, and rusted bases are cut back first."
           },
           {
-            "title": "Chemical Clean-Down & Silane Breathable Sealant",
-            "description": "Here the crew moves to chemical clean-down & silane breathable sealant. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Pitch Landings for Drainage",
+            "description": "Landings and treads are pitched slightly forward so water does not sit and freeze, and concrete surfaces get a non-slip broom or tooled finish."
           }
         ],
         "faqs": [
@@ -2337,35 +2337,35 @@
             "icon": "Thermometer"
           },
           {
-            "title": "Dustless HEPA Grinding Technology",
-            "description": "OSHA Table-1 compliant shrouded vacuum grinding systems protecting tenant health and building interiors.",
-            "icon": "ShieldAlert"
+            "title": "Sealant Matched to the Joint",
+            "description": "Silicone or polyurethane is chosen for the frame, the masonry and the joint width, with backer rod sized so the bead can stretch without tearing.",
+            "icon": "Droplets"
           }
         ],
         "process": [
           {
-            "title": "Surface Cleaning",
-            "description": "This step is surface cleaning. We photograph it so you have a record of the window caulking work once it is closed in."
+            "title": "Inspect Perimeter Joints",
+            "description": "We check every window and door perimeter for cracked, shrunken or loose caulk, and look for gaps where mortar was used instead of sealant."
           },
           {
-            "title": "Old Sealant Removal",
-            "description": "Old Sealant Removal: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Cut Out Old Caulk",
+            "description": "Failed sealant is cut out completely with knives and oscillating tools, because new caulk run over old material does not bond and soon peels away."
           },
           {
-            "title": "Backer Rod Installation",
-            "description": "Here the crew moves to backer rod installation. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Clean and Prime Surfaces",
+            "description": "Joint faces are cleaned of dust, old sealant film and paint, and primed where the sealant maker requires it on brick, stone or metal."
           },
           {
-            "title": "Sealant Application",
-            "description": "Sealant Application gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Size the Backer Rod",
+            "description": "Closed-cell backer rod is pressed in at the right depth so the bead takes an hourglass shape and never bonds to the back of the joint."
           },
           {
-            "title": "Tooling & Finishing",
-            "description": "Tooling & Finishing. On a window caulking job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Gun a Continuous Bead",
+            "description": "Silicone or polyurethane sealant, chosen for the frame and the masonry, is gunned in one continuous bead that fills the joint without voids."
           },
           {
-            "title": "Chemical Clean-Down & Silane Breathable Sealant",
-            "description": "We handle chemical clean-down & silane breathable sealant with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Tool and Clean Up",
+            "description": "Each bead is tooled to press it against both sides and leave a neat concave face, then tape is pulled and excess sealant is cleaned off glass and frames."
           }
         ],
         "faqs": [
@@ -2461,35 +2461,35 @@
             "icon": "ShieldAlert"
           },
           {
-            "title": "Dustless HEPA Grinding Technology",
-            "description": "OSHA Table-1 compliant shrouded vacuum grinding systems protecting tenant health and building interiors.",
-            "icon": "ShieldAlert"
+            "title": "Flashing and Open Weeps",
+            "description": "New lintels get flashing, end dams and open weep holes, so water inside the wall drains out instead of rusting the new steel.",
+            "icon": "Droplets"
           }
         ],
         "process": [
           {
-            "title": "Structural Shoring",
-            "description": "Structural Shoring gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Shore the Masonry Above",
+            "description": "Before any brick comes out, temporary steel needles or shores carry the wall above the opening, so nothing drops when the old lintel is removed."
           },
           {
-            "title": "Masonry Removal",
-            "description": "Masonry Removal. On a lintel replacement job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Remove Brick and Rusted Steel",
+            "description": "Brick is cut out above and at each end of the opening, and the corroded steel angle is pulled after checking how far the rust has spread."
           },
           {
-            "title": "New Lintel Installation",
-            "description": "We handle new lintel installation with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Set the New Lintel",
+            "description": "A galvanized or primed steel lintel, sized for the opening, is set with full bearing on sound masonry at each end and leveled before brickwork resumes."
           },
           {
-            "title": "Flashing & Weeps",
-            "description": "Flashing & Weeps is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Flashing, End Dams and Weeps",
+            "description": "Through-wall flashing goes over the lintel with turned-up end dams, and weep holes are left open in the course above so trapped water can drain."
           },
           {
-            "title": "Brick Restoration",
-            "description": "This step is brick restoration. We photograph it so you have a record of the lintel replacement work once it is closed in."
+            "title": "Rebuild the Brick Above",
+            "description": "Brick is relaid in the original bond with matching mortar, reusing old units that come out clean and matching new ones where they do not."
           },
           {
-            "title": "Chemical Clean-Down & Silane Breathable Sealant",
-            "description": "Chemical Clean-Down & Silane Breathable Sealant: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Remove Shores and Seal",
+            "description": "Temporary supports come out once the mortar has gained strength, and the joint where the lintel meets the window frame is caulked."
           }
         ],
         "faqs": [
@@ -2618,28 +2618,28 @@
         ],
         "process": [
           {
-            "title": "Safety Inspection",
-            "description": "Safety Inspection is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Rust and Anchor Survey",
+            "description": "We check stairs, platforms, brackets and wall anchors for rust scale, section loss and cracked brick, noting anything that needs repair before painting."
           },
           {
-            "title": "Anchor Stabilization",
-            "description": "This step is anchor stabilization. We photograph it so you have a record of the fire escape painting work once it is closed in."
+            "title": "Protect Windows and Sidewalk",
+            "description": "Windows, the facade and the sidewalk below are covered, and drop zones are set up so paint chips and debris do not land on people or cars."
           },
           {
-            "title": "Masonry Patching",
-            "description": "Masonry Patching: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Scrape and Wire-Brush",
+            "description": "Loose paint and rust scale are removed with scrapers, wire brushes and power tools, using lead-safe methods where the old paint contains lead."
           },
           {
-            "title": "Final Load Testing",
-            "description": "Here the crew moves to final load testing. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Prime Bare Steel",
+            "description": "Rust-inhibiting primer goes on exposed steel the same day it is cleaned, before flash rust can form on the surface."
           },
           {
-            "title": "Type N Polymer Mortar Trowel Repointing",
-            "description": "Type N Polymer Mortar Trowel Repointing gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Two Finish Coats",
+            "description": "Two coats of exterior enamel are brushed on, working paint into joints, rivets and the undersides of treads, where rust usually starts."
           },
           {
-            "title": "Chemical Clean-Down & Silane Breathable Sealant",
-            "description": "Chemical Clean-Down & Silane Breathable Sealant. On a fire escape painting job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Repoint at the Anchors",
+            "description": "Cracked or loose brick around each anchor point is cut out and repointed, so the connections between the fire escape and the wall stay solid."
           }
         ],
         "faqs": [
@@ -2742,35 +2742,35 @@
             "icon": "Flame"
           },
           {
-            "title": "Dustless HEPA Grinding Technology",
-            "description": "OSHA Table-1 compliant shrouded vacuum grinding systems protecting tenant health and building interiors.",
-            "icon": "ShieldAlert"
+            "title": "Crown and Cap That Shed Water",
+            "description": "A crown sloped past the brick and a stainless cap keep rain and snow out of the flue and off the top courses of the stack.",
+            "icon": "CloudRain"
           }
         ],
         "process": [
           {
-            "title": "Full Chimney Inspection",
-            "description": "Here the crew moves to full chimney inspection. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Roof-Level Chimney Check",
+            "description": "From the roof we check the crown, cap, flashing and brick for cracks, spalling, loose courses and gaps where water gets into the stack."
           },
           {
-            "title": "Stack Rebuilding",
-            "description": "Stack Rebuilding gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Take Down Loose Courses",
+            "description": "Brick above the roofline that is loose or badly spalled is taken down course by course to solid masonry, keeping debris out of the flue."
           },
           {
-            "title": "Lining Condition Check",
-            "description": "Lining Condition Check. On a chimney caps & rebuilds job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Flue Liner Inspection",
+            "description": "With the stack open, we look at the clay or metal liner for cracks and gaps, and tell you if relining is needed before the rebuild goes ahead."
           },
           {
-            "title": "Cap Installation",
-            "description": "We handle cap installation with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Rebuild and Repoint the Stack",
+            "description": "The stack is rebuilt in matching brick and mortar, and the remaining joints are ground out and repointed so old and new sections hold up equally."
           },
           {
-            "title": "Sealing",
-            "description": "Sealing is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "New Crown and Stainless Cap",
+            "description": "A sloped crown with an overhang sheds water off the brick, and a stainless steel cap with mesh keeps rain, birds and debris out of the flue."
           },
           {
-            "title": "Chemical Clean-Down & Silane Breathable Sealant",
-            "description": "This step is chemical clean-down & silane breathable sealant. We photograph it so you have a record of the chimney caps & rebuilds work once it is closed in."
+            "title": "Flashing at the Roof Line",
+            "description": "Where the stack meets the roof, step flashing is woven into the shingles or membrane and counterflashing is let into the mortar joints, closing a common path for chimney leaks."
           }
         ],
         "faqs": [
@@ -2874,35 +2874,35 @@
             "icon": "CloudRain"
           },
           {
-            "title": "Dustless HEPA Grinding Technology",
-            "description": "OSHA Table-1 compliant shrouded vacuum grinding systems protecting tenant health and building interiors.",
-            "icon": "ShieldAlert"
+            "title": "Source Found Before Sealing",
+            "description": "Wall leaks, grading problems, failed drains and condensation are told apart first, so the waterproofing goes where water actually enters.",
+            "icon": "Search"
           }
         ],
         "process": [
           {
-            "title": "Site Excavation",
-            "description": "We handle site excavation with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Find the Water Source",
+            "description": "We check grading, gutters, wall cracks, the floor-wall joint and pipe penetrations, and separate real leaks from condensation before recommending a system."
           },
           {
-            "title": "Membrane Application",
-            "description": "Membrane Application is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Excavate Along the Foundation",
+            "description": "For exterior work, soil is dug out along the foundation wall down to the footing, with care around utilities and the neighboring property line."
           },
           {
-            "title": "Drainage Installation",
-            "description": "This step is drainage installation. We photograph it so you have a record of the waterproofing work once it is closed in."
+            "title": "Repair and Coat the Wall",
+            "description": "Cracks and voids are filled, the wall is parged where needed, and a waterproofing membrane is applied to the cleaned surface from footing to grade."
           },
           {
-            "title": "Backfill",
-            "description": "Backfill: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Drain Board and Footing Drain",
+            "description": "A drainage board protects the membrane, and a perforated pipe bedded in gravel at the footing carries water to a sump or another approved outlet."
           },
           {
-            "title": "Interior Finishing",
-            "description": "Here the crew moves to interior finishing. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Backfill and Regrade",
+            "description": "The trench is backfilled and compacted in layers, and the finished grade is pitched away from the house so surface water does not run back to the wall."
           },
           {
-            "title": "Chemical Clean-Down & Silane Breathable Sealant",
-            "description": "Chemical Clean-Down & Silane Breathable Sealant gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Interior Drain and Sump Option",
+            "description": "Where digging outside is not possible, an interior drain channel along the slab edge feeds a sump pump, and the floor is restored afterward."
           }
         ],
         "faqs": [
@@ -3016,35 +3016,35 @@
             "icon": "HardHat"
           },
           {
-            "title": "Dustless HEPA Grinding Technology",
-            "description": "OSHA Table-1 compliant shrouded vacuum grinding systems protecting tenant health and building interiors.",
-            "icon": "ShieldAlert"
+            "title": "Engineer-Led Rebuilds",
+            "description": "Structural rebuilds follow a licensed engineer's drawings, with shoring and the permit in place before failing masonry comes down.",
+            "icon": "FileCheck"
           }
         ],
         "process": [
           {
-            "title": "Emergency Stabilization",
-            "description": "Emergency Stabilization: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Make the Area Safe",
+            "description": "Loose or leaning masonry is braced, netted or taken down so it cannot fall, and the sidewalk below is protected while the rebuild is planned."
           },
           {
-            "title": "Controlled Demolition",
-            "description": "Here the crew moves to controlled demolition. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Engineer Review and Permit",
+            "description": "A licensed engineer documents the failure and designs the rebuild, and the DOB permit is in place before structural masonry is removed."
           },
           {
-            "title": "Architectural Rebuilding",
-            "description": "Architectural Rebuilding gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Controlled Hand Demolition",
+            "description": "Masonry comes down by hand, top to bottom, to sound material, and brick and stone that can be reused are cleaned and set aside."
           },
           {
-            "title": "Period Finishing Details",
-            "description": "Period Finishing Details. On a reconstruction & rebuilds job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Rebuild to the Drawings",
+            "description": "Walls go back up with the ties, reinforcing and anchors shown on the drawings, in the original bond pattern so the repair does not stand out."
           },
           {
-            "title": "Type N Polymer Mortar Trowel Repointing",
-            "description": "We handle type n polymer mortar trowel repointing with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Restore Period Details",
+            "description": "Arches, corbels, cornices and stone trim are rebuilt or recast from measurements and photos taken before demolition, keeping the building's original look."
           },
           {
-            "title": "Chemical Clean-Down & Silane Breathable Sealant",
-            "description": "Chemical Clean-Down & Silane Breathable Sealant is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Inspections and Sign-Off",
+            "description": "Required inspections are scheduled while the work is underway, and at the end the engineer's sign-off and the permit closeout paperwork are filed."
           }
         ],
         "faqs": [
@@ -3181,7 +3181,7 @@
         "title": "Sidewalk Repair",
         "image": "/assets/sidewalkrepairreal.jpg",
         "description": "Strategic patching and partial replacement of cracked, settled sidewalk sections.",
-        "longDescription": "Maintaining exterior pedestrian walkways adjoining private residences, multi-family apartment buildings, and commercial storefronts requires experienced concrete craftsmanship. Mega Contracting NY Group provides dependable sidewalk repair bronx ny property owners trust to eliminate tripping hazards, cracked slabs, and subgrade settlement. From residential avenues in Pelham Parkway, Throggs Neck, and Riverdale in the Bronx to busy commercial footpaths in Brooklyn and tree-lined neighborhood streets throughout Queens, exterior concrete flags deteriorate under harsh seasonal freeze-thaw cycles and heavy daily foot traffic. As a family-owned general contractor operating from our headquarters at 3044 Radcliff Ave, Bronx NY 10469, our field crews replace broken slabs rather than applying thin temporary cement patches that quickly detach during winter freezes. We establish safe pedestrian detours, saw-cut damaged concrete cleanly along existing joint lines, excavate compromised soil, and install compacted crushed-stone aggregate sub-bases. We place durable air-entrained concrete mixes finished with textured broom profiling to supply slip resistance in wet weather, assisting property owners in maintaining safe street frontage and clearing municipal concerns. When you need dependable sidewalk repair bronx ny homeowners and managers rely upon, our licensed team delivers thorough site preparation and lasting durability across every borough.",
+        "longDescription": "Maintaining exterior pedestrian walkways adjoining private residences, multi-family apartment buildings, and commercial storefronts requires experienced concrete craftsmanship. Property owners hire us for sidewalk repair bronx ny jobs: trip hazards, cracked slabs and flags that dropped when the soil under them settled. From residential avenues in Pelham Parkway, Throggs Neck, and Riverdale in the Bronx to busy commercial footpaths in Brooklyn and tree-lined neighborhood streets throughout Queens, exterior concrete flags deteriorate under harsh seasonal freeze-thaw cycles and heavy daily foot traffic. Our crews replace broken slabs instead of skimming them with thin cement patches, which tend to pop loose after a winter of freezing and thawing. We establish safe pedestrian detours, saw-cut damaged concrete cleanly along existing joint lines, excavate compromised soil, and install compacted crushed-stone aggregate sub-bases. We pour air-entrained concrete and drag a broom texture across it for grip in wet weather, assisting property owners in maintaining safe street frontage and clearing municipal concerns. When you need dependable sidewalk repair bronx ny homeowners and managers rely upon, our licensed team delivers thorough site preparation and lasting durability across every borough.",
         "features": [
           "Sectional Flag Replacement",
           "Tree Root Management",
@@ -3210,7 +3210,7 @@
           },
           {
             "title": "Air-Entrained Concrete Mix",
-            "description": "Durable concrete formulated with air-entrainment specifically engineered for outdoor freeze-thaw cycles.",
+            "description": "Air-entrained concrete resists the freeze-thaw scaling and salt damage that break up non-air-entrained mixes on city sidewalks.",
             "icon": "Square"
           },
           {
@@ -3293,7 +3293,7 @@
         "title": "Sidewalk Replacement",
         "image": "/assets/updatedservicesassets/megasidewalkreal1.jpeg",
         "description": "Complete full-scale concrete sidewalk reconstruction for entire properties.",
-        "longDescription": "Full sidewalk replacement becomes necessary when pedestrian walkways suffer extensive subgrade settlement, widespread structural cracking, or severe surface spalling that partial repairs cannot resolve. Mega Contracting NY Group delivers dependable sidewalk replacement bronx ny property owners, multi-family landlords, and commercial facilities rely upon for durable concrete construction. Based at 3044 Radcliff Ave in the Bronx, our family-owned contracting company has served the five boroughs . Whether addressing deteriorating walkways along residential streets in Pelham Bay and Throggs Neck in the Bronx, brownstone corridors across Brooklyn, or commercial avenues in Queens and Manhattan, our experienced field crews replace entire flag spans from curb to property line. We remove damaged slabs cleanly, excavate unstable subsoil, install a compacted aggregate base, set straight wooden forms with proper streetward drainage slope, and pour durable air-entrained concrete mixes finished with non-slip broom profiling. By replacing complete walkway segments rather than patching isolated fractures, property owners achieve lasting pedestrian safety and resolve municipal walkway concerns. Contact our team today for a free on-site consultation and reliable sidewalk replacement bronx ny residential and commercial properties need.",
+        "longDescription": "Full sidewalk replacement becomes necessary when pedestrian walkways suffer extensive subgrade settlement, widespread structural cracking, or severe surface spalling that partial repairs cannot resolve. Homeowners, multi-family landlords and storefront owners call us for sidewalk replacement bronx ny projects where the whole frontage needs new concrete, not just a few new flags. Whether addressing deteriorating walkways along residential streets in Pelham Bay and Throggs Neck in the Bronx, brownstone corridors across Brooklyn, or commercial avenues in Queens and Manhattan, our experienced field crews replace entire flag spans from curb to property line. We remove damaged slabs cleanly, excavate unstable subsoil, install a compacted aggregate base, set straight wooden forms with proper streetward drainage slope, and pour air-entrained concrete that gets a non-slip broom finish. By replacing complete walkway segments rather than patching isolated fractures, property owners achieve lasting pedestrian safety and resolve municipal walkway concerns. Contact our team today for a free on-site consultation and reliable sidewalk replacement bronx ny residential and commercial properties need.",
         "features": [
           "Complete Concrete Slab Demolition and Removal",
           "Compacted Crushed Stone Sub-Base Installation",
@@ -3318,13 +3318,13 @@
         ],
         "benefits": [
           {
-            "title": "Long-term Property Value",
-            "description": "Fresh, professionally finished sidewalks that will provide decades of maintenance-free service and curb appeal.",
+            "title": "One Even Frontage",
+            "description": "A full replacement leaves every flag at the same level and pitch from curb to property line, instead of a patchwork of old and new slabs.",
             "icon": "TrendingUp"
           },
           {
             "title": "Licensed DOT Sidewalk Contractor",
-            "description": "Full authorization and active bond filings with the NYC Department of Transportation for street opening permits.",
+            "description": "Sidewalk work permits are pulled under our DOT authorization, with our bond and insurance already on file with the agency.",
             "icon": "Truck"
           },
           {
@@ -3345,28 +3345,28 @@
         ],
         "process": [
           {
-            "title": "Frontage Assessment and Permitting Coordination",
-            "description": "Our field team inspects the entire sidewalk frontage, measures flag dimensions and slope, and confirms utility markings before excavation. We coordinate necessary municipal street permits to ensure work proceeds under proper municipal authorization."
+            "title": "Measure the Full Frontage",
+            "description": "We measure the sidewalk from curb to property line along the whole frontage, mark utilities, and note trees, vaults and any driveway crossing."
           },
           {
-            "title": "Pedestrian Protection and Barricade Setup",
-            "description": "We install high-visibility channelizer cones, sturdy pedestrian barricades, and temporary timber walkways around the active work zone. This safety perimeter routes neighborhood foot traffic safely around the property while keeping the curb line accessible."
+            "title": "DOT Permit and Notice",
+            "description": "The DOT sidewalk permit is pulled before demolition and posted, and tenants or neighbors are told when the walk will be closed."
           },
           {
-            "title": "Slab Demolition and Concrete Removal",
-            "description": "Crews make clean perimeter cuts using diamond-blade saw equipment along existing joint borders to protect adjacent properties and curb stones. Hydraulic equipment breaks apart the compromised slabs, and all rubble is cleared and carted away to licensed material facilities."
+            "title": "Remove Every Flag",
+            "description": "All of the old concrete along the frontage is saw-cut at the property lines and broken out, so the new walk is built as one job."
           },
           {
-            "title": "Subgrade Excavation and Stone Base Compaction",
-            "description": "Workers excavate unstable organic soil and tree roots to reach a solid subgrade foundation beneath the walkway. We place a layer of crushed stone aggregate in even lifts, running heavy vibratory plate compactors to prevent future slab settlement."
+            "title": "Rebuild the Base",
+            "description": "Root-damaged and soft soil is dug out, crushed stone is spread and compacted, and low spots near the curb are built back up."
           },
           {
-            "title": "Formwork Installation and Concrete Pouring",
-            "description": "Carpenters set straight lumber forms pitched toward the street curb to ensure positive storm water drainage away from your building foundation. We place pre-molded expansion joint filler and pour air-entrained concrete, screeding the surface level across the forms."
+            "title": "Form and Pour in Bays",
+            "description": "Side forms are pitched so water drains to the gutter, and the walk is poured in bays with isolation joints at the building line and the curb."
           },
           {
-            "title": "Joint Tooling, Broom Finish, and Hydration Curing",
-            "description": "Finishers tool smooth perimeter borders, score transverse control joints, and apply a uniform textured broom finish for slip resistance. We enclose the newly finished concrete flags with protective warning barriers to allow adequate hydration setting before reopening the walkway."
+            "title": "Score, Finish and Cure",
+            "description": "Control joints are scored to match the flag pattern, the surface is broomed for grip, and the slab stays covered while it cures."
           }
         ],
         "faqs": [
@@ -3436,7 +3436,7 @@
           },
           {
             "title": "NYC DOT Curb Cut & Apron Filings",
-            "description": "Authorized permit filing with the NYC Department of Transportation for street opening, drop curbs, and driveway aprons.",
+            "description": "The apron and sidewalk crossing sit on city property, so that part of the job is permitted through NYC DOT before old concrete is broken out.",
             "icon": "FileText"
           },
           {
@@ -3603,34 +3603,34 @@
           },
           {
             "title": "Fast-Track 24-Hour Turnarounds",
-            "description": "Quick-setting high-early strength formulas minimize pedestrian disruptions and driveway downtime.",
+            "description": "Quick-setting high-early strength concrete lets repaired flags reopen to foot traffic sooner, so the walk is closed for less time.",
             "icon": "Clock"
           }
         ],
         "process": [
           {
-            "title": "Violation Review & Plan",
-            "description": "Violation Review & Plan is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Read the Defect Notice",
+            "description": "We go through the DOT notice and its defect list, then measure every cited flag on site so the repair covers exactly what the inspector marked."
           },
           {
-            "title": "DOT Permit Filing",
-            "description": "This step is dot permit filing. We photograph it so you have a record of the sidewalk violation removal work once it is closed in."
+            "title": "Pull the Sidewalk Permit",
+            "description": "A DOT sidewalk permit is obtained before any concrete is broken and posted at the property, as the agency requires for work on city sidewalks."
           },
           {
-            "title": "Certified Repair Work",
-            "description": "Certified Repair Work: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Break Out Cited Flags",
+            "description": "The cited flags, plus any that must come out to keep joints straight, are saw-cut and removed, working carefully around street tree pits."
           },
           {
-            "title": "Final Inspection Sign-off",
-            "description": "Here the crew moves to final inspection sign-off. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Base and Forms",
+            "description": "Soft soil is replaced, the base is compacted, and forms are set to the DOT cross-slope with joint filler against the slabs that stay."
           },
           {
-            "title": "4,000 PSI Air-Entrained Monolithic Pour",
-            "description": "4,000 PSI Air-Entrained Monolithic Pour gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Pour to DOT Thickness",
+            "description": "Air-entrained concrete is placed at the thickness DOT sets for sidewalks and driveway crossings, then floated and edged so new flags meet old ones without a lip."
           },
           {
-            "title": "Non-Slip Broom Finish & DOT Violation Dismissal",
-            "description": "Non-Slip Broom Finish & DOT Violation Dismissal. On a sidewalk violation removal job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Broom Finish and Dismissal",
+            "description": "After a broom finish and curing, we put together the photos and paperwork so you can request the DOT inspection that dismisses the violation."
           }
         ],
         "faqs": [
@@ -3683,7 +3683,7 @@
         "title": "DOT Violation Removal",
         "image": "/assets/updatedservicesassets/megaconcretereal2.jpeg",
         "description": "Specialized assistance for Department of Transportation sidewalk citations.",
-        "longDescription": "Receiving an official municipal notice regarding damaged sidewalk flags requires prompt, organized intervention by commercial and residential property owners. Mega Contracting NY Group assists building owners with complete nyc dot sidewalk violation resolution, managing everything from municipal permit acquisition to corrective physical concrete replacement. Operating from our central office at 3044 Radcliff Ave, Bronx NY 10469, our family-owned contracting company has served the five boroughs under general contractor license #NYC-2005-8942. We assist clients addressing violation notices across high-density residential avenues in the Bronx, sprawling commercial parking perimeters in Queens, and historic pedestrian brownstone blocks throughout Brooklyn. When municipal inspectors cite trip hazards, fractured slabs, hardware discrepancies, or tree root upheaval, owners face strict deadlines before municipal authorities dispatch external contractors at substantial costs. We examine the specific defect codes marked on your notice, pull required street opening permits, excavate defective slabs cleanly, regrade sub-bases, and pour fresh concrete meeting city slope and thickness specifications. Choose dependable nyc dot sidewalk violation remediation from Mega Contracting NY Group to restore safe pedestrian walking corridors, prevent property tax liens, and secure prompt violation dismissal paperwork across all city agencies.",
+        "longDescription": "Receiving an official municipal notice regarding damaged sidewalk flags requires prompt, organized intervention by commercial and residential property owners. We take nyc dot sidewalk violation cases from the street permit through the corrective concrete work, so the owner deals with one contractor instead of several. The permit paperwork and the pour are handled by the same family-owned firm. We assist clients addressing violation notices across high-density residential avenues in the Bronx, sprawling commercial parking perimeters in Queens, and historic pedestrian brownstone blocks throughout Brooklyn. When municipal inspectors cite trip hazards, fractured slabs, hardware discrepancies, or tree root upheaval, owners face strict deadlines before municipal authorities dispatch external contractors at substantial costs. We examine the specific defect codes marked on your notice, pull required street opening permits, excavate defective slabs cleanly, regrade sub-bases, and pour fresh concrete meeting city slope and thickness specifications. Choose dependable nyc dot sidewalk violation remediation from Mega Contracting NY Group to restore safe pedestrian walking corridors, prevent property tax liens, and secure prompt violation dismissal paperwork across all city agencies.",
         "features": [
           "Trip Hazard Correction",
           "Proper Pitch Restoration",
@@ -3822,35 +3822,35 @@
             "icon": "ShieldCheck"
           },
           {
-            "title": "Fast-Track 24-Hour Turnarounds",
-            "description": "Quick-setting high-early strength formulas minimize pedestrian disruptions and driveway downtime.",
-            "icon": "Clock"
+            "title": "Certificate of Correction Filings",
+            "description": "Proof of the corrected condition is assembled and filed so the violation is closed on the DOB record instead of only being paid at OATH.",
+            "icon": "FileCheck"
           }
         ],
         "process": [
           {
-            "title": "Violation Analysis",
-            "description": "We handle violation analysis with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Pull the Violation Record",
+            "description": "We look up the violation on the DOB and OATH records, read the inspector's description, and confirm whether it is a DOB violation, an OATH summons or both."
           },
           {
-            "title": "Architectural Filing",
-            "description": "Architectural Filing is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Plan the Cure",
+            "description": "The condition behind the violation decides the fix; some need only repair work, while others need a permit and drawings from an architect or engineer."
           },
           {
-            "title": "Corrective Work",
-            "description": "This step is corrective work. We photograph it so you have a record of the dob violation removal work once it is closed in."
+            "title": "File Drawings if Required",
+            "description": "Where a permit is needed, the design professional files the job and we help answer objections, so corrective work starts under an approved permit."
           },
           {
-            "title": "Final DOB Sign-off & Dismissal",
-            "description": "Final DOB Sign-off & Dismissal: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Corrective Construction",
+            "description": "The cited condition is repaired, rebuilt or removed as the approved scope requires, with photos taken before, during and after the work."
           },
           {
-            "title": "4,000 PSI Air-Entrained Monolithic Pour",
-            "description": "Here the crew moves to 4,000 psi air-entrained monolithic pour. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Inspection and Permit Sign-Off",
+            "description": "We schedule the required DOB inspections and sign-offs, because the permit and the work both have to be closed before the violation can be."
           },
           {
-            "title": "Non-Slip Broom Finish & DOT Violation Dismissal",
-            "description": "Non-Slip Broom Finish & DOT Violation Dismissal gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Certificate of Correction",
+            "description": "Proof of the corrected condition is filed with the certificate of correction, and we keep checking the record until the violation shows as resolved."
           }
         ],
         "faqs": [
@@ -4319,7 +4319,7 @@
         "title": "Kitchen Renovation",
         "image": "/assets/kitchen-bath.jpg",
         "description": "Custom cabinetry and modern kitchen layout transformation services.",
-        "longDescription": "A thoughtfully designed, well-constructed kitchen serves as the vibrant heart of every home, combining culinary efficiency with welcoming gathering space. Mega Contracting NY Group provides high-end kitchen renovation bronx ny homeowners, co-op owners, and apartment dwellers depend on for superior craftsmanship and durable construction. Based at 3044 Radcliff Ave, Bronx NY 10469, our family-owned general contracting firm has served all five boroughs under general contractor license #NYC-2005-8942. We remodel open-concept family kitchens in Riverdale, Morris Park, and Country Club in the Bronx, sophisticated pre-war apartment kitchens across Manhattan, and modern galley kitchens throughout Queens. Our construction specialists guide clients through every phase of interior transformation, including layout redesigns, structural load-bearing wall removals, rough plumbing upgrades, and dedicated electrical appliance circuits. We install custom solid-wood cabinetry, fabricate luxury quartz or granite countertops, lay resilient tile or hardwood flooring, and finish backsplashes with artistic tilework. When you want the kitchen renovation bronx ny residents trust for organized timelines, clean dust barriers, and enduring quality, Mega Contracting NY Group delivers exceptional results matched to your lifestyle and culinary passions.",
+        "longDescription": "A thoughtfully designed, well-constructed kitchen serves as the vibrant heart of every home, combining culinary efficiency with welcoming gathering space. Homeowners, renters and co-op shareholders use us for kitchen renovation bronx ny projects that have to stand up to daily cooking. The firm is family-owned and acts as the general contractor, so one team runs the trades from demolition to the last cabinet pull. We remodel open-concept family kitchens in Riverdale, Morris Park, and Country Club in the Bronx, sophisticated pre-war apartment kitchens across Manhattan, and modern galley kitchens throughout Queens. Our construction specialists guide clients through every phase of interior transformation, including layout redesigns, structural load-bearing wall removals, rough plumbing upgrades, and dedicated electrical appliance circuits. We install custom solid-wood cabinetry, fabricate luxury quartz or granite countertops, lay resilient tile or hardwood flooring, and finish backsplashes with artistic tilework. When you want the kitchen renovation bronx ny residents trust for organized timelines, clean dust barriers, and enduring quality, Mega Contracting NY Group delivers exceptional results matched to your lifestyle and culinary passions.",
         "features": [
           "Custom Cabinet Design",
           "Natural Stone Counters",
@@ -4425,7 +4425,7 @@
         "title": "Bathroom Renovation",
         "image": "/assets/megabathroom.jpeg",
         "description": "Luxury bathroom renovations with spa-like features and tile work.",
-        "longDescription": "Upgrading a residential bathroom transforms everyday family comfort, enhances property resale appeal, and shields structural framing from concealed moisture rot. Mega Contracting NY Group provides bathroom renovation bronx ny homeowners, co-op shareholders, and building managers count on for exceptional craftsmanship and lasting durability. Located at 3044 Radcliff Ave, Bronx NY 10469, our family-owned general contracting firm has served all five boroughs under general contractor license #NYC-2005-8942. We renovate historic pre-war co-op bathrooms in Pelham Bay, Country Club, and Riverdale in the Bronx, luxury condominiums across Manhattan, and classic brownstone townhouses throughout Brooklyn. Our experienced interior renovation specialists manage every phase of construction, from gutting antiquated plaster walls and replacing corroded cast-iron waste stacks to applying continuous waterproofing membranes behind tiled shower enclosures. We install rectified porcelain, ceramic, or natural marble tiles with laser alignment, fit custom cabinetry vanities, mount water-conserving plumbing fixtures, and install quiet mechanical exhaust ventilation to prevent humidity damage. Rely on the trusted bathroom renovation bronx ny team at Mega Contracting NY Group for respectful dust containment, organized schedules, and elegant finished spaces that endure everyday use.",
+        "longDescription": "Upgrading a residential bathroom transforms everyday family comfort, enhances property resale appeal, and shields structural framing from concealed moisture rot. For bathroom renovation bronx ny projects, we work for homeowners, co-op shareholders and the managers of rental buildings. Most of the work in a small bathroom is hidden in the walls and floor, and that is where our crews spend the most care. We renovate historic pre-war co-op bathrooms in the Bronx neighborhoods of Pelham Bay, Country Club and Riverdale, luxury condominiums across Manhattan, and classic brownstone townhouses throughout Brooklyn. Our experienced interior renovation specialists manage every phase of construction, from gutting antiquated plaster walls and replacing corroded cast-iron waste stacks to applying continuous waterproofing membranes behind tiled shower enclosures. We install rectified porcelain, ceramic, or natural marble tiles with laser alignment, fit custom cabinetry vanities, mount water-conserving plumbing fixtures, and install quiet mechanical exhaust ventilation to prevent humidity damage. Ask for a site visit and you get a written scope covering demolition, waterproofing, tile and fixtures, with dust containment planned around an occupied home.",
         "features": [
           "Spa Shower Systems",
           "Full Waterproofing",
@@ -4584,35 +4584,35 @@
             "icon": "Shield"
           },
           {
-            "title": "Milestone Project Tracking",
-            "description": "Rigid project management with binding contractual timelines and daily photographic progress logs.",
-            "icon": "Calendar"
+            "title": "Legal Use Checked Early",
+            "description": "Ceiling height, egress windows and whether the space counts as a basement or a cellar are checked before design, since they decide how the room can be used.",
+            "icon": "FileCheck"
           }
         ],
         "process": [
           {
-            "title": "Waterproofing Installation",
-            "description": "Waterproofing Installation is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Moisture Check First",
+            "description": "Before any framing, we look for leaks, efflorescence and damp walls, and fix waterproofing or drainage problems so the new finishes stay dry."
           },
           {
-            "title": "Wall Framing",
-            "description": "This step is wall framing. We photograph it so you have a record of the basement renovation work once it is closed in."
+            "title": "Confirm Legal Use",
+            "description": "Ceiling height, egress and whether the space is a basement or a cellar are checked against DOB rules, since they decide what the finished room can be used for."
           },
           {
-            "title": "Electrical Rough-in",
-            "description": "Electrical Rough-in: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Frame With Moisture in Mind",
+            "description": "Walls are framed with pressure-treated bottom plates or steel studs and held off the foundation, keeping wood away from damp concrete and leaving room for insulation."
           },
           {
-            "title": "Insulation Application",
-            "description": "Here the crew moves to insulation application. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Insulate and Rough-In",
+            "description": "Rigid foam or closed-cell insulation goes against the foundation walls, and licensed trades run the wiring, lighting and plumbing for inspection."
           },
           {
-            "title": "Flooring & Finishing",
-            "description": "Flooring & Finishing gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Close Up and Floor",
+            "description": "After inspections, drywall goes up and the floor is finished with materials that tolerate below-grade conditions, such as tile or vinyl plank."
           },
           {
-            "title": "Final Punch List, Building Sign-Off & Turnkey Reveal",
-            "description": "Final Punch List, Building Sign-Off & Turnkey Reveal. On a basement renovation job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Basement Walkthrough",
+            "description": "We walk the finished basement with you, test lights, outlets, drains and the sump pump if there is one, and finish the punch list."
           }
         ],
         "faqs": [
@@ -4701,28 +4701,28 @@
         ],
         "process": [
           {
-            "title": "Full Planning",
-            "description": "Here the crew moves to full planning. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Scope, Drawings and Filings",
+            "description": "We settle the layout and finishes, then confirm whether the work needs a DOB filing or a co-op or condo alteration agreement before demolition."
           },
           {
-            "title": "Full Demolition",
-            "description": "Full Demolition gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Protected Demolition",
+            "description": "Floors, halls and elevators are protected, dust walls go up, and demolition stays inside the approved scope, with lead-safe practices in older apartments."
           },
           {
-            "title": "Framing & Structure",
-            "description": "Framing & Structure. On a interior remodeling job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Framing and Wall Changes",
+            "description": "New partitions are framed and openings cut, and any wall that may be load-bearing is checked by an engineer before it is touched."
           },
           {
-            "title": "Plaster/Drywall Installation",
-            "description": "We handle plaster/drywall installation with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Plaster or Drywall Finish",
+            "description": "Sound old plaster is repaired and skim-coated, while new walls are hung with drywall, taped and finished smooth for paint."
           },
           {
-            "title": "Flooring & Trim Details",
-            "description": "Flooring & Trim Details is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Floors, Doors and Trim",
+            "description": "Flooring goes down, then doors, casings, baseboards and crown molding are installed and caulked so painted surfaces finish cleanly."
           },
           {
-            "title": "Final Punch List, Building Sign-Off & Turnkey Reveal",
-            "description": "This step is final punch list, building sign-off & turnkey reveal. We photograph it so you have a record of the interior remodeling work once it is closed in."
+            "title": "Final Punch and Handover",
+            "description": "Room by room, we check the work with you, fix punch-list items, and hand over permit sign-offs and product information for the finishes installed."
           }
         ],
         "faqs": [
@@ -4822,7 +4822,7 @@
         "title": "Stucco Repair",
         "image": "/assets/stuccorepair.jpg",
         "description": "Precision restoration of cracked, damaged, or deteriorating stucco facades.",
-        "longDescription": "Stucco exterior finishes provide attractive, durable building protection, but seasonal freeze-thaw cycles, building settlement, and moisture infiltration can cause cracks, delamination, and surface crumbling over time. Mega Contracting NY Group delivers dependable stucco repair brooklyn ny property owners, residential landlords, and facility managers trust to restore damaged exterior walls. Based at 3044 Radcliff Ave in the Bronx, our family-owned general contracting company has served Brooklyn, the Bronx, Queens, and Manhattan under general contractor license #NYC-2005-8942. From historic brownstone rear additions in Park Slope and multi-family stucco facades in Bay Ridge to residential properties in Throggs Neck and Astoria, our skilled masons repair hairline cracks, re-anchor hollow delaminated stucco, and restore exterior insulation finish systems. We identify the underlying moisture sources, chip away loose cementitious coats, install corrosion-resistant metal lath, and apply multi-coat stucco finishes custom-textured and tinted to blend with surrounding walls. Prompt stucco restoration prevents water from penetrating building framing, stops interior plaster damage, and renews curb appeal. When your building requires precision stucco repair brooklyn ny property owners recommend, contact Mega Contracting NY Group for a free on-site estimate.",
+        "longDescription": "Stucco exterior finishes provide attractive, durable building protection, but seasonal freeze-thaw cycles, building settlement, and moisture infiltration can cause cracks, delamination, and surface crumbling over time. Owners, landlords and facility managers call us for stucco repair brooklyn ny jobs on cracked, hollow or crumbling exterior walls. We are family-owned, and our stucco crews cover Brooklyn, the Bronx, Queens and Manhattan. From historic brownstone rear additions in Park Slope and multi-family stucco facades in Bay Ridge to residential properties in Throggs Neck and Astoria, our skilled masons repair hairline cracks, re-anchor hollow delaminated stucco, and restore exterior insulation finish systems. We identify the underlying moisture sources, chip away loose cementitious coats, install corrosion-resistant metal lath, and apply multi-coat stucco finishes custom-textured and tinted to blend with surrounding walls. Prompt stucco restoration prevents water from penetrating building framing, stops interior plaster damage, and renews curb appeal. Book a site visit and we will sound the wall, find where water is getting in and price the repair in writing.",
         "features": [
           "Delaminated Stucco Sounding and Precision Demolition",
           "Galvanized Wire Lath and Moisture Barrier Remediation",
@@ -4968,35 +4968,35 @@
             "icon": "Hammer"
           },
           {
-            "title": "Integrated Drainage Drainage Channels",
+            "title": "Integrated Drainage Channels",
             "description": "Advanced drainage mats behind stucco prevent water entrapment and eliminate mold or wood rot risks.",
             "icon": "CloudRain"
           }
         ],
         "process": [
           {
-            "title": "Wire Lath Installation",
-            "description": "Wire Lath Installation: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Lath Over the Substrate",
+            "description": "On framed walls, a weather-resistive barrier and galvanized metal lath go on first; on masonry, the wall is cleaned and prepared so the base coat bonds."
           },
           {
-            "title": "Scratch Coat Application",
-            "description": "Here the crew moves to scratch coat application. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Scored Scratch Coat",
+            "description": "The first coat is pushed through the lath, then scored horizontally with a scarifier so the next layer has something to grip."
           },
           {
-            "title": "Brown Coat Application",
-            "description": "Brown Coat Application gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Floated Brown Coat",
+            "description": "The brown coat goes over the damp-cured scratch coat, rodded straight and floated flat, since the finish can only be as true as this layer."
           },
           {
-            "title": "Curing Period",
-            "description": "Curing Period. On a traditional stucco job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Moist Curing Between Coats",
+            "description": "Each coat is misted and kept damp while it cures, which limits shrinkage cracking, especially in hot, windy or dry weather."
           },
           {
-            "title": "Finish Coat Texturing",
-            "description": "We handle finish coat texturing with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Finish Coat and Texture",
+            "description": "The finish coat is troweled on in the chosen texture, worked in full panels between corners and joints so lap marks do not show."
           },
           {
-            "title": "Expansion Joint Caulking & Hydrophobic Sealing",
-            "description": "Expansion Joint Caulking & Hydrophobic Sealing is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Control Joints and Edges",
+            "description": "Control joints, casing beads and sealant at windows and doors are completed so the wall can move without cracking where stucco meets other materials."
           }
         ],
         "faqs": [
@@ -5104,28 +5104,28 @@
         ],
         "process": [
           {
-            "title": "Digital Color Sampling",
-            "description": "Digital Color Sampling. On a color matching job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Sample the Existing Finish",
+            "description": "We clean a small area and study the existing color in daylight, noting texture, aggregate size and whether the finish is painted, integral color or acrylic."
           },
           {
-            "title": "Pigment Formulation",
-            "description": "We handle pigment formulation with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Mix Test Batches",
+            "description": "Test batches are mixed with measured pigment amounts and written down, so the chosen mix can be repeated exactly for the full repair."
           },
           {
-            "title": "Test Swatch Application",
-            "description": "Test Swatch Application is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Apply Test Panels",
+            "description": "Small panels go on the wall or on boards next to the existing finish, using the same texture and tools planned for the repair."
           },
           {
-            "title": "Drying Verification",
-            "description": "This step is drying verification. We photograph it so you have a record of the color matching work once it is closed in."
+            "title": "Let Samples Dry Fully",
+            "description": "Cement-based finishes lighten as they dry, so panels are judged only when fully dry and compared at different times of day."
           },
           {
-            "title": "Final Approval & Application",
-            "description": "Final Approval & Application: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Approve and Apply",
+            "description": "Once you approve a panel, the repair is finished with that mix, ending at corners, joints or trim lines so any slight difference is hidden."
           },
           {
-            "title": "Expansion Joint Caulking & Hydrophobic Sealing",
-            "description": "Here the crew moves to expansion joint caulking & hydrophobic sealing. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Seal Repair Edges",
+            "description": "The edges of the repair and nearby cracks are sealed where needed, so water does not get behind the new finish and stain it."
           }
         ],
         "faqs": [
@@ -5235,35 +5235,35 @@
             "icon": "Sparkles"
           },
           {
-            "title": "Integrated Drainage Drainage Channels",
-            "description": "Advanced drainage mats behind stucco prevent water entrapment and eliminate mold or wood rot risks.",
-            "icon": "CloudRain"
+            "title": "Sample Panel First",
+            "description": "A sample panel in your chosen texture and color goes on your own wall first, so you judge depth and color in real light before the elevation is finished.",
+            "icon": "Paintbrush"
           }
         ],
         "process": [
           {
-            "title": "Surface Preparation",
-            "description": "This step is surface preparation. We photograph it so you have a record of the californian stucco work once it is closed in."
+            "title": "Prepare the Wall",
+            "description": "Loose paint, failing stucco and dirt are removed, cracks are opened and filled, and lath or a bonding agent is added where the base needs it."
           },
           {
-            "title": "Scratch Coat",
-            "description": "Scratch Coat: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Scratch Coat for Bond",
+            "description": "The first cement coat is applied and scored so the thicker layers above can lock in, then kept moist while it sets."
           },
           {
-            "title": "Brown Coat",
-            "description": "Here the crew moves to brown coat. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Level the Base Coat",
+            "description": "The brown coat is floated flat and true, because a heavy hand texture exaggerates any hump or hollow left underneath it."
           },
           {
-            "title": "Heavy Texture Layer Application",
-            "description": "Heavy Texture Layer Application gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Hand-Troweled Texture",
+            "description": "The California finish is troweled on by hand in thick, overlapping strokes, one full wall at a time so the pattern stays consistent."
           },
           {
-            "title": "Proper Curing",
-            "description": "Proper Curing. On a californian stucco job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Slow, Shaded Cure",
+            "description": "The finish is misted and shaded while it cures, since thick texture dries unevenly in sun and wind and can crack or blotch."
           },
           {
-            "title": "Protective Sealer",
-            "description": "We handle protective sealer with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Breathable Sealer or Paint",
+            "description": "Once cured, a breathable masonry sealer or paint can be added to deepen the shadows and shed water without trapping moisture in the wall."
           }
         ],
         "faqs": [
@@ -5399,28 +5399,28 @@
         ],
         "process": [
           {
-            "title": "Substrate Preparation",
-            "description": "Substrate Preparation gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Check the Substrate",
+            "description": "Sheathing or masonry is checked for flatness, soundness and moisture, and window and door flashing is confirmed before any insulation goes on."
           },
           {
-            "title": "Insulation Board Installation",
-            "description": "Insulation Board Installation. On a eifs systems job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Water-Resistive Barrier",
+            "description": "On drainage systems, a fluid-applied or sheet barrier covers the sheathing so water that gets behind the boards drains out at the base."
           },
           {
-            "title": "Base Coat Application",
-            "description": "We handle base coat application with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Adhere Insulation Boards",
+            "description": "Foam boards are adhered with vertical ribbons of adhesive, staggered at joints and corners, then rasped flat so the surface is even."
           },
           {
-            "title": "Reinforcing Mesh",
-            "description": "Reinforcing Mesh is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Mesh in the Base Coat",
+            "description": "Fiberglass reinforcing mesh is fully embedded in the base coat, with heavier mesh near the ground where impact damage is more likely."
           },
           {
-            "title": "Finish Coat Texturing",
-            "description": "This step is finish coat texturing. We photograph it so you have a record of the eifs systems work once it is closed in."
+            "title": "Textured Acrylic Finish",
+            "description": "The acrylic finish is applied in the chosen texture and color, working to natural breaks so the wall dries without visible joins."
           },
           {
-            "title": "Expansion Joint Caulking & Hydrophobic Sealing",
-            "description": "Expansion Joint Caulking & Hydrophobic Sealing: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Sealant at Openings",
+            "description": "Sealant joints with backer rod go in at windows, doors and penetrations, bonded to the base coat rather than the finish, as EIFS makers require."
           }
         ],
         "faqs": [
@@ -5989,7 +5989,7 @@
         "title": "Project Management",
         "image": "/assets/megacustomhome.jpg",
         "description": "Professional construction oversight for complex building projects.",
-        "longDescription": "Navigating multi-trade commercial and residential construction projects requires disciplined scheduling, rigorous trade contractor oversight, and continuous on-site supervision. Mega Contracting NY Group provides expert construction management services, operating as the trusted construction company bronx ny property owners and building developers rely on to keep complex projects on track. Located at 3044 Radcliff Ave, Bronx NY 10469, our family-owned firm has managed commercial and residential construction across the five boroughs under general contractor license #NYC-2005-8942. We coordinate multi-story residential renovations and structural additions in Riverdale, Fieldston, and City Island in the Bronx, commercial fit-outs and interior alterations across Manhattan, and ground-up builds throughout Queens. Our construction management team coordinates subcontractor sequencing, material deliveries, safety compliance, and municipal inspection checkpoints. By acting as the primary point of contact between property owners, architects, structural engineers, and specialty trade contractors, we ensure every construction phase adheres strictly to architectural specifications and budget parameters. Our team oversees procurement lead times, coordinates architectural submittals, tracks punch-list sign-offs, and enforces safety compliance across every trade. Trust the construction company bronx ny developers depend on for structured project management, disciplined jobsite logistics, and clear communication from groundbreaking to project completion, making sure every project phase progresses according to plan.",
+        "longDescription": "Navigating multi-trade commercial and residential construction projects requires disciplined scheduling, rigorous trade contractor oversight, and continuous on-site supervision. Property owners and developers hire us as the construction company bronx ny projects need when several trades, inspections and deadlines have to be kept in order. As a family-owned general contractor, we have managed commercial and residential jobs across the city. We coordinate multi-story residential renovations and structural additions in Riverdale, Fieldston, and City Island in the Bronx, commercial fit-outs and interior alterations across Manhattan, and ground-up builds throughout Queens. Our construction management team coordinates subcontractor sequencing, material deliveries, safety compliance, and municipal inspection checkpoints. By acting as the primary point of contact between property owners, architects, structural engineers, and specialty trade contractors, we ensure every construction phase adheres strictly to architectural specifications and budget parameters. Our team oversees procurement lead times, coordinates architectural submittals, tracks punch-list sign-offs, and enforces safety compliance across every trade. Trust the construction company bronx ny developers depend on for structured project management, disciplined jobsite logistics, and clear communication from groundbreaking to project completion, making sure every project phase progresses according to plan.",
         "features": [
           "Timeline Management Systems",
           "Quality Control Protocols",
@@ -6142,28 +6142,28 @@
         ],
         "process": [
           {
-            "title": "System Design & Engineering",
-            "description": "System Design & Engineering: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Plan Devices and Wiring",
+            "description": "We map keypads, speakers, cameras, shades and thermostats room by room with you, and decide where the network rack and control equipment will live."
           },
           {
-            "title": "Pre-construction Rough-in",
-            "description": "Here the crew moves to pre-construction rough-in. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Low-Voltage Rough-In",
+            "description": "Network cable, speaker wire and shade power are run while the walls are open, with spare conduit so later upgrades do not mean cutting finished walls."
           },
           {
-            "title": "Device Installation",
-            "description": "Device Installation gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Install Devices After Finishes",
+            "description": "Keypads, sensors, cameras and speakers are mounted once painting is done, so devices are not damaged and line up with trim and tile."
           },
           {
-            "title": "Software Configuration",
-            "description": "Software Configuration. On a smart homes job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Programming and Scenes",
+            "description": "Lighting scenes, schedules, climate settings and alerts are programmed around how you use each room, then adjusted once you have lived with them."
           },
           {
-            "title": "User Training & Handover",
-            "description": "We handle user training & handover with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Network and Security Check",
+            "description": "The Wi-Fi network is tested for coverage, devices are moved onto it, and default passwords are changed on every connected device."
           },
           {
-            "title": "Custom Millwork, Finishes & Certificate of Occupancy",
-            "description": "Custom Millwork, Finishes & Certificate of Occupancy is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Walkthrough and Training",
+            "description": "We show your household how to use the app and keypads, and hand over a list of devices, settings and where the wiring runs."
           }
         ],
         "faqs": [
@@ -6266,7 +6266,7 @@
         "title": "Rapid Deployment",
         "image": "/assets/rapiddevelopement.avif",
         "description": "Immediate response for urgent property emergencies and structural failures.",
-        "longDescription": "Burst plumbing pipes, severe roof drain failures, sewer backups, and torrential storm flooding cause rapid destruction to interior finishes and structural subfloors. Mega Contracting NY Group provides immediate response and water damage restoration bronx ny residents, landlords, and commercial facility managers trust to minimize property loss. Located at 3044 Radcliff Ave, Bronx NY 10469, our family-owned general contracting firm has served all five boroughs under general contractor license #NYC-2005-8942. We deploy rapid extraction and structural drying units across residential neighborhoods in the Bronx, sprawling commercial facilities in Queens, and historic multi-family brownstones throughout Brooklyn. Our experienced remediation specialists isolate active leaks, extract standing flood water, and set up industrial dehumidification equipment to draw deep moisture out of saturated framing lumber. By using infrared thermal imaging cameras and precision moisture meters, we locate hidden moisture pockets behind drywall and beneath flooring assemblies before mold can germinate. From initial emergency extraction to complete drywall and subfloor reconstruction, the water damage restoration bronx ny team at Mega Contracting NY Group restores your building cleanly and safely.",
+        "longDescription": "Burst plumbing pipes, severe roof drain failures, sewer backups, and torrential storm flooding cause rapid destruction to interior finishes and structural subfloors. Residents, landlords and commercial facility managers turn to us for water damage restoration bronx ny work when the water has to be stopped and the drying started. Because we are a general contractor, the same family-owned company can also rebuild what had to be removed. We deploy rapid extraction and structural drying units across residential blocks in the Bronx, commercial facilities in Queens, and historic multi-family brownstones throughout Brooklyn. Our experienced remediation specialists isolate active leaks, extract standing flood water, and set up industrial dehumidification equipment to draw deep moisture out of saturated framing lumber. By using infrared thermal imaging cameras and precision moisture meters, we locate hidden moisture pockets behind drywall and beneath flooring assemblies before mold can germinate. From initial emergency extraction to complete drywall and subfloor reconstruction, the water damage restoration bronx ny crew carries the job through to finished, dry rooms.",
         "features": [
           "Immediate Team Dispatch",
           "Safety Priority Response",
@@ -6422,28 +6422,28 @@
         ],
         "process": [
           {
-            "title": "Visual Structural Check",
-            "description": "This step is visual structural check. We photograph it so you have a record of the safety assessment work once it is closed in."
+            "title": "Walk the Damaged Areas",
+            "description": "We walk the building with you, noting cracks, displacement, sagging, loose facade pieces and water damage, and photograph each condition as we find it."
           },
           {
-            "title": "Equipment Testing",
-            "description": "Equipment Testing: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Check Utilities and Hazards",
+            "description": "Gas smells, live wiring near water, blocked exits and loose overhead material are flagged first, and the right utility or agency is called."
           },
           {
-            "title": "Risk Analysis",
-            "description": "Here the crew moves to risk analysis. Weather and cure times decide how fast this goes, and we will tell you if it slips."
+            "title": "Assess What Carries Load",
+            "description": "Beams, joists, columns, bearing walls and lintels in the damaged area are checked for cracking, burning, rot or movement that affects whether they still carry weight."
           },
           {
-            "title": "Occupancy Determination",
-            "description": "Occupancy Determination gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Engineer Where Needed",
+            "description": "If a structural element is in doubt, a licensed engineer inspects it, because decisions about occupying a structurally damaged building are theirs to make."
           },
           {
-            "title": "Detailed Report with Photos",
-            "description": "Detailed Report with Photos. On a safety assessment job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Written Findings With Photos",
+            "description": "You get a written summary with photos listing immediate hazards, make-safe work and permanent repairs, in a form insurers and building managers can use."
           },
           {
-            "title": "Recommendations",
-            "description": "We handle recommendations with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Make-Safe Plan",
+            "description": "We set out the shoring, board-up or removal work needed first and the order of permanent repairs, noting which items need a permit."
           }
         ],
         "faqs": [
@@ -6558,28 +6558,28 @@
         ],
         "process": [
           {
-            "title": "Opening Measurement",
-            "description": "Opening Measurement gets a supervisor sign-off. Problems caught at this stage are cheap to fix; problems caught later are not."
+            "title": "Measure Every Opening",
+            "description": "Each broken window, door and wall breach is measured, and frames and surrounding masonry are checked to decide what the boards can be fastened to."
           },
           {
-            "title": "Custom Plywood Cutting",
-            "description": "Custom Plywood Cutting. On a board-up service job this is where most of the hours go, and the foreman checks it before the crew moves on."
+            "title": "Cut Exterior Plywood",
+            "description": "Exterior-grade plywood is cut on site to fit each opening, sized to overlap the frame or sit inside it depending on how it will be secured."
           },
           {
-            "title": "Mechanical Fastening",
-            "description": "We handle mechanical fastening with our own crew. Nothing gets covered up until it has been checked against the drawings and NYC code."
+            "title": "Fasten Through the Frame",
+            "description": "Boards are fastened with screws, or with carriage bolts and backing on the inside, so they cannot be pried off from the street."
           },
           {
-            "title": "Complete Weather Sealing",
-            "description": "Complete Weather Sealing is done to the scope in your written estimate. If we find something unexpected here, you hear about it before we change anything."
+            "title": "Tarp Roof and Wall Holes",
+            "description": "Roof holes and open walls are covered with heavy tarps secured with battens, lapped so rain runs off instead of into the building."
           },
           {
-            "title": "Final Security Check",
-            "description": "This step is final security check. We photograph it so you have a record of the board-up service work once it is closed in."
+            "title": "Ventilation and Access",
+            "description": "Where the building needs to dry out, some openings get vents or a lockable access door instead of being sealed shut."
           },
           {
-            "title": "Documentation Photos",
-            "description": "Documentation Photos: we keep the work area protected and clean at the end of each day while it is underway."
+            "title": "Photos for the Claim",
+            "description": "Every secured opening is photographed and listed, giving your insurer and building manager a record of the damage and the temporary work."
           }
         ],
         "faqs": [

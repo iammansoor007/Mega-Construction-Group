@@ -62,6 +62,32 @@ export default async function BoroughLocationPage({ params }: Props) {
 
   const BASE_URL = "https://www.megacontractingnyc.com";
 
+  // Borough-specific wording for headers, link columns and the closing CTA (see BoroughPageText).
+  const pt = data.pageText;
+  const licenseNumber = business.licenseLines[0]?.number ?? "";
+  const sectionHeadline = (label: { headline: string; highlight: string }) =>
+    `${label.headline} <span class='text-red-600'>${label.highlight}</span>`;
+  const ctaBody = pt.cta.body
+    .replace("{name}", business.name)
+    .replace("{address}", business.address.formatted)
+    .replace("{license}", licenseNumber)
+    .replace("{emergency}", business.emergency247 ? pt.cta.emergency : "");
+
+  // Link columns: the borough's hand-written columns, with its own trade and neighborhood pages after the first one.
+  const localServiceLinks = Object.values(localPages)
+    .filter((p) => p.borough === data.slug)
+    .map((p) => ({ text: p.h1, href: p.path }));
+  const neighborhoodLinks = Object.values(neighborhoodPages)
+    .filter((p) => p.borough === data.slug)
+    .map((p) => ({ text: p.h1, href: p.path }));
+  const [firstLinkColumn, ...otherLinkColumns] = pt.linkColumns;
+  const linkColumns = [
+    ...(firstLinkColumn ? [firstLinkColumn] : []),
+    { heading: `${data.boroughName} trade pages`, links: localServiceLinks },
+    { heading: `${data.boroughName} neighborhood pages`, links: neighborhoodLinks },
+    ...otherLinkColumns,
+  ].filter((col) => col.links.length > 0);
+
   // GeneralContractor + BreadcrumbList Schema for Borough
   const schemas = [
     {
@@ -149,7 +175,7 @@ export default async function BoroughLocationPage({ params }: Props) {
               {/* Badge */}
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-red-600/20 border border-red-500/30 text-red-400 text-xs font-bold uppercase tracking-wider">
                 <MapPin className="w-4 h-4 text-red-500" />
-                <span>{business.licenseLines[0] ? `NYC Licensed General Contractor ${business.licenseLines[0].number}` : "NYC Licensed General Contractor"}</span>
+                <span>{licenseNumber ? `${licenseNumber} · ${pt.heroTag}` : pt.heroTag}</span>
               </div>
 
               {/* H1 */}
@@ -168,7 +194,7 @@ export default async function BoroughLocationPage({ params }: Props) {
                   href="/contact"
                   className="px-8 py-4 bg-red-600 hover:bg-red-700 text-white font-bold text-xs uppercase tracking-widest rounded-2xl shadow-xl transition-all duration-300"
                 >
-                  Request {data.boroughName} Estimate
+                  {pt.estimateCta}
                 </Link>
                 <a
                   href={`tel:${business.phoneE164}`}
@@ -182,7 +208,7 @@ export default async function BoroughLocationPage({ params }: Props) {
               {/* Neighborhoods tags */}
               <div className="pt-4 border-t border-white/10 w-full">
                 <p className="text-[10px] uppercase font-bold tracking-widest text-white/50 mb-2">
-                  Neighborhoods We Actively Serve in {data.boroughName}:
+                  {pt.neighborhoodsLead}
                 </p>
                 <div className="flex flex-wrap gap-1.5">
                   {data.neighborhoods.map((n, i) => {
@@ -249,9 +275,9 @@ export default async function BoroughLocationPage({ params }: Props) {
         <section className="py-16 md:py-20 bg-gray-50 border-b border-gray-200">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-left">
             <SectionHeader
-              badge="Local Expertise"
-              headline={`What We Plan Around in <span class='text-red-600'>${data.boroughName}</span>`}
-              description={`The conditions that come up most often on ${data.boroughName} jobs, and how we handle them.`}
+              badge={pt.considerations.badge}
+              headline={sectionHeadline(pt.considerations)}
+              description={pt.considerations.description}
             />
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -279,9 +305,9 @@ export default async function BoroughLocationPage({ params }: Props) {
         <section className="py-16 md:py-24 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-left">
             <SectionHeader
-              badge="Core Services"
-              headline={`Specialized Services We Perform in <span class='text-red-600'>${data.boroughName}</span>`}
-              description={`The service categories ${data.boroughName} owners call us about most. Each page explains the work, the process and what affects the price.`}
+              badge={pt.services.badge}
+              headline={sectionHeadline(pt.services)}
+              description={pt.services.description}
             />
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -313,9 +339,9 @@ export default async function BoroughLocationPage({ params }: Props) {
         <section className="py-16 md:py-20 bg-gray-50 border-t border-gray-200">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-left">
             <SectionHeader
-              badge="Neighborhoods"
-              headline={`Neighborhoods We Serve in <span class='text-red-600'>${data.boroughName}</span>`}
-              description={`What the buildings are like in each part of ${data.boroughName} and the work they need most. Neighborhoods with their own page are linked.`}
+              badge={pt.neighborhoods.badge}
+              headline={sectionHeadline(pt.neighborhoods)}
+              description={pt.neighborhoods.description}
             />
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {data.neighborhoodNotes.map((nb) => (
@@ -382,33 +408,11 @@ export default async function BoroughLocationPage({ params }: Props) {
         {/* ── MORE SERVICES + GUIDES (strategy hubs, audience pages) ─────── */}
         <section className="py-12 bg-white border-t border-gray-200">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-left grid gap-8 md:grid-cols-3">
-            {[
-              { heading: `More services in ${data.boroughName}`, links: [
-                ["Sidewalk contractor", "/services/sidewalk"], ["Waterproofing", "/services/waterproofing"],
-                ["Painting", "/services/painting"], ["Violation removal", "/services/violations"],
-                ["Local Law 11 repairs", "/services/violations/local-law-11"], ["Brownstone restoration", "/brownstone-restoration"],
-                ["Commercial contractor", "/services/commercial"], ["Apartment renovation", "/services/home-renovation/apartment-renovation"],
-              ] },
-              { heading: `${data.boroughName} services`, links: Object.values(localPages).filter((p) => p.borough === data.slug).map((p) => [p.h1.replace(/ in .*$/, ""), p.path]) },
-              { heading: `${data.boroughName} neighborhoods`, links: Object.values(neighborhoodPages).filter((p) => p.borough === data.slug).map((p) => [p.h1.replace(/^Contractor in /, "").replace(/, [^,]+$/, ""), p.path]) },
-              { heading: "For owners and managers", links: [
-                ["Property managers", "/property-managers"], ["Co-op and condo boards", "/co-op-condo-boards"],
-                ["Landlords", "/landlords"], ["Free estimate", "/free-estimate"],
-              ] },
-              { heading: "Other boroughs", links: [
-                ...Object.values(locationsData).filter((b) => b.slug !== data.slug).map((b) => [b.boroughName, `/locations/${b.slug}`]),
-                ["All NYC service areas", "/locations"], ["All services", "/services"], ["About us", "/about"],
-              ] },
-              { heading: "Guides", links: [
-                ["NYC sidewalk violation guide", "/blog/nyc-sidewalk-violation-guide"], ["How to remove a DOB violation", "/blog/how-to-remove-a-dob-violation"],
-                ["How to look up violations", "/blog/nyc-violation-lookup"], ["Why is my wall leaking?", "/blog/why-is-my-wall-leaking"],
-                ["How to check a contractor's license", "/blog/how-to-check-a-contractor-license-nyc"],
-              ] },
-            ].map((col) => (
+            {linkColumns.map((col) => (
               <div key={col.heading}>
                 <h2 className="text-lg font-bold text-gray-900 mb-3">{col.heading}</h2>
                 <ul className="space-y-2">
-                  {col.links.map(([text, href]) => (
+                  {col.links.map(({ text, href }) => (
                     <li key={href}><Link href={href} className="text-gray-700 underline underline-offset-2 hover:text-primary">{text}</Link></li>
                   ))}
                 </ul>
@@ -421,9 +425,9 @@ export default async function BoroughLocationPage({ params }: Props) {
         <section className="py-16 md:py-20 bg-white border-t border-gray-200">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-left">
             <SectionHeader
-              badge="FAQ"
-              headline={`Frequently Asked Questions: <span class='text-red-600'>${data.boroughName} Contracting</span>`}
-              description={`Questions ${data.boroughName} owners ask us about permits, landmarks, flood zones and sidewalks.`}
+              badge={pt.faq.badge}
+              headline={sectionHeadline(pt.faq)}
+              description={pt.faq.description}
             />
 
             <div className="space-y-4">
@@ -451,28 +455,29 @@ export default async function BoroughLocationPage({ params }: Props) {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-8">
             <div className="max-w-2xl space-y-3">
               <span className="text-xs uppercase font-bold tracking-widest text-red-500">
-                Official NYC Service Area Statement
+                {pt.cta.eyebrow}
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold font-heading">
-                Dependable Construction Contracting in {data.boroughName}
+                {pt.cta.heading}
               </h2>
               <p className="text-sm text-gray-400 leading-relaxed font-normal">
-                {business.name} is an active New York corporation headquartered at {business.address.formatted}, operating under NYC General Contractor License {business.licenseLines[0]?.number}. We serve all residential, commercial, and multi-family property owners throughout {data.boroughName} with liability insurance{business.emergency247 ? " and 24/7 emergency dispatch" : ""}.
+                {ctaBody}
               </p>
             </div>
+            {/* Phone first in the markup so the page text ends on the borough's own button label. */}
             <div className="flex flex-col sm:flex-row gap-4 shrink-0">
-              <Link
-                href="/contact"
-                className="px-8 py-4 bg-red-600 hover:bg-red-700 text-white font-bold text-xs uppercase tracking-widest rounded-xl shadow-lg transition-all text-center"
-              >
-                Get Free Estimate
-              </Link>
               <a
                 href={`tel:${business.phoneE164}`}
                 className="px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-bold text-xs uppercase tracking-widest rounded-xl border border-white/20 transition-all text-center"
               >
                 {business.phone}
               </a>
+              <Link
+                href="/contact"
+                className="px-8 py-4 bg-red-600 hover:bg-red-700 text-white font-bold text-xs uppercase tracking-widest rounded-xl shadow-lg transition-all text-center"
+              >
+                {pt.cta.button}
+              </Link>
             </div>
           </div>
         </section>

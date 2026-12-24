@@ -143,8 +143,8 @@ export const whyBrownstoneCrumblesPost: BlogPost = {
   excerpt: "Brownstone is a soft sandstone. Water, freeze-thaw cycles and old cement patches make it flake and crumble. Here is what is happening and how it is fixed.",
   keyTakeaways: [
     { label: "Soft Stone", text: "Brownstone is a soft sandstone that absorbs water." },
-    { label: "Freeze-Thaw", text: "Water inside the stone freezes and pushes the surface off in layers." },
-    { label: "Bad Old Repairs", text: "Hard cement patches, paint and sealers often trap moisture and speed up damage." },
+    { label: "Freeze-Thaw", text: "Trapped water expands as it freezes and forces the outer face off, one layer at a time." },
+    { label: "Bad Old Repairs", text: "Hard cement patches, paint and sealers often hold moisture in the stone, and decay speeds up around them." },
     { label: "Act Early", text: "Loose stone can fall; small repairs now avoid full refacing later." },
   ],
   ctaBox: { badge: "Brownstone Restoration", title: "Is Your Brownstone Flaking?", description: "We sound the facade, map the loose areas and tell you whether patching or refacing makes sense.", buttonText: "Request a Facade Visit", buttonHref: BROWNSTONE },
@@ -164,7 +164,7 @@ export const whyBrownstoneCrumblesPost: BlogPost = {
   ],
   contentSections: [
     { id: "what-brownstone-is", title: "What Brownstone Is", paragraphs: [
-      "Brownstone is a sedimentary sandstone, quarried mostly in the 1800s and used across Brooklyn and Manhattan rowhouses. It is soft and easy to carve, which is why it carries so much detail, but it absorbs water readily.",
+      "Brownstone is sandstone, a sedimentary rock, quarried mostly in the 1800s and used across Brooklyn and Manhattan rowhouses. It is soft and easy to carve, which is why it carries so much detail, but it absorbs water readily.",
     ] },
     { id: "water-freeze", title: "Water and Freeze-Thaw", paragraphs: [
       "Rain soaks into the stone. In winter that water freezes and expands, pushing the outer layer away from the stone behind it. Over many winters the face flakes, blisters and falls off in sheets.",
@@ -179,7 +179,7 @@ export const whyBrownstoneCrumblesPost: BlogPost = {
       "Flaking or sheets of stone peeling away.", "Hollow sound when the stone is tapped.", "Lost carved detail on lintels, sills and cornices.", "Cracked or patched areas that look a different color.", "Crumbling stoop treads and cheek walls.",
     ] },
     { id: "fixes", title: "How It Is Fixed", paragraphs: [
-      `Isolated damage can be patched. When loose areas join up across the facade, full refacing is usually the better choice. Our guide to ${a("/blog/brownstone-patch-vs-reface", "brownstone patch vs full reface")} explains how to decide, and our ${a(BROWNSTONE, "brownstone restoration")} page covers the work. In historic districts the Landmarks Preservation Commission must approve exterior work first.`,
+      `Damage confined to a few spots can be patched. Once the loose patches connect across the front, a full reface is usually the sounder fix. ${a("/blog/brownstone-patch-vs-reface", "Our patch-or-reface guide")} walks through that decision, and the ${a(BROWNSTONE, "brownstone restoration")} page describes the work itself. On a landmarked block, LPC sign-off comes before any exterior work.`,
     ] },
     { id: "symptoms", title: "Brownstone Spalling vs Flaking vs Delamination: What Are You Looking At?", paragraphs: [
       "Owners use these words loosely, but each points to a slightly different problem, and the pattern tells a contractor a lot about why the brownstone is crumbling and how far it has gone.",
@@ -221,11 +221,11 @@ export const whyBrownstoneCrumblesPost: BlogPost = {
   ],
   faqs: [
     { question: "Why is my brownstone peeling in layers?", answer: "Water gets between the stone's natural layers, freezes and pushes the outer layer off." },
-    { question: "Should I seal my brownstone?", answer: "Be careful. Some sealers trap moisture and accelerate damage. Get advice from a restoration contractor first." },
-    { question: "Can crumbling brownstone be saved?", answer: "Usually. Damaged stone is cut back and rebuilt with a tinted restoration mortar tooled to match the original." },
+    { question: "Is it a good idea to seal brownstone?", answer: "Be careful. Some sealers trap moisture and accelerate damage. Get advice from a restoration contractor first." },
+    { question: "Can crumbling brownstone be saved?", answer: "Usually. The damaged stone is cut back to a sound base, rebuilt in colored restoration mortar and tooled until it matches the original surface." },
     { question: "Does rock salt damage brownstone stoops?", answer: "Yes. Salt dissolves in meltwater, soaks into the soft sandstone and recrystallizes as it dries, which breaks the surface apart from within. Repeated winters of salting are a common reason stoop treads crumble faster than the facade. Sand or a less aggressive de-icer such as calcium magnesium acetate is gentler on the stone." },
     { question: "Is crumbling brownstone a structural problem?", answer: "Usually not. Most brownstone decay is surface deterioration of the stone facing, while the brick backup wall carries the load. It becomes more serious when large pieces are loose, when anchors have rusted, or when cracks run through lintels and sills. A contractor can sound the facade and tell you which situation you have." },
-    { question: "Can damaged brownstone be replaced with new stone?", answer: "Sometimes. A dutchman repair cuts out a damaged section and sets a new piece of matching sandstone in its place, which suits carved elements or high-wear spots. Finding stone that matches in color and grain takes effort, so most facade repairs use tinted restoration mortar instead. In historic districts, LPC reviews the approach." },
+    { question: "Can damaged brownstone be replaced with new stone?", answer: "Sometimes. In a dutchman repair, the damaged section is cut out and a new piece of matching sandstone is fitted in its place, which suits carved elements or high-wear spots. Finding stone that matches in color and grain takes effort, so most facade repairs use tinted restoration mortar instead. In historic districts, LPC reviews the approach." },
   ],
   relatedServices: [
     { title: "Brownstone Restoration", href: BROWNSTONE, badge: "Service" },
@@ -248,18 +248,18 @@ export const brownstonePatchVsRefacePost: BlogPost = {
   imageAlt: "Mason refacing a brownstone facade on an NYC rowhouse",
   excerpt: "Patching fixes isolated damage. Refacing rebuilds the whole face when failure is widespread. Here is how the choice is made.",
   keyTakeaways: [
-    { label: "Sounding", text: "Tapping the facade finds where the surface has come loose." },
+    { label: "Sounding", text: "Tapping across the whole front shows which areas ring hollow and have separated." },
     { label: "Patch", text: "Right for small, separate damaged areas on sound stone." },
-    { label: "Reface", text: "Right when loose areas join up or old patches and paint trap water." },
-    { label: "Sample First", text: "A color sample on the wall should be approved before the finish coat." },
+    { label: "Reface", text: "Right when the hollow areas link together, or old patches and paint hold water in the stone." },
+    { label: "Sample First", text: "Approve a trial patch of color and texture, made on the facade itself, before the last coat." },
   ],
-  ctaBox: { badge: "Brownstone Restoration", title: "Patch or Reface?", description: "We sound your facade and show you on a marked-up photo where the stone has failed.", buttonText: "Request a Facade Visit", buttonHref: BROWNSTONE },
+  ctaBox: { badge: "Brownstone Restoration", title: "Patch or Reface?", description: "We sound your facade and show you on a marked-up photo where the stone has failed.", buttonText: "Have Your Facade Sounded", buttonHref: BROWNSTONE },
   tableOfContents: [
     { id: "sounding", title: "1. How the Facade Is Assessed" },
     { id: "patching", title: "2. When Patching Works" },
-    { id: "refacing", title: "3. When Refacing Is the Better Choice" },
+    { id: "refacing", title: "3. When to Reface Instead" },
     { id: "process", title: "4. What Refacing Involves" },
-    { id: "landmarks", title: "5. Landmark Districts" },
+    { id: "landmarks", title: "5. Historic Districts and LPC Approval" },
     { id: "comparison", title: "6. Patch vs Reface Compared" },
     { id: "tipping-point", title: "7. When Patching Stops Making Sense" },
     { id: "why-patches-fail", title: "8. Why Brownstone Patches Fail" },
@@ -269,23 +269,23 @@ export const brownstonePatchVsRefacePost: BlogPost = {
   ],
   contentSections: [
     { id: "sounding", title: "How the Facade Is Assessed", paragraphs: [
-      "The facade is sounded by tapping it, to find where the surface has come loose from the stone behind. Loose areas sound hollow. Mapping them shows whether the damage is isolated or widespread.",
+      "A mason taps across the face and listens for the hollow note that means the outer layer has separated from the stone underneath. Marking every hollow spot on a photo turns that into a map, and the map shows whether the damage sits in a few separate places or runs across the front.",
     ] },
     { id: "patching", title: "When Patching Works", paragraphs: [
-      "Small, separate areas on otherwise sound stone can be cut back and patched with a tinted restoration mortar. Patching costs less and keeps more original stone, but patches can show as the facade weathers.",
+      "If the damage is confined to small, separate spots and the stone around them is solid, each spot can be cut back and filled with restoration mortar colored to the stone. It is the cheaper option and saves more of the original stone, though the repairs may become visible as the front ages.",
     ] },
-    { id: "refacing", title: "When Refacing Is the Better Choice", paragraphs: [
-      "When the loose areas join up, or old cement patches and paint are trapping water across the facade, patching only moves the problem along. Refacing treats the whole face at once and gives a uniform finish.",
+    { id: "refacing", title: "When Should You Reface Instead?", paragraphs: [
+      "Once the hollow areas link up, or layers of old cement patching and paint are holding water in the face, spot repairs just shift the failure to the next weak area. Refacing deals with the entire front in one job and leaves one even finish.",
     ] },
     { id: "process", title: "What Refacing Involves", paragraphs: [
-      "1. Cut the failed stone back to sound material.",
-      "2. Build it up again in coats, with anchoring where needed.",
-      "3. Apply a tinted finish coat and tool it to restore the original lines and details.",
-      "4. Approve a color sample on the wall before the finish coat goes on.",
-      "Work cannot be done in freezing conditions, so timing depends on the weather.",
+      "1. Remove the deteriorated face until solid stone is reached.",
+      "2. Rebuild the surface in successive layers, adding anchors wherever the depth calls for them.",
+      "3. Put on the tinted final coat and tool it so the original moldings, edges and texture come back.",
+      "4. Before that final coat, the owner approves a color sample made on the facade itself.",
+      "None of this can happen in freezing weather, so the temperature sets the schedule.",
     ] },
-    { id: "landmarks", title: "Landmark Districts", paragraphs: [
-      `Many brownstone blocks are in historic districts, where the Landmarks Preservation Commission must approve exterior work before it starts. See ${a(BROWNSTONE, "brownstone restoration")} and ${a("/blog/why-brownstone-crumbles", "why brownstone crumbles")}.`,
+    { id: "landmarks", title: "Historic Districts and LPC Approval", paragraphs: [
+      `Many of the city's brownstone rows sit inside historic districts, and there the Landmarks Preservation Commission has to sign off on exterior work before it begins. Our ${a(BROWNSTONE, "brownstone restoration page")} covers the full service, and ${a("/blog/why-brownstone-crumbles", "the guide to why brownstone decays")} explains the causes behind the damage.`,
     ] },
     { id: "comparison", title: "Brownstone Patch vs Full Reface: Side-by-Side", paragraphs: [
       "The brownstone patch vs full reface decision is easier to see laid out. Neither is better in general; each suits a different pattern of damage.",
@@ -331,10 +331,10 @@ export const brownstonePatchVsRefacePost: BlogPost = {
   ],
   faqs: [
     { question: "Will a brownstone patch match?", answer: "A tinted patch can match closely, but it may weather differently from the stone around it." },
-    { question: "How long does refacing last?", answer: "It depends on the work and on water management, especially at the cornice, sills and parapet. Ask your contractor what they stand behind." },
-    { question: "Is brownstone refacing done with real stone?", answer: "Usually not. Refacing rebuilds the failed face with a tinted restoration mortar, tooled to recreate the original lines and texture of the stone. New sandstone is sometimes set in as a dutchman for carved or heavily worn pieces, but replacing a whole face with new stone is rare because matching stone is hard to source." },
+    { question: "What decides how long a refaced front lasts?", answer: "It depends on the work and on water management, especially at the cornice, sills and parapet. Ask your contractor what they stand behind." },
+    { question: "Is brownstone refacing done with real stone?", answer: "Usually not. The failed face is rebuilt in restoration mortar colored to match, then tooled to bring back the original lines and texture of the stone. New sandstone is sometimes set in as a dutchman for carved or heavily worn pieces, but replacing a whole face with new stone is rare because matching stone is hard to source." },
     { question: "Do I need a permit to reface a brownstone?", answer: "In a historic district you generally need Landmarks Preservation Commission approval before work starts. Scaffolding or a sidewalk shed over a public sidewalk generally needs DOB permits too. Outside landmarked areas, routine facade repair may not need a separate work permit, but check current DOB rules with your contractor for your specific scope." },
-    { question: "Can brownstone be refaced in winter?", answer: "Not in freezing weather. Restoration mortar needs above-freezing temperatures while it sets and cures, so most refacing in NYC runs from spring through fall. Late-season jobs can sometimes continue under heated enclosures, but that adds cost and complexity. Book early in the year if you want the work finished before winter." },
+    { question: "Can brownstone be refaced in winter?", answer: "Only when temperatures stay above freezing. Restoration mortar needs above-freezing temperatures while it sets and cures, so most refacing in NYC runs from spring through fall. Late-season jobs can sometimes continue under heated enclosures, but that adds cost and complexity. Book early in the year if you want the work finished before winter." },
   ],
   relatedServices: [
     { title: "Brownstone Restoration", href: BROWNSTONE, badge: "Service" },
@@ -358,7 +358,7 @@ export const whenToRepointBrickPost: BlogPost = {
   keyTakeaways: [
     { label: "Key Test", text: "If you can scrape mortar out with a key, it needs pointing." },
     { label: "Recessed Joints", text: "Joints worn well back from the brick face let water in." },
-    { label: "Season", text: "Mortar should not be placed in freezing conditions; spring through fall is typical." },
+    { label: "Season", text: "Fresh mortar must not freeze, so most jobs run between spring and fall." },
     { label: "Match the Mortar", text: "Older NYC brick needs a soft, lime-rich mortar, not a hard modern mix." },
   ],
   ctaBox: { badge: "Brick Pointing", title: "Mortar Looking Tired?", description: "We inspect walls, parapets and chimneys and send photos with a written scope.", buttonText: "Get a Pointing Estimate", buttonHref: POINTING },
@@ -380,16 +380,16 @@ export const whenToRepointBrickPost: BlogPost = {
       "Mortar is designed to be softer than brick, so it takes the wear from weather and movement instead of the brick. Over decades it erodes, cracks and falls out, and water starts getting into the wall.",
     ] },
     { id: "signs", title: "Eight Signs You Need Pointing", paragraphs: [
-      "1. Mortar you can scrape out with a key.", "2. Joints worn back from the brick face.", "3. Open gaps or cracks between bricks.", "4. Loose bricks, especially at parapets and chimneys.", "5. White salt stains (efflorescence).", "6. Damp patches inside after rain.", "7. Stair-step cracks through the joints.", "8. Mortar dust or sand at the base of the wall.",
+      "1. Joints that crumble when scratched with a key.", "2. Joints worn back from the brick face.", "3. Open gaps or cracks between bricks.", "4. Loose bricks, especially at parapets and chimneys.", "5. White salt stains (efflorescence).", "6. Wet spots on interior walls after a storm.", "7. Stair-step cracks through the joints.", "8. Mortar dust or sand at the base of the wall.",
     ] },
     { id: "self-check", title: "How to Check It Yourself", paragraphs: [
       "From the ground, look at the joints with binoculars for gaps and shadows. Where you can reach safely, scratch a joint with a key. Sound mortar resists; failed mortar crumbles to sand. Never climb onto roofs or parapets yourself.",
     ] },
     { id: "when", title: "Best Time of Year", paragraphs: [
-      "Mortar should not be placed in freezing conditions, so most pointing in NYC is scheduled from spring through fall. Book early: masonry contractors' calendars fill up in spring.",
+      "New mortar cannot be laid when it might freeze, which puts most NYC pointing between spring and fall. Book early, because masonry contractors' calendars fill up in spring.",
     ] },
     { id: "what-happens-if-wait", title: "What Happens If You Wait", paragraphs: [
-      `Water in the wall leads to spalled brick, rusted lintels, leaning parapets and interior damage, which turns a pointing job into a rebuild. See ${a("/blog/brick-pointing-cost-nyc", "brick pointing cost in NYC")} and our ${a(POINTING, "brick pointing service")}.`,
+      `Water in the wall leads to spalled brick, rusted lintels, leaning parapets and interior damage, which turns a pointing job into a rebuild. For prices, read ${a("/blog/brick-pointing-cost-nyc", "what brick pointing costs in NYC")}; for the work itself, see our ${a(POINTING, "brick pointing service")}.`,
     ] },
     { id: "where-first", title: "Where Do the Signs Your Brick Needs Pointing Show Up First?", paragraphs: [
       "Mortar does not wear evenly across a building. The signs brick needs pointing almost always appear first where the wall gets the most water and the least protection, so check these spots before judging the whole facade.",
@@ -405,13 +405,13 @@ export const whenToRepointBrickPost: BlogPost = {
       ["Partial rebuild", "Taking down and relaying a section of wall", "Parapets or chimneys leaning or bulging"],
     ] } },
     { id: "which-mortar", title: "What Mortar Should Be Used to Repoint Old NYC Brick?", paragraphs: [
-      "The new mortar should be weaker and more permeable than the brick. Most NYC buildings put up before the 1930s were laid in lime-rich mortar, and their brick is softer than modern brick. If they are repointed with a hard, cement-heavy mix, the joints become stronger than the units around them. Water then leaves the wall through the brick faces instead of the joints, and the brick edges spall.",
+      "The new mortar should be weaker and more permeable than the brick. Most NYC buildings put up before the 1930s were built with mortar high in lime, using brick that is softer than what is made today. If they are repointed with a hard, cement-heavy mix, the joints become stronger than the units around them. Water then leaves the wall through the brick faces instead of the joints, and the brick edges spall.",
       "For older brick, contractors typically use a lime mortar or a soft mix such as Type O or a lime-rich Type N, matched to what was there originally. Type S and other high-strength mixes are meant for structural and below-grade work, not for repointing a 19th-century facade. Color matters too: sand and pigment should match the existing joints so the repair does not show as a grid of new lines. Our " + a("/services/masonry-work/lime-mortar-restoration", "lime mortar restoration") + " page explains when lime is the right choice.",
     ] },
     { id: "done-right", title: "How Should Brick Repointing Be Done?", paragraphs: [
       "A good pointing job is mostly preparation. These are the steps to look for, and to ask about when comparing quotes:",
     ], listItems: [
-      "Rake out failed mortar to sound material, a common guideline being a depth of about two to two and a half times the joint width.",
+      "Rake out failed mortar to sound material; a common rule of thumb is to go two to two and a half times as deep as the joint is wide.",
       "Remove mortar without chipping brick edges or widening the joints, using hand tools or careful grinding.",
       "Brush and rinse out the joints so new mortar bonds to clean masonry, and dampen them before filling.",
       "Pack deep joints in layers, letting each one firm up before the next.",
@@ -425,8 +425,8 @@ export const whenToRepointBrickPost: BlogPost = {
   ],
   faqs: [
     { question: "How often does brick need repointing?", answer: "Well-done pointing lasts many years; exposed walls, parapets and chimneys wear first." },
-    { question: "Can I repoint in winter?", answer: "Not in freezing conditions. Most pointing is scheduled spring through fall." },
-    { question: "Is tuckpointing the same as repointing?", answer: "In everyday use, yes. Strictly, tuckpointing is a decorative finish." },
+    { question: "Can I repoint in winter?", answer: "Not while temperatures are freezing. Most pointing happens between spring and fall." },
+    { question: "Is tuckpointing the same as repointing?", answer: "In everyday speech, yes. Technically, tuckpointing adds a decorative finish line on top of repointing." },
     { question: "Can I repoint just part of a wall?", answer: "Yes. Spot repointing of the worst areas, such as a parapet, a chimney or the joints under a cornice, is common and sensible. The new mortar should be matched in color and hardness so the patched areas blend in and do not damage nearby brick. If failed joints are spread across the whole wall, full repointing is usually better value." },
     { question: "Why is the new mortar a different color from the old?", answer: "Fresh mortar is usually lighter or brighter until it cures and weathers, and the old joints have decades of dirt on them. A good contractor matches sand and pigment to cleaned samples of the original mortar and makes a test panel. Some difference at first is normal; a stark mismatch after a few months is not." },
     { question: "Will repointing stop my wall from leaking?", answer: "It will if failed joints are the entry point, and they often are on older NYC brick. But leaks can also come from window perimeters, rusted lintels, copings or roof flashing. Have the source traced before you pay for pointing alone, or the stain may come back after the next wind-driven storm." },

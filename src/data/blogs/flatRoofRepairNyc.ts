@@ -42,7 +42,7 @@ export const flatRoofRepairNycPost: BlogPost = {
     },
     {
       label: "Seams & Flashing Points",
-      text: "Over 80% of flat roof leaks originate at perimeter parapet flashing, open field seams, pitch pockets, and drain sumps rather than open field membrane punctures."
+      text: "Flat roof leaks usually start at perimeter parapet flashing, open field seams, pitch pockets and drain sumps rather than at punctures in the open membrane."
     },
     {
       label: "Membrane System Summary",
@@ -75,8 +75,8 @@ export const flatRoofRepairNycPost: BlogPost = {
     badge: "NYC Flat Roof Specialists",
     title: "Dealing with a Flat Roof Leak in NYC?",
     description:
-      "Mega Contracting NY Group provides infrared moisture scans, seam welding, elastomeric silicone coatings, and full TPO/EPDM replacements across all boroughs.",
-    buttonText: "Schedule Flat Roof Inspection",
+      "We handle infrared moisture scans, seam welding, elastomeric silicone coatings and full TPO or EPDM replacements on flat roofs across the city.",
+    buttonText: "Find the Source of My Leak",
     buttonHref: "/contact"
   },
   tableOfContents: [

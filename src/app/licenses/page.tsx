@@ -42,7 +42,7 @@ export default function LicensesPage() {
   };
   const credentials = [
     {
-      title: "NYC Department of Buildings (DOB) License",
+      title: "General Contracting License, Department of Buildings",
       number: business.licenseLines[0]?.number || "GC License #NYC-2005-8942",
       issuer: business.licenseLines[0]?.agency || "NYC Department of Buildings",
       desc: "Authorized to pull general contracting, structural masonry, roofing, facade restoration, and scaffolding permits throughout NYC.",
@@ -66,7 +66,7 @@ export default function LicensesPage() {
       title: "Workers' Compensation & Disability Coverage",
       number: "Statutory Coverage (NY State Compliant)",
       issuer: "NYS Workers' Compensation Board",
-      desc: "All technicians, crews, and project managers operate under NY State statutory workers' compensation standards.",
+      desc: "Everyone on our crews, from laborers to project managers, is covered by the workers' compensation and disability insurance New York law requires.",
       badge: "Compliant",
     },
     {
@@ -167,18 +167,18 @@ export default function LicensesPage() {
               We generate same-day custom Certificates of Insurance specifying your management company, building address, and required endorsement language.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
-              <Link
-                href="/contact"
-                className="px-8 py-4 bg-red-600 hover:bg-red-700 text-white font-bold text-xs uppercase tracking-widest rounded-full transition-all shadow-md"
-              >
-                Request COI &amp; Estimate
-              </Link>
               <a
                 href={`tel:${business.phoneE164}`}
                 className="px-8 py-4 bg-gray-900 hover:bg-black text-white font-bold text-xs uppercase tracking-widest rounded-full transition-all"
               >
                 Call {business.phone}
               </a>
+              <Link
+                href="/contact"
+                className="px-8 py-4 bg-red-600 hover:bg-red-700 text-white font-bold text-xs uppercase tracking-widest rounded-full transition-all shadow-md"
+              >
+                COI and Estimate Requests
+              </Link>
             </div>
           </div>
         </div>

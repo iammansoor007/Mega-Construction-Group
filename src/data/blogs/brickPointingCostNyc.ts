@@ -7,9 +7,9 @@ export const brickPointingCostNycPost: BlogPost = {
   metaDescription:
     "What does brick pointing cost in NYC? Compare tuckpointing and repointing, cost factors, brownstone care, lifespan and how to compare quotes.",
   publishDate: "2026-10-15",
-  editDate: "2026-10-15",
+  editDate: "2026-12-23",
   formattedDate: "October 15, 2026",
-  formattedEditDate: "October 15, 2026",
+  formattedEditDate: "December 23, 2026",
   readTime: "11 min read",
   category: "Masonry & Brick Restoration",
   categorySlug: "masonry-work",
@@ -70,10 +70,10 @@ export const brickPointingCostNycPost: BlogPost = {
     }
   ],
   ctaBox: {
-    badge: "NYC Historic Masonry Specialists",
+    badge: "Historic Masonry Repair",
     title: "Need Brick Pointing or Chimney Repair in NYC?",
     description:
-      "Mega Contracting NY Group provides expert historic mortar matching, dustless joint raking, brownstone repointing, and facade restoration.",
+      "Historic mortar matching, dustless joint raking, brownstone repointing and facade restoration, with an itemized quote before any work starts.",
     buttonText: "Request Itemized Masonry Quote",
     buttonHref: "/contact"
   },

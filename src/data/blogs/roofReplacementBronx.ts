@@ -72,10 +72,10 @@ export const roofReplacementBronxPost: BlogPost = {
     }
   ],
   ctaBox: {
-    badge: "Bronx Residential Roofing Contractor",
+    badge: "Residential Roofing, Bronx",
     title: "Need a Roof Replacement in the Bronx?",
     description:
-      "Mega Contracting NY Group provides full tear-offs, architectural shingle installations, plywood redecking, and warranty coverage across NYC.",
+      "We handle full tear-offs, architectural shingle installations, plywood redecking and warranty coverage from start to finish.",
     buttonText: "Request Free Roof Estimate",
     buttonHref: "/contact"
   },
@@ -184,7 +184,7 @@ export const roofReplacementBronxPost: BlogPost = {
       title: "Warranties and Insurance Claims",
       paragraphs: [
         "Roofing warranties consist of two distinct parts: the manufacturer’s material warranty (typically 25 to 50 years covering product defects) and the contractor’s workmanship warranty (typically 5 to 10 years covering installation errors).",
-        "If your roof suffered sudden wind damage or puncture from a fallen tree branch during a severe nor'easter storm, your homeowner's insurance policy may cover the replacement. Partnering with a licensed general contractor like Mega Contracting NY Group ensures you receive detailed photographic documentation and storm-damage reports for your insurance adjuster."
+        "If your roof suffered sudden wind damage or puncture from a fallen tree branch during a severe nor'easter storm, your homeowner's insurance policy may cover the replacement. Working with a licensed general contractor like Mega Contracting NY Group means you get detailed photographic documentation and storm-damage reports for your insurance adjuster."
       ]
     }
   ],
@@ -225,9 +225,9 @@ export const roofReplacementBronxPost: BlogPost = {
         "A professional free roof estimate includes an on-site physical inspection, roof surface measurements, pitch evaluation, an itemized breakdown of materials (shingle brand, underlayment, flashing, ventilation), deck replacement allowances, labor, debris disposal, and warranty coverage terms."
     },
     {
-      question: "How do I check a roofer’s license and insurance in the Bronx?",
+      question: "Which credentials should a Bronx roofer be able to show?",
       answer:
-        "Verify that the contractor holds an active Home Improvement Contractor (HIC) license with the NYC Department of Consumer and Worker Protection (DCWP) and active GC registration with the DOB. Request a Certificate of Insurance (COI) confirming commercial general liability and workers' compensation."
+        "A current Home Improvement Contractor license from DCWP, the city's consumer protection agency, plus an active GC registration with DOB. Ask for a Certificate of Insurance showing general liability and workers' comp coverage."
     },
     {
       question: "Does homeowners insurance cover roof replacement?",

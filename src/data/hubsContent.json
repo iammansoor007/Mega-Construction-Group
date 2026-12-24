@@ -3,6 +3,18 @@
     "id": "roofing-services",
     "title": "Roofing Services",
     "intro": "Roofing assemblies on residential, commercial, and multi-family buildings throughout New York City serve as the primary protective barrier against weather exposure, heavy rainfall, freeze-thaw cycles, and prolonged solar radiation. Building envelopes require durable roof installations that combine structural decking, moisture retarders, continuous thermal insulation boards, and waterproof outer membranes or overlapping shingle configurations. On low-slope flat roofs and pitched residential structures alike, roofing components must maintain secure watertight terminations along perimeter parapet walls, eaves, drainage valleys, chimney flashings, and rooftop mechanical curbs. Over years of seasonal temperature swings, structural movement and ultraviolet degradation gradually affect membrane seams, flashing attachments, and sealant joints across the roof field. Regular visual assessments, scheduled maintenance programs, and timely structural corrections protect underlying roof framing from moisture intrusion, wood rot, and insulation saturation. Proper roof installation and preventative maintenance protocols uphold exterior building envelope integrity across diverse architectural designs and building scales throughout all five boroughs.",
+    "labels": {
+      "marquee": "Flat roofs • Shingle roofs • TPO • Leak repair • Roof replacement • Inspections",
+      "overviewBadge": "Roof systems we work on",
+      "overviewHeading": "Roofing Contractor for NYC Flat and Pitched Roofs",
+      "directoryHeading": "Pick the roofing service you need",
+      "specializationsBadge": "Roofing services",
+      "specializationsIntro": "Each card below covers one roofing job, from tracing a single leak to replacing the whole roof, with the steps and NYC rules that apply.",
+      "cardBadge": "Roofing",
+      "faqBadge": "Roof questions from owners",
+      "ctaTitle": "Roof Leaking or Past Its Life?",
+      "ctaDescription": "Tell us what you are seeing on the roof or the top-floor ceiling. We inspect, explain repair versus replacement, and price it in writing."
+    },
     "childServices": [
       {
         "id": "shingle-roofing",
@@ -14,7 +26,7 @@
         "id": "flat-roofing",
         "title": "Flat Roofing",
         "href": "/services/roofing-services/flat-roofing",
-        "description": "Flat roof installation, repair and replacement: TPO, EPDM and modified bitumen, with drains and parapet flashing."
+        "description": "New roofs, repairs and full replacements on low-slope buildings, in TPO, EPDM or modified bitumen, including drains and parapet flashing."
       },
       {
         "id": "tpo-roofing",
@@ -120,6 +132,18 @@
     "id": "masonry-work",
     "title": "Masonry Work",
     "intro": "Most New York City buildings are brick or stone on the outside, and most of the exterior repairs they need are masonry work. We repoint and replace brick, restore facades, rebuild parapets and chimneys, replace rusted lintels, and repair stoops and retaining walls on rowhouses, brownstones, walk-ups, apartment buildings and storefronts in all five boroughs. Every job starts on site, because the right repair depends on the wall: how old it is, what mortar it was laid in, where the water is getting in, and whether the problem is the surface or the structure behind it. You get a written scope that says what will be done to which wall, with what materials, and what permits or sidewalk protection the job needs.",
+    "labels": {
+      "marquee": "Repointing • Brick replacement • Facades • Parapets • Lintels • Chimneys • Stoops",
+      "overviewBadge": "Brick, stone and block",
+      "overviewHeading": "Masonry Contractor for NYC Brick and Stone Buildings",
+      "directoryHeading": "Masonry services by job type",
+      "specializationsBadge": "Masonry services",
+      "specializationsIntro": "Masonry services grouped so you can go straight to pointing, facades, parapets, lintels, chimneys or stoops.",
+      "cardBadge": "Masonry",
+      "faqBadge": "Brick and mortar answers",
+      "ctaTitle": "Loose Brick, Bad Joints or a Leaning Parapet?",
+      "ctaDescription": "We look at the wall up close, tell you whether it needs pointing, replacement or a rebuild, and put the scope in a written estimate."
+    },
     "childServices": [
       {
         "id": "brick-replacement",
@@ -375,6 +399,18 @@
     "id": "concrete-services",
     "title": "Concrete Services",
     "intro": "Concrete infrastructure across residential and commercial properties in New York City supports continuous pedestrian traffic, vehicular parking, and building foundation stability. Sidewalk flags, curbs, driveway aprons, structural footings, and backyard slabs must endure seasonal freezing temperatures, ground movement, de-icing salts, and tree root displacement. Concrete construction requires thorough ground excavation, compacted aggregate base preparation, reinforcement placement using rebar or welded wire mesh, and transit-mix pouring meeting specified compressive strengths. Surface finishing techniques such as light broom texturing provide traction and skid resistance while expansion joint tooling controls shrinkage cracking during curing. Regular maintenance includes cutting away uneven trip hazards, removing broken slabs, resetting curb lines, and resolving municipal sidewalk violation notices. Quality installation practices ensure exterior concrete surfaces remain level, drain water away from building foundations, and withstand daily urban traffic across all five boroughs throughout seasonal weather extremes, supporting dependable pedestrian transit and residential access across every residential and commercial borough.",
+    "labels": {
+      "marquee": "Sidewalks • Driveways • DOT violations • DOB violations • Foundations • Backyard slabs",
+      "overviewBadge": "Sidewalks to foundations",
+      "overviewHeading": "Sidewalk, Driveway and Foundation Concrete in NYC",
+      "directoryHeading": "Concrete and violation services",
+      "specializationsBadge": "Concrete services",
+      "specializationsIntro": "Sidewalk, driveway, violation and foundation work, with separate pages for repairs, full replacements and clearing city notices.",
+      "cardBadge": "Concrete",
+      "faqBadge": "Concrete owners ask",
+      "ctaTitle": "Sidewalk Notice or Cracked Concrete?",
+      "ctaDescription": "Have your DOT notice handy or describe the damage. We measure on site, pull the permit and give you a written price for the concrete."
+    },
     "childServices": [
       {
         "id": "sidewalk-repair",
@@ -416,7 +452,7 @@
         "id": "foundation-work",
         "title": "Foundation Repair & Underpinning",
         "href": "/services/concrete-services/foundation-work",
-        "description": "Foundation crack repair, settled footings, bowed walls and concrete underpinning to an engineer's design."
+        "description": "Cracked or bowing foundation walls, footings that have settled, and underpinning built to a structural engineer's drawings."
       },
       {
         "id": "backyard-concrete",
@@ -491,6 +527,18 @@
     "id": "home-renovation",
     "title": "Home Renovation",
     "intro": "Interior home renovation in New York City residences involves comprehensive architectural updating, structural space reconfiguration, and modernization of mechanical, electrical, and plumbing infrastructure. Pre-war co-ops, townhouses, condominiums, and standalone residences present distinct physical conditions, including legacy piping, outdated distribution panels, non-standard structural framing, and shared building partitions. Comprehensive remodeling requires careful architectural layout planning, coordination with residential building rules, structural partition assessment, and precise trade synchronization. Renovation projects encompass complete kitchen redesigns, bathroom waterproofing, basement conversions, and full interior floor plan modernization. Utilizing durable modern materials, sound isolation underlayments, energy-efficient fixtures, and moisture-resistant tile backer assemblies creates functional living spaces suited to modern family requirements while respecting existing building structures and neighboring residents. Thorough site evaluation and skilled execution ensure that renovated living spaces maintain long-term structural reliability, improved airflow, and dependable utility systems throughout each residential unit across all boroughs, enhancing everyday comfort energy performance, and long-term structural longevity.",
+    "labels": {
+      "marquee": "Kitchens • Bathrooms • Basements • Full apartment and house remodels",
+      "overviewBadge": "Kitchens, baths and full floors",
+      "overviewHeading": "Home Renovation Contractor for NYC Houses and Apartments",
+      "directoryHeading": "Renovation services by room",
+      "specializationsBadge": "Renovation services",
+      "specializationsIntro": "Kitchen, bathroom, basement and whole-apartment work, each page covering permits, building rules and how the job is sequenced.",
+      "cardBadge": "Renovation",
+      "faqBadge": "Renovation planning questions",
+      "ctaTitle": "Planning a Kitchen, Bath or Full Remodel?",
+      "ctaDescription": "We walk the space with you, check what the building or DOB will require, and price the scope in writing before any demolition."
+    },
     "childServices": [
       {
         "id": "kitchen-renovation",
@@ -592,6 +640,18 @@
     "id": "stucco",
     "title": "Stucco Services",
     "intro": "Exterior stucco cladding provides a continuous, durable weather envelope for residential homes, apartment complexes, and commercial properties throughout New York City. Traditional portland cement plaster and synthetic exterior insulation and finish systems protect exterior framing from moisture penetration while creating clean architectural textures. Over years of environmental exposure, building settlement, and seasonal freeze-thaw cycles, stucco surfaces can develop hairline fractures, water staining, or mechanical impact damage. Stucco maintenance and restoration involve inspecting backing lath, cutting back loose or hollow plaster sections, fastening rust-resistant wire mesh, and applying multiple cementitious base coats with acrylic finish coats. Properly applied stucco claddings feature integrated drainage planes, flexible expansion joints, and vapor-permeable moisture barriers that prevent water from becoming trapped against exterior wood sheathing or concrete masonry substrates. Regular exterior inspections identify surface fissures early, allowing targeted sealant application and mesh patching that preserve wall insulation and prevent water penetration into building framing assemblies across urban neighborhoods.",
+    "labels": {
+      "marquee": "Stucco repair • Three-coat stucco • Color matching • California finish • EIFS",
+      "overviewBadge": "Cement stucco and EIFS",
+      "overviewHeading": "Stucco and EIFS Contractor in New York City",
+      "directoryHeading": "Stucco services we offer",
+      "specializationsBadge": "Stucco services",
+      "specializationsIntro": "Repair, new three-coat stucco, color matching, California texture and EIFS, so you can compare systems before choosing one.",
+      "cardBadge": "Stucco",
+      "faqBadge": "Stucco and EIFS basics",
+      "ctaTitle": "Cracked, Hollow or Stained Stucco?",
+      "ctaDescription": "Tell us where the stucco is cracking or bulging. We check the wall, trace the water and recommend repair, re-coating or a new system, priced in writing."
+    },
     "childServices": [
       {
         "id": "stucco-repair",
@@ -714,6 +774,18 @@
     "id": "custom-home-building",
     "title": "Custom Home Building",
     "intro": "Custom home construction in the New York City metropolitan area requires specialized architectural design coordination, strict municipal permitting compliance, and rigorous engineering oversight from foundation excavation to final interior detailing. Constructing a standalone single-family residence, substantial residential addition, or complete structural reconstruction involves complex site logistics, soil bearing evaluations, utility service connections, and high-performance building envelope assemblies. The process unites architectural planning, structural steel or timber framing, advanced building mechanical systems, and bespoke architectural millwork under a single coordinated workflow. Construction managers oversee sub-contractors, manage municipal inspections, maintain detailed project timelines, and ensure that every phase of construction satisfies approved architectural blueprints. Custom home building transforms site plans into durable, energy-efficient residences built to high standards of craftsmanship and modern structural performance. Integrating skilled trades, verified construction practices, and reliable project administration ensures that new residential structures fulfill architectural visions while delivering enduring value across diverse urban and suburban neighborhoods throughout the region.",
+    "labels": {
+      "marquee": "Design-build • High-end finishes • Project management • Smart home wiring",
+      "overviewBadge": "From drawings to keys",
+      "overviewHeading": "Custom Home Building and Design-Build in NYC",
+      "directoryHeading": "Ways we build and manage projects",
+      "specializationsBadge": "Building services",
+      "specializationsIntro": "Design-build, high-end renovation, project management and smart home wiring for owners building or rebuilding in the city.",
+      "cardBadge": "Custom Build",
+      "faqBadge": "Before you build",
+      "ctaTitle": "Building New or Gutting a House?",
+      "ctaDescription": "Bring your lot survey, drawings or just an idea. We talk through feasibility, approvals and budget before anything is designed in detail."
+    },
     "childServices": [
       {
         "id": "design-build",
@@ -725,7 +797,7 @@
         "id": "luxury-finishes",
         "title": "Luxury Home Renovation",
         "href": "/services/custom-home-building/luxury-finishes",
-        "description": "High-end renovation of NYC apartments and townhouses: stone, custom millwork, plaster and full gut work."
+        "description": "Gut renovations of NYC apartments and townhouses, finished in stone, custom millwork and plaster."
       },
       {
         "id": "project-management",
@@ -850,6 +922,18 @@
     "id": "emergency-service",
     "title": "Emergency Service",
     "intro": "Structural building emergencies across New York City require immediate stabilization, site safety containment, and rapid deployment of trained construction personnel. Severe storm events, falling facade masonry, roof membrane blow-offs, active water pipe bursts, vehicular building impacts, and fire damage demand prompt physical intervention to protect property and public safety. Emergency response operations focus on eliminating immediate structural hazards, erecting protective sidewalk bridges or overhead debris netting, boarding exposed window or doorway openings, and installing temporary weatherproofing tarps across compromised roof decks. Field crews conduct immediate physical assessments to determine the stability of load-bearing walls, parapets, roof rafters, and foundation elements. Stabilizing damaged structures promptly mitigates secondary water intrusion, prevents further physical degradation, and establishes safe working conditions for subsequent permanent restoration and municipal compliance filing. Rapid mobilization of equipment, materials, and skilled labor ensures that active hazards are quickly neutralized, safeguarding occupants, adjacent structures, and pedestrian thoroughfares throughout the five boroughs around the clock.",
+    "labels": {
+      "marquee": "Make-safe response • Board-up • Tarping • Structural checks • Water damage",
+      "overviewBadge": "When the building cannot wait",
+      "overviewHeading": "Emergency Building Repair Across New York City",
+      "directoryHeading": "Emergency services and what each covers",
+      "specializationsBadge": "Emergency services",
+      "specializationsIntro": "Make-safe response, damage assessments, board-up and 24/7 repairs, each explained so you know which one to call for.",
+      "cardBadge": "Emergency",
+      "faqBadge": "During and after an emergency",
+      "ctaTitle": "Building Damaged and Not Safe Tonight?",
+      "ctaDescription": "Call for make-safe work: shoring, board-up, tarping and removal of loose facade pieces. Permanent repairs and paperwork come after the building is stable."
+    },
     "childServices": [
       {
         "id": "rapid-deployment",
@@ -873,7 +957,7 @@
         "id": "emergency-24-7",
         "title": "24/7 Emergency Contractor",
         "href": "/services/emergency-service/emergency-24-7",
-        "description": "Make-safe shoring, board-up, roof tarping and loose facade work, followed by the permanent repair."
+        "description": "Round-the-clock calls for shoring, boarding up openings, tarping roofs and taking down loose facade pieces, then the lasting repair."
       }
     ],
     "faqs": [

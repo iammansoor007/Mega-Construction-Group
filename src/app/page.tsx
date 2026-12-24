@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import HomeClient from "./_components/HomeClient";
+import { homeFaqs } from "./_components/homeFaq";
 import { business } from "@/config/business";
 
 const BASE_URL = "https://www.megacontractingnyc.com";
@@ -190,6 +191,17 @@ export default function Home() {
         business.social.linkedin,
         business.social.facebook,
       ],
+    },
+
+    // ── 4. FAQPage: only the questions visible on the home page ───────────────
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": homeFaqs.map((f) => ({
+        "@type": "Question",
+        "name": f.question,
+        "acceptedAnswer": { "@type": "Answer", "text": f.answer },
+      })),
     },
   ];
 

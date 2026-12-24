@@ -50,7 +50,7 @@ export const renovationPermitsNycPost: BlogPost = {
     },
     {
       label: "Unpermitted Work Comes Back",
-      text: "Work without a permit can bring a Stop Work Order, OATH penalties and a legalization job later, usually when you try to sell or refinance."
+      text: "Work without a permit can bring a Stop Work Order, OATH penalties and a legalization job later, and it tends to surface once the property is being sold or refinanced."
     },
     {
       label: "Outside the City",
@@ -75,7 +75,7 @@ export const renovationPermitsNycPost: BlogPost = {
     badge: "DOB-Compliant General Contractor",
     title: "Need DOB Permits or Legalization for Your NYC Renovation?",
     description:
-      "Mega Contracting NY Group works with your architect or engineer on the filing, pulls work permits, corrects open violations and follows the job through to sign-off.",
+      "We coordinate the filing with the design professional's office, pull the work permits, correct open violations and stay with the job until sign-off.",
     buttonText: "Request Permit Consultation",
     buttonHref: "/contact"
   },
@@ -168,7 +168,7 @@ export const renovationPermitsNycPost: BlogPost = {
       id: "step-by-step",
       title: "Getting a DOB Renovation Permit, Step by Step",
       paragraphs: [
-        "This is the order most permitted NYC renovations follow. Small jobs skip steps; big jobs repeat some of them."
+        "Most permitted NYC renovations move through the stages below. Small jobs skip steps; big jobs repeat some of them."
       ],
       listItems: [
         "1. Look up the building: Check the property's DOB record in BIS and DOB NOW for open permits, violations, Stop Work Orders and the current Certificate of Occupancy. Old open jobs and violations can hold up a new filing.",
@@ -220,16 +220,16 @@ export const renovationPermitsNycPost: BlogPost = {
       id: "risks-unpermitted-work",
       title: "What Happens With Unpermitted Work",
       paragraphs: [
-        "If an inspector shows up on a complaint and finds work without a permit, expect a Stop Work Order and a violation. Penalties for work without a permit are set by the code and OATH penalty schedules and can run into thousands of dollars, often calculated as a multiple of the permit fee you skipped. Then you still have to file and get the permit.",
-        `The bigger cost usually comes later. A buyer's attorney, title company or lender runs the DOB record, finds the open violation or the work that does not match the plans, and the deal stalls. Legalizing finished work means an architect or engineer surveys it, files as-built drawings, and sometimes opens walls and ceilings so inspectors can see the plumbing, wiring or framing. Insurance can also become an argument if a fire or leak traces back to unpermitted work. If you already have violations, our guide on ${a("/blog/nyc-building-violations-dob-removal", "how to remove NYC building violations")} explains how to clear them, and our ${a("/services/violations", "violation removal services")} page covers what we handle.`
+        "If an inspector shows up on a complaint and finds work without a permit, expect a Stop Work Order and a violation. Penalties for unpermitted work are set by the code and OATH penalty schedules and can run into thousands of dollars, often calculated as a multiple of the permit fee you skipped. Then you still have to file and get the permit.",
+        `The bigger cost usually comes later. Someone on the other side of a sale or loan, such as the buyer's lawyer, the title examiner or the bank, pulls the DOB record, finds the open violation or the work that does not match the plans, and the deal stalls. Legalizing finished work means an architect or engineer surveys it, files as-built drawings, and sometimes opens walls and ceilings so inspectors can see the plumbing, wiring or framing. Insurance can also become an argument if a fire or leak traces back to unpermitted work. If violations are already on the record, ${a("/blog/nyc-building-violations-dob-removal", "the DOB and ECB violation removal guide")} walks through clearing them, and our ${a("/services/violations", "violation removal services")} page covers what we handle.`
       ]
     },
     {
       id: "check-permit-history",
       title: "How to Check Permits and Violations on Your Property",
       paragraphs: [
-        "Before any renovation, look the building up. Search by address or Borough, Block and Lot (BBL) in the DOB Building Information System (BIS) for older records, and in the DOB NOW public portal for current filings. Check open jobs, violations (DOB and OATH/ECB), complaints and the Certificate of Occupancy.",
-        `If you find old open permits or violations, deal with them first. They can block new filings and they will come up when you sell. Our ${a("/blog/nyc-violation-lookup", "NYC violation lookup guide")} shows where to click, and an experienced ${a("/services/concrete-services/dob-violation-removal", "DOB violation removal contractor")} can close out the paperwork and the physical work together.`
+        "Before any renovation, look the building up. Older records live in BIS, the Building Information System; current filings live in DOB NOW. Either one can be searched by street address or by borough, block and lot (BBL). Check open jobs, violations (DOB and OATH/ECB), complaints and the Certificate of Occupancy.",
+        `If you find old open permits or violations, deal with them first. They can block new filings and they will come up when you sell. ${a("/blog/nyc-violation-lookup", "Our record-search walkthrough")} covers which screens to open, and an experienced ${a("/services/concrete-services/dob-violation-removal", "DOB violation removal contractor")} can close out the paperwork and the physical work together.`
       ]
     },
     {
@@ -291,7 +291,7 @@ export const renovationPermitsNycPost: BlogPost = {
     {
       question: "What happens if I renovate without a permit?",
       answer:
-        "You can get a Stop Work Order and a violation with penalties, and you will still have to file for the work. Later, unpermitted work tends to surface during a sale or refinance, when legalizing it may mean opening finished walls for inspection."
+        "DOB can issue a Stop Work Order plus a violation with penalties, and you will still have to file for the work. Later, unpermitted work tends to surface during a sale or refinance, when legalizing it may mean opening finished walls for inspection."
     },
     {
       question: "Can unpermitted work be legalized?",
@@ -311,7 +311,7 @@ export const renovationPermitsNycPost: BlogPost = {
     {
       question: "How do I check permits and violations on my building?",
       answer:
-        "Search your address or BBL in the DOB Building Information System (BIS) for older records and in the DOB NOW public portal for current filings, violations and complaints."
+        "Use BIS for the older history and DOB NOW for current filings, violations and complaints. Both accept a street address or a BBL."
     },
     {
       question: "Do I need a renovation permit in Westchester?",

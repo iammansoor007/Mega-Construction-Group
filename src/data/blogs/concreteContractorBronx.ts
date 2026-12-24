@@ -7,9 +7,9 @@ export const concreteContractorBronxPost: BlogPost = {
   metaDescription:
     "Hiring a concrete contractor in the Bronx? Compare resurfacing vs replacement, slab options, typical costs and how to vet bids.",
   publishDate: "2026-10-25",
-  editDate: "2026-10-25",
+  editDate: "2026-12-23",
   formattedDate: "October 25, 2026",
-  formattedEditDate: "October 25, 2026",
+  formattedEditDate: "December 23, 2026",
   readTime: "11 min read",
   category: "Concrete & Flatwork",
   categorySlug: "concrete-services",
@@ -70,11 +70,11 @@ export const concreteContractorBronxPost: BlogPost = {
     }
   ],
   ctaBox: {
-    badge: "Bronx Licensed Concrete Contractor",
+    badge: "Concrete Contractor, Bronx",
     title: "Planning a Concrete Project in the Bronx?",
     description:
-      "Mega Contracting NY Group pours high-strength driveways, patios, commercial slabs, steps, and retaining walls across NYC.",
-    buttonText: "Request Free Concrete Estimate",
+      "We form and pour high-strength driveways, patios, commercial slabs, steps and retaining walls for Bronx properties and the rest of the city.",
+    buttonText: "Price My Concrete Project",
     buttonHref: "/contact"
   },
   tableOfContents: [
@@ -180,9 +180,9 @@ export const concreteContractorBronxPost: BlogPost = {
   ],
   faqs: [
     {
-      question: "How much does concrete cost per square foot in the Bronx?",
+      question: "What does new concrete cost per square foot in the Bronx?",
       answer:
-        "Pouring a new exterior concrete slab in the Bronx typically costs between $12 and $22 per square foot, including excavation, gravel base, rebar, and finishing. Concrete resurfacing overlays cost between $6 and $11 per square foot, while demolition of old slabs adds $3 to $6 per square foot."
+        "Expect roughly $12 to $22 per square foot for a new exterior slab in the Bronx, including excavation, gravel base, rebar and finishing. Concrete resurfacing overlays cost between $6 and $11 per square foot, while demolition of old slabs adds $3 to $6 per square foot."
     },
     {
       question: "What is concrete resurfacing?",
@@ -232,7 +232,7 @@ export const concreteContractorBronxPost: BlogPost = {
     {
       question: "How do I find a licensed concrete contractor?",
       answer:
-        "Verify credentials through the NYC Department of Consumer and Worker Protection (DCWP) for Home Improvement Contractor licenses and check the NYC DOB portal for active General Contractor registrations. Demand a broker-issued Certificate of Insurance with commercial liability and workers' compensation."
+        "Look the company up in DCWP's license search for a Home Improvement Contractor license, and in the DOB portal for an active General Contractor registration. Then ask the broker to send a Certificate of Insurance that lists commercial liability and workers' compensation."
     },
     {
       question: "Can a sunken concrete slab be leveled?",

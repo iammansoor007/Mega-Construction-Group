@@ -192,7 +192,7 @@ export const foundationRepairNycPost: BlogPost = {
       paragraphs: [
         "In New York City, structural foundation work is generally filed with the Department of Buildings. Underpinning, footing work, foundation wall rebuilding and structural reinforcement typically need PE-stamped drawings, a DOB permit and special inspections during the work. Sealing a non-structural crack usually does not. Have your engineer confirm the filing for your exact scope.",
         "Digging near another building brings extra duties. The NYC Building Code requires the person doing the excavation to protect adjoining property, which usually means notifying the neighbors, surveying their buildings before work and monitoring during it. If a neighbor will not grant access, the owner may need a court order to get it. Buildings that are landmarks or in historic districts close to the work can bring additional monitoring requirements.",
-        `If your foundation repair is part of a larger renovation, our guide to ${a("/blog/renovation-permits-nyc-dob", "renovation permits in NYC")} explains how the filings fit together. For permit help on its own, see our ${a("/services/violations/dob-permits", "DOB permits")} page.`
+        `If your foundation repair is part of a larger renovation, the ${a("/blog/renovation-permits-nyc-dob", "NYC renovation permit guide")} explains how the filings fit together. For permit help on its own, see our ${a("/services/violations/dob-permits", "DOB permits")} page.`
       ]
     },
     {
@@ -250,7 +250,7 @@ export const foundationRepairNycPost: BlogPost = {
       title: "Waterproofing After Structural Repair",
       paragraphs: [
         "A structural repair is not finished until the water is handled. Water pressure behind a basement wall and water washing out soil under footings are behind a large share of the foundation problems we are called to. If that does not change, the repair is fighting the same force that caused the damage.",
-        `After the structure is stable, the basement usually needs ${a("/services/masonry-work/waterproofing", "foundation waterproofing")}: interior perimeter drains, a sump pump where needed, membranes or drainage board on the outside where it can be reached, and downspouts and grading that carry water away from the building. If a flood is what got you here, read our guide to ${a("/blog/water-damage-restoration-bronx", "water damage restoration")} for the first steps.`
+        `After the structure is stable, the basement usually needs ${a("/services/masonry-work/waterproofing", "foundation waterproofing")}: interior perimeter drains, a sump pump where needed, membranes or drainage board on the outside where it can be reached, and downspouts and grading that carry water away from the building. If a flood is what got you here, start with ${a("/blog/water-damage-restoration-bronx", "the first steps after water damage")}.`
       ],
       image: {
         src: "/assets/waterproofingmega.jpg",

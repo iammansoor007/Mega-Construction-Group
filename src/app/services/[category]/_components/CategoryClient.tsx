@@ -16,11 +16,27 @@ import { business } from "@/config/business";
 import { useRef } from "react";
 import { DetailSections, type DetailSection } from "../[slug]/_components/DetailClient";
 
+/** Per-hub template strings stored in hubsContent.json (`labels`), so the 7 hubs do not repeat the same lines. */
+type HubLabels = {
+  marquee?: string;
+  overviewBadge?: string;
+  overviewHeading?: string;
+  directoryHeading?: string;
+  specializationsBadge?: string;
+  specializationsIntro?: string;
+  cardBadge?: string;
+  faqBadge?: string;
+  ctaTitle?: string;
+  ctaDescription?: string;
+};
+
 export default function CategoryClient({ categoryId, moreLinks = [] }: { categoryId: string; moreLinks?: { text: string; href: string }[] }) {
   const service = resolveCategory(categoryId);
   const seo = getServiceCategorySeo(categoryId);
   const hubContent = getHubContent(categoryId);
-  const hubSections = (hubContent as (NonNullable<typeof hubContent> & { sections?: DetailSection[] }) | undefined)?.sections;
+  const hubExtras = hubContent as (NonNullable<typeof hubContent> & { sections?: DetailSection[]; labels?: HubLabels }) | undefined;
+  const hubSections = hubExtras?.sections;
+  const labels: HubLabels = hubExtras?.labels || {};
   const containerRef = useRef(null);
 
   return (
@@ -78,7 +94,7 @@ export default function CategoryClient({ categoryId, moreLinks = [] }: { categor
       </section>
 
       {/* DYNAMIC MARQUEE */}
-      <MarqueeSection text={`Industrial Grade ${service.tag} • Licensed NYC Contractors •`} />
+      <MarqueeSection text={labels.marquee || `Industrial Grade ${service.tag} • Licensed NYC Contractors •`} />
 
       {/* ====================== */}
       {/* HUB OVERVIEW & DIRECTORY */}
@@ -90,11 +106,11 @@ export default function CategoryClient({ categoryId, moreLinks = [] }: { categor
               <div className="inline-flex items-center gap-2 mb-3">
                 <span className="w-6 h-px bg-red-600" />
                 <span className="text-red-600 uppercase tracking-widest text-xs font-bold">
-                  Overview & Scope of Work
+                  {labels.overviewBadge || "Overview & Scope of Work"}
                 </span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight font-heading mb-6">
-                Full {service.title} in New York City
+                {labels.overviewHeading || `Full ${service.title} in New York City`}
               </h2>
               <p className="text-base sm:text-lg text-gray-700 leading-relaxed font-normal mb-8">
                 {hubContent.intro}
@@ -103,7 +119,7 @@ export default function CategoryClient({ categoryId, moreLinks = [] }: { categor
               {/* Child Services Directory */}
               <div className="mt-8 pt-8 border-t border-gray-200">
                 <h3 className="text-lg font-bold text-gray-900 uppercase tracking-wider mb-4 font-heading">
-                  Available Service Divisions
+                  {labels.directoryHeading || "Available Service Divisions"}
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {hubContent.childServices.map((child) => (
@@ -134,9 +150,9 @@ export default function CategoryClient({ categoryId, moreLinks = [] }: { categor
 
       {/* LONG-FORM HUB COPY (hubsContent.json `sections`) */}
       {hubSections && hubSections.length > 0 && (
-        <section className="bg-white border-b border-gray-100">
+        <div className="border-b border-gray-100">
           <DetailSections sections={hubSections} />
-        </section>
+        </div>
       )}
 
       {/* ====================== */}
@@ -145,9 +161,9 @@ export default function CategoryClient({ categoryId, moreLinks = [] }: { categor
       <section className="py-8 md:py-12 bg-white relative">
         <div className="max-w-7xl mx-auto px-4 xs:px-6 md:px-8">
           <SectionHeader
-            badge="Technical Capabilities"
+            badge={labels.specializationsBadge || "Technical Capabilities"}
             headline="Our <span class='text-red-600'>Specializations</span>"
-            description={`Explore our target divisions and expertise under the ${service.title} capabilities.`}
+            description={labels.specializationsIntro || `Explore our target divisions and expertise under the ${service.title} capabilities.`}
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
@@ -179,7 +195,7 @@ export default function CategoryClient({ categoryId, moreLinks = [] }: { categor
                     {/* Floating tag badge */}
                     <div className="absolute top-6 left-6 z-20">
                       <div className="bg-black/40 backdrop-blur-xl px-4 py-1.5 rounded-full text-[10px] font-bold text-white border border-white/30 uppercase tracking-widest shadow-xl">
-                        Specialization
+                        {labels.cardBadge || "Specialization"}
                       </div>
                     </div>
                   </div>
@@ -200,9 +216,11 @@ export default function CategoryClient({ categoryId, moreLinks = [] }: { categor
                       </p>
 
                       {/* Benefits bullet list */}
+                      {/* Benefit titles from the end of the list: the detail page opens with the first ones,
+                          so the hub card and the detail page do not repeat the same run of titles. */}
                       {sub.benefits && (
                         <div className="space-y-2.5 pt-2 flex-1">
-                          {sub.benefits.slice(0, 3).map((benefit: any, i: number) => (
+                          {[...sub.benefits].reverse().slice(0, 3).map((benefit: any, i: number) => (
                             <div key={i} className="flex items-center gap-3 text-xs text-gray-700">
                               <div className="w-1.5 h-1.5 rounded-full bg-red-500 flex-shrink-0" />
                               <span className="font-medium">{benefit.title}</span>
@@ -235,7 +253,7 @@ export default function CategoryClient({ categoryId, moreLinks = [] }: { categor
             <div className="inline-flex items-center gap-2 mb-3">
               <span className="w-6 h-px bg-red-600" />
               <span className="text-red-600 uppercase tracking-widest text-xs font-bold">
-                Common Technical Inquiries
+                {labels.faqBadge || "Common Technical Inquiries"}
               </span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight font-heading mb-8">
@@ -286,10 +304,10 @@ export default function CategoryClient({ categoryId, moreLinks = [] }: { categor
         <div className="max-w-7xl mx-auto px-4 md:px-6">
           <ServiceCTA
             cta={{
-              title: `Expert ${service.tag} Solutions Ready for Deployment`,
-              description: `Our crews handle ${service.tag.toLowerCase()} work across NYC, from small repairs to full jobs. Book a site visit and written estimate.`,
+              title: labels.ctaTitle || `Expert ${service.tag} Solutions Ready for Deployment`,
+              description: labels.ctaDescription || `Our crews handle ${service.tag.toLowerCase()} work across NYC, from small repairs to full jobs. Book a site visit and written estimate.`,
               buttons: [
-                { text: "Request Free Quote", href: "/contact", primary: true },
+                { text: "Request estimate", href: `/contact?service=${categoryId}`, primary: true },
                 { text: `Call ${business.phone}`, href: `tel:${business.phoneE164}`, primary: false }
               ]
             }}

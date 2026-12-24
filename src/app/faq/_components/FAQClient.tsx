@@ -355,7 +355,7 @@ export default function FAQPage() {
                 {
                   icon: Shield,
                   title: "Licensing & Insurance",
-                  desc: `We are fully licensed (${business.licenseLines[0]?.number || "NYC DOB"}) and insured. Your project is protected from start to finish.`,
+                  desc: `Licensed and insured (license number: ${business.licenseLines[0]?.number || "available on request"}). Insurance certificates are available before work starts.`,
                   link: "/about",
                   linkText: "View Credentials",
                 },
@@ -580,7 +580,7 @@ export default function FAQPage() {
                         <span className="text-red-500">Questions?</span>
                       </h2>
                       <p className="text-gray-400 text-sm sm:text-base leading-relaxed font-normal text-left">
-                        Our team is ready to help with your specific project needs. Get a free, no-obligation consultation.
+                        Tell us about the building and what is going wrong. We will come out, take a look and price the work in writing, at no charge.
                       </p>
                     </div>
 

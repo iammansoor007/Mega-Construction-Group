@@ -7,9 +7,9 @@ export const localLaw11Post: BlogPost = {
   metaDescription:
     "Local Law 11 explained: FISP deadlines, inspection costs, Safe/SWARMP/Unsafe ratings and repairs for NYC building owners. Free estimate.",
   publishDate: "2026-10-24",
-  editDate: "2026-10-24",
+  editDate: "2026-12-23",
   formattedDate: "October 24, 2026",
-  formattedEditDate: "October 24, 2026",
+  formattedEditDate: "December 23, 2026",
   readTime: "12 min read",
   category: "Facade & Building Safety",
   categorySlug: "facade-restoration",
@@ -75,8 +75,8 @@ export const localLaw11Post: BlogPost = {
     badge: "FISP Masonry & Rigging Specialist",
     title: "Need Local Law 11 Repairs or Sidewalk Shed Protection?",
     description:
-      "Mega Contracting NY Group coordinates scaffold permits, pedestrian sidewalk sheds, parapet rebuilds, and masonry repointing across all NYC boroughs.",
-    buttonText: "Schedule Free FISP Consultation",
+      "Scaffold permits, sidewalk sheds, parapet rebuilds and repointing for your FISP repairs, coordinated by one contractor anywhere in the five boroughs.",
+    buttonText: "Set Up a Free FISP Consultation",
     buttonHref: "/contact"
   },
   tableOfContents: [
@@ -95,7 +95,7 @@ export const localLaw11Post: BlogPost = {
       title: "What Local Law 11 Is and Who It Applies To",
       paragraphs: [
         "Under <a href=\"/services/masonry-work\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">local law 11 nyc</a>, officially administered by the NYC Department of Buildings as the Facade Inspection & Safety Program (FISP), building owners with structures taller than six stories are legally required to inspect and maintain their exterior building envelopes every five years.",
-        "The mandate originated to protect the public from falling masonry and structural envelope degradation. In the Bronx, property owners managing pre-war apartment complexes along the Grand Concourse and Pelham Parkway frequently manage multi-family buildings that trigger this height threshold due to downward street slopes and exposed basement grade elevations. Similarly, across Brooklyn brownstone districts and Manhattan high-rise corridors, exterior brick, terra cotta, and limestone elements face constant thermal cycling and freeze-thaw expansion that erode structural integrity.",
+        "The mandate originated to protect the public from falling masonry and structural envelope degradation. In the Bronx, many owners of pre-war apartment buildings on the Grand Concourse and Pelham Parkway find they cross this height threshold, because the street slopes down and the basement level sits exposed above grade. Similarly, across Brooklyn brownstone districts and Manhattan high-rise corridors, exterior brick, terra cotta, and limestone elements face constant thermal cycling and freeze-thaw expansion that erode structural integrity.",
         "The law applies to all residential co-ops, condominiums, multi-family rental buildings, and commercial towers. If any portion of your building exceeds six stories above grade level, compliance with local law 11 nyc is mandatory."
       ],
       callout: {
@@ -108,7 +108,7 @@ export const localLaw11Post: BlogPost = {
       id: "fisp-cycles-deadlines",
       title: "FISP Cycles and Filing Deadlines",
       paragraphs: [
-        "The Department of Buildings has enforced FISP inspections on rolling five-year cycles. Local Law 49 of 2025 lets DOB set a 6- to 12-year inspection interval by rule from October 1, 2026, so check DOB for your building's current cycle. Compliance windows are divided into three distinct sub-cycles governed by the final digit of the property's NYC tax block number.",
+        "For most of its history, DOB has run FISP inspections on rolling five-year cycles. Under Local Law 49 of 2025, DOB may set the interval anywhere from 6 to 12 years by rule starting October 1, 2026, so confirm your building's current cycle with DOB. Compliance windows are divided into three distinct sub-cycles governed by the final digit of the property's NYC tax block number.",
         "During the active cycle 10 facade inspection window, owners must ensure field evaluations and technical reports are uploaded to the DOB NOW: Safety portal before their sub-cycle deadline expires:",
         "Sub-Cycle A covers blocks ending in 4, 5, 6, and 9. Sub-Cycle B covers blocks ending in 0, 7, and 8. Sub-Cycle C covers blocks ending in 1, 2, and 3. Failure to file within your designated window triggers automatic municipal late penalties and exposes ownership to DOB summonses."
       ]
@@ -133,7 +133,7 @@ export const localLaw11Post: BlogPost = {
       paragraphs: [
         "Following the engineering field evaluation, the inspector classifies the property into one of three official legal categories:",
         "1. Safe: The exterior walls and appurtenances exhibit no structural distress and do not present a safety hazard during the upcoming five-year cycle.",
-        "2. SWARMP (Safe With a Repair and Maintenance Program): The facade displays early signs of wear—such as cracked mortar joints or minor spalling—that are not immediately dangerous but will degrade into hazards if unaddressed. Conditions classified as SWARMP must be repaired prior to the subsequent filing cycle; they cannot be repeatedly carried over.",
+        "2. SWARMP: The facade displays early signs of wear—such as cracked mortar joints or minor spalling—that are not immediately dangerous but will degrade into hazards if unaddressed. Conditions classified as SWARMP must be repaired prior to the subsequent filing cycle; they cannot be repeatedly carried over.",
         "3. Unsafe: The inspector discovers an active hazard, such as fractured brick, detached decorative cornices, or loose coping stones. An Unsafe rating requires the QEWI to file a FISP22 notification with the DOB within 24 hours."
       ]
     },
@@ -176,7 +176,7 @@ export const localLaw11Post: BlogPost = {
       title: "How to Choose a Contractor for FISP Repairs",
       paragraphs: [
         "Executing exterior facade repairs on an occupied high-rise or mid-rise property requires specialized rigging certifications and insurance. Standard residential contractors cannot legally rig suspended scaffolding or pull commercial facade permits in NYC.",
-        "When selecting a contractor for your FISP restoration, verify active DOB General Contractor registration, dedicated 'Action Over' scaffolding liability insurance coverage, and demonstrable experience in <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">NYC facade restoration services</a>. Working with an experienced contractor ensures that public sidewalk sheds, street permits, and engineering sign-offs are handled."
+        "For FISP repairs, choose a contractor with a current DOB General Contractor registration, liability insurance that includes 'Action Over' coverage for scaffold work, and a track record in <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">NYC facade restoration services</a>. An experienced contractor will also handle the sidewalk sheds, street permits and engineering sign-offs."
       ],
       image: {
         src: "/assets/parapetwallmega.webp",
@@ -189,7 +189,7 @@ export const localLaw11Post: BlogPost = {
     {
       question: "What is Local Law 11 in NYC?",
       answer:
-        "Local Law 11 in NYC, officially termed the Facade Inspection & Safety Program (FISP), is a municipal building safety law requiring owners of buildings over six stories to periodically inspect and repair their exterior walls. Enacted by the New York City Council to prevent facade collapses and protect pedestrian safety, the mandate requires visual and hands-on examinations of all exterior elevations every five years, with technical reports submitted directly to the NYC Department of Buildings (DOB)."
+        "Officially called the Facade Inspection & Safety Program (FISP), Local Law 11 is a city building safety law that requires owners of buildings over six stories to periodically inspect and repair their exterior walls. Enacted by the New York City Council to prevent facade collapses and protect pedestrian safety, the mandate requires visual and hands-on examinations of all exterior elevations every five years, with technical reports submitted directly to the NYC Department of Buildings (DOB)."
     },
     {
       question: "Which buildings need a FISP inspection?",
@@ -209,7 +209,7 @@ export const localLaw11Post: BlogPost = {
     {
       question: "What is the difference between Safe, SWARMP and Unsafe?",
       answer:
-        "The three FISP classifications define the structural condition of a building's exterior envelope. A 'Safe' rating denotes an envelope free of hazardous conditions. A 'SWARMP' (Safe With a Repair and Maintenance Program) rating highlights defects that are stable now but will deteriorate into safety hazards before the next cycle if neglected. An 'Unsafe' rating indicates an active hazard—such as loose brick or fractured lintels—requiring immediate sidewalk sheds and prompt repairs."
+        "The three FISP classifications define the structural condition of a building's exterior envelope. A 'Safe' rating denotes an envelope free of hazardous conditions. A 'SWARMP' rating highlights defects that are stable now but will deteriorate into safety hazards before the next cycle if neglected. An 'Unsafe' rating indicates an active hazard—such as loose brick or fractured lintels—requiring immediate sidewalk sheds and prompt repairs."
     },
     {
       question: "What happens if my building fails a Local Law 11 inspection?",

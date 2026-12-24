@@ -1,11 +1,11 @@
 {
   "path": "/brownstone-restoration",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-24",
   "seoTitle": "Brownstone Restoration NYC | Historic Facades and Stoops",
   "metaDescription": "Brownstone restoration in NYC: facade patching and full refacing, stoops, lintels, sills and cornices, matched to your block. Written estimate.",
   "h1": "Brownstone Restoration in NYC",
   "primaryKeyword": "brownstone restoration nyc",
-  "intro": "Brownstone is a soft sandstone. After a century of water and winters it flakes, cracks and loses its detail. We restore brownstone facades, stoops, lintels, sills and cornices, from small patches to full refacing, and match color and tooling to the houses around you.",
+  "intro": "Brownstone is soft for a building stone, and after a century or more of rain and freeze-thaw it flakes, cracks and loses its carved detail. We restore brownstone facades, stoops, lintels, sills and cornices, from small patches to full refacing, and match color and tooling to the houses around you.",
   "blocks": [
     {
       "h2": "Brownstone services",
@@ -53,14 +53,14 @@
     {
       "h2": "Patch, resurface or full reface: how we decide",
       "paragraphs": [
-        "We sound the facade by tapping it, to find where the surface has come loose from the stone behind. Small, separate areas can be patched. When the loose areas join up, or old cement patches and paint are trapping water, patching only moves the problem along, and refacing is the better choice.",
-        "Refacing means cutting the failed stone back to sound material, building it up again in coats, and tooling the final tinted coat to bring back the original lines and details. We show you a color sample on the wall before the finish coat goes on."
+        "The first step is a sounding survey: a mason taps across the front with a small hammer and marks every spot that rings hollow, because a hollow note means the face has separated from the block. A few scattered hollow spots on otherwise solid stone are patch work. Once those spots run together across a wall, or earlier cement repairs and coats of paint are holding moisture in, spot repairs stop paying off and a full reface makes more sense.",
+        "On a reface, the crumbling stone is cut away until the mason reaches firm stone, then restoration mortar is applied in layers and the last, tinted layer is tooled so moldings, edges and carved lines come back. Before that finish layer goes on, we put a trial patch of the color on your own facade for you to approve."
       ]
     },
     {
-      "h2": "Landmark districts",
+      "h2": "Does your block need Landmarks approval?",
       "paragraphs": [
-        "Many brownstone blocks in Brooklyn and Manhattan sit in historic districts. There, the Landmarks Preservation Commission has to approve exterior work before it starts, and materials and finish are matched to what the Commission expects for your block."
+        "A large share of the brownstone rows in Brooklyn and Manhattan are inside designated historic districts. On those blocks the Landmarks Preservation Commission signs off on facade and stoop repairs before work begins, and it expects the mortar color, texture and detailing to fit the block."
       ]
     },
     {
@@ -108,7 +108,7 @@
     {
       "h2": "Why patches fail",
       "paragraphs": [
-        "Brownstone is a sedimentary sandstone laid down in layers. On many houses it was set with the layers vertical, like pages of a book standing on end, so water gets between them and frost pushes the face off. Hard cement patches from mid-century repairs do not move with the stone and trap water behind them. Restoration mortars made for brownstone are softer, vapor-open and tinted to match, so the repair weathers with the wall rather than against it."
+        "This sandstone formed in thin beds of sediment. On many houses it was set with those beds standing upright, like pages of a book on end, so water gets between them and frost pushes the face off. Hard cement patches from mid-century repairs do not move with the stone and trap water behind them. Restoration mortars made for brownstone are softer, vapor-open and tinted to match, so the repair weathers with the wall rather than against it."
       ]
     },
     {
@@ -157,7 +157,7 @@
     {
       "h2": "Replacing a stone instead of rebuilding its face",
       "paragraphs": [
-        "Some damage is too deep for mortar. A window sill that has split clean through, a corner block that has lost several inches, or a newel post that has cracked off at its base are candidates for genuine stone. For a partial loss, a mason cuts a neat pocket in the old block and sets a new piece into it, pinned and bedded. Masons call that a dutchman.",
+        "Some damage is too deep for mortar. A window sill that has split clean through, a corner block that has lost several inches, or a newel post that has cracked off at its base are candidates for genuine stone. For a partial loss, a mason cuts a neat pocket in the old block and fits new stone into it, pinned and bedded. Masons call that a dutchman.",
         "New brownstone is quarried again today, though in limited supply, and other sandstones are sometimes chosen for a close color. Real stone costs more than a tinted repair and takes longer to cut, so it is usually kept for structural pieces and places where the shape has to carry weight."
       ]
     },
@@ -239,8 +239,8 @@
   ],
   "faqs": [
     {
-      "question": "Why is my brownstone crumbling?",
-      "answer": "Water soaks into the soft stone, freezes and pushes the surface off in layers. Old cement patches and sealers often make it worse by trapping moisture."
+      "question": "What makes brownstone flake and crumble?",
+      "answer": "Moisture gets into the stone, expands when it freezes and lifts the face away a layer at a time. Old cement patches and sealers often make it worse because they keep that moisture in."
     },
     {
       "question": "Can you match the original color?",
@@ -248,23 +248,23 @@
     },
     {
       "question": "Can brownstone work be done in winter?",
-      "answer": "Not in freezing conditions, so schedules depend on the weather."
+      "answer": "Only the planning. Patching mortar cannot go on in freezing weather, so the hands-on work waits for warmer days."
     },
     {
-      "question": "Should I seal my brownstone?",
-      "answer": "Usually not. Many sealers trap moisture and speed up flaking."
+      "question": "Is a sealer a good idea on brownstone?",
+      "answer": "Usually not. Many sealers hold water inside the stone and make the flaking happen faster."
     },
     {
       "question": "Can a painted brownstone be stripped?",
       "answer": "Often, with tested chemical strippers. The stone underneath may then need repair."
     },
     {
-      "question": "How long does refacing last?",
-      "answer": "With proper materials and maintenance, many decades."
+      "question": "How many years will a reface hold up?",
+      "answer": "With the right restoration mortar and regular upkeep, many decades."
     },
     {
       "question": "What does a dutchman mean in stone work?",
-      "answer": "A mason cuts out a damaged section of stone and fits a matching insert into the pocket, pinned and bedded so it reads as part of the original block."
+      "answer": "It is an insert: the mason removes the broken part of a block and fits a matching piece of stone into the opening, pinned and bedded so it reads as part of the original."
     },
     {
       "question": "Why is my stoop cracking around the railing posts?",

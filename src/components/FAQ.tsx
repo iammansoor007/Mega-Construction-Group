@@ -12,10 +12,11 @@ import {
   AnimatePresence
 } from "framer-motion";
 import Image from "next/image";
-import completeData from "@/data/completeData.json";
 import SectionHeader from "@/components/SectionHeader";
 import faqvector from "../assets/faqvector.webp";
 import { business } from "@/config/business";
+// Home-only questions. The full list lives on /faq; do not render completeData.faq here (it duplicated /faq).
+import { homeFaqs, homeFaqSection, homeFaqNextStep } from "@/app/_components/homeFaq";
 
 const Icons = {
   Plus: () => (
@@ -100,13 +101,6 @@ const Icons = {
       <path d="M12 16v.01M12 13a3 3 0 10-3-3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
     </svg>
   ),
-};
-
-const iconMap = {
-  Home: Icons.Home,
-  Tools: Icons.Tools,
-  Shield: Icons.Shield,
-  Storm: Icons.Storm
 };
 
 const SubtleBackground = () => (
@@ -385,99 +379,14 @@ const AccordionItem = ({ item, index, isOpen, onToggle }) => {
   );
 };
 
-const CategoryFilter = ({ categories, activeCategory, onCategoryChange }) => {
-  return (
-    <div className="flex flex-wrap items-center gap-2 md:gap-3">
-      {categories.map((category, index) => {
-        const CategoryIcon = category.icon ? iconMap[category.icon as keyof typeof iconMap] : null;
-        return (
-          <motion.button
-            key={category.id}
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: index * 0.05 }}
-            onClick={() => onCategoryChange(category.id)}
-            className={`
-              relative px-4 py-2 md:px-5 md:py-2.5 rounded-full text-xs md:text-sm font-medium transition-all duration-300
-              ${activeCategory === category.id
-                ? 'text-white'
-                : 'text-gray-600 hover:text-gray-900 bg-white/50 hover:bg-primary/5'
-              }
-            `}
-          >
-            {activeCategory === category.id && (
-              <motion.div
-                layoutId="activeCategory"
-                className="absolute inset-0 bg-gradient-to-r from-primary to-primary/80 rounded-full"
-                initial={false}
-                transition={{ type: "spring", stiffness: 400, damping: 35 }}
-              />
-            )}
-            <span className="relative z-10 flex items-center gap-2">
-              {CategoryIcon && <CategoryIcon />}
-              {category.label}
-            </span>
-          </motion.button>
-        );
-      })}
-    </div>
-  );
-};
-
-const SearchBar = ({ onSearch }) => {
-  const [isFocused, setIsFocused] = useState(false);
-  const inputRef = useRef(null);
-
-  return (
-    <motion.div
-      initial={{ opacity: 0, y: 10 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
-      className={`
-        relative w-full max-w-md transition-all duration-300
-        ${isFocused ? 'scale-[1.02]' : 'scale-100'}
-      `}
-    >
-      <div className={`
-        relative flex items-center bg-white rounded-full border transition-all duration-300
-        ${isFocused
-          ? 'border-primary shadow-lg shadow-primary/10'
-          : 'border-gray-200 hover:border-gray-300 shadow-md'
-        }
-      `}>
-        <div className="absolute left-4 text-gray-400">
-          <Icons.Search />
-        </div>
-
-        <input
-          ref={inputRef}
-          type="text"
-          placeholder="Search questions..."
-          onChange={(e) => onSearch(e.target.value)}
-          onFocus={() => setIsFocused(true)}
-          onBlur={() => setIsFocused(false)}
-          className="w-full pl-11 pr-4 py-3 md:py-3.5 bg-transparent rounded-full text-sm md:text-base text-gray-900 placeholder:text-gray-400 focus:outline-none"
-        />
-
-        {isFocused && (
-          <motion.div
-            initial={{ scale: 0, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            exit={{ scale: 0, opacity: 0 }}
-            className="absolute right-3 text-xs text-gray-400"
-          >
-            ⏎
-          </motion.div>
-        )}
-      </div>
-    </motion.div>
-  );
-};
-
 const KnowledgeCard = () => {
   const [isHovered, setIsHovered] = useState(false);
-  const { knowledgeCard } = completeData.faq;
+  const knowledgeCard = homeFaqNextStep;
+  const trustChips = [
+    { text: "Free written estimates", dot: "bg-green-500" },
+    { text: "All five boroughs", dot: "bg-blue-500" },
+    ...(business.emergency247 ? [{ text: "24/7 emergency line", dot: "bg-yellow-500" }] : []),
+  ];
   const prefersReducedMotion = useReducedMotion();
 
   const floatAnimation = prefersReducedMotion
@@ -566,8 +475,8 @@ const KnowledgeCard = () => {
                 transition={{ duration: 0.6 }}
                 className="inline-block mb-4 md:mb-6"
               >
-                <span className="px-3 py-1.5 md:px-4 md:py-2 text-xs md:text-sm font-bold bg-white/10 border border-white/20 rounded-full md:rounded-lg text-white backdrop-blur-sm">
-                  STILL HAVE QUESTIONS?
+                <span className="px-3 py-1.5 md:px-4 md:py-2 text-xs md:text-sm font-bold uppercase bg-white/10 border border-white/20 rounded-full md:rounded-lg text-white backdrop-blur-sm">
+                  {knowledgeCard.eyebrow}
                 </span>
               </motion.div>
 
@@ -638,18 +547,12 @@ const KnowledgeCard = () => {
                 transition={{ duration: 0.6, delay: 0.4 }}
                 className="mt-6 md:mt-8 flex flex-wrap justify-center md:justify-start gap-2 md:gap-4"
               >
-                <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 backdrop-blur-sm border border-white/10">
-                  <div className="w-1.5 h-1.5 bg-green-500 rounded-full animate-pulse" />
-                  <span className="text-xs text-white/70">Quick Response</span>
-                </div>
-                <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 backdrop-blur-sm border border-white/10">
-                  <div className="w-1.5 h-1.5 bg-blue-500 rounded-full animate-pulse" />
-                  <span className="text-xs text-white/70">Expert Support</span>
-                </div>
-                <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 backdrop-blur-sm border border-white/10">
-                  <div className="w-1.5 h-1.5 bg-yellow-500 rounded-full animate-pulse" />
-                  <span className="text-xs text-white/70">24/7 Available</span>
-                </div>
+                {trustChips.map((chip) => (
+                  <div key={chip.text} className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 backdrop-blur-sm border border-white/10">
+                    <div className={`w-1.5 h-1.5 ${chip.dot} rounded-full animate-pulse`} />
+                    <span className="text-xs text-white/70">{chip.text}</span>
+                  </div>
+                ))}
               </motion.div>
             </div>
 
@@ -686,24 +589,9 @@ const FAQ = () => {
   const sectionRef = useRef(null);
   const [isClient, setIsClient] = useState(false);
   const [openItems, setOpenItems] = useState([0]);
-  const [activeCategory, setActiveCategory] = useState('all');
-  const [searchQuery, setSearchQuery] = useState('');
 
-  const { section, categories, items } = completeData.faq;
-
-  const filteredItems = items
-    .filter(item => {
-      const isWarranty = item.question?.toLowerCase().includes("warranty") || item.category === "warranty";
-      if (isWarranty && !business.warrantyStatement) return false;
-      return true;
-    })
-    .filter(item => {
-      const matchesCategory = activeCategory === 'all' || item.category === activeCategory;
-      const matchesSearch = searchQuery === '' ||
-        item.question.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        item.answer.toLowerCase().includes(searchQuery.toLowerCase());
-      return matchesCategory && matchesSearch;
-    });
+  const section = homeFaqSection;
+  const items = homeFaqs;
 
   const handleToggle = (index) => {
     setOpenItems(prev =>
@@ -711,11 +599,6 @@ const FAQ = () => {
         ? prev.filter(i => i !== index)
         : [...prev, index]
     );
-  };
-
-  const handleCategoryChange = (categoryId) => {
-    setActiveCategory(categoryId);
-    setOpenItems([]);
   };
 
   useEffect(() => {
@@ -740,49 +623,25 @@ const FAQ = () => {
           description={section.description}
         />
 
-        <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 mb-10 md:mb-12 faq-reveal">
-          <CategoryFilter
-            categories={categories}
-            activeCategory={activeCategory}
-            onCategoryChange={handleCategoryChange}
-          />
-          <SearchBar onSearch={setSearchQuery} />
+        <div className="space-y-3 md:space-y-4 mb-8 md:mb-10">
+          {items.map((item, index) => (
+            <AccordionItem
+              key={item.question}
+              item={item}
+              index={index}
+              isOpen={openItems.includes(index)}
+              onToggle={() => handleToggle(index)}
+            />
+          ))}
         </div>
 
-        <div className="space-y-3 md:space-y-4 mb-12 md:mb-16">
-          {filteredItems.length > 0 ? (
-            filteredItems.map((item, index) => (
-              <AccordionItem
-                key={item.id}
-                item={item}
-                index={index}
-                isOpen={openItems.includes(index)}
-                onToggle={() => handleToggle(index)}
-              />
-            ))
-          ) : (
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              className="text-center py-16"
-            >
-              <div className="text-gray-400 mb-3">
-                <Icons.Document />
-              </div>
-              <p className="text-gray-500 text-base">
-                No questions found matching your criteria.
-              </p>
-              <button
-                onClick={() => {
-                  setActiveCategory('all');
-                  setSearchQuery('');
-                }}
-                className="mt-4 text-sm text-primary hover:text-primary/80 underline underline-offset-4"
-              >
-                Clear filters
-              </button>
-            </motion.div>
-          )}
+        <div className="mb-12 md:mb-16 text-center">
+          <a
+            href={section.allQuestionsLink.href}
+            className="inline-flex items-center gap-2 text-sm md:text-base font-semibold text-primary hover:text-primary/80 underline underline-offset-4"
+          >
+            {section.allQuestionsLink.text} <Icons.ChevronRight />
+          </a>
         </div>
 
         <KnowledgeCard />

@@ -7,9 +7,9 @@ export const parapetWallRepairNycPost: BlogPost = {
   metaDescription:
     "Parapet wall repair in NYC: warning signs, coping and flashing fixes, inspection basics, typical costs and how to hire a contractor.",
   publishDate: "2026-10-25",
-  editDate: "2026-10-25",
+  editDate: "2026-12-23",
   formattedDate: "October 25, 2026",
-  formattedEditDate: "October 25, 2026",
+  formattedEditDate: "December 23, 2026",
   readTime: "12 min read",
   category: "Parapets & Masonry Safety",
   categorySlug: "facade-restoration",
@@ -61,20 +61,20 @@ export const parapetWallRepairNycPost: BlogPost = {
       description: "Secure loose coping stones and crumbling masonry that threaten pedestrians on street sidewalks below."
     },
     {
-      title: "100% Watertight Roof Enclosure",
+      title: "Watertight Roof Edge",
       description: "Smooth termination bars and stainless steel flashing prevent water from migrating behind roof counter-flashing."
     },
     {
       title: "DOB Code Compliance",
-      description: "Satisfy Local Law 11 (FISP) facade safety rules and avoid Class 1 hazardous building violations."
+      description: "Meet Local Law 11 (FISP) facade safety rules and stay clear of Class 1 hazardous violations."
     }
   ],
   ctaBox: {
-    badge: "NYC Licensed Parapet Specialists",
+    badge: "Parapet Repair Specialists",
     title: "Is Your Parapet Wall Leaning, Cracking, or Leaking?",
     description:
-      "Mega Contracting NY Group provides turn-key parapet rebuilds, terra cotta coping replacement, structural steel bracing, and flashing across NYC.",
-    buttonText: "Schedule Parapet Inspection",
+      "Parapet rebuilds, terra cotta coping replacement, structural steel bracing and new flashing, run as one job from start to finish anywhere in the city.",
+    buttonText: "Have Your Parapet Checked",
     buttonHref: "/contact"
   },
   tableOfContents: [
@@ -95,7 +95,7 @@ export const parapetWallRepairNycPost: BlogPost = {
       paragraphs: [
         "A parapet wall is the upward extension of an exterior wall that projects past the roof plane. Architecturally, parapets provide essential fall protection for rooftop maintenance crews, serve as an urban fire barrier between adjacent attached buildings, and create clean sightlines for decorative roof cornices.",
         "However, parapets are the most structurally vulnerable element of a building envelope. Unlike standard exterior walls that are sheltered and heated from the interior, parapet walls are exposed to the elements on three distinct surfaces: the street-facing exterior, the back interior roof face, and the top coping surface.",
-        "Because parapets absorb intense seasonal thermal movement, freeze-thaw cycles, and high rooftop wind loads, their mortar joints deteriorate at more than twice the speed of standard facade masonry, making professional <a href=\"/services/masonry-work/parapet-wall\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">parapet repair in the Bronx</a> essential for envelope safety."
+        "Parapets take the full force of seasonal temperature swings, freeze-thaw cycles and rooftop wind, so their mortar joints wear out well ahead of the wall below. That is why timely <a href=\"/services/masonry-work/parapet-wall\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">parapet repair in the Bronx</a> and across the city matters so much for the safety of the building envelope."
       ],
       callout: {
         type: "warning",
@@ -123,8 +123,8 @@ export const parapetWallRepairNycPost: BlogPost = {
       id: "inspection-requirements",
       title: "Inspection Requirements under NYC Building Codes",
       paragraphs: [
-        "In New York City, parapet wall safety is governed by rigorous municipal inspection frameworks. For buildings taller than six stories, parapet integrity is inspected every five years under the Facade Inspection & Safety Program (FISP / Local Law 11), as detailed in our guide on <a href=\"/blog/local-law-11-nyc-fisp-guide\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">Local Law 11 in NYC</a>.",
-        "Also, under recent NYC DOB rules (1 RCNY 103-15 and Local Law 126 of 2021), owners of buildings with parapets fronting the public right-of-way must have an annual observation of those parapet walls performed, with limited exceptions. Owners must keep written observation records showing the parapets are stable and free from public hazard; check the current rule for how long records must be kept."
+        "Two sets of NYC rules cover parapets. On buildings over six stories, the parapet is part of the periodic facade inspection required by Local Law 11, historically on a five-year cycle; <a href=\"/blog/local-law-11-nyc-fisp-guide\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">our Local Law 11 guide</a> explains that program.",
+        "Separately, under recent NYC DOB rules (1 RCNY 103-15 and Local Law 126 of 2021), owners of buildings with parapets fronting the public right-of-way must have an annual observation of those parapet walls performed, with limited exceptions. Owners must keep written observation records showing the parapets are stable and free from public hazard; check the current rule for how long records must be kept."
       ]
     },
     {
@@ -132,7 +132,7 @@ export const parapetWallRepairNycPost: BlogPost = {
       title: "Repair Methods: Repointing, Rebuilding, Coping, and Bracing",
       paragraphs: [
         "Professional <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">parapet wall contractors in NYC</a> deploy specialized remediation protocols based on structural severity:",
-        "1. Precision Joint Repointing: Cutting out decaying mortar to a depth of 3/4 inch and tuckpointing with breathable Type N lime mortar using specialized <a href=\"/services/masonry-work/brick-grinding-pointing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">brick pointing in the Bronx</a>.",
+        "1. Precision Joint Repointing: Cutting out decaying mortar to a depth of 3/4 inch and tuckpointing with breathable Type N lime mortar, part of our <a href=\"/services/masonry-work/brick-grinding-pointing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">brick grinding and pointing</a> work.",
         "2. Coping Stone Resealing & Flashing: Removing loose coping caps, installing a continuous elastomeric peel-and-stick waterproofing membrane across the top brick course, resetting coping stones with stainless steel anchor pins, and sealing joints with polyurethane sealant.",
         "3. Complete Teardown & Reconstruction: Dismantling unstable brick courses down to sound roof-deck level, installing stainless steel reinforcement ties, and rebuilding double-wythe masonry walls tied into structural framing.",
         "4. Diagonal Steel Tieback Bracing: Installing structural galvanized steel angle braces connecting the top of the parapet to the roof framing to arrest outward bowing."
@@ -142,7 +142,7 @@ export const parapetWallRepairNycPost: BlogPost = {
       id: "parapets-cause-roof-leaks",
       title: "How Parapet Problems Cause Roof Leaks",
       paragraphs: [
-        "A common mistake made by building owners is replacing a flat roof membrane while ignoring a crumbling parapet. Over 80% of top-floor leaks do not enter through the horizontal roof membrane—they enter through unsealed coping stone joints and cracked brick on the parapet wall.",
+        "A common mistake made by building owners is replacing a flat roof membrane while ignoring a crumbling parapet. Many top-floor leaks never pass through the roof membrane at all; the water gets in through open coping joints and cracked brick on the parapet.",
         "Once water enters the top of an unsealed parapet, gravity pulls it downward inside the masonry cavity, bypassing the roof membrane’s perimeter termination bar and leaking directly into the top-floor ceiling plaster. Complete waterproofing requires terminating roof base flashings up the entire interior parapet face and tying it directly beneath a continuous metal coping cap."
       ],
       image: {
@@ -163,9 +163,9 @@ export const parapetWallRepairNycPost: BlogPost = {
         rows: [
           ["Parapet Mortar Repointing", "100% joint rake out, lime repointing, coping reseal", "$45 – $95 / linear foot", "3–7 days"],
           ["Coping Stone Replacement", "Remove terracotta coping, install new stone & waterproof membrane", "$85 – $160 / linear foot", "4–8 days"],
-          ["Complete Teardown & Rebuild", "Demo to roof line, rebuild 8-12\" brick wythe, ties, and coping", "$180 – $350+ / linear foot", "2–4 weeks"],
+          ["Complete Teardown & Rebuild", "Take down to the roofline; rebuild 8-12\" brick wythe with ties and new coping", "$180 – $350+ / linear foot", "2–4 weeks"],
           ["Structural Diagonal Bracing", "Install galvanized steel tieback anchors into roof beams", "$1,200 – $2,500 / brace point", "1–2 days"],
-          ["Sidewalk Shed & Scaffold Mobilization", "Street canopy and pipe scaffold rental/erection", "$12,000 – $35,000+", "Project duration"]
+          ["Sidewalk Shed & Scaffold Mobilization", "Rent and erect a street-side shed plus pipe scaffold", "$12,000 – $35,000+", "Project duration"]
         ]
       }
     },
@@ -173,7 +173,7 @@ export const parapetWallRepairNycPost: BlogPost = {
       id: "parapets-across-boroughs",
       title: "Parapets on Bronx, Brooklyn and Queens Buildings",
       paragraphs: [
-        "Architectural styles across the five boroughs present distinct parapet challenges. In the Bronx, Art Deco and pre-war apartment complexes along Grand Concourse feature ornate cast-stone and terra cotta decorative roof features that require historic restoration.",
+        "Architectural styles across the five boroughs present distinct parapet challenges. In the Bronx, the Art Deco and pre-war apartment buildings on the Grand Concourse carry ornate cast-stone and terra cotta roof features that need historic restoration.",
         "In Brooklyn, historic brownstones and industrial brick lofts feature party-wall parapets shared between adjacent properties, requiring coordinated contractor agreements. In Queens, low-rise commercial brick strips and mixed-use properties frequently require specialized <a href=\"/services/masonry-work/parapet-wall\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">parapet wall repair in Queens NY</a> to eliminate street-side safety violations."
       ]
     },
@@ -182,7 +182,7 @@ export const parapetWallRepairNycPost: BlogPost = {
       title: "Choosing a Qualified Parapet Contractor in NYC",
       paragraphs: [
         "Parapet restoration requires a licensed general contractor with dedicated high-elevation rigging experience and insurance. Standard handymen cannot legally rig pipe scaffolding or pull DOB commercial masonry permits.",
-        "When selecting a contractor, verify active NYC DOB General Contractor registration, dedicated 'Action Over' scaffolding liability insurance, and proven experience coordinating sidewalk sheds and LPC landmark approvals. At Mega Contracting NY Group, our master masons specialize in parapet rebuilding, staying in full compliance with NYC building codes."
+        "Ask any contractor you are considering for proof of a current NYC DOB General Contractor registration and of 'Action Over' liability coverage for scaffold work, and for examples of sidewalk sheds and LPC approvals they have coordinated. Parapet rebuilding is a specialty of our masons, and the work is done to NYC building code."
       ]
     }
   ],
@@ -193,9 +193,9 @@ export const parapetWallRepairNycPost: BlogPost = {
         "A parapet wall is a low protective barrier wall extending upward past the edge of a roof, balcony, or terrace. In NYC architecture, parapets provide rooftop fall protection, serve as urban firewalls between adjoining properties, and conceal rooftop mechanical systems."
     },
     {
-      question: "How do I know if my parapet needs repair?",
+      question: "What are the warning signs of a failing parapet?",
       answer:
-        "Warning signs include a parapet visibly tilting or bowing off-plumb, missing or cracked coping stones, diagonal stair-step cracks through mortar, white mineral efflorescence staining, and persistent moisture damage on top-floor ceilings directly beneath the roofline."
+        "A parapet that visibly tilts or bows out of plumb, missing or cracked coping stones, diagonal stair-step cracks through the mortar, white mineral efflorescence staining, and moisture damage that keeps returning on top-floor ceilings directly beneath the roofline."
     },
     {
       question: "How much does parapet repair cost in NYC?",
@@ -205,12 +205,12 @@ export const parapetWallRepairNycPost: BlogPost = {
     {
       question: "Are parapet inspections required in NYC?",
       answer:
-        "Yes. Under NYC DOB rule 1 RCNY 103-15 and Local Law 126 of 2021, building owners with parapets fronting the public right-of-way must ensure annual parapet observations are performed. Buildings taller than six stories also need periodic FISP inspections under Local Law 11 (historically every five years; Local Law 49 of 2025 lets DOB set a 6- to 12-year cycle by rule)."
+        "Yes. DOB's rule 1 RCNY 103-15, together with Local Law 126 of 2021, requires owners whose parapets front the public right-of-way to have them observed every year. Buildings over six stories also go through periodic FISP inspections under Local Law 11. That cycle was historically five years, and Local Law 49, passed in 2025, lets DOB set a cycle of 6 to 12 years by rule."
     },
     {
       question: "How often should a parapet be inspected?",
       answer:
-        "Parapet walls fronting a public right-of-way must be observed annually under NYC Department of Buildings rules. Property managers should also conduct visual inspections following major windstorms and nor'easters to ensure coping stones and flashing have not shifted."
+        "Parapet walls fronting a public right-of-way must be observed annually under NYC Department of Buildings rules. Property managers should also conduct visual inspections following major windstorms and nor'easters to confirm coping stones and flashing have not shifted."
     },
     {
       question: "What causes parapet walls to crack or lean?",
@@ -220,7 +220,7 @@ export const parapetWallRepairNycPost: BlogPost = {
     {
       question: "Can a damaged parapet cause roof leaks?",
       answer:
-        "Yes. Over 80% of top-floor leaks originate in defective parapet coping joints and cracked masonry. Water enters the top of the unsealed wall, travels down inside the brick cavity, bypasses roof membrane flashings, and penetrates interior ceilings."
+        "Yes. Defective coping joints and cracked parapet masonry are a frequent source of top-floor leaks. Water enters the top of the unsealed wall, travels down inside the brick cavity, bypasses roof membrane flashings, and penetrates interior ceilings."
     },
     {
       question: "Should a parapet be repaired or rebuilt?",

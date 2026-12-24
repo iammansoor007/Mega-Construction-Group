@@ -7,9 +7,9 @@ export const facadeRestorationNycPost: BlogPost = {
   metaDescription:
     "Facade restoration in NYC explained: warning signs, repair steps, cost factors, Local Law 11 compliance and choosing a masonry contractor.",
   publishDate: "2026-10-17",
-  editDate: "2026-10-17",
+  editDate: "2026-12-23",
   formattedDate: "October 17, 2026",
-  formattedEditDate: "October 17, 2026",
+  formattedEditDate: "December 23, 2026",
   readTime: "12 min read",
   category: "Exterior Envelope & Facades",
   categorySlug: "facade-restoration",
@@ -71,11 +71,11 @@ export const facadeRestorationNycPost: BlogPost = {
     }
   ],
   ctaBox: {
-    badge: "NYC Licensed Facade & Masonry GC",
+    badge: "Facade & Masonry Contractor",
     title: "Does Your Building Facade Need Repair or Historic Restoration?",
     description:
-      "Mega Contracting NY Group provides turn-key brownstone restoration, brick repointing, parapet rebuilding, and Local Law 11 repairs across all five boroughs.",
-    buttonText: "Schedule Facade Assessment",
+      "We handle brownstone restoration, brick repointing, parapet rebuilding and Local Law 11 repairs from the first inspection to the final sign-off, in every borough.",
+    buttonText: "Ask for a Facade Assessment",
     buttonHref: "/contact"
   },
   tableOfContents: [
@@ -93,9 +93,9 @@ export const facadeRestorationNycPost: BlogPost = {
       id: "signs-facade-needs-work",
       title: "Warning Signs Your Facade Needs Work",
       paragraphs: [
-        "In New York City’s harsh climate, freeze-thaw cycles, wind-driven acid rain, and vibrational stress from subways and traffic relentlessly erode exterior building envelopes. Property owners must identify early signs of deterioration before falling debris creates severe public hazards or structural damage.",
+        "Freeze-thaw cycles, wind-driven rain carrying acidic pollutants, and constant vibration from subways and traffic wear down NYC building exteriors year after year. Spotting the early signs matters, because the alternative is falling debris over the sidewalk or damage that reaches the structure.",
         "Key warning signs include: spalling brick (where the fired exterior face flakes or pops off), crumbling mortar joints that powder under thumb pressure, diagonal step-cracking along mortar lines, outward bulging or bowing of brick wythes, and rust bleeding around window headers. If unaddressed, moisture penetrates behind the facade, rotting structural wood joists and corroding embedded steel frames.",
-        "For buildings in the Bronx and Brooklyn, engaging a qualified <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">facade contractor in NYC</a> at the first sign of efflorescence (white mineral salt deposits) prevents costly emergency interventions."
+        "In the Bronx and Brooklyn, calling a qualified <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">facade contractor in NYC</a> at the first sign of efflorescence (white mineral salt deposits) can head off costly emergency repairs."
       ],
       callout: {
         type: "warning",
@@ -108,7 +108,7 @@ export const facadeRestorationNycPost: BlogPost = {
       title: "Brick, Brownstone, Stucco and Terra Cotta Considerations",
       paragraphs: [
         "NYC’s architectural landscape spans diverse masonry materials, each demanding distinct restoration techniques:",
-        "1. Historic Brick: Pre-war brick structures require softer, high-lime mortar (Type N or Type O). Using modern hard Portland cement causes thermal stress that shatters historic clay bricks.",
+        "1. Historic Brick: Pre-war brick structures require softer, high-lime mortar (Type O or Type N). Using modern hard Portland cement causes thermal stress that shatters historic clay bricks.",
         "2. Brownstone Facade Restoration: Natural brownstone is a sedimentary sandstone vulnerable to laminar spalling. Restoration involves chiseling back to sound stone, applying breathable mineral slurries, and rebuilding ornamental profiles with custom-tinted cementitious compounds (such as Edison Coatings or Cathedral Stone Jahn mortar).",
         "3. Terra Cotta: Decorative cornices and friezes require specialized stainless-steel anchoring ties, hollow-core grout consolidation, or custom architectural precast replacements.",
         "4. Exterior Stucco & EIFS: Requires crack stabilization, mesh reinforcement, and breathable elastomeric finishes to withstand building movement without shearing."
@@ -125,9 +125,9 @@ export const facadeRestorationNycPost: BlogPost = {
       paragraphs: [
         "A successful facade restoration nyc project follows a rigorous, engineered workflow:",
         "Step 1: Engineering Inspection & Probes: A thorough evaluation determines whether facade damage is superficial or stems from failed wall ties and rusting structural columns.",
-        "Step 2: Scaffolding and Sidewalk Protection: Erecting heavy-duty pipe scaffolding, suspended swing stages, and pedestrian sidewalk sheds satisfies NYC DOB safety mandates.",
+        "Step 2: Scaffolding and Sidewalk Protection: Pipe scaffolding or a suspended swing stage goes up for access, and a sidewalk shed protects people walking below, as NYC DOB safety rules require.",
         "Step 3: Masonry Demolition & Replacement: Unstable bricks, spalled stones, and failed lintels are carefully removed and replaced with architecturally matched units.",
-        "Step 4: Mortar Repointing: Mortar joints are mechanically raked back to a depth of 1/2 to 3/4 inch and hand-tucked with fresh mortar.",
+        "Step 4: Mortar Repointing: Joints are raked out mechanically, 1/2 to 3/4 inch deep, then packed by hand with fresh mortar.",
         "Step 5: Cleaning and Sealing: Facades are washed with low-pressure chemical detergent and treated with a breathable silane-siloxane water repellent to protect against water infiltration."
       ]
     },
@@ -136,9 +136,9 @@ export const facadeRestorationNycPost: BlogPost = {
       title: "Pointing, Lintels, Parapets and Caulking",
       paragraphs: [
         "Complete building facade repair addresses every exterior element that protects against water intrusion. The most critical envelope components include:",
-        "1. Precision Repointing: Performing <a href=\"/services/masonry-work/brick-grinding-pointing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">brick pointing in the Bronx</a> ensures mortar joints remain sealed against water freezing.",
+        "1. Precision Repointing: Careful <a href=\"/services/masonry-work/brick-grinding-pointing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">brick repointing</a> keeps the joints closed so water cannot get in and freeze.",
         "2. Structural Lintel Replacement: Replacing rusted steel shelf angles with hot-dipped galvanized or stainless steel equipped with end dams and waterproof flashing membranes stops window leaks.",
-        "3. Parapet Wall Rebuilding: Rebuilding damaged parapets with specialized <a href=\"/services/masonry-work/parapet-wall\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">parapet repair in the Bronx</a> secures roof perimeters against wind uplift.",
+        "3. Parapet Wall Rebuilding: Taking down and relaying damaged parapets, part of our <a href=\"/services/masonry-work/parapet-wall\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">parapet wall repair work</a>, keeps the roof edge stable in high wind.",
         "4. Polyurethane Perimeter Caulking: Replacing dried silicone and polyurethane sealants around window frames and expansion joints prevents air and moisture drafts."
       ],
       image: {
@@ -178,7 +178,7 @@ export const facadeRestorationNycPost: BlogPost = {
       title: "Choosing a Masonry Contractor in NYC",
       paragraphs: [
         "Restoring historic masonry is an art form backed by structural engineering. Engaging an unqualified contractor risks irreversible damage to irreplaceable brick and stone.",
-        "When vetting an exterior contractor, confirm active NYC DOB General Contractor registration, dedicated 'Action Over' scaffolding insurance, and demonstrable experience in <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">Local Law 11 compliance in Brooklyn</a> and the Bronx. At Mega Contracting NY Group, our master masons have restored dozens of pre-war facades, combining historic preservation standards with modern weatherproofing technology."
+        "Before hiring an exterior contractor, check three things: a current General Contractor registration with NYC DOB, 'Action Over' insurance that covers scaffold work, and real experience with <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">Local Law 11 compliance in Brooklyn</a> and the Bronx. Our masons follow historic preservation standards and pair them with current weatherproofing methods."
       ]
     }
   ],
@@ -186,12 +186,12 @@ export const facadeRestorationNycPost: BlogPost = {
     {
       question: "What is facade restoration?",
       answer:
-        "Facade restoration is the specialized process of repairing, renewing, and weatherproofing a building's exterior envelope. It encompasses historic brick repointing, stone patching, replacing rusted steel lintels, repairing coping stones on parapets, and applying breathable sealants to maintain structural integrity and architectural beauty."
+        "Facade restoration is the work of repairing, renewing and weatherproofing the outer walls of a building. It encompasses historic brick repointing, stone patching, replacing rusted steel lintels, repairing coping stones on parapets, and applying breathable sealants to maintain structural integrity and architectural beauty."
     },
     {
       question: "How much does facade restoration cost in NYC?",
       answer:
-        "Facade restoration in NYC typically ranges from $20,000 to $60,000 for localized masonry repairs on mid-rise properties, while full-building restorations on large commercial structures or historic brownstones range from $80,000 to over $300,000 depending on scaffolding, height, and landmark requirements."
+        "Localized masonry repairs on a mid-rise property typically cost $20,000 to $60,000. Full-building restorations on large commercial structures or historic brownstones run from $80,000 to over $300,000, depending on scaffolding, height and landmark requirements."
     },
     {
       question: "How long does facade restoration take?",
@@ -199,19 +199,19 @@ export const facadeRestorationNycPost: BlogPost = {
         "A typical facade restoration project takes between 4 to 12 weeks of active site construction. Setting up pipe scaffolding or suspended stages takes 1 to 2 weeks, followed by masonry repairs, repointing, curing, and final washdowns. Historical landmark projects with detailed stone carving may span 3 to 6 months."
     },
     {
-      question: "How do I know if my facade needs repair?",
+      question: "What are the signs that a facade needs repair?",
       answer:
-        "Warning signs include crumbling or powdering mortar joints, cracked or spalling brick faces, diagonal step-cracks, outward bulging masonry wythes, rust stains bleeding around window headers, water stains on interior perimeter walls, or falling masonry debris."
+        "Look for crumbling or powdering mortar joints, cracked or spalling brick faces, diagonal step-cracks, outward bulging masonry wythes, rust stains bleeding around window headers, water stains on interior perimeter walls, or falling masonry debris."
     },
     {
       question: "Is facade restoration required by law in NYC?",
       answer:
-        "Yes, for buildings taller than six stories, the NYC Facade Inspection & Safety Program (FISP / Local Law 11) legally mandates facade inspections and repairs every five years. NYC Housing Maintenance and Building codes require all property owners to maintain exterior walls in safe, watertight condition."
+        "Yes, for buildings over six stories: Local Law 11, the city's Facade Inspection & Safety Program, mandates facade inspections and repairs every five years. NYC Housing Maintenance and Building codes require all property owners to maintain exterior walls in safe, watertight condition."
     },
     {
-      question: "Do I need a sidewalk shed or scaffolding?",
+      question: "When is a sidewalk shed or scaffold required?",
       answer:
-        "Yes. Under NYC DOB safety codes, a pedestrian sidewalk shed is legally mandatory whenever exterior repairs occur above pedestrian walkways or whenever an inspector classifies a facade as Unsafe. Pipe scaffolding, motorized suspended scaffolds, or boom lifts are required for mechanics to access high-elevation elevations safely."
+        "Under NYC DOB safety codes, a sidewalk shed is required whenever exterior repairs happen above a pedestrian walkway, or when an inspector classifies the facade as Unsafe. To reach the upper floors safely, masons work from pipe scaffolding, motorized suspended scaffolds or boom lifts."
     },
     {
       question: "What is the difference between facade restoration and brick pointing?",
@@ -246,7 +246,7 @@ export const facadeRestorationNycPost: BlogPost = {
     {
       question: "How long does facade restoration last?",
       answer:
-        "A professionally executed facade restoration using lime-based mortars, stainless steel lintels, and proper flashing typically lasts 25 to 50 years. Routine preventative maintenance—such as inspecting window caulking and roof flashing every five years—maximizes envelope longevity."
+        "A professionally executed facade restoration using lime-based mortars, stainless steel lintels, and proper flashing can be expected to hold up for 25 to 50 years. Routine preventative maintenance—such as inspecting window caulking and roof flashing every five years—maximizes envelope longevity."
     }
   ],
   relatedServices: [

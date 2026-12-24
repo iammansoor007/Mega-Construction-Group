@@ -3,8 +3,7 @@
 import { servicesData } from "@/data/servicesData";
 import { resolveCategory, resolveSubcategory, findSubcategoryAnywhere } from "@/lib/servicesResolver";
 import { getServiceDetailSeo } from "@/data/servicesSeoData";
-import { getProjectsByService } from "@/data/projectsData";
-import { getRelatedGuidesForService } from "@/data/blogsData";
+import type { ServicePageRelated } from "./serviceRelated";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
@@ -26,6 +25,7 @@ import SectionHeader from "@/components/SectionHeader";
 import { business } from "@/config/business";
 import { getPageCopy } from "@/data/pageCopy";
 import PageCopySection from "@/components/PageCopySection";
+import { ContentBlocks } from "@/components/content/ContentBlocks";
 import { useState, useRef, useEffect, memo } from "react";
 import { useInView } from "framer-motion";
 
@@ -64,41 +64,16 @@ export type DetailSection = {
   links?: { text: string; href: string }[];
 };
 
-export function DetailSections({ sections }: { sections: DetailSection[] }) {
+/** Long-form sections in the site's style (alternating bands, icon cards, pill links). All text is server-rendered. */
+export function DetailSections({ sections, startIndex = 0 }: { sections: DetailSection[]; startIndex?: number }) {
   return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 py-12 text-gray-800 leading-relaxed text-left">
-      {sections.map((s) => (
-        <section key={s.h2} className="mt-10 first:mt-0">
-          <h2 className="text-2xl font-bold text-gray-900 tracking-tight">{s.h2}</h2>
-          {s.paragraphs?.map((p, k) => (
-            <p key={k} className="mt-4">{p}</p>
-          ))}
-          {s.list && (
-            <ul className="mt-4 list-disc pl-6 space-y-2">
-              {s.list.map((i, k) => (
-                <li key={k}>
-                  {i.label && <strong>{i.label} </strong>}
-                  {i.text}
-                </li>
-              ))}
-            </ul>
-          )}
-          {s.links && (
-            <p className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
-              {s.links.map((l) => (
-                <Link key={l.href} href={l.href} className="font-semibold text-red-600 underline underline-offset-2 hover:text-red-700">
-                  {l.text}
-                </Link>
-              ))}
-            </p>
-          )}
-        </section>
-      ))}
+    <article className="text-left">
+      <ContentBlocks blocks={sections} order="paragraphs-first" startIndex={startIndex} />
     </article>
   );
 }
 
-export default function DetailClient({ categoryId, slug }: { categoryId: string; slug: string }) {
+export default function DetailClient({ categoryId, slug, related }: { categoryId: string; slug: string; related: ServicePageRelated }) {
   const copy = getPageCopy(`/services/${categoryId}/${slug}`);
   const service = resolveCategory(categoryId);
   const subCategory = resolveSubcategory(service, slug);
@@ -127,10 +102,10 @@ export default function DetailClient({ categoryId, slug }: { categoryId: string;
     return <Icon className={className} />;
   };
 
-  // Recommended Services
-  const recommendedServices = service.subcategories.filter((sub) => sub.id !== slug).slice(0, 3);
-  const recentProjects = getProjectsByService(categoryId, slug);
-  const relatedGuides = getRelatedGuidesForService(categoryId, slug);
+  // Related cards are chosen on the server (serviceRelated.ts) so sibling pages show different cards
+  const recommendedServices = related.services;
+  const recentProjects = related.projects;
+  const relatedGuides = related.guides;
   const sections = (subCategory as typeof subCategory & { sections?: DetailSection[] }).sections;
   const serviceAreas = subCategory.boroughsServed && subCategory.boroughsServed.length > 0 ? subCategory.boroughsServed : null;
 
@@ -279,11 +254,7 @@ export default function DetailClient({ categoryId, slug }: { categoryId: string;
       </section>
 
       {/* LONG-FORM PAGE COPY (services.json `sections`) */}
-      {sections && sections.length > 0 && (
-        <section className="bg-white border-t border-gray-100">
-          <DetailSections sections={sections} />
-        </section>
-      )}
+      {sections && sections.length > 0 && <DetailSections sections={sections} startIndex={1} />}
 
       {/* MARQUEE */}
       <MarqueeSection text={`${subCategory.title} • Free Estimates • NYC Licensed • Quality Workmanship • Professional Construction •`} />
@@ -361,9 +332,7 @@ export default function DetailClient({ categoryId, slug }: { categoryId: string;
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {subCategory.process.map((step, i) => {
                 const title = typeof step === "string" ? step : step.title;
-                const description = typeof step === "string"
-                  ? "Our experienced crews handle every phase with careful quality control and rigorous compliance."
-                  : step.description;
+                const description = typeof step === "string" ? "" : step.description;
                 const stepNum = i + 1 < 10 ? `0${i + 1}` : `${i + 1}`;
 
                 return (
@@ -388,9 +357,11 @@ export default function DetailClient({ categoryId, slug }: { categoryId: string;
                         <h3 className="text-base sm:text-lg font-bold uppercase tracking-tight text-gray-900 leading-snug group-hover:text-red-600 transition-colors">
                           {title}
                         </h3>
-                        <p className="text-xs sm:text-sm text-gray-600 leading-relaxed font-normal">
-                          {description}
-                        </p>
+                        {description && (
+                          <p className="text-xs sm:text-sm text-gray-600 leading-relaxed font-normal">
+                            {description}
+                          </p>
+                        )}
                       </div>
                     </div>
                     <div className="w-10 h-[3px] bg-red-600 rounded-full group-hover:w-full transition-all duration-500 mt-6" />
@@ -619,7 +590,7 @@ export default function DetailClient({ categoryId, slug }: { categoryId: string;
                   <div className="aspect-[16/10] relative overflow-hidden bg-gray-100">
                     <Image
                       src={project.image}
-                      alt={project.photos?.[0]?.alt || project.title}
+                      alt={project.imageAlt}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
                       className="object-cover"
@@ -638,14 +609,14 @@ export default function DetailClient({ categoryId, slug }: { categoryId: string;
                       <h3 className="text-base font-bold text-gray-900 leading-snug line-clamp-2">
                         {project.title}
                       </h3>
-                      {project.challenge && (
+                      {project.completed && (
                         <p className="text-xs text-gray-600 line-clamp-2">
-                          {project.challenge}
+                          Completed {project.completed}
                         </p>
                       )}
                     </div>
                     <Link
-                      href="/projects"
+                      href={`/projects/${project.slug}`}
                       className="inline-flex items-center gap-1.5 text-xs text-red-600 font-bold uppercase tracking-wider hover:text-red-700"
                     >
                       <span>View Project Details</span>
@@ -705,32 +676,30 @@ export default function DetailClient({ categoryId, slug }: { categoryId: string;
                 <Link
                   key={guide.slug}
                   href={`/blog/${guide.slug}`}
-                  className="group block rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm hover:shadow-md hover:border-red-500/40 transition-all flex flex-col justify-between text-left"
+                  className="group relative block rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm hover:shadow-md hover:border-red-500/40 transition-all flex flex-col justify-between text-left"
                 >
                   <div className="aspect-[16/10] relative overflow-hidden bg-gray-100">
                     <Image
-                      src={guide.featuredImage || "/placeholder.svg"}
-                      alt={guide.imageAlt || guide.title}
+                      src={guide.image}
+                      alt={guide.imageAlt}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <span className="absolute top-3 left-3 bg-red-600 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md">
-                      {guide.category}
-                    </span>
                   </div>
                   <div className="p-5 flex-1 flex flex-col justify-between space-y-4">
                     <div className="space-y-2">
-                      <div className="text-[11px] text-gray-400 font-semibold uppercase tracking-wider">
-                        {guide.readTime}
-                      </div>
                       <h3 className="text-base font-bold text-gray-900 leading-snug group-hover:text-red-600 transition-colors">
                         {guide.title}
                       </h3>
-                      <p className="text-xs text-gray-600 line-clamp-2">
-                        {guide.excerpt}
-                      </p>
                     </div>
+                    {/* Read time badge sits over the image; it follows the title in the markup so the title is read first */}
+                    <span
+                      className="absolute z-10 top-3 left-3 bg-red-600 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md"
+                      style={{ margin: 0 }}
+                    >
+                      {guide.readTime}
+                    </span>
                     <div className="inline-flex items-center gap-1.5 text-xs text-red-600 font-bold uppercase tracking-wider pt-2">
                       <span>Read Guide</span>
                       <ArrowRight className="w-3.5 h-3.5" />
@@ -745,9 +714,7 @@ export default function DetailClient({ categoryId, slug }: { categoryId: string;
 
       {/* SEO STRATEGY PAGE COPY (batch 1) */}
       {copy && (
-        <section className="bg-white border-t border-gray-100">
-          <PageCopySection copy={copy} estimateHref={`/contact?service=${categoryId}/${slug}`} />
-        </section>
+        <PageCopySection copy={copy} estimateHref={`/contact?service=${categoryId}/${slug}`} />
       )}
 
       {/* 4. FINAL CTA WITH PREFILLED ESTIMATE LINK */}

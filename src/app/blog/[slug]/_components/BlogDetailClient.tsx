@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { BlogPost, isFutureDate, getBlogPostBySlug } from "@/data/blogsData";
+import { BlogPost, getBlogPostBySlug } from "@/data/blogsData";
 import { business } from "@/config/business";
 import {
   Calendar,
@@ -19,7 +19,6 @@ import {
   Bookmark,
   Share2,
   Check,
-  Layers,
   Sparkles,
   Building,
   FileCheck2,
@@ -89,6 +88,11 @@ export default function BlogDetailClient({ post }: BlogDetailClientProps) {
       setTimeout(() => setCopied(false), 2200);
     }
   };
+
+  // Related links, minus blog links whose post is missing or not yet published.
+  const relatedLinks = post.relatedServices.filter(
+    (rel) => !rel.href.startsWith("/blog/") || !!getBlogPostBySlug(rel.href.replace("/blog/", ""))
+  );
 
   const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
     e.preventDefault();
@@ -233,15 +237,7 @@ export default function BlogDetailClient({ post }: BlogDetailClientProps) {
               className="object-cover"
               sizes="(max-width: 1280px) 100vw, 1200px"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent" />
-            <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 flex items-center justify-between text-xs text-white/80">
-              <p className="font-mono text-[11px] sm:text-xs truncate max-w-xl text-white/70">
-                {post.imageAlt}
-              </p>
-              <span className="shrink-0 bg-black/75 px-3 py-1.5 rounded-lg backdrop-blur-md text-[10px] sm:text-xs uppercase font-mono font-bold text-red-400 border border-red-500/30">
-                NYC Field Project
-              </span>
-            </div>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
           </div>
         </div>
 
@@ -250,20 +246,20 @@ export default function BlogDetailClient({ post }: BlogDetailClientProps) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             {/* -- LEFT COLUMN: SCROLLING ARTICLE CONTENT (8 COLS) --------- */}
             <div className="lg:col-span-8 space-y-12 min-w-0">
-              {/* Executive Summary Box */}
-              <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#161616] to-[#0f0f0f] border border-red-500/30 shadow-xl">
-                <div className="flex items-center justify-between mb-4 pb-3 border-b border-white/10">
-                  <h2 className="text-xs sm:text-sm uppercase font-mono tracking-widest text-red-400 font-bold flex items-center gap-2">
-                    <ShieldCheck className="w-4 h-4 text-red-500" />
-                    Executive Briefing for NYC Property Owners &amp; Boards
-                  </h2>
-                  <span className="text-[10px] font-mono text-white/40 uppercase">
-                    Key Highlights
-                  </span>
-                </div>
-                <ul className="space-y-3 text-xs sm:text-sm text-white/80">
-                  {post.keyTakeaways && post.keyTakeaways.length > 0 ? (
-                    post.keyTakeaways.map((item, idx) => (
+              {/* Executive Summary Box (only when the post has its own takeaways) */}
+              {post.keyTakeaways && post.keyTakeaways.length > 0 && (
+                <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#161616] to-[#0f0f0f] border border-red-500/30 shadow-xl">
+                  <div className="flex items-center justify-between mb-4 pb-3 border-b border-white/10">
+                    <h2 className="text-xs sm:text-sm uppercase font-mono tracking-widest text-red-400 font-bold flex items-center gap-2">
+                      <ShieldCheck className="w-4 h-4 text-red-500" />
+                      Executive Briefing for NYC Property Owners &amp; Boards
+                    </h2>
+                    <span className="text-[10px] font-mono text-white/40 uppercase">
+                      Key Highlights
+                    </span>
+                  </div>
+                  <ul className="space-y-3 text-xs sm:text-sm text-white/80">
+                    {post.keyTakeaways.map((item, idx) => (
                       <li key={idx} className="flex items-start gap-3">
                         <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                         <span>
@@ -271,47 +267,10 @@ export default function BlogDetailClient({ post }: BlogDetailClientProps) {
                           {item.text}
                         </span>
                       </li>
-                    ))
-                  ) : (
-                    <>
-                      <li className="flex items-start gap-3">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                        <span>
-                          <strong className="text-white">DOB Work Permit:</strong>{" "}
-                          Mandatory if replacing &gt;50% of the roof surface or
-                          stripping down to structural concrete or wood deck.
-                        </span>
-                      </li>
-                      <li className="flex items-start gap-3">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                        <span>
-                          <strong className="text-white">
-                            Local Law 97 &amp; Energy Code:
-                          </strong>{" "}
-                          Full tear-offs must integrate minimum R-30 continuous
-                          polyiso insulation to reduce carbon penalties.
-                        </span>
-                      </li>
-                      <li className="flex items-start gap-3">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                        <span>
-                          <strong className="text-white">Recommended Membrane:</strong>{" "}
-                          60-mil hot-air welded TPO delivers highest puncture
-                          resistance, Cool Roof credits, and 25–30 year lifespans.
-                        </span>
-                      </li>
-                      <li className="flex items-start gap-3">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                        <span>
-                          <strong className="text-white">Parapet Integration:</strong>{" "}
-                          Over 80% of building leaks stem from mortar joints and coping
-                          stone ties; restoration is essential.
-                        </span>
-                      </li>
-                    </>
-                  )}
-                </ul>
-              </div>
+                    ))}
+                  </ul>
+                </div>
+              )}
 
               {/* Dynamic Content Sections */}
               {post.contentSections.map((sec, secIdx) => (
@@ -322,7 +281,7 @@ export default function BlogDetailClient({ post }: BlogDetailClientProps) {
                 >
                   <div className="flex items-baseline gap-3 pb-3 border-b border-white/10">
                     <span className="text-xs font-mono font-bold text-red-500 tracking-wider">
-                      0{secIdx + 1}
+                      {String(secIdx + 1).padStart(2, "0")}
                     </span>
                     <h2 className="text-xl sm:text-2xl md:text-3xl font-black uppercase tracking-tight text-white font-heading">
                       {sec.title}
@@ -379,11 +338,8 @@ export default function BlogDetailClient({ post }: BlogDetailClientProps) {
                         />
                       </div>
                       {sec.image.caption && (
-                        <figcaption className="p-3.5 text-xs text-white/60 bg-[#121212] font-mono border-t border-white/10 flex items-center justify-between">
-                          <span>{sec.image.caption}</span>
-                          <span className="text-[10px] text-red-400 font-bold uppercase shrink-0">
-                            Engineering Blueprint
-                          </span>
+                        <figcaption className="p-3.5 text-xs text-white/60 bg-[#121212] font-mono border-t border-white/10">
+                          {sec.image.caption}
                         </figcaption>
                       )}
                     </figure>
@@ -457,10 +413,6 @@ export default function BlogDetailClient({ post }: BlogDetailClientProps) {
                     Frequently Asked Technical Questions
                   </h2>
                 </div>
-                <p className="text-xs sm:text-sm text-white/50">
-                  Engineering answers addressing NYC Department of Buildings codes,
-                  permits, Local Law 97, and roofing specifications.
-                </p>
 
                 <div className="space-y-3 pt-2">
                   {post.faqs.map((faq, i) => (
@@ -485,37 +437,39 @@ export default function BlogDetailClient({ post }: BlogDetailClientProps) {
                 </div>
               </section>
 
-              {/* -- RELATED SERVICES BLOCK (BEFORE CTA) ------------------ */}
-              <section className="pt-8 border-t border-white/10 space-y-4">
-                <div className="flex items-center gap-3">
-                  <span className="w-3 h-3 bg-red-600 rounded-full" />
-                  <h2 className="text-xl sm:text-2xl font-bold uppercase tracking-tight text-white font-heading">
-                    Related Services
-                  </h2>
-                </div>
-                <p className="text-xs sm:text-sm text-white/60">
-                  Specialized NYC general contracting, masonry restoration, and exterior engineering services related to this guide:
-                </p>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-                  {post.relatedServices.map((rel, idx) => (
-                    <Link
-                      key={idx}
-                      href={rel.href}
-                      className="p-4 rounded-2xl bg-[#141414] hover:bg-[#1a1a1a] border border-white/10 hover:border-red-600/40 transition-all flex items-center justify-between group"
-                    >
-                      <div>
-                        <span className="text-xs sm:text-sm font-bold text-white group-hover:text-red-400 transition-colors block mb-1">
-                          {rel.title}
-                        </span>
-                        <span className="text-[10px] text-white/40 font-mono uppercase tracking-wider">
-                          {rel.badge}
-                        </span>
-                      </div>
-                      <ArrowRight className="w-4 h-4 text-white/30 group-hover:text-red-400 group-hover:translate-x-1 transition-all shrink-0 ml-3" />
-                    </Link>
-                  ))}
-                </div>
-              </section>
+              {/* -- RELATED SERVICES & GUIDES (one list of links, so it is a nav) -- */}
+              {relatedLinks.length > 0 && (
+                <nav
+                  aria-label="Related services and guides"
+                  className="pt-8 border-t border-white/10 space-y-4"
+                >
+                  <div className="flex items-center gap-3">
+                    <span className="w-3 h-3 bg-red-600 rounded-full" />
+                    <h2 className="text-xl sm:text-2xl font-bold uppercase tracking-tight text-white font-heading">
+                      Related Services &amp; Guides
+                    </h2>
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                    {relatedLinks.map((rel, idx) => (
+                      <Link
+                        key={idx}
+                        href={rel.href}
+                        className="p-4 rounded-2xl bg-[#141414] hover:bg-[#1a1a1a] border border-white/10 hover:border-red-600/40 transition-all flex items-center justify-between group"
+                      >
+                        <div>
+                          <span className="text-xs sm:text-sm font-bold text-white group-hover:text-red-400 transition-colors block mb-1">
+                            {rel.title}
+                          </span>
+                          <span className="text-[10px] text-white/40 font-mono uppercase tracking-wider">
+                            {rel.badge}
+                          </span>
+                        </div>
+                        <ArrowRight className="w-4 h-4 text-white/30 group-hover:text-red-400 group-hover:translate-x-1 transition-all shrink-0 ml-3" />
+                      </Link>
+                    ))}
+                  </div>
+                </nav>
+              )}
 
               {/* -- AUTHOR & ENGINEERING TEAM VERIFICATION CARD --------- */}
               <div className="p-6 sm:p-8 rounded-3xl bg-[#141414] border border-white/10 flex flex-col sm:flex-row items-center gap-6 text-center sm:text-left">
@@ -564,9 +518,6 @@ export default function BlogDetailClient({ post }: BlogDetailClientProps) {
                     <Bookmark className="w-3.5 h-3.5 text-red-500" />
                     Guide Outline
                   </h3>
-                  <span className="text-[10px] font-mono text-red-400 font-bold">
-                    {post.tableOfContents.length} Sections
-                  </span>
                 </div>
 
                 <nav className="space-y-1 text-xs">
@@ -590,76 +541,7 @@ export default function BlogDetailClient({ post }: BlogDetailClientProps) {
                 </nav>
               </div>
 
-              {/* 2. Key Outcomes & Compliance Widget (Dynamic per Post) */}
-              <div className="p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-[#181818] to-[#121212] border border-white/10 shadow-xl">
-                <div className="flex items-center justify-between mb-4 pb-3 border-b border-white/10">
-                  <h3 className="text-xs uppercase font-mono tracking-widest text-emerald-400 font-bold flex items-center gap-2">
-                    <FileCheck2 className="w-3.5 h-3.5 text-emerald-400" />
-                    Key Project Outcomes
-                  </h3>
-                  <span className="text-[10px] font-mono text-white/40 uppercase">
-                    NYC Standards
-                  </span>
-                </div>
-
-                <div className="space-y-3 text-xs text-white/75">
-                  {post.keyOutcomes && post.keyOutcomes.length > 0 ? (
-                    post.keyOutcomes.map((item, idx) => (
-                      <div key={idx} className="flex items-start gap-2.5 p-2 rounded-lg bg-white/[0.03]">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                        <div>
-                          <p className="font-bold text-white">{item.title}</p>
-                          <p className="text-[11px] text-white/60">{item.description}</p>
-                        </div>
-                      </div>
-                    ))
-                  ) : (
-                    <>
-                      <div className="flex items-start gap-2.5 p-2 rounded-lg bg-white/[0.03]">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                        <div>
-                          <p className="font-bold text-white">DOB Permit Threshold</p>
-                          <p className="text-[11px] text-white/60">
-                            Required if &gt;50% roof replaced or deck exposed.
-                          </p>
-                        </div>
-                      </div>
-
-                      <div className="flex items-start gap-2.5 p-2 rounded-lg bg-white/[0.03]">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                        <div>
-                          <p className="font-bold text-white">Local Law 97 Mandate</p>
-                          <p className="text-[11px] text-white/60">
-                            R-30 continuous polyiso insulation compliance.
-                          </p>
-                        </div>
-                      </div>
-
-                      <div className="flex items-start gap-2.5 p-2 rounded-lg bg-white/[0.03]">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                        <div>
-                          <p className="font-bold text-white">TPO Membrane Lifespan</p>
-                          <p className="text-[11px] text-white/60">
-                            25–30 year durability with Cool Roof rating.
-                          </p>
-                        </div>
-                      </div>
-
-                      <div className="flex items-start gap-2.5 p-2 rounded-lg bg-white/[0.03]">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                        <div>
-                          <p className="font-bold text-white">Parapet Tie-in</p>
-                          <p className="text-[11px] text-white/60">
-                            Coping stones &amp; counterflashing sealed against wind.
-                          </p>
-                        </div>
-                      </div>
-                    </>
-                  )}
-                </div>
-              </div>
-
-              {/* 3. Direct Dispatch Engineering CTA Box */}
+              {/* 2. Direct Dispatch Engineering CTA Box */}
               <div className="p-6 rounded-2xl bg-gradient-to-br from-[#240808] via-[#1a0505] to-[#121212] border border-red-600/40 shadow-2xl text-left relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-32 h-32 bg-red-600/10 rounded-full blur-2xl pointer-events-none" />
 
@@ -695,43 +577,29 @@ export default function BlogDetailClient({ post }: BlogDetailClientProps) {
                 </div>
               </div>
 
-              {/* 4. Related NYC Services */}
-              <div className="p-5 sm:p-6 rounded-2xl bg-[#141414] border border-white/10 shadow-lg">
-                <h3 className="text-xs uppercase font-mono tracking-widest text-white/60 font-bold mb-4 flex items-center gap-2">
-                  <Layers className="w-3.5 h-3.5 text-red-500" />
-                  Related Construction Services
-                </h3>
-                <div className="space-y-2">
-                  {post.relatedServices
-                    .filter((rel) => {
-                      if (rel.href.startsWith("/blog/")) {
-                        const targetSlug = rel.href.replace("/blog/", "");
-                        const targetPost = getBlogPostBySlug(targetSlug);
-                        if (!targetPost || isFutureDate(targetPost.publishDate)) {
-                          return false;
-                        }
-                      }
-                      return true;
-                    })
-                    .map((rel, i) => (
-                    <Link
-                      key={i}
-                      href={rel.href}
-                      className="flex items-center justify-between p-2.5 rounded-xl bg-white/[0.03] hover:bg-red-600/15 hover:border-red-600/30 border border-transparent transition-all text-xs group"
-                    >
-                      <div>
-                        <p className="font-bold text-white group-hover:text-red-400 transition-colors">
-                          {rel.title}
-                        </p>
-                        <span className="text-[10px] text-white/40 font-mono">
-                          {rel.badge}
-                        </span>
+              {/* 3. Key Outcomes Widget (only when the post has its own outcomes) */}
+              {post.keyOutcomes && post.keyOutcomes.length > 0 && (
+                <div className="p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-[#181818] to-[#121212] border border-white/10 shadow-xl">
+                  <div className="flex items-center justify-between mb-4 pb-3 border-b border-white/10">
+                    <h3 className="text-xs uppercase font-mono tracking-widest text-emerald-400 font-bold flex items-center gap-2">
+                      <FileCheck2 className="w-3.5 h-3.5 text-emerald-400" />
+                      Key Project Outcomes
+                    </h3>
+                  </div>
+
+                  <div className="space-y-3 text-xs text-white/75">
+                    {post.keyOutcomes.map((item, idx) => (
+                      <div key={idx} className="flex items-start gap-2.5 p-2 rounded-lg bg-white/[0.03]">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="font-bold text-white">{item.title}</p>
+                          <p className="text-[11px] text-white/60">{item.description}</p>
+                        </div>
                       </div>
-                      <ChevronRight className="w-4 h-4 text-white/30 group-hover:text-red-400 transition-colors" />
-                    </Link>
-                  ))}
+                    ))}
+                  </div>
                 </div>
-              </div>
+              )}
             </aside>
           </div>
         </div>

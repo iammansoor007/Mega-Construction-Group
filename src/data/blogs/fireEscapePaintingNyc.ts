@@ -7,9 +7,9 @@ export const fireEscapePaintingNycPost: BlogPost = {
   metaDescription:
     "Fire escape painting in NYC: when it’s needed, rust treatment, inspection basics, costs and how to hire a contractor.",
   publishDate: "2026-10-25",
-  editDate: "2026-10-25",
+  editDate: "2026-12-23",
   formattedDate: "October 25, 2026",
-  formattedEditDate: "October 25, 2026",
+  formattedEditDate: "December 23, 2026",
   readTime: "11 min read",
   category: "Building Safety & Fire Escapes",
   categorySlug: "facade-restoration",
@@ -69,10 +69,10 @@ export const fireEscapePaintingNycPost: BlogPost = {
     }
   ],
   ctaBox: {
-    badge: "NYC Licensed Fire Escape Contractor",
+    badge: "Fire Escape Restoration",
     title: "Need Fire Escape Painting or Structural Repairs?",
     description:
-      "Mega Contracting NY Group provides scraping, chemical rust conversion, step reinforcement, drop ladder repairs, and paint restoration across NYC.",
+      "We scrape, treat rust with a chemical converter, reinforce steps, repair drop ladders and repaint fire escapes on buildings throughout the five boroughs.",
     buttonText: "Request Free Fire Escape Audit",
     buttonHref: "/contact"
   },
@@ -172,7 +172,7 @@ export const fireEscapePaintingNycPost: BlogPost = {
       title: "Hiring a Fire Escape Contractor in NYC",
       paragraphs: [
         "Restoring high-elevation steel fire escapes requires an experienced, fully insured general contractor. Because mechanics work suspended above public walkways, the contractor must carry active NYC DOB licensing, statutory workers' compensation, and dedicated commercial liability insurance with full 'Action Over' scaffolding coverage.",
-        "Avoid unlicensed handymen who lack safety harnesses or drop safety netting. At Mega Contracting NY Group, our certified mechanics specialize in fire escape restoration, resolving open DOB and HPD violations and restoring life-safety emergency egress to pristine municipal condition."
+        "Avoid unlicensed handymen who lack safety harnesses or drop safety netting. We specialize in fire escape restoration, clearing open DOB and HPD violations and putting the emergency exit route back in safe working order."
       ]
     }
   ],

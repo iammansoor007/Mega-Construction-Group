@@ -1,7 +1,14 @@
 import Link from "next/link";
 import { Phone, ShieldCheck, ArrowRight } from "lucide-react";
 import { business } from "@/config/business";
+import { pageImages } from "@/data/pageImages";
 import type { PageCopy } from "@/data/pageCopy";
+import { ContentHero, type Crumb } from "@/components/content/ContentHero";
+import { ContentBlocks } from "@/components/content/ContentBlocks";
+import { ContentSection } from "@/components/content/ContentSection";
+import { ContentFAQ } from "@/components/content/ContentFAQ";
+import { ContentRelated } from "@/components/content/ContentRelated";
+import { Reveal } from "@/components/content/motion";
 
 /** License line for the trust bar. DCWP is preferred (DCWP requires it in home-improvement advertising). */
 export function licenseDisplay(): string | null {
@@ -9,151 +16,98 @@ export function licenseDisplay(): string | null {
   return business.licenseLines[0]?.number ?? null;
 }
 
-export function TrustBar({ estimateHref = "/contact" }: { estimateHref?: string }) {
+/** Call / estimate buttons in the site's button style, plus the license line. `light` = on a dark background. */
+export function TrustBar({ estimateHref = "/contact", light = false }: { estimateHref?: string; light?: boolean }) {
   const license = licenseDisplay();
   return (
-    <div className="flex flex-wrap items-center gap-3 my-6">
+    <div className="flex flex-wrap items-center gap-3 sm:gap-4">
       <a
         href={`tel:${business.phoneE164}`}
-        className="inline-flex items-center gap-2 rounded-md bg-gray-900 px-5 py-3 text-sm font-semibold text-white hover:bg-gray-800"
+        className={`inline-flex items-center justify-center gap-2 px-6 py-3.5 font-bold text-xs uppercase tracking-widest rounded-2xl transition-all duration-300 min-h-[44px] ${
+          light
+            ? "bg-white/10 hover:bg-white/20 text-white border border-white/20"
+            : "bg-gray-900 hover:bg-gray-800 text-white shadow-lg"
+        }`}
       >
-        <Phone className="h-4 w-4" /> Call {business.phone}
+        <Phone className="h-4 w-4" aria-hidden /> Call {business.phone}
       </a>
       <Link
         href={estimateHref}
-        className="inline-flex items-center gap-2 rounded-md border border-gray-300 px-5 py-3 text-sm font-semibold text-gray-900 hover:bg-gray-50"
+        className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-red-600 hover:bg-red-700 text-white font-bold text-xs uppercase tracking-widest rounded-2xl shadow-lg hover:shadow-red-600/30 transition-all duration-300 min-h-[44px]"
       >
-        Request a written estimate <ArrowRight className="h-4 w-4" />
+        Request a written estimate <ArrowRight className="h-4 w-4" aria-hidden />
       </Link>
       {license && (
-        <span className="inline-flex items-center gap-1.5 text-sm text-gray-600">
-          <ShieldCheck className="h-4 w-4 text-emerald-600" /> {license}
+        <span
+          className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-semibold uppercase tracking-wider border ${
+            light ? "bg-white/5 border-white/15 text-white/80" : "bg-gray-50 border-gray-200 text-gray-700"
+          }`}
+        >
+          <ShieldCheck className={`h-4 w-4 ${light ? "text-green-400" : "text-emerald-600"}`} aria-hidden /> {license}
         </span>
       )}
     </div>
   );
 }
 
+const formatChecked = (iso: string) =>
+  new Date(iso).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+
 /**
- * Renders strategy page copy as plain, crawlable HTML (H2s, lists, steps, tables, FAQs, internal links).
- * `showHeader` renders H1 + intro; set false when the host page already has its own H1.
+ * Renders strategy page copy in the site's style: hero (when `showHeader`), long-form blocks as
+ * alternating bands with icon cards / numbered steps / tables / pill links, FAQ accordion and related cards.
+ * `showHeader` renders the H1 + intro hero; set false when the host page already has its own H1.
+ * All copy is server-rendered (FAQ answers use <details>, so they are in the HTML while collapsed).
  */
 export default function PageCopySection({
   copy,
   showHeader = false,
   estimateHref,
+  crumbs,
 }: {
   copy: PageCopy;
   showHeader?: boolean;
   estimateHref?: string;
+  /** Breadcrumb trail for the hero (Home ... current page). Defaults to Home > page. */
+  crumbs?: Crumb[];
 }) {
+  const intro = (
+    <>
+      {copy.shortAnswer && <strong className={showHeader ? "text-white" : "text-gray-900"}>Short answer. </strong>}
+      {copy.intro}
+    </>
+  );
+  const trail = crumbs ?? [{ name: "Home", href: "/" }, { name: copy.h1, href: copy.path }];
+  const parentName = trail.length > 2 ? trail[trail.length - 2].name : business.name;
+
   return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 py-12 text-gray-800 leading-relaxed">
+    <article className="text-left">
       {showHeader ? (
-        <header>
-          <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 tracking-tight font-heading">{copy.h1}</h1>
-          {copy.lastChecked && (
-            <p className="mt-3 text-sm text-gray-500">
-              Last checked against NYC agency pages: {new Date(copy.lastChecked).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}
-            </p>
-          )}
-          <p className="mt-5 text-lg">
-            {copy.shortAnswer && <strong>Short answer. </strong>}
-            {copy.intro}
-          </p>
-        </header>
+        <ContentHero
+          title={copy.h1}
+          crumbs={trail}
+          eyebrow={parentName}
+          image={pageImages[copy.path]}
+          meta={copy.lastChecked ? <p>Last checked against NYC agency pages: {formatChecked(copy.lastChecked)}</p> : undefined}
+          intro={<p>{intro}</p>}
+          actions={<TrustBar estimateHref={estimateHref} light />}
+        />
       ) : (
-        <p className="text-lg">{copy.intro}</p>
-      )}
-
-      <TrustBar estimateHref={estimateHref} />
-
-      {copy.blocks.map((b) => (
-        <section key={b.h2} className="mt-10">
-          <h2 className="text-2xl font-bold text-gray-900 tracking-tight">{b.h2}</h2>
-          {b.list && (
-            <ul className="mt-4 list-disc pl-6 space-y-2">
-              {b.list.map((i, k) => (
-                <li key={k}>
-                  {i.label && <strong>{i.label} </strong>}
-                  {i.text}
-                </li>
-              ))}
-            </ul>
-          )}
-          {b.steps && (
-            <ol className="mt-4 list-decimal pl-6 space-y-2">
-              {b.steps.map((i, k) => (
-                <li key={k}>
-                  {i.label && <strong>{i.label} </strong>}
-                  {i.text}
-                </li>
-              ))}
-            </ol>
-          )}
-          {b.table && (
-            <div className="mt-4 overflow-x-auto">
-              <table className="w-full text-sm border border-gray-200">
-                <thead className="bg-gray-50">
-                  <tr>
-                    {b.table.headers.map((h, k) => (
-                      <th key={k} className="p-3 text-left font-semibold border-b border-gray-200">{h}</th>
-                    ))}
-                  </tr>
-                </thead>
-                <tbody>
-                  {b.table.rows.map((r, k) => (
-                    <tr key={k} className="border-b border-gray-100">
-                      {r.map((c, j) => (
-                        <td key={j} className={`p-3 ${j === 0 ? "font-semibold" : ""}`}>{c}</td>
-                      ))}
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
+        <ContentSection tone="white">
+          <Reveal className="max-w-4xl">
+            <div className="pl-5 sm:pl-6 border-l-4 border-red-600 space-y-6">
+              <p className="text-lg sm:text-xl text-gray-800 leading-relaxed">{intro}</p>
+              <TrustBar estimateHref={estimateHref} />
             </div>
-          )}
-          {b.paragraphs?.map((p, k) => (
-            <p key={k} className="mt-4">{p}</p>
-          ))}
-          {b.links && (
-            <p className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
-              {b.links.map((l) => (
-                <Link key={l.href} href={l.href} className="font-semibold text-blue-700 underline underline-offset-2 hover:text-blue-900">
-                  {l.text}
-                </Link>
-              ))}
-            </p>
-          )}
-        </section>
-      ))}
-
-      {copy.faqs.length > 0 && (
-        <section className="mt-12">
-          <h2 className="text-2xl font-bold text-gray-900 tracking-tight">FAQs</h2>
-          <dl className="mt-4 space-y-5">
-            {copy.faqs.map((f) => (
-              <div key={f.question}>
-                <dt className="font-semibold text-gray-900">{f.question}</dt>
-                <dd className="mt-1">{f.answer}</dd>
-              </div>
-            ))}
-          </dl>
-        </section>
+          </Reveal>
+        </ContentSection>
       )}
 
-      {copy.related.length > 0 && (
-        <nav aria-label="Related pages" className="mt-12 border-t border-gray-200 pt-6">
-          <h2 className="text-lg font-bold text-gray-900">Related</h2>
-          <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
-            {copy.related.map((l) => (
-              <li key={l.href}>
-                <Link href={l.href} className="text-blue-700 underline underline-offset-2 hover:text-blue-900">{l.text}</Link>
-              </li>
-            ))}
-          </ul>
-        </nav>
-      )}
+      <ContentBlocks blocks={copy.blocks} order="structured-first" startIndex={showHeader ? 0 : 1} />
+
+      {copy.faqs.length > 0 && <ContentFAQ faqs={copy.faqs} title="FAQs" estimateHref={estimateHref} />}
+
+      {copy.related.length > 0 && <ContentRelated links={copy.related} title="Related" ariaLabel="Related pages" tone="gray" />}
     </article>
   );
 }

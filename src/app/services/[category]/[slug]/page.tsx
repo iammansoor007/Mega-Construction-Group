@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import { resolveCategory, resolveSubcategory } from "@/lib/servicesResolver";
 import { getServiceDetailSeo } from "@/data/servicesSeoData";
 import DetailClient from "./_components/DetailClient";
+import { getServicePageRelated } from "./_components/serviceRelated";
 import CopyPage, { copyMetadata } from "@/components/CopyPage";
 import { hubPages } from "@/data/pageCopyHubs";
 import { business } from "@/config/business";
@@ -132,7 +133,7 @@ export default async function Page({ params }: Props) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
       ))}
-      <DetailClient categoryId={category} slug={slug} />
+      <DetailClient categoryId={category} slug={slug} related={getServicePageRelated(service.id, subCategory.id)} />
     </>
   );
 }

@@ -56,10 +56,10 @@ export default function LocationsIndexPage() {
             </h1>
             <div className="space-y-4 text-base sm:text-lg text-gray-600 leading-relaxed font-normal">
               <p>
-                {business.name} is a general contractor based at {business.address.formatted}, working in all five boroughs. The buildings change a lot from one borough to the next: prewar apartment buildings and brick houses in the Bronx, brownstone rowhouses in Brooklyn, co-ops and townhouses in Manhattan, attached and detached houses in Queens, and hillside and shoreline houses on Staten Island.
+                {business.name} takes on work in all five boroughs from its Bronx office. The buildings change a lot from one borough to the next: prewar apartment buildings and brick houses in the Bronx, brownstone rowhouses in Brooklyn, co-ops and townhouses in Manhattan, attached and detached houses in Queens, and hillside and shoreline houses on Staten Island.
               </p>
               <p>
-                The rules change too. Landmark districts, Local Law 11 facade inspections, FEMA flood zones, DOT sidewalk permits and co-op alteration agreements apply in different places and to different buildings. Each borough page below covers the local housing stock, the problems we see most, the services owners ask for, the neighborhoods we serve and the permits that usually come with the work.
+                The rules change too. Landmark districts, Local Law 11 facade inspections, FEMA flood zones, DOT sidewalk permits and co-op alteration agreements apply in different places and to different buildings. Each borough page below describes the local housing, the repairs that come up most there, the services owners request, the neighborhoods, and which permits a typical job involves.
               </p>
               <p>
                 If you already know what needs fixing, you can also start from{" "}
@@ -73,8 +73,19 @@ export default function LocationsIndexPage() {
           {/* Borough overviews */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
             {boroughs.map((b) => {
-              const linkedNeighborhoods = b.neighborhoodNotes.filter((n) => n.href);
-              const topServices = (b.sections.find((s) => s.links && s.links.length > 0)?.links ?? []).slice(0, 4);
+              // Alphabetical, so the chip order differs from the lists on the borough pages themselves.
+              const linkedNeighborhoods = b.neighborhoodNotes
+                .filter((n) => n.href)
+                .sort((x, y) => x.name.localeCompare(y.name));
+              // Short "Bronx roofing" style labels; the borough pages use "Roofing in the Bronx".
+              const placeName = b.boroughName.replace(/^The /, "");
+              const topServices = (b.sections.find((s) => s.links && s.links.length > 0)?.links ?? [])
+                .slice(0, 4)
+                .map((s) => {
+                  const trade = s.text.replace(/\s+(in|on)\s+(the\s+)?(Bronx|Brooklyn|Manhattan|Queens|Staten Island)$/i, "");
+                  const tradeLabel = /^(Local Law|DOT|DOB|HPD|FISP)/.test(trade) ? trade : trade.charAt(0).toLowerCase() + trade.slice(1);
+                  return { href: s.href, text: `${placeName} ${tradeLabel}` };
+                });
               return (
                 <div
                   key={b.slug}
@@ -111,7 +122,7 @@ export default function LocationsIndexPage() {
                     {linkedNeighborhoods.length > 0 && (
                       <div className="pt-3 border-t border-gray-100 mb-6">
                         <p className="text-[10px] uppercase font-bold tracking-wider text-gray-400 mb-2">
-                          Neighborhood pages:
+                          Neighborhoods with their own page:
                         </p>
                         <ul className="flex flex-wrap gap-1.5">
                           {linkedNeighborhoods.map((n) => (
@@ -153,22 +164,22 @@ export default function LocationsIndexPage() {
                 Need Work Done in Your Neighborhood?
               </h3>
               <p className="text-sm text-gray-400 leading-relaxed font-normal">
-                Tell us the address and what you are seeing. We visit, look at the building and give you a written, itemized estimate that lists any permits the job needs.
+                Give us the address and a short description of the problem. After we visit and look at the building, you get a written, itemized estimate listing any permits the job needs.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-4 shrink-0">
-              <Link
-                href="/contact"
-                className="px-8 py-4 bg-red-600 hover:bg-red-700 text-white font-bold text-xs uppercase tracking-widest rounded-xl shadow-lg transition-all text-center"
-              >
-                Request Consultation
-              </Link>
               <a
                 href={`tel:${business.phoneE164}`}
                 className="px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-bold text-xs uppercase tracking-widest rounded-xl border border-white/20 transition-all text-center"
               >
                 {business.phone}
               </a>
+              <Link
+                href="/contact"
+                className="px-8 py-4 bg-red-600 hover:bg-red-700 text-white font-bold text-xs uppercase tracking-widest rounded-xl shadow-lg transition-all text-center"
+              >
+                Describe the Problem
+              </Link>
             </div>
           </div>
         </div>
