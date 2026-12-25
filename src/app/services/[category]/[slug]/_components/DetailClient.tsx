@@ -23,6 +23,7 @@ import ServiceCTA from "@/components/ServiceCTA";
 import MarqueeSection from "@/components/MarqueeSection";
 import SectionHeader from "@/components/SectionHeader";
 import { business } from "@/config/business";
+import { HeroCredentials } from "@/components/content/HeroCredentials";
 import { getPageCopy } from "@/data/pageCopy";
 import PageCopySection from "@/components/PageCopySection";
 import { ContentBlocks } from "@/components/content/ContentBlocks";
@@ -168,6 +169,7 @@ export default function DetailClient({ categoryId, slug, related }: { categoryId
                 Call {business.phone}
               </a>
             </div>
+            <HeroCredentials />
           </motion.div>
         </div>
       </section>

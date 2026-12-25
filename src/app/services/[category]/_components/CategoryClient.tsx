@@ -13,6 +13,7 @@ import ServiceCTA from "@/components/ServiceCTA";
 import MarqueeSection from "@/components/MarqueeSection";
 import SectionHeader from "@/components/SectionHeader";
 import { business } from "@/config/business";
+import { HeroCredentials } from "@/components/content/HeroCredentials";
 import { useRef } from "react";
 import { DetailSections, type DetailSection } from "../[slug]/_components/DetailClient";
 
@@ -89,6 +90,7 @@ export default function CategoryClient({ categoryId, moreLinks = [] }: { categor
                 Call {business.phone}
               </a>
             </div>
+            <HeroCredentials />
           </div>
         </div>
       </section>

@@ -57,7 +57,7 @@ export const business: BusinessConfig = {
     linkedin: "https://www.linkedin.com/company/mega-contracting-ny-group",
     facebook: "https://www.facebook.com/megacontractingnygroup",
   },
-  emergency247: true, // as stated on the site, owner to confirm; never add promised response times
+  emergency247: true, // owner confirmed 2026-12-26; never add promised response times
   legalName: null,
   foundingYear: null,
   companyEstablished: null,

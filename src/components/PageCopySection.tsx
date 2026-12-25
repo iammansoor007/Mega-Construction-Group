@@ -9,6 +9,7 @@ import { ContentSection } from "@/components/content/ContentSection";
 import { ContentFAQ } from "@/components/content/ContentFAQ";
 import { ContentRelated } from "@/components/content/ContentRelated";
 import { Reveal } from "@/components/content/motion";
+import { HeroCredentials } from "@/components/content/HeroCredentials";
 
 /** License line for the trust bar. DCWP is preferred (DCWP requires it in home-improvement advertising). */
 export function licenseDisplay(): string | null {
@@ -46,6 +47,7 @@ export function TrustBar({ estimateHref = "/contact", light = false }: { estimat
           <ShieldCheck className={`h-4 w-4 ${light ? "text-green-400" : "text-emerald-600"}`} aria-hidden /> {license}
         </span>
       )}
+      <HeroCredentials light={light} showLicense={false} />
     </div>
   );
 }

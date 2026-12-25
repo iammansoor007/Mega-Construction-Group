@@ -335,10 +335,10 @@ export const servicesSeoMap: Record<string, ServiceSeoEntry> = {
     path: "/services/concrete-services/backyard-concrete",
     category: "concrete-services",
     subCategorySlug: "backyard-concrete",
-    primaryKeyword: "backyard concrete nyc",
-    seoTitle: "Backyard Concrete NYC & Bronx | Patios, Slabs, Walkways",
-    metaDescription: "Backyard concrete in NYC and the Bronx: patio slabs, walkways and outdoor kitchen bases poured with the right pitch, base and joints for a small city yard.",
-    h1: "Backyard Concrete Patios, Slabs and Walkways in NYC",
+    primaryKeyword: "concrete contractor bronx",
+    seoTitle: "Concrete Contractor Bronx NY | Backyard Patios & Slabs",
+    metaDescription: "Concrete contractor in the Bronx for backyard patios, slabs and walkways, poured with the right pitch, base and joints for small city yards across NYC.",
+    h1: "Concrete Contractor in the Bronx: Backyard Patios, Slabs and Walkways",
   },
 
   // ─── RENOVATION SERVICES (4 pages) ─────────────────────────────────────────
