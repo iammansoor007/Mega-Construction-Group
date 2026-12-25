@@ -1021,8 +1021,8 @@
           {
             "label": "NYC Historic Restoration Services",
             "text": "NYC Historic Restoration Services",
-            "url": "/services/masonry-work/historic-restoration",
-            "href": "/services/masonry-work/historic-restoration"
+            "url": "/services/masonry-work/landmark-facade-restoration",
+            "href": "/services/masonry-work/landmark-facade-restoration"
           }
         ]
       },
@@ -1069,8 +1069,8 @@
           {
             "label": "NYC Roof Leak Repair",
             "text": "NYC Roof Leak Repair",
-            "url": "/services/roofing-services/roof-leak-repair",
-            "href": "/services/roofing-services/roof-leak-repair"
+            "url": "/services/roofing-services/roof-leakage-repair",
+            "href": "/services/roofing-services/roof-leakage-repair"
           }
         ]
       },
@@ -1189,8 +1189,8 @@
           {
             "label": "NYC Exterior Stucco Repair",
             "text": "NYC Exterior Stucco Repair",
-            "url": "/services/masonry-work/stucco-repair",
-            "href": "/services/masonry-work/stucco-repair"
+            "url": "/services/stucco/stucco-repair",
+            "href": "/services/stucco/stucco-repair"
           }
         ]
       },
@@ -1213,8 +1213,8 @@
           {
             "label": "NYC EIFS Cladding Solutions",
             "text": "NYC EIFS Cladding Solutions",
-            "url": "/services/masonry-work/stucco-repair",
-            "href": "/services/masonry-work/stucco-repair"
+            "url": "/services/stucco/stucco-repair",
+            "href": "/services/stucco/stucco-repair"
           }
         ]
       },
@@ -1357,8 +1357,8 @@
           {
             "label": "Waterproofing Services NYC",
             "text": "Waterproofing Services NYC",
-            "url": "/services/waterproofing-services",
-            "href": "/services/waterproofing-services"
+            "url": "/services/waterproofing",
+            "href": "/services/waterproofing"
           }
         ]
       }
