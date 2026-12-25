@@ -21,13 +21,15 @@ const base = {
 // Week 14
 export const nycSidewalkViolationGuidePost: BlogPost = {
   ...base,
+  editDate: "2026-12-26",
+  formattedEditDate: "December 26, 2026",
   slug: "nyc-sidewalk-violation-guide",
   title: "NYC Sidewalk Violation: Who Pays and What to Do",
   seoTitle: "NYC Sidewalk Violation: Who Pays and What to Do",
-  metaDescription: "Got a DOT sidewalk violation? Who is responsible, how long you have, whether there is a fine, and how to get it dismissed.",
+  metaDescription: "Got an NYC sidewalk violation from DOT? Who is responsible, how long you have, whether there is a fine, and how to get it dismissed.",
   readTime: "8 min read",
-  primaryKeyword: "who is responsible for sidewalk repair in nyc",
-  supportingKeywords: ["nyc sidewalk violation", "dot sidewalk violation", "sidewalk violation fine nyc", "how to dismiss sidewalk violation", "sidewalk repair permit nyc"],
+  primaryKeyword: "nyc sidewalk violation",
+  supportingKeywords: ["who is responsible for sidewalk repair in nyc", "dot sidewalk violation", "sidewalk violation fine nyc", "how to dismiss sidewalk violation", "sidewalk repair permit nyc"],
   featuredImage: "/assets/stock/blog-nyc-sidewalk-violation-guide.jpg",
   imageAlt: "Replaced concrete sidewalk flags in front of an NYC home after a DOT violation",
   excerpt: "In New York City the property owner pays to repair the sidewalk next to their property. A DOT violation carries no fine, but after 75 days the City can do the work and bill you. Here is how to clear it.",
@@ -55,7 +57,7 @@ export const nycSidewalkViolationGuidePost: BlogPost = {
     { id: "why-sidewalks-fail", title: "7. Why NYC Sidewalks Crack and Lift" },
     { id: "trip-liability", title: "8. Who Is Liable if Someone Trips?" },
     { id: "city-vs-private", title: "9. Wait for the City or Hire a Contractor?" },
-    { id: "how-to-dismiss", title: "10. How to Dismiss a Sidewalk Violation" },
+    { id: "how-to-dismiss", title: "10. Sidewalk Violation Dismissal: How the Inspection Works" },
     { id: "hiring-checklist", title: "11. Checklist Before You Hire a Sidewalk Contractor" },
     { id: "faqs", title: "12. Frequently Asked Questions" },
   ],
@@ -98,13 +100,13 @@ export const nycSidewalkViolationGuidePost: BlogPost = {
       ["Paperwork", "Handled by the City", "Contractor takes the permit and requests re-inspection"],
       ["Risk", "Unpaid bill becomes a lien", "You choose the contractor, so check the license"],
     ] } },
-    { id: "how-to-dismiss", title: "How to Dismiss a Sidewalk Violation", paragraphs: [
+    { id: "how-to-dismiss", title: "Sidewalk Violation Dismissal: How the Inspection Works", paragraphs: [
       "1. Get a written estimate from a licensed contractor.",
       "2. The contractor files for the DOT sidewalk permit; the fee is $70 for each 300 linear feet.",
       "3. Every cited flag is broken out and repoured to DOT's specifications.",
       "4. After the concrete cures, request DOT's re-inspection through 311.",
       "5. When DOT signs off on the work, the violation is dismissed.",
-      `If a City tree did the damage, or the notice names the wrong property, take it up with 311 or DOT before spending anything. When the cited flags really are yours, our ${a(SIDEWALK, "sidewalk violation removal")} page explains how we handle them.`,
+      `If a City tree did the damage, or the notice names the wrong property, take it up with 311 or DOT before spending anything. When the cited flags really are yours, our ${a(SIDEWALK, "sidewalk violation removal NYC")} page explains how we handle them.`,
     ] },
     { id: "hiring-checklist", title: "Checklist Before You Hire a Sidewalk Contractor in NYC", paragraphs: [
       `Most sidewalk violation problems that drag on come from the repair, not the notice. Before you sign, go through this list with the contractor. Our ${a("/blog/how-to-check-a-contractor-license-nyc", "contractor license guide")} covers the license checks in more detail.`,

@@ -2,18 +2,18 @@ import { BlogPost } from "../blogsData";
 
 export const caulkingContractorsNycPost: BlogPost = {
   slug: "caulking-contractors-nyc-guide",
-  title: "Caulking and Sealants in NYC: Windows, Facades and Joints",
-  seoTitle: "Caulking Contractors NYC: Window & Facade Sealing Guide",
+  title: "Caulking Guide for NYC Buildings: Windows, Facades and Joints",
+  seoTitle: "Caulking Guide NYC: When to Recaulk Windows & Facades",
   metaDescription:
-    "Caulking contractors in NYC: when to recaulk windows and facades, sealant types, lifespan, costs and how to hire.",
+    "A caulking guide for NYC buildings: when to recaulk windows and facades, sealant types, lifespan, costs and how to hire.",
   publishDate: "2026-10-25",
-  editDate: "2026-10-25",
+  editDate: "2026-12-26",
   formattedDate: "October 25, 2026",
-  formattedEditDate: "October 25, 2026",
+  formattedEditDate: "December 26, 2026",
   readTime: "11 min read",
   category: "Facade Weatherproofing & Caulking",
   categorySlug: "facade-restoration",
-  primaryKeyword: "caulking contractors new york ny",
+  primaryKeyword: "caulking guide",
   supportingKeywords: [
     "caulking company bronx ny",
     "window caulking replacement contractors",
@@ -27,7 +27,7 @@ export const caulkingContractorsNycPost: BlogPost = {
   featuredImage: "/assets/stock/blog-caulking-contractors-nyc-guide.jpg",
   imageAlt: "Commercial high-rise window and facade caulking replacement in New York City",
   excerpt:
-    "Partnering with experienced caulking contractors new york ny protects commercial and residential buildings from water infiltration, drafts, and energy loss by replacing failed window perimeter seals, masonry expansion joints, and precast panel sealants with high-performance elastomeric silicones.",
+    "Keeping caulking in good repair protects commercial and residential buildings from water infiltration, drafts, and energy loss by replacing failed window perimeter seals, masonry expansion joints, and precast panel sealants with high-performance elastomeric silicones.",
   author: {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
@@ -95,7 +95,7 @@ export const caulkingContractorsNycPost: BlogPost = {
       title: "Where Buildings Need Sealant: Windows, Doors, Masonry, and Expansion Joints",
       paragraphs: [
         "In modern building envelopes, every transition between dissimilar building materials creates an inevitable joint. Because aluminum window frames, structural steel, brick masonry, and precast concrete expand and contract at radically different rates when exposed to temperature swings, these gaps must be sealed with flexible elastomeric sealants.",
-        "Experienced <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">caulking contractors in New York NY</a> seal critical architectural junctions: perimeter window and exterior door frames, vertical masonry expansion control joints, metal coping cap flashings, precast panel seams, and concrete sidewalk slab control joints."
+        "Masons who handle <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">facade restoration</a>, and our <a href=\"/services/masonry-work/window-caulking\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">caulking contractor NYC</a> crews, seal critical architectural junctions: perimeter window and exterior door frames, vertical masonry expansion control joints, metal coping cap flashings, precast panel seams, and concrete sidewalk slab control joints."
       ]
     },
     {

@@ -2,18 +2,18 @@ import { BlogPost } from "../blogsData";
 
 export const roofReplacementBronxPost: BlogPost = {
   slug: "roof-replacement-bronx-cost-guide",
-  title: "Roof Replacement in the Bronx: Shingles, Costs and What to Expect",
-  seoTitle: "Roof Replacement Bronx NY: Cost, Shingles & Timeline",
+  title: "Roof Replacement Cost in the Bronx: Shingles, Timelines and What to Expect",
+  seoTitle: "Roof Replacement Cost in the Bronx: Shingles & Timeline",
   metaDescription:
-    "Roof replacement in the Bronx: shingle options, typical costs, permits, timelines and how to compare roofers. Free estimate.",
+    "Roof replacement cost in the Bronx: shingle options, what moves the price, permits, timelines and how to compare roofers.",
   publishDate: "2026-10-25",
-  editDate: "2026-12-23",
+  editDate: "2026-12-26",
   formattedDate: "October 25, 2026",
-  formattedEditDate: "December 23, 2026",
+  formattedEditDate: "December 26, 2026",
   readTime: "12 min read",
   category: "Residential Roofing",
   categorySlug: "roofing-services",
-  primaryKeyword: "roof replacement bronx",
+  primaryKeyword: "roof replacement cost",
   supportingKeywords: [
     "residential roof installation bronx",
     "residential roof repair bronx",
@@ -28,7 +28,7 @@ export const roofReplacementBronxPost: BlogPost = {
   featuredImage: "/assets/shingleroofingmega.jpg",
   imageAlt: "Residential architectural asphalt shingle roof replacement in the Bronx NY",
   excerpt:
-    "Planning a roof replacement bronx project requires understanding when shingles have reached the end of their lifespan, navigating NYC building code two-layer limits, selecting wind-resistant architectural shingles, and securing competitive contractor estimates.",
+    "Planning the cost of a Bronx roof replacement requires understanding when shingles have reached the end of their lifespan, navigating NYC building code two-layer limits, selecting wind-resistant architectural shingles, and securing competitive contractor estimates.",
   author: {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
@@ -95,7 +95,7 @@ export const roofReplacementBronxPost: BlogPost = {
       id: "repair-or-replace",
       title: "Repair or Replace: Signs Your Bronx Roof Is at the End of Its Life",
       paragraphs: [
-        "Deciding if your home needs localized <a href=\"/services/roofing-services/roof-leakage-repair\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">bronx roof repair</a> or a complete <a href=\"/services/roofing-services\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">roof replacement in the Bronx</a> depends on the age of your roof and the extent of material degradation.",
+        "Deciding if your home needs localized <a href=\"/services/roofing-services/roof-leakage-repair\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">roof repair NYC</a> work or a complete tear-off from one of our <a href=\"/services/roofing-services\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">roofing services</a> crews depends on the age of your roof and the extent of material degradation.",
         "In residential neighborhoods like Throggs Neck, Pelham Bay, Riverdale, and Woodlawn, homes endure heavy winter snow, coastal gale winds from the Long Island Sound, and intense summer UV radiation. If your asphalt shingles are curling at the edges, cupping in the center, or missing significant mineral granule coating (accumulating in gutters like black sand), the shingles have lost their waterproofing oils.",
         "When leaks occur in multiple rooms or when more than 30% of the roof surface exhibits missing or cracked tabs, continuing to pay for patch repairs is financially counterproductive compared to a full roof replacement. If those leaks have already damaged ceilings or walls, read our <a href=\"/blog/water-damage-restoration-bronx\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">water damage restoration guide</a> before the inside repairs start."
       ],
@@ -141,7 +141,7 @@ export const roofReplacementBronxPost: BlogPost = {
       title: "Permits and Existing-Layer Rules under NYC Code",
       paragraphs: [
         "Under the reroofing rules in the New York City Building Code, a new roof covering generally cannot be installed over an existing roof that already has two or more layers. If your Bronx home already has two layers of shingles, plan on a full tear-off.",
-        "A full tear-off down to the rafters or plywood deck is required to prevent excessive structural dead load on historic roof framing. For major structural timber replacements or full tear-offs involving plywood replacement, your licensed <a href=\"/services/roofing-services\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">roof contractor in the Bronx</a> must pull a DOB work permit to ensure municipal compliance and protect insurance coverage."
+        "A full tear-off down to the rafters or plywood deck is required to prevent excessive structural dead load on historic roof framing. For major structural timber replacements or full tear-offs involving plywood replacement, your licensed <a href=\"/services/roofing-services\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">roof contractor in the Bronx</a> must pull a DOB work permit to ensure municipal compliance and protect insurance coverage. Our <a href=\"/services/roofing-services/roof-replacement\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">roof replacement NYC</a> page explains how we scope a tear-off."
       ]
     },
     {

@@ -2,23 +2,24 @@ import { BlogPost } from "../blogsData";
 
 export const concreteContractorBronxPost: BlogPost = {
   slug: "concrete-contractor-bronx-guide",
-  title: "Concrete Contractor in the Bronx: Resurfacing, New Slabs and Repairs",
-  seoTitle: "Concrete Contractor Bronx NY: Resurfacing, Slabs & Costs",
+  title: "Bronx Concrete Costs: Resurfacing vs Replacing Slabs, Steps and Driveways",
+  seoTitle: "Bronx Concrete Costs: Resurfacing vs Replacing Slabs",
   metaDescription:
-    "Hiring a concrete contractor in the Bronx? Compare resurfacing vs replacement, slab options, typical costs and how to vet bids.",
+    "Bronx concrete costs explained: resurfacing vs replacing slabs, steps and driveways, what moves the price, DOT rules near the sidewalk and how to vet bids.",
   publishDate: "2026-10-25",
-  editDate: "2026-12-23",
+  editDate: "2026-12-26",
   formattedDate: "October 25, 2026",
-  formattedEditDate: "December 23, 2026",
+  formattedEditDate: "December 26, 2026",
   readTime: "11 min read",
   category: "Concrete & Flatwork",
   categorySlug: "concrete-services",
-  primaryKeyword: "concrete contractor bronx ny",
+  primaryKeyword: "bronx concrete costs",
   supportingKeywords: [
     "commercial concrete resurfacing bronx",
     "concrete resurfacing contractors bronx",
     "commercial concrete services bronx",
-    "concrete contractor nyc",
+    "concrete resurfacing cost bronx",
+    "concrete slab replacement cost",
     "bronx cement contractor",
     "commercial concrete leveling",
     "residential concrete contractor"
@@ -26,7 +27,7 @@ export const concreteContractorBronxPost: BlogPost = {
   featuredImage: "/assets/concretemega.jpg",
   imageAlt: "Commercial and residential concrete slab pouring and finishing in the Bronx NY",
   excerpt:
-    "Hiring a licensed concrete contractor bronx ny ensures that residential driveways, commercial loading docks, patios, and entryway steps meet NYC compressive strength standards, handle severe freeze-thaw cycles, and comply with municipal permits.",
+    "Bronx concrete costs depend on whether a slab can be resurfaced or has to be replaced, how the site is reached, and whether the work touches the public sidewalk. Here is how driveways, loading areas, patios and steps are priced, and how to compare bids.",
   author: {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
@@ -93,7 +94,7 @@ export const concreteContractorBronxPost: BlogPost = {
       id: "concrete-work-requested",
       title: "Concrete Work Property Owners Ask For: Slabs, Steps, Patios, and Floors",
       paragraphs: [
-        "In the Bronx and across New York City, property owners frequently require skilled masonry and flatwork services. Engaging a professional <a href=\"/services/concrete-services\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">concrete contractor in Bronx NY</a> ensures structural durability across a variety of demanding applications.",
+        "In the Bronx and across New York City, property owners frequently require skilled masonry and flatwork services. Our <a href=\"/services/concrete-services\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">concrete contractor NYC</a> page lists the slab, step, patio and floor work we take on; this guide covers how to choose between resurfacing and replacement and what drives the cost.",
         "Homeowners commonly request reinforced concrete driveways that resist heavy SUV wheel loads, private backyard concrete patios, basement sub-floor leveling slabs, and multi-tier front entrance steps. Commercial clients require heavy-duty reinforced warehouse loading docks, dumpster pads, and parking lot resurfacing engineered to support tractor-trailers."
       ]
     },
@@ -119,7 +120,7 @@ export const concreteContractorBronxPost: BlogPost = {
       title: "Commercial Concrete: Leveling, Resurfacing, and Loading Areas",
       paragraphs: [
         "Commercial facilities in Bronx industrial hubs like Hunts Point, Mott Haven, and Pelham Bay require specialized concrete mixes. Heavy-traffic loading bays and forklift ramps demand high-early-strength 5000 PSI concrete reinforced with synthetic micro-fibers and welded wire mesh.",
-        "Experienced <a href=\"/services/masonry-work/reconstruction-rebuilds\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">commercial concrete contractors in the Bronx</a> coordinate night pours and weekend installations to ensure that ongoing commercial logistics and warehouse operations experience zero business interruption."
+        "Crews doing commercial <a href=\"/services/masonry-work/reconstruction-rebuilds\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">reconstruction and rebuilds</a> coordinate night pours and weekend installations to ensure that ongoing commercial logistics and warehouse operations experience zero business interruption."
       ],
       image: {
         src: "/assets/megaconcretework1.jpg",

@@ -1,13 +1,13 @@
 {
   "path": "/services/chimney",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "parent": {
     "name": "Services",
     "href": "/services"
   },
   "seoTitle": "Chimney Repair and Relining NYC | Masonry Chimneys",
   "metaDescription": "Chimney repair, rebuilding, caps and relining in NYC for houses and apartment buildings: crowns, flashing, liners and masonry. Written estimate.",
-  "h1": "Chimney Services in NYC",
+  "h1": "Chimney Repair and Relining in NYC",
   "primaryKeyword": "chimney repair nyc",
   "intro": "Chimneys are exposed on every side and fail at the crown, mortar joints and flashing. We repair, rebuild, cap and reline chimneys.",
   "blocks": [
@@ -15,7 +15,7 @@
       "h2": "Services",
       "links": [
         {
-          "text": "Chimney repair and rebuilds",
+          "text": "Chimney rebuilds and caps",
           "href": "/services/masonry-work/chimney-caps-rebuilds"
         },
         {
@@ -136,9 +136,15 @@
       ]
     },
     {
-      "h2": "Chimney flashing and the roof joint",
+      "h2": "Chimney flashing repair and leaking chimneys",
       "paragraphs": [
         "Where the chimney meets the roof, flashing has to move with both. On flat roofs we run the membrane up the stack and cover it with counterflashing set into a mortar joint cut into the brick. On pitched roofs, step flashing goes in with each course and a cricket behind wide stacks splits the water. Sealant smeared over the joint looks like a repair but breaks down within a season or two."
+      ],
+      "links": [
+        {
+          "text": "Roof flashing repair",
+          "href": "/services/roofing-services/roof-flashing-repair"
+        }
       ]
     }
   ],

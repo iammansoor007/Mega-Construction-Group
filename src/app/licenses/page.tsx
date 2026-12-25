@@ -7,17 +7,17 @@ import { business } from "@/config/business";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Licenses and Insurance | Mega Contracting NY Group",
+    absolute: "NYC Licensed & Insured Contractor | Licenses",
   },
   description:
-    "Verify our full New York City contractor licensing credentials, DOB license #NYC-2005-8942, DOT permit qualifications, and commercial liability insurance.",
+    "NYC licensed contractor credentials: DOB general contractor license #NYC-2005-8942, DOT sidewalk permits, liability and workers' comp insurance.",
   alternates: {
     canonical: "https://www.megacontractingnyc.com/licenses",
   },
   openGraph: {
-    title: "Licenses, Certifications & Insurance Credentials | Mega Contracting NY",
+    title: "NYC Licensed & Insured Contractor | Licenses",
     description:
-      "Verify our full New York City contractor licensing credentials, DOB license #NYC-2005-8942, DOT permit qualifications, and commercial liability insurance.",
+      "NYC licensed contractor credentials: DOB general contractor license #NYC-2005-8942, DOT sidewalk permits, liability and workers' comp insurance.",
     url: "https://www.megacontractingnyc.com/licenses",
     siteName: "Mega Contracting NY Group",
     locale: "en_US",
@@ -105,7 +105,7 @@ export default function LicensesPage() {
             </span>
           </div>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold uppercase tracking-tight font-heading mb-6">
-            Our Licenses, <span className="text-red-600">Certifications &amp; Credentials</span>
+            NYC Licensed Contractor: <span className="text-red-600">Licenses, Insurance &amp; Credentials</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-300 max-w-3xl leading-relaxed">
             Mega Contracting NY Group operates with strict adherence to New York City building codes, 
@@ -121,7 +121,7 @@ export default function LicensesPage() {
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-xs uppercase font-bold tracking-[0.25em] text-red-600">Fully Insured &amp; Bonded</span>
             <h2 className="text-3xl sm:text-4xl font-bold uppercase tracking-tight text-gray-950 mt-2 font-heading">
-              Our Active Regulatory Credentials
+              Licensed Contractor Credentials We Hold in NYC
             </h2>
             <p className="text-gray-600 mt-4 leading-relaxed">
               We provide formal Certificates of Insurance (COI) naming building owners, landlords, architects, 
@@ -181,6 +181,28 @@ export default function LicensesPage() {
               </Link>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* How to verify a license */}
+      <section className="py-16 md:py-20 bg-white">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl sm:text-4xl font-bold uppercase tracking-tight text-gray-950 font-heading mb-6">
+            How to Check a Licensed Contractor in NYC
+          </h2>
+          <p className="text-gray-600 leading-relaxed mb-4">
+            Before signing with any NYC contractor, look the license up yourself instead of trusting a number printed on a
+            website, ours included. The Department of Buildings keeps public license records that can be searched by name or license number,
+            and they show whether a license is currently active. Home improvement work on a residential property is also regulated by the
+            Department of Consumer and Worker Protection, which issues home improvement contractor licenses and has its own public lookup.
+          </p>
+          <p className="text-gray-600 leading-relaxed mb-6">
+            Ask for a current insurance certificate that lists you or your building as certificate holder, and check that the policy dates cover the whole job.
+            For sidewalk or street work, ask for the DOT permit number and confirm the company on the permit is the one you hired.
+          </p>
+          <Link href="/blog/how-to-check-a-contractor-license-nyc" className="inline-flex items-center gap-2 text-red-600 font-semibold hover:underline">
+            Step-by-step license lookup guide <ArrowRight className="w-4 h-4" />
+          </Link>
         </div>
       </section>
 

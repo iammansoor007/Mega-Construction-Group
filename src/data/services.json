@@ -39,7 +39,7 @@
         "title": "Shingle Roofing",
         "image": "/assets/updatedservicesassets/megashingleroofingreal1.jpeg",
         "description": "Quality asphalt and architectural shingle solutions for residential homes and townhouses.",
-        "longDescription": "Our shingle roofing systems provide exceptional durability, aesthetic variety, and long-term protection for your home. Sourced from quality manufacturers, our shingle solutions protect your residence. If you are dealing with structural leaks, our <a href=\"/services/roofing-services/roof-leakage-repair\" class=\"text-red-600 hover:underline font-semibold\">roof leak repair NYC</a> division offers prompt diagnostic assessments and repairs. For all flat surfaces, learn more about our <a href=\"/services/roofing-services/flat-roofing\" class=\"text-red-600 hover:underline font-semibold\">flat roofing NYC</a> systems.",
+        "longDescription": "Our shingle roofing systems provide exceptional durability, aesthetic variety, and long-term protection for your home. Sourced from quality manufacturers, our shingle solutions protect your residence. If you are dealing with structural leaks, our <a href=\"/services/roofing-services/roof-leakage-repair\" class=\"text-red-600 hover:underline font-semibold\">roof repair NYC</a> division offers prompt diagnostic assessments and repairs. For all flat surfaces, learn more about our <a href=\"/services/roofing-services/flat-roofing\" class=\"text-red-600 hover:underline font-semibold\">flat roofing NYC</a> systems.",
         "features": [
           "Impact Resistance Rating Class 4",
           "Algae Protection Technology",
@@ -160,6 +160,12 @@
         ],
         "sections": [
           {
+            "h2": "Shingle roof repair: missing, lifted and cracked shingles",
+            "paragraphs": [
+              "Wind does more harm to shingle roofs in NYC than anything else. Shingles along the rakes, ridge and eaves take the strongest gusts, and once the seal strip under a tab lets go, the shingle lifts, creases and eventually tears away. We replace missing and creased shingles with matching ones, reseal lifted tabs, and check the nailing underneath, since nails driven too high or at an angle are often why a shingle came loose in the first place. Cracked or curled shingles from age and sun are replaced where the damage is local; when it is spread across a whole slope, a repair only holds for a year or two. We also check step flashing at walls and chimneys, the valleys and the pipe boots, because leaks blamed on shingles often start at those details instead."
+            ]
+          },
+          {
             "h2": "Is my roof steep enough for asphalt shingles?",
             "paragraphs": [
               "Shingles shed water; they are not a waterproof sheet. They rely on gravity and overlap, so they only work on roofs with enough pitch. Most shingle manufacturers and the residential building code set a minimum slope of 2 in 12, and roofs between 2 in 12 and 4 in 12 need a doubled underlayment or a full self-adhered membrane underneath. Below that, a shingle roof will leak in wind-driven rain no matter how well it is nailed, and a low-slope membrane is the right choice. On many NYC homes, a pitched main roof sits next to a nearly flat porch, dormer or rear extension roof; those low sections should get a membrane, tied in to the shingles with proper flashing."
@@ -203,7 +209,7 @@
         "title": "Flat Roofing",
         "image": "/assets/updatedservicesassets/megaflatroofreal1.jpeg",
         "description": "Flat roof installation, repair and replacement in NYC: TPO, EPDM and modified bitumen.",
-        "longDescription": "<p>Most of New York City is covered by flat roofs: rowhouses, walk-ups, mixed-use buildings, garages and stores. A flat roof is really a low-slope roof, and it lives or dies on two things: how well water drains off it and how well the edges and openings are flashed. We install, repair and replace flat roofs across the five boroughs, and we look at both before recommending anything.</p><p>We work with single-ply membranes (<a href=\"/services/roofing-services/tpo-roofing\" class=\"text-red-600 hover:underline font-semibold\">TPO</a> and EPDM), modified bitumen and roof coatings, and we pair roofing with <a href=\"/services/masonry-work/waterproofing\" class=\"text-red-600 hover:underline font-semibold\">waterproofing</a> and parapet repairs when the leak is coming through the walls rather than the roof.</p>",
+        "longDescription": "<p>Most of New York City is covered by flat roofs: rowhouses, walk-ups, mixed-use buildings, garages and stores. A flat roof is really a low-slope roof, and it lives or dies on two things: how well water drains off it and how well the edges and openings are flashed. We install, repair and replace flat roofs across the five boroughs, and we look at both before recommending anything.</p><p>We work with single-ply membranes (<a href=\"/services/roofing-services/tpo-roofing\" class=\"text-red-600 hover:underline font-semibold\">TPO</a> and EPDM), modified bitumen and roof coatings, and we pair roofing with <a href=\"/services/masonry-work/waterproofing\" class=\"text-red-600 hover:underline font-semibold\">masonry waterproofing</a> and parapet repairs when the leak is coming through the walls rather than the roof.</p>",
         "features": [
           "Heat-Welded Seams",
           "UV Reflective Coating",
@@ -617,7 +623,7 @@
         "title": "Roof Leakage Repair",
         "image": "/assets/roofleakagemega.jpg",
         "description": "Precision leak diagnostics and permanent repair solutions for all roof types.",
-        "longDescription": "We use advanced thermal imaging technology and physical inspections to locate and seal roof leaks before they cause structural damage. Our permanent <a href=\"/services/roofing-services/roof-leakage-repair\" class=\"text-red-600 hover:underline font-semibold\">roof leak repair NYC</a> service addresses deteriorated flashings, membrane shrinkage, and ponding water issues. Prevent major damage by scheduling a detailed <a href=\"/services/emergency-service/safety-assessment\" class=\"text-red-600 hover:underline font-semibold\">building safety assessment nyc</a> with our specialists today.",
+        "longDescription": "We use advanced thermal imaging technology and physical inspections to locate and seal roof leaks before they cause structural damage. Our permanent <a href=\"/services/roofing-services/roof-leakage-repair\" class=\"text-red-600 hover:underline font-semibold\">roof repair NYC</a> service addresses deteriorated flashings, membrane shrinkage, and ponding water issues. Prevent major damage by scheduling a detailed <a href=\"/services/emergency-service/safety-assessment\" class=\"text-red-600 hover:underline font-semibold\">building safety assessment nyc</a> with our specialists today.",
         "features": [
           "FLIR Thermal Imaging",
           "Flash Point Repairs",
@@ -712,6 +718,30 @@
           }
         ],
         "sections": [
+          {
+            "h2": "Roof repair in NYC: what we fix",
+            "paragraphs": [
+              "Roof repair in NYC usually means one of a handful of jobs, and we take on each of them: seams that have opened on single-ply and mod-bit membranes; blisters and splits in older built-up roofs; base and counter flashing pulled away from parapets, bulkheads and chimneys; clogged or cracked drains, scuppers and leaders; and missing, cracked or lifted shingles on pitched houses. We also repair the masonry that so often sits behind a roof leak, such as open joints between coping stones and cracked brick along the parapet. Each repair starts by finding where water actually gets in, which can be several feet from the stain on the ceiling. When a roof is close to worn out, we tell you, and quote a replacement alongside the repair, so you can weigh the two side by side."
+            ],
+            "links": [
+              {
+                "text": "Flat roof repair",
+                "href": "/services/roofing-services/flat-roofing"
+              },
+              {
+                "text": "Shingle roof repair",
+                "href": "/services/roofing-services/shingle-roofing"
+              },
+              {
+                "text": "Parapet wall repair",
+                "href": "/services/masonry-work/parapet-wall"
+              },
+              {
+                "text": "Roof replacement",
+                "href": "/services/roofing-services/roof-replacement"
+              }
+            ]
+          },
           {
             "h2": "Where roof leaks in NYC actually start (it is often not where the stain is)",
             "paragraphs": [
@@ -933,6 +963,22 @@
             ]
           },
           {
+            "h2": "Flat roof replacement in NYC: tear-off, insulation and new membrane",
+            "paragraphs": [
+              "On most city rowhouses and walk-ups, flat roof replacement means stripping everything down to the deck. Code allows only a limited number of roof layers, and plenty of older roofs have already reached it, with wet insulation trapped between the layers. Once the deck is open, rotted planks or sheathing are replaced and the drains and scuppers are checked. New insulation goes down next, tapered to push water toward the drain, and on a reroof the city's energy code generally requires insulation to meet current levels. The new membrane then runs up the parapets and is flashed at every curb, pipe and bulkhead. We strip and close the roof in stages, and each day's opening is covered and watertight before the crew leaves."
+            ],
+            "links": [
+              {
+                "text": "Flat roof installation",
+                "href": "/services/roofing-services/flat-roofing"
+              },
+              {
+                "text": "TPO roofing",
+                "href": "/services/roofing-services/tpo-roofing"
+              }
+            ]
+          },
+          {
             "h2": "NYC code items that come up when a roof is replaced",
             "paragraphs": [
               "These are the rules that most often change the scope or the price of a roof replacement in New York City. They are summarized here in plain language; the exact requirement for your building depends on its size, use and the scope of work."
@@ -988,6 +1034,22 @@
               {
                 "text": "Shingle roofing",
                 "href": "/services/roofing-services/shingle-roofing"
+              }
+            ]
+          },
+          {
+            "h2": "Brownstone and rowhouse roof replacement",
+            "paragraphs": [
+              "Brownstone and rowhouse roofs share walls with the neighbors on both sides, which changes how a replacement is built. The new membrane has to meet the neighbors' roofs at the party walls without leaving a gap where two systems join, so we flash up and over the party wall coping in a way that does not rely on the roof next door staying intact. Access is usually through a bulkhead or a scuttle hatch, which means materials are hoisted up from the sidewalk or the back yard, and the bulkhead often needs its own new flashing, threshold or wall repairs. Skylights, chimney stacks and rear extensions are flashed under that same contract, so the whole roof is replaced as one system instead of in pieces that age differently."
+            ],
+            "links": [
+              {
+                "text": "Brownstone renovation",
+                "href": "/services/home-renovation/brownstone-renovation"
+              },
+              {
+                "text": "Roofing in Brooklyn",
+                "href": "/services/roofing-services/roofing-brooklyn"
               }
             ]
           },
@@ -1736,7 +1798,7 @@
         "title": "Parapet Wall",
         "image": "/assets/updatedservicesassets/megaparapetwallreal1.jpeg",
         "description": "Structural parapet wall repair, brick rebuilding, coping stone replacement, and perimeter counterflashing integration across NYC properties.",
-        "longDescription": "Parapet walls protect building roof perimeters from severe wind uplift and prevent rainwater from entering vulnerable roof-to-wall junctions. Building owners, property managers and co-op boards bring us in for parapet repair bronx ny work when brick has shifted, coping stones have cracked or water is getting in at the roof edge. We are a family-owned masonry and roofing contractor, and parapets are rebuilt by our own crews. From multi-family brick apartment buildings throughout Pelham Parkway and Mott Haven in the Bronx to historic residential brownstones in Brooklyn and commercial properties in Manhattan, exterior parapet walls suffer severe weathering from exposure to rain, snow, and freeze-thaw cycles on both sides of the wall. Our masonry crews rebuild shifting brick courses, install new natural stone or precast coping covers, replace corroded steel wall ties, and integrate durable counterflashing tied into the roof membrane. Rebuilding damaged parapets stops water intrusion before moisture rots roof decking or destabilizes exterior masonry facades below. If a parapet is leaning, leaking or shedding pieces of coping, book an on-site assessment and we will tell you whether it needs repair or a rebuild.",
+        "longDescription": "Parapet walls protect building roof perimeters from severe wind uplift and prevent rainwater from entering vulnerable roof-to-wall junctions. Building owners, property managers and co-op boards bring us in for parapet wall repair in NYC when brick has shifted, coping stones have cracked or water is getting in at the roof edge. We are a family-owned masonry and roofing contractor, and parapets are rebuilt by our own crews. From multi-family brick apartment buildings throughout Pelham Parkway and Mott Haven in the Bronx to historic residential brownstones in Brooklyn and commercial properties in Manhattan, exterior parapet walls suffer severe weathering from exposure to rain, snow, and freeze-thaw cycles on both sides of the wall. Our masonry crews rebuild shifting brick courses, install new natural stone or precast coping covers, replace corroded steel wall ties, and integrate durable counterflashing tied into the roof membrane. Rebuilding damaged parapets stops water intrusion before moisture rots roof decking or destabilizes exterior masonry facades below. If a parapet is leaning, leaking or shedding pieces of coping, book an on-site assessment and we will tell you whether it needs repair or a rebuild.",
         "features": [
           "Structural Parapet Brick Rebuilding and Realignment",
           "Precast Concrete and Bluestone Coping Stone Setting",
@@ -1845,6 +1907,26 @@
           "/assets/updatedservicesassets/WhatsApp Image 2026-05-10 at 5.29.04 PM (2).jpeg",
           "/assets/updatedservicesassets/WhatsApp Image 2026-05-10 at 5.29.04 PM (3).jpeg",
           "/assets/updatedservicesassets/WhatsApp Image 2026-05-10 at 5.29.05 PM.jpeg"
+        ],
+        "sections": [
+          {
+            "h2": "Parapet wall rebuild: when the wall has to come down",
+            "paragraphs": [
+              "A parapet that leans, bows toward the street, or has cracked clean through at the roof line cannot be saved with pointing. Neither can a wall whose inner face has turned to loose, sandy brick after years of water entering at the coping and the roof flashing. A parapet wall rebuild takes the wall apart one course at a time until it reaches sound masonry, often to the roof deck, and lays it back up in salvaged or new brick with through-wall flashing, adding ties to the structure where the engineer specifies. Because parapets sit on the lot line and above the sidewalk, the job is normally filed with DOB and protected overhead. A rebuild is also the right moment to fix the roof edge properly, with fresh base flashing and counterflashing lapped into the new roofing."
+            ],
+            "links": [
+              {
+                "text": "Parapet repair or rebuild guide",
+                "href": "/blog/parapet-repair-vs-rebuild"
+              }
+            ]
+          },
+          {
+            "h2": "Coping stone replacement and metal coping",
+            "paragraphs": [
+              "The coping is the cap on top of the parapet, and when it fails, water soaks down through the middle of the wall. Stone and precast coping fails at the joints first: the mortar or sealant between pieces opens, the stones rock when pushed, and the drip edge underneath clogs or breaks off. We lift loose coping stones, install flashing or a membrane beneath them, and reset them on fresh mortar with sealed joints and stainless anchors where needed. Cracked or undersized stones are replaced with new stone or precast pieces cut to match the run. On some buildings a formed metal coping over the parapet is the more practical choice, especially where the original capstone is long gone; it needs proper cleats and lapped joints to stay put in high wind. On landmarked buildings, coping changes go through LPC review first."
+            ]
+          }
         ]
       },
       {
@@ -1852,7 +1934,7 @@
         "title": "Facade Restoration",
         "image": "/assets/updatedservicesassets/megafacaderestoreation1.jpeg",
         "description": "Full exterior facade restoration, building envelope masonry repairs, brick repointing, lintel replacement, and structural safety maintenance across NYC properties.",
-        "longDescription": "Exterior building envelopes endure relentless exposure to driving wind-driven rains, ocean salt air, seasonal snowstorms, and wide temperature swings. Our facade restoration nyc work is done for building owners, co-op boards and facility managers who need a wall kept sound and watertight between inspections. The company is family-owned, and its masonry crews work on facades in every borough. We restore multi-family brick apartment complexes along the Grand Concourse and Fordham in the Bronx, historic limestone and brownstone facades across Manhattan, and classic multi-story masonry rowhouses throughout Brooklyn. Our experienced masonry teams repair failing mortar joints, replace fractured bricks, remediate corroded structural steel lintels above window openings, and secure loose ornamental cornices. We carefully match replacement brick colors, aggregate grain sizes, and lime mortar compositions to preserve the architectural appearance of historic properties while stopping water infiltration into interior living spaces. Whether your multi-story building requires exterior repointing, facade crack remediation, or coordinated repairs following condition assessments, our licensed general contractor team coordinates each phase with rigorous safety and careful craftsmanship. Choose facade restoration nyc property managers rely on to preserve architectural beauty and protect valuable real estate assets across the metropolitan area.",
+        "longDescription": "Exterior building envelopes endure relentless exposure to driving wind-driven rains, ocean salt air, seasonal snowstorms, and wide temperature swings. As a building restoration contractor, we do facade restoration in NYC for building owners, co-op boards and facility managers who need a wall kept sound and watertight between inspections. The company is family-owned, and its masonry crews work on facades in every borough. We restore multi-family brick apartment complexes along the Grand Concourse and Fordham in the Bronx, historic limestone and brownstone facades across Manhattan, and classic multi-story masonry rowhouses throughout Brooklyn. Our experienced masonry teams repair failing mortar joints, replace fractured bricks, remediate corroded structural steel lintels above window openings, and secure loose ornamental cornices. We carefully match replacement brick colors, aggregate grain sizes, and lime mortar compositions to preserve the architectural appearance of historic properties while stopping water infiltration into interior living spaces. Whether your multi-story building requires exterior repointing, facade crack remediation, or coordinated repairs following condition assessments, our licensed general contractor team coordinates each phase with rigorous safety and careful craftsmanship. Building exterior restoration done this way protects the whole building envelope, not just the face of the wall.",
         "features": [
           "Full Exterior Masonry Facade Restoration",
           "Precision Diamond-Blade Mortar Grinding and Tuckpointing",
@@ -1960,6 +2042,44 @@
           "/assets/updatedservicesassets/megafacaderestoreation1.jpeg",
           "/assets/updatedservicesassets/megafacaderestoreation2.jpeg",
           "/assets/updatedservicesassets/megafacaderestoreation4.jpeg"
+        ],
+        "sections": [
+          {
+            "h2": "Facade repair: what we fix on brick, stone and terra cotta",
+            "paragraphs": [
+              "Facade repair is the targeted work between full restorations: correcting the specific defects that let water in or put people on the sidewalk at risk. On brick walls that means cutting out and repointing failed joints, replacing brick that has spalled or cracked, and resetting loose units around window heads and along parapets. On brownstone and limestone it means removing delaminating stone, building the profile back with tinted repair mortar, and pinning loose pieces to the backup wall. Terra cotta cornices and window surrounds are checked for cracked glaze and rusted anchors, since water reaching the steel inside them cracks the units from within. Steel lintels that have rusted and lifted the brick above are replaced, or cleaned and coated where they are still sound. Every repair is photographed so the next inspection has a record."
+            ],
+            "links": [
+              {
+                "text": "Terra cotta facade repair",
+                "href": "/services/masonry-work/terracotta-facade-repair"
+              },
+              {
+                "text": "Lintel replacement",
+                "href": "/services/masonry-work/lintel-replacement"
+              },
+              {
+                "text": "Limestone restoration",
+                "href": "/services/masonry-work/limestone-restoration"
+              }
+            ]
+          },
+          {
+            "h2": "Facade restoration driven by FISP (Local Law 11) reports",
+            "paragraphs": [
+              "In NYC, a building above six stories is inspected every five years through the Facade Inspection & Safety Program that DOB runs, known to most owners as Local Law 11. The inspector's report rates each condition as safe, unsafe, or SWARMP (safe for now but needing repair), and that report sets the scope for much of the facade restoration work on Manhattan towers and the larger Bronx and Brooklyn apartment buildings. Unsafe conditions call for immediate sidewalk protection, with repairs filed at DOB; SWARMP items left unrepaired by the following cycle can be reclassified as unsafe. We price and sequence the work from the report, coordinate scaffolding or rope access with the inspector, and hand the owner the documents needed to close out the filing."
+            ],
+            "links": [
+              {
+                "text": "Local Law 11 facade repairs",
+                "href": "/services/violations/local-law-11"
+              },
+              {
+                "text": "Sidewalk sheds and scaffolding",
+                "href": "/services/violations/sidewalk-sheds"
+              }
+            ]
+          }
         ]
       },
       {
@@ -2307,7 +2427,7 @@
         ],
         "sections": [
           {
-            "h2": "Brownstone stoop repair: patching, recladding or a full rebuild?",
+            "h2": "Brownstone stoop restoration: patching, recladding or a full rebuild?",
             "paragraphs": [
               "A typical brownstone stoop in Brooklyn or Harlem is a core of brick or rubble masonry clad with brownstone, with stone treads on top. When the cladding starts to delaminate and fall away, water gets into the core, and every winter it freezes and pushes off more of the face. The right repair depends on how far that has gone.",
               "Small areas of loss can be patched with a tinted brownstone repair mortar built up in layers and carved to profile. When most of the face is loose, stoop repair usually means removing the old cladding and recladding the stoop in new stone, cast stone or a full patch system. If the core itself is soft, has shifted, or the stoop has pulled away from the house, the stoop is taken down and rebuilt. In a historic district, the Landmarks Preservation Commission generally reviews stoop work, and replacing a stoop in a different material may not be allowed."
@@ -2458,6 +2578,10 @@
           {
             "question": "Will new window caulking lower my heating bills?",
             "answer": "It can reduce drafts at the frame perimeter, which helps comfort and may cut heating use somewhat. How much depends on how leaky the old joints were and on the windows themselves. Caulking does not fix single-pane glass, worn sash weatherstripping or air leaking through the frame, so treat it as one part of draft control."
+          },
+          {
+            "question": "Why is water coming through my brick wall near the window?",
+            "answer": "Water showing up beside a window in a brick wall often comes from the masonry around it rather than the window itself: open mortar joints above the head, a rusted steel lintel, a cracked stone sill, or a missing sill flashing. Fresh caulk at the frame will not stop any of those. We check the wall above and below the window, and the sill, before deciding what needs sealing and what needs masonry repair."
           }
         ],
         "sections": [
@@ -2490,10 +2614,16 @@
             ]
           },
           {
-            "h2": "Signs your window caulking has failed, and when caulk is not the fix",
+            "h2": "Window leak repair: signs the caulking has failed, and when caulk is not the fix",
             "paragraphs": [
               "Walk the building and look for sealant that has cracked, hardened, gone chalky, or pulled away from one side of the joint. Inside, stains at the lower corners of the window, peeling paint on the jamb, or a draft along the frame point to the same thing. Caulk that tore down the middle usually means the joint was too thin or too narrow for the movement.",
               "Not every window leak is a caulking leak. Water can come in through a cracked sill, a rusted lintel, open mortar joints above the window, or a missing sill flashing, and fresh sealant will not stop any of those. On co-ops and condos above the first few floors, perimeter caulking is typically done from a suspended scaffold or by rope access, so ask how the contractor plans to reach each elevation and whether the board or managing agent needs to approve access."
+            ],
+            "links": [
+              {
+                "text": "Why is my wall leaking?",
+                "href": "/blog/why-is-my-wall-leaking"
+              }
             ]
           },
           {
@@ -2966,6 +3096,18 @@
             ]
           },
           {
+            "h2": "Chimney repointing and tuckpointing",
+            "paragraphs": [
+              "When the bricks in a chimney are still sound but the joints are sandy, recessed or cracked, repointing is the repair. Old mortar is cut out to an even depth, by hand or with a grinder set so it does not chip the brick edges, and new mortar goes in as thin lifts, then is tooled to the profile of the joints around it. On older NYC chimneys the goal is a mortar weaker than the brick, so we mix a lime-rich mortar rather than a hard portland cement one that would crack the brick faces after a few winters. Tuckpointing adds a narrow ribbon of contrasting mortar for a crisp joint line and is largely a cosmetic choice. A chimney stack takes more weather than the wall below it, so repointing is often paired with a new crown or cap to stop water at the top."
+            ],
+            "links": [
+              {
+                "text": "Brick pointing",
+                "href": "/services/masonry-work/brick-grinding-pointing"
+              }
+            ]
+          },
+          {
             "h2": "What to check on a brownstone or rowhouse chimney before you hire",
             "paragraphs": [
               "Check the roof-to-chimney junction first. Leaks blamed on the chimney often come from failed base flashing or counterflashing, and that is roofing work that should be priced together with the masonry. Ask whether the chimney straddles the party wall, because a shared stack on attached houses in Park Slope, Harlem or Bed-Stuy may need the neighbor's agreement before it is rebuilt. Find out how the crew reaches the roof, whether through a bulkhead, a hatch or by ladder from the street, since that affects scheduling. After a new roof is installed, have the chimney looked at too; new membrane tied into a crumbling stack will not stay watertight for long."
@@ -2975,10 +3117,10 @@
       },
       {
         "id": "waterproofing",
-        "title": "Waterproofing",
+        "title": "Masonry Waterproofing",
         "image": "/assets/megawaterproofing1.jpg",
-        "description": "Industrial-grade below-grade and facade waterproofing systems.",
-        "longDescription": "Industrial-grade waterproofing solutions for basements, foundations, and exterior walls. As an experienced <a href=\"/services/masonry-work/waterproofing\" class=\"text-red-600 hover:underline font-semibold\">waterproofing contractor NYC</a>, our systems include French drains, sump pumps, liquid membranes, and exterior excavation. We stop water infiltration permanently, protecting your structure.",
+        "description": "Waterproofing for brick and stone walls, parapets and rubble foundations.",
+        "longDescription": "Waterproofing for masonry buildings: brick and stone facades, parapets, rubble stone foundation walls, and the vaults under stoops and sidewalks. Our <a href=\"/services/masonry-work/waterproofing\" class=\"text-red-600 hover:underline font-semibold\">masonry waterproofing NYC</a> work stops water where it enters the masonry, with repointing, breathable repellents, flashing at sills, lintels and copings, and crack injection or cementitious coatings on below-grade masonry walls where digging outside is not possible. The wall itself is the repair, not a coating that traps moisture behind it.",
         "features": [
           "French Drain Systems",
           "Liquid Membrane Application",
@@ -3039,11 +3181,11 @@
         ],
         "faqs": [
           {
-            "question": "How long does professional foundation waterproofing last?",
+            "question": "How long does masonry waterproofing last?",
             "answer": "Our professional waterproofing systems typically provide 20-30 years of reliable protection with proper maintenance."
           },
           {
-            "question": "Does basement waterproofing increase home value?",
+            "question": "Does waterproofing a masonry wall add value to a home?",
             "answer": "Yes, dry usable basement space can increase property value by 10-15% and dramatically expands usable square footage."
           },
           {
@@ -3073,9 +3215,25 @@
         ],
         "sections": [
           {
-            "h2": "Basement waterproofing in NYC: where is the water coming from?",
+            "h2": "Masonry waterproofing on brick facades: what works",
             "paragraphs": [
-              "The right basement waterproofing system depends on how water is getting in, and that varies a lot between a Brooklyn rowhouse and a detached house in Staten Island. Before choosing a membrane or a drain, it helps to trace the source."
+              "Above ground, solid brick walls stay dry mostly through sound mortar joints, working flashing at sills, lintels and parapets, and clean gutters and leaders. Water repellents can help on exposed walls, but use breathable silane or siloxane products. Elastomeric coatings and paints over brick tend to trap moisture behind them and lead to spalling, especially in freeze-thaw weather."
+            ],
+            "links": [
+              {
+                "text": "Brick pointing",
+                "href": "/services/masonry-work/brick-grinding-pointing"
+              },
+              {
+                "text": "Exterior wall waterproofing",
+                "href": "/services/waterproofing/exterior-wall-waterproofing"
+              }
+            ]
+          },
+          {
+            "h2": "Leaks through below-grade masonry walls: where is the water coming from?",
+            "paragraphs": [
+              "The right fix for a leaking masonry foundation wall depends on how water is getting in, and that varies a lot between a Brooklyn rowhouse and a detached house in Staten Island. Before choosing a membrane or a drain, it helps to trace the source."
             ],
             "list": [
               {
@@ -3102,6 +3260,12 @@
                 "label": "Condensation.",
                 "text": "Wet walls in summer with no rain may be humid air condensing on cool masonry. A dehumidifier fixes that."
               }
+            ],
+            "links": [
+              {
+                "text": "Basement waterproofing",
+                "href": "/services/waterproofing/basement-waterproofing"
+              }
             ]
           },
           {
@@ -3112,13 +3276,7 @@
             ]
           },
           {
-            "h2": "Above-grade facade waterproofing: what works on brick",
-            "paragraphs": [
-              "Above ground, solid brick walls stay dry mostly through sound mortar joints, working flashing at sills, lintels and parapets, and clean gutters and leaders. Water repellents can help on exposed walls, but use breathable silane or siloxane products. Elastomeric coatings and paints over brick tend to trap moisture behind them and lead to spalling, especially in freeze-thaw weather."
-            ]
-          },
-          {
-            "h2": "Before hiring a waterproofing contractor in NYC, rule out these water sources",
+            "h2": "Before you waterproof a masonry wall, rule out these water sources",
             "list": [
               {
                 "label": "Condensation or leak?",
@@ -3380,7 +3538,7 @@
         "title": "Sidewalk Repair",
         "image": "/assets/sidewalkrepairreal.jpg",
         "description": "Strategic patching and partial replacement of cracked, settled sidewalk sections.",
-        "longDescription": "Maintaining exterior pedestrian walkways adjoining private residences, multi-family apartment buildings, and commercial storefronts requires experienced concrete craftsmanship. Property owners hire us for sidewalk repair bronx ny jobs: trip hazards, cracked slabs and flags that dropped when the soil under them settled. From residential avenues in Pelham Parkway, Throggs Neck, and Riverdale in the Bronx to busy commercial footpaths in Brooklyn and tree-lined neighborhood streets throughout Queens, exterior concrete flags deteriorate under harsh seasonal freeze-thaw cycles and heavy daily foot traffic. Our crews replace broken slabs instead of skimming them with thin cement patches, which tend to pop loose after a winter of freezing and thawing. We establish safe pedestrian detours, saw-cut damaged concrete cleanly along existing joint lines, excavate compromised soil, and install compacted crushed-stone aggregate sub-bases. We pour air-entrained concrete and drag a broom texture across it for grip in wet weather, assisting property owners in maintaining safe street frontage and clearing municipal concerns. When you need dependable sidewalk repair bronx ny homeowners and managers rely upon, our licensed team delivers thorough site preparation and lasting durability across every borough.",
+        "longDescription": "Maintaining exterior pedestrian walkways adjoining private residences, multi-family apartment buildings, and commercial storefronts requires experienced concrete craftsmanship. Property owners hire us for sidewalk repair in NYC and the Bronx: trip hazards, cracked slabs and flags that dropped when the soil under them settled. From residential avenues in Pelham Parkway, Throggs Neck, and Riverdale in the Bronx to busy commercial footpaths in Brooklyn and tree-lined neighborhood streets throughout Queens, exterior concrete flags deteriorate under harsh seasonal freeze-thaw cycles and heavy daily foot traffic. Our crews replace broken slabs instead of skimming them with thin cement patches, which tend to pop loose after a winter of freezing and thawing. We establish safe pedestrian detours, saw-cut damaged concrete cleanly along existing joint lines, excavate compromised soil, and install compacted crushed-stone aggregate sub-bases. We pour air-entrained concrete and drag a broom texture across it for grip in wet weather, assisting property owners in maintaining safe street frontage and clearing municipal concerns. When you need sidewalk repair in NYC, from one raised flag to a full frontage, our licensed team does the site preparation properly in every borough.",
         "features": [
           "Sectional Flag Replacement",
           "Tree Root Management",
@@ -3485,6 +3643,34 @@
           "/assets/updatedservicesassets/megasidewalkreal2.jpeg",
           "/assets/updatedservicesassets/megasidewalkreal3.jpeg",
           "/assets/updatedservicesassets/megasidewalkreal4.jpeg"
+        ],
+        "sections": [
+          {
+            "h2": "Sidewalk repair in NYC: what the property owner has to do",
+            "paragraphs": [
+              "Under city law, whoever owns the lot beside a sidewalk has to maintain it, and for most property types can be held liable when someone trips on a broken flag. That is why many owners fix defects before any notice arrives. Any sidewalk job requires a permit from DOT, and the replacement flags have to meet the city's specs for slab depth, cross-slope to the curb and joint spacing, so a patch that looks fine but misses the spec can still be cited later. We pull the permit, mark only the flags that need to come out, and set the new concrete to the grade of the flags on either side so the repair leaves no new lip. If a notice has already been issued, the DOT violation page covers the paperwork side."
+            ],
+            "links": [
+              {
+                "text": "DOT sidewalk violation notices",
+                "href": "/services/concrete-services/dot-violation-removal"
+              },
+              {
+                "text": "Sidewalk violation removal",
+                "href": "/services/concrete-services/sidewalk-violation-removal"
+              },
+              {
+                "text": "Sidewalk replacement",
+                "href": "/services/concrete-services/sidewalk-replacement"
+              }
+            ]
+          },
+          {
+            "h2": "Trip hazards, tree roots and settled flags",
+            "paragraphs": [
+              "Sidewalk damage in the city usually traces back to one of three causes. Trip hazards form where one flag has heaved or dropped against the next; replacing those flags on a compacted base removes the cause, where grinding the edge down only lasts until the flag moves again. Street tree roots lift flags from below, and because the tree belongs to the city, its roots cannot simply be cut; NYC Parks reviews work near street trees, and some owners of 1-3 family houses can apply to a Parks program that fixes sidewalks lifted by street trees. Settled flags usually rest on soil eroded by a leaking leader, a curb drain or an old utility trench, so we trace the water first instead of pouring over the same soft spot. Our office is in the Bronx, and our crews repair sidewalks across all five boroughs."
+            ]
+          }
         ]
       },
       {
@@ -3606,7 +3792,7 @@
         "title": "Driveway Replacement",
         "image": "/assets/megaconcretedrivewayinstalltion2.jpg",
         "description": "Heavy-duty concrete driveway restoration and new construction pours.",
-        "longDescription": "We provide high-strength concrete driveway solutions engineered to support heavy vehicle weight, including delivery trucks and garbage haulers. Our reinforced driveways feature rebar grids, expansion joints, and high-PSI mixes that resist cracking from freeze-thaw cycles and heavy loads for decades of maintenance-free service.",
+        "longDescription": "We handle concrete driveway replacement, driveway repair and new installation for houses across NYC, using high-strength concrete engineered to support heavy vehicle weight, including delivery trucks and garbage haulers. Our reinforced driveways feature rebar grids, expansion joints, and high-PSI mixes that resist cracking from freeze-thaw cycles and heavy loads for decades of maintenance-free service.",
         "features": [
           "Rebar Reinforcement",
           "Professional Broom Finish",
@@ -3750,9 +3936,15 @@
             ]
           },
           {
-            "h2": "Should you repair, resurface or replace your concrete driveway?",
+            "h2": "Driveway repair, resurfacing or replacement",
             "paragraphs": [
               "Hairline shrinkage cracks and a few sealed control joints are normal and do not justify replacement. Surface scaling, where the top layer flakes off from de-icing salt, can sometimes be handled by resurfacing if the slab underneath is sound. Replacement is the better choice when slabs have sunk or tilted, when cracks have opened wide with one side higher than the other, when water ponds or runs toward the house, or when large sections are broken into pieces. Those problems come from the base, and only removing the slab lets you fix it. Some owners also weigh asphalt or pavers at this stage; asphalt is quicker to install, and pavers can be lifted for future utility work, but concrete handles heavy vehicles and hot summers without rutting."
+            ]
+          },
+          {
+            "h2": "Driveway crack repair",
+            "paragraphs": [
+              "Not every crack means a new driveway. Narrow cracks that have stopped moving can be widened slightly with a crack chaser then sealed using a flexible concrete sealant, which keeps water and road salt out of the slab and the stone base beneath it. Cracks that keep opening, or where one side now sits higher than the other, tell you the base has washed out or settled, and filling them only hides the problem until spring. Look at where rainwater goes as well: a leader emptying onto the slab, or front-yard grading that sheds water toward the garage, is often what started the crack. When we look at a cracked driveway we say plainly whether a sealed crack will hold or whether that section should be saw-cut, removed and poured again over a freshly compacted base."
             ]
           },
           {
@@ -3882,7 +4074,7 @@
         "title": "DOT Violation Removal",
         "image": "/assets/updatedservicesassets/megaconcretereal2.jpeg",
         "description": "Specialized assistance for Department of Transportation sidewalk citations.",
-        "longDescription": "Receiving an official municipal notice regarding damaged sidewalk flags requires prompt, organized intervention by commercial and residential property owners. We take nyc dot sidewalk violation cases from the street permit through the corrective concrete work, so the owner deals with one contractor instead of several. The permit paperwork and the pour are handled by the same family-owned firm. We assist clients addressing violation notices across high-density residential avenues in the Bronx, sprawling commercial parking perimeters in Queens, and historic pedestrian brownstone blocks throughout Brooklyn. When municipal inspectors cite trip hazards, fractured slabs, hardware discrepancies, or tree root upheaval, owners face strict deadlines before municipal authorities dispatch external contractors at substantial costs. We examine the specific defect codes marked on your notice, pull required street opening permits, excavate defective slabs cleanly, regrade sub-bases, and pour fresh concrete meeting city slope and thickness specifications. Choose dependable nyc dot sidewalk violation remediation from Mega Contracting NY Group to restore safe pedestrian walking corridors, prevent property tax liens, and secure prompt violation dismissal paperwork across all city agencies.",
+        "longDescription": "Receiving an official municipal notice regarding damaged sidewalk flags requires prompt, organized intervention by commercial and residential property owners. We take NYC DOT sidewalk violation cases from the notice to the dismissal: reading the defect codes, filing for the permit, and requesting the reinspection once the corrective work is done. The paperwork and the pour are handled by the same family-owned firm. We assist clients addressing violation notices across high-density residential avenues in the Bronx, sprawling commercial parking perimeters in Queens, and historic pedestrian brownstone blocks throughout Brooklyn. When municipal inspectors cite trip hazards, fractured slabs, hardware discrepancies, or tree root upheaval, owners face strict deadlines before municipal authorities dispatch external contractors at substantial costs. We examine the specific defect codes marked on your notice, pull required street opening permits, excavate defective slabs cleanly, regrade sub-bases, and pour fresh concrete meeting city slope and thickness specifications. We stay with each NYC DOT sidewalk violation until it shows as dismissed on the city's records, which is the document a buyer's attorney or a lender will ask to see.",
         "features": [
           "Trip Hazard Correction",
           "Proper Pitch Restoration",
@@ -3986,6 +4178,34 @@
           "/assets/updatedservicesassets/megaconcretedriveway.jpeg",
           "/assets/updatedservicesassets/megaconcretereal2.jpeg",
           "/assets/updatedservicesassets/megaconcretereal3.jpeg"
+        ],
+        "sections": [
+          {
+            "h2": "Reading a DOT sidewalk Notice of Violation",
+            "paragraphs": [
+              "The Notice of Violation DOT sends for a sidewalk shows the property address, the inspection date and a set of defect codes, and it usually comes with a sketch of the frontage showing which flags were cited. The codes describe the condition: a trip hazard, a cracked or broken flag, an improper patch, an undermined flag, or hardware such as a cellar door, grating or meter cover that is not flush with the walk. Before anything is priced, we read the notice line by line and walk the frontage with it, matching every code on the sketch to a flag on the ground and to the lot line. That gives a scope tied to exactly what the notice requires, which is also what the dismissal inspector will check against later."
+            ]
+          },
+          {
+            "h2": "Requesting dismissal after the work is finished",
+            "paragraphs": [
+              "Fixing the sidewalk does not by itself clear the violation. After the corrective work is completed under a valid DOT permit, DOT has to be asked to inspect it, and it dismisses the violation only once its inspector confirms every cited defect was corrected to city specifications. We file that dismissal request and keep the permit number, completion date and photos of the new flags together in one file, then follow the request until the property record shows the violation as dismissed. If the inspection turns up a problem, such as a flag left off the sketch or a pitch that is out of tolerance, we correct it and ask for a new inspection. Owners who are selling or refinancing usually need that final record, so we send a copy once it posts."
+            ],
+            "links": [
+              {
+                "text": "Sidewalk violation repair work",
+                "href": "/services/concrete-services/sidewalk-violation-removal"
+              },
+              {
+                "text": "Sidewalk repair",
+                "href": "/services/concrete-services/sidewalk-repair"
+              },
+              {
+                "text": "NYC sidewalk violation guide",
+                "href": "/blog/nyc-sidewalk-violation-guide"
+              }
+            ]
+          }
         ]
       },
       {
@@ -4089,7 +4309,7 @@
         "title": "Foundation Repair",
         "image": "/assets/foundationwork.jpg",
         "description": "Foundation crack repair, settlement repair and concrete underpinning for NYC houses and buildings.",
-        "longDescription": "<p>Foundation problems in New York City rarely look the same twice. A Brooklyn brownstone may sit on a rubble-stone wall with soft lime mortar, a Queens two-family on a poured wall over fill soil, and a Bronx apartment building on brick footings that were never meant to carry a lowered cellar floor. The repair has to fit the building, so every job starts with finding out why it moved.</p><p>We repair foundation cracks, rebuild failed walls, replace footings and carry out <strong>concrete underpinning</strong> for settlement, basement lowering and work next to new excavations. Structural repairs are built to drawings by a licensed professional engineer, filed with the NYC Department of Buildings where required, and inspected as the work goes. For water coming through the walls, see <a href=\"/services/masonry-work/waterproofing\" class=\"text-red-600 hover:underline font-semibold\">foundation waterproofing</a>.</p>",
+        "longDescription": "<p>Foundation problems in New York City rarely look the same twice. A Brooklyn brownstone may sit on a rubble-stone wall with soft lime mortar, a Queens two-family on a poured wall over fill soil, and a Bronx apartment building on brick footings that were never meant to carry a lowered cellar floor. The repair has to fit the building, so every job starts with finding out why it moved.</p><p>We repair foundation cracks, rebuild failed walls, replace footings and carry out <strong>concrete underpinning</strong> for settlement, basement lowering and work next to new excavations. Structural repairs are built to drawings by a licensed professional engineer, filed with the NYC Department of Buildings where required, and inspected as the work goes. For water coming through the walls, see <a href=\"/services/masonry-work/waterproofing\" class=\"text-red-600 hover:underline font-semibold\">masonry wall waterproofing</a>.</p>",
         "features": [
           "Building Underpinning",
           "Poured Concrete Foundations",
@@ -4286,7 +4506,7 @@
             ],
             "links": [
               {
-                "text": "Guide: structural foundation repair in New York",
+                "text": "Guide: foundation cracks, underpinning and costs",
                 "href": "/blog/structural-foundation-repair-new-york"
               },
               {
@@ -4674,7 +4894,7 @@
         "title": "Bathroom Renovation",
         "image": "/assets/megabathroom.jpeg",
         "description": "Luxury bathroom renovations with spa-like features and tile work.",
-        "longDescription": "Upgrading a residential bathroom transforms everyday family comfort, enhances property resale appeal, and shields structural framing from concealed moisture rot. For bathroom renovation bronx ny projects, we work for homeowners, co-op shareholders and the managers of rental buildings. Most of the work in a small bathroom is hidden in the walls and floor, and that is where our crews spend the most care. We renovate historic pre-war co-op bathrooms in the Bronx neighborhoods of Pelham Bay, Country Club and Riverdale, luxury condominiums across Manhattan, and classic brownstone townhouses throughout Brooklyn. Our experienced interior renovation specialists manage every phase of construction, from gutting antiquated plaster walls and replacing corroded cast-iron waste stacks to applying continuous waterproofing membranes behind tiled shower enclosures. We install rectified porcelain, ceramic, or natural marble tiles with laser alignment, fit custom cabinetry vanities, mount water-conserving plumbing fixtures, and install quiet mechanical exhaust ventilation to prevent humidity damage. Ask for a site visit and you get a written scope covering demolition, waterproofing, tile and fixtures, with dust containment planned around an occupied home.",
+        "longDescription": "Upgrading a residential bathroom transforms everyday family comfort, enhances property resale appeal, and shields structural framing from concealed moisture rot. For bathroom renovation projects in NYC and the Bronx, we work for homeowners, co-op shareholders and the managers of rental buildings. Most of the work in a small bathroom is hidden in the walls and floor, and that is where our crews spend the most care. We renovate historic pre-war co-op bathrooms in the Bronx neighborhoods of Pelham Bay, Country Club and Riverdale, luxury condominiums across Manhattan, and classic brownstone townhouses throughout Brooklyn. Our experienced interior renovation specialists manage every phase of construction, from gutting antiquated plaster walls and replacing corroded cast-iron waste stacks to applying continuous waterproofing membranes behind tiled shower enclosures. We install rectified porcelain, ceramic, or natural marble tiles with laser alignment, fit custom cabinetry vanities, mount water-conserving plumbing fixtures, and install quiet mechanical exhaust ventilation to prevent humidity damage. Ask for a site visit and you get a written scope covering demolition, waterproofing, tile and fixtures, with dust containment planned around an occupied home.",
         "features": [
           "Spa Shower Systems",
           "Full Waterproofing",
@@ -4778,6 +4998,20 @@
           "/assets/megabathom1.jpg",
           "/assets/megabathroom2.jpg",
           "/assets/megabathroom3.jpg"
+        ],
+        "sections": [
+          {
+            "h2": "Small bathroom remodels in NYC apartments",
+            "paragraphs": [
+              "Many NYC bathrooms, especially in pre-war co-op apartments and walk-up buildings, are narrow rooms with a tub, a toilet and a pedestal sink lined up along walls that cannot move, because the waste stack and water risers run through them. A small bathroom remodel usually works inside that footprint: replacing the tub with a walk-in shower and a linear drain, hanging the vanity or toilet on the wall to open up floor space, recessing a medicine cabinet or niche between the studs, and choosing larger tile with fewer grout lines. Moving the toilet or shower drain is possible in some buildings and not in others, depending on floor depth and where the stack runs, so we open an inspection hole or check the plans before design begins. In a co-op or condominium, the alteration agreement also sets what may change and the hours work is allowed."
+            ]
+          },
+          {
+            "h2": "Shower waterproofing and the work behind the tile",
+            "paragraphs": [
+              "What makes a bathroom last is hidden behind the tile. Before any tile goes up, a waterproofing membrane is installed over cement backer or foam board on the shower walls and across the floor, turned up at the walls and sealed around every pipe and valve. The shower pan is flood-tested before tiling, so a leak shows up while it is still cheap to fix rather than in the ceiling of the apartment below. With the walls opened up, we replace the galvanized supply lines and corroded cast-iron sections we can reach, and add or upgrade an exhaust fan ducted outdoors, since moisture left in the room breaks down grout, caulk and paint. These steps add a few days at the start, and they are worth asking about when you compare bathroom renovation bids."
+            ]
+          }
         ]
       },
       {
@@ -4931,8 +5165,8 @@
         "id": "interior-remodeling",
         "title": "Interior Remodeling",
         "image": "/assets/updatedservicesassets/megafullhousereal2.jpeg",
-        "description": "Full gut renovations and complete apartment transformations.",
-        "longDescription": "Complete interior remodeling including structural wall removal, high-end finish carpentry, and professional plastering for NYC apartments and homes. Our full gut renovations address every detail from subfloor replacement to crown molding installation, creating cohesive, beautifully finished interiors that reflect your personal style and functional needs.",
+        "description": "Interior remodeling of walls, plaster, trim, floors and layouts in NYC homes.",
+        "longDescription": "Complete interior remodeling including structural wall removal, high-end finish carpentry, and professional plastering for NYC apartments and homes. Our interior remodeling projects address every detail from subfloor replacement to crown molding installation, creating cohesive, beautifully finished interiors that reflect your personal style and functional needs.",
         "features": [
           "Structural Wall Removal",
           "Professional Finish Carpentry",
@@ -5017,7 +5251,7 @@
             "answer": "Cosmetic updates like painting or cabinet replacement do not require permits. However, removing walls, re-routing plumbing stacks, installing high-BTU gas appliances, or electrical panel upgrades mandate DOB Alteration Type 2 filings."
           },
           {
-            "question": "How long does a complete apartment renovation typically take in NYC?",
+            "question": "How long does a full interior remodel typically take in NYC?",
             "answer": "Physical construction typically ranges from 6 to 12 weeks for kitchens and bathrooms, and 3 to 6 months for full gut apartment renovations. Architectural review and board approvals require an additional 4 to 8 weeks prior."
           },
           {
@@ -5236,7 +5470,7 @@
         "title": "Traditional Stucco",
         "image": "/assets/traditionalstucoo.png",
         "description": "Authentic 3-coat cementitious stucco for maximum durability and fire resistance.",
-        "longDescription": "High-durability traditional Portland cement stucco applied in the classic 3-coat system for rock-solid, impact-resistant finishes. Traditional stucco provides high hardness, fire resistance, and longevity, making it ideal for buildings requiring maximum protection. Our experienced applicators ensure proper curing and thickness for lifetime durability.",
+        "longDescription": "Our stucco installation work in NYC uses traditional Portland cement stucco applied in the classic 3-coat system for hard, impact-resistant finishes. Traditional stucco provides high hardness, fire resistance, and longevity, making it ideal for buildings requiring maximum protection. Our experienced applicators ensure proper curing and thickness for lifetime durability.",
         "features": [
           "Professional 3-Coat System",
           "Class A Fire Resistant",
@@ -5775,6 +6009,12 @@
             ]
           },
           {
+            "h2": "Dryvit installation and repair",
+            "paragraphs": [
+              "Dryvit is one of the best-known brands of EIFS, and many owners use the name for any synthetic stucco wall. In NYC it shows up on low-rise commercial buildings, newer infill houses and rear additions. Installing Dryvit or a comparable system means using that manufacturer's specified components from the sheathing out: the weather barrier, a drainage mat or grooved board, the insulation board, reinforcing mesh, base coat and finish, because those parts are tested to work together as one system. Repairs follow the same rule. A damaged area is cut out until the edges are sound, new insulation board is fitted, and mesh and base coat are lapped onto the surrounding wall before the finish is blended in. Getting a new patch to match an older Dryvit finish usually takes a trial sample first."
+            ]
+          },
+          {
             "h2": "EIFS details that decide whether a wall leaks",
             "list": [
               {
@@ -5796,6 +6036,18 @@
               {
                 "label": "Penetrations:",
                 "text": "light fixtures, dryer vents and hose bibs set on proper mounting blocks and sealed, not just cut through the finish."
+              }
+            ]
+          },
+          {
+            "h2": "EIFS repair and water damage behind synthetic stucco",
+            "paragraphs": [
+              "The real damage on a failed EIFS wall is usually behind it. Older barrier EIFS has no drainage plane, so any water getting past a cracked sealant joint or an unflashed window has nowhere to drain and soaks the sheathing and framing. Warning signs include soft or spongy spots when the wall is pressed, staining below windows and along the bottom edge, cracks that start at the corners of windows and doors, and finish that bulges or delaminates. EIFS repair starts by measuring how wet the wall is with moisture probes at the suspect areas. Small dry areas can be patched. Where sheathing has rotted, the EIFS is opened, the sheathing and any damaged framing are replaced, and the wall is rebuilt, ideally as drainage EIFS with flashing at windows, roof lines and the base."
+            ],
+            "links": [
+              {
+                "text": "Stucco vs EIFS",
+                "href": "/blog/stucco-vs-eifs"
               }
             ]
           },
@@ -7006,7 +7258,7 @@
       },
       {
         "id": "emergency-24-7",
-        "title": "24/7 Emergency Contractor",
+        "title": "Emergency Building Repairs 24/7",
         "image": "/assets/247emergencyservice.webp",
         "description": "Emergency building repairs in NYC: make-safe work, board-up, shoring, tarping and permanent repairs.",
         "longDescription": "<p>A building emergency has two parts. The first is making the building safe and closed to weather tonight. The second is the permanent repair, which usually needs drawings, permits and insurance approval and takes longer. We handle both, and we keep the first part limited to what is needed so it does not get in the way of the second.</p><p>Our emergency calls include storm and wind damage, roof blow-offs and active leaks, vehicle impacts, fire and water damage, collapsed ceilings, cracked or leaning walls, and loose brick or stone on a facade or parapet. For fire and flood work specifically, see <a href=\"/services/emergency-service/fire-damage-restoration\" class=\"text-red-600 hover:underline font-semibold\">fire damage restoration</a> and <a href=\"/services/emergency-service/water-damage-restoration\" class=\"text-red-600 hover:underline font-semibold\">water damage restoration</a>.</p>",
@@ -7209,8 +7461,9 @@
             ]
           },
           {
-            "h2": "Emergency demolition and unsafe facades",
+            "h2": "Unsafe building repair: emergency declarations and unsafe facades",
             "paragraphs": [
+              "When the Department of Buildings issues an emergency declaration or a vacate order on an unsafe building, the repair has to follow what that order lists, and we work from the order and the engineer's directions rather than our own guess at the scope.",
               "Sometimes the safe answer is to take something down: a parapet that is leaning toward the street, a cracked chimney, a bulging section of brick, a fire-damaged rear extension. Partial demolition of an unsafe element is done under an engineer's direction where the structure requires it, with the sidewalk protected and debris lowered, not dropped. The demolition is kept to the unsafe part so the permanent rebuild is as small as possible.",
               "For loose facade material on taller buildings, a sidewalk shed is often the first step. It protects the public while the facade is inspected and repaired."
             ],
@@ -7222,6 +7475,22 @@
               {
                 "text": "Demolition",
                 "href": "/services/home-renovation/demolition"
+              }
+            ]
+          },
+          {
+            "h2": "Storm damage repair: wind, fallen trees and flooding",
+            "paragraphs": [
+              "Storm damage on NYC buildings shows up in familiar places: roofing peeled back along the windward edge, coping stones and loose brick knocked off parapets, flashing torn at chimneys and bulkheads, and water pushed into cellars and areaways when the drains back up. A fallen street tree is the city's to remove, so report it to 311 before anyone cuts it, but the damage it did to your roof, fence, stoop or facade is the owner's to repair. On a storm call we tarp or temporarily seal open roofs, take down or secure anything that could fall to the sidewalk, and photograph the damage before cleanup, because the insurance adjuster will ask for those photos. Permanent repairs follow once the building is closed to the weather. Roof leaks after a storm go to our emergency roof repair crew."
+            ],
+            "links": [
+              {
+                "text": "Emergency roof repair",
+                "href": "/services/roofing-services/emergency-roof-repair"
+              },
+              {
+                "text": "Water damage restoration",
+                "href": "/services/emergency-service/water-damage-restoration"
               }
             ]
           },

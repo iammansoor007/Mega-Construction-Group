@@ -2,18 +2,18 @@ import { BlogPost } from "../blogsData";
 
 export const fireEscapePaintingNycPost: BlogPost = {
   slug: "fire-escape-painting-nyc-guide",
-  title: "Fire Escape Painting and Rust Repair in NYC",
-  seoTitle: "Fire Escape Painting NYC: Rules, Costs & Rust Repair",
+  title: "Fire Escape Painting Costs and Rules in NYC: Rust Repair and Inspections",
+  seoTitle: "Fire Escape Painting Costs & Rules in NYC: Owner Guide",
   metaDescription:
-    "Fire escape painting in NYC: when it’s needed, rust treatment, inspection basics, costs and how to hire a contractor.",
+    "Fire escape painting costs and rules in NYC: when painting is needed, rust treatment, inspection basics and how to hire a contractor.",
   publishDate: "2026-10-25",
-  editDate: "2026-12-23",
+  editDate: "2026-12-26",
   formattedDate: "October 25, 2026",
-  formattedEditDate: "December 23, 2026",
+  formattedEditDate: "December 26, 2026",
   readTime: "11 min read",
   category: "Building Safety & Fire Escapes",
   categorySlug: "facade-restoration",
-  primaryKeyword: "fire escape painting nyc",
+  primaryKeyword: "fire escape painting costs",
   supportingKeywords: [
     "fire escape repair nyc",
     "fire escape rust treatment",
@@ -25,7 +25,7 @@ export const fireEscapePaintingNycPost: BlogPost = {
   featuredImage: "/assets/stock/blog-fire-escape-painting-nyc-guide.jpg",
   imageAlt: "Restored black enamel steel fire escape with new drop ladder and cantilever brackets in NYC",
   excerpt:
-    "Professional fire escape painting nyc requires thorough mechanical wire-brush scraping, chemical rust converter treatment, structural bolt inspection, rust-inhibitive primer application, and heavy-duty enamel coating to satisfy NYC Department of Buildings and Housing Maintenance safety mandates.",
+    "Fire escape painting costs in NYC depend on thorough mechanical wire-brush scraping, chemical rust converter treatment, structural bolt inspection, rust-inhibitive primer application, and heavy-duty enamel coating to satisfy NYC Department of Buildings and Housing Maintenance safety mandates.",
   author: {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
@@ -93,7 +93,7 @@ export const fireEscapePaintingNycPost: BlogPost = {
       title: "Why Fire Escapes Are Painted and Maintained",
       paragraphs: [
         "In New York City, exterior iron and steel fire escapes serve as the primary secondary emergency egress for hundreds of thousands of residential tenants in pre-war apartment buildings, brownstones, and tenements. Because these structures are directly exposed to rain, snow, salt air, and freeze-thaw cycles, unprotected carbon steel rapidly oxidizes into iron oxide (rust).",
-        "Engaging a professional for <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">fire escape painting in NYC</a> is not merely a cosmetic improvement—it is a critical life-safety requirement. A well-applied industrial enamel coating seals bare metal against moisture and atmospheric oxygen, halting structural steel thinning and preventing catastrophic platform collapses."
+        "Fire escape painting is not merely a cosmetic improvement; it is a critical life-safety requirement, and our <a href=\"/services/masonry-work/fire-escape-painting\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">fire escape painting NYC</a> crews treat it that way. It is often scheduled alongside <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">facade restoration</a> work. A well-applied industrial enamel coating seals bare metal against moisture and atmospheric oxygen, halting structural steel thinning and preventing catastrophic platform collapses."
       ],
       callout: {
         type: "code",
@@ -106,7 +106,7 @@ export const fireEscapePaintingNycPost: BlogPost = {
       title: "Rust and Loose Connections: When Painting Isn’t Enough",
       paragraphs: [
         "A common hazard in older NYC buildings is 'cosmetic coverup'—painting over advanced structural corrosion without addressing mechanical integrity. If the underlying steel is compromised, painting accomplishes nothing.",
-        "A qualified contractor must evaluate critical structural connections before picking up a paintbrush: wall anchor through-bolts (which embed into brick masonry walls), cantilever counter-balance weights, drop-ladder release mechanisms, handrail stanchions, and step-tread support brackets. If rust has caused steel to delaminate (flaking in thick scales) or if bolt heads have rusted away, physical <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">fire escape repair in NYC</a> involving structural steel welding or through-bolt replacement is mandatory."
+        "A qualified contractor must evaluate critical structural connections before picking up a paintbrush: wall anchor through-bolts (which embed into brick masonry walls), cantilever counter-balance weights, drop-ladder release mechanisms, handrail stanchions, and step-tread support brackets. If rust has caused steel to delaminate (flaking in thick scales) or if bolt heads have rusted away, physical fire escape repair, often handled with <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">facade restoration</a> and involving structural steel welding or through-bolt replacement is mandatory."
       ],
       image: {
         src: "/assets/fireexitmega.jpg",

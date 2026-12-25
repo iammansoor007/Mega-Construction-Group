@@ -1,6 +1,6 @@
 {
   "path": "/services/home-renovation/flooring",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "parent": {
     "name": "Home Renovation",
     "href": "/services/home-renovation"
@@ -110,7 +110,7 @@
       ]
     },
     {
-      "h2": "Refinishing",
+      "h2": "Hardwood floor refinishing and sanding",
       "paragraphs": [
         "Sanding removes old finish and some wood; stain is applied if desired, then coats of polyurethane or oil finish. Water-based finishes dry faster with less odor; oil-based finishes amber and are more traditional. Ventilation and keeping the space clear while it cures matters."
       ]

@@ -186,7 +186,7 @@ export const waterDamageBronxPost: BlogPost = {
       paragraphs: [
         "Once things are dry, the rebuild starts. Long exposure to water rots joists and subfloors, rusts steel lintels and beams, softens plaster and washes out mortar.",
         `Typical repairs are sistering or replacing damaged joists, new subfloor, new insulation, moisture-resistant drywall, refinishing, and replacing damaged electrical wiring and devices. Some of that is ordinary repair. Replacing structural framing, rewiring, moving plumbing or changing fire-rated walls and ceilings generally needs a DOB filing and licensed trades. Our ${a("/blog/renovation-permits-nyc-dob", "guide to renovation permits in NYC")} explains where the line usually falls.`,
-        `Below grade, the rebuild usually includes ${a("/services/masonry-work/waterproofing", "basement waterproofing")} so the next storm does not undo the work. If the flood is a chance to redo the basement properly, read our ${a("/blog/basement-renovation-nyc-guide", "basement renovation guide")} first.`
+        `Below grade, the rebuild usually includes ${a("/services/masonry-work/waterproofing", "masonry waterproofing")} so the next storm does not undo the work. If the flood is a chance to redo the basement properly, read our ${a("/blog/basement-renovation-nyc-guide", "basement renovation guide")} first.`
       ]
     },
     {

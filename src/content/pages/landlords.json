@@ -1,9 +1,9 @@
 {
   "path": "/landlords",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "seoTitle": "Landlord Contractor NYC | Repairs, Turnovers, Violations",
-  "metaDescription": "An NYC contractor for landlords: unit turnovers, leaks, roofs, sidewalks and violation corrections, with written prices and documentation.",
-  "h1": "A Contractor for NYC Landlords",
+  "metaDescription": "Landlord contractor in NYC: apartment turnovers, leaks, roofs, sidewalks and violation corrections, with written prices and photo documentation.",
+  "h1": "Landlord Contractor in NYC: Repairs, Turnovers and Violations",
   "primaryKeyword": "landlord contractor nyc",
   "intro": "Small and mid-size landlords need repairs done right the first time and violations closed before they cost money. We handle the building work, from turnovers to roofs and sidewalks, with written prices and photo records.",
   "blocks": [
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "h2": "Turnover checklist we work through",
+      "h2": "Apartment turnover renovation checklist",
       "list": [
         {
           "text": "Patch and paint walls and ceilings, with lead-safe work in older buildings."
@@ -91,6 +91,12 @@
         },
         {
           "text": "Refinish or replace worn floors."
+        }
+      ],
+      "links": [
+        {
+          "text": "Apartment painting",
+          "href": "/services/painting/apartment-painting"
         }
       ]
     },

@@ -2,18 +2,18 @@ import { BlogPost } from "../blogsData";
 
 export const sidewalkRepairBronxPost: BlogPost = {
   slug: "sidewalk-repair-bronx-who-pays",
-  title: "Sidewalk Repair in the Bronx: Owner Responsibility, Cost and Process",
-  seoTitle: "Sidewalk Repair Bronx NY: Who Pays & What It Costs",
+  title: "Who Pays for Sidewalk Repair in the Bronx? Owner Responsibility, Cost and Process",
+  seoTitle: "Who Pays for Sidewalk Repair in the Bronx? Costs & Rules",
   metaDescription:
     "Who pays for sidewalk repair in the Bronx? Learn DOT violations, owner responsibility, repair vs replacement and how to clear a violation.",
   publishDate: "2026-10-21",
-  editDate: "2026-12-23",
+  editDate: "2026-12-26",
   formattedDate: "October 21, 2026",
-  formattedEditDate: "December 23, 2026",
+  formattedEditDate: "December 26, 2026",
   readTime: "11 min read",
   category: "Concrete & Sidewalk Compliance",
   categorySlug: "concrete-services",
-  primaryKeyword: "sidewalk repair bronx ny",
+  primaryKeyword: "who pays for sidewalk repair in the bronx",
   supportingKeywords: [
     "nyc dot sidewalk violation",
     "sidewalk violation bronx",
@@ -26,7 +26,7 @@ export const sidewalkRepairBronxPost: BlogPost = {
   featuredImage: "/assets/stock/blog-sidewalk-repair-bronx-who-pays.jpg",
   imageAlt: "Concrete sidewalk repair and NYC DOT violation removal crew in the Bronx",
   excerpt:
-    "Under NYC Administrative Code § 7-210, property owners are legally liable for maintaining adjacent sidewalks. Learn who pays for sidewalk repair bronx ny, how DOT violation orders function, and how to clear municipal flags with licensed concrete replacement.",
+    "Under NYC Administrative Code § 7-210, property owners are legally liable for maintaining adjacent sidewalks. Learn who pays for sidewalk repair in the Bronx, how DOT violation orders function, and how to clear municipal flags with licensed concrete replacement.",
   author: {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
@@ -93,8 +93,8 @@ export const sidewalkRepairBronxPost: BlogPost = {
       title: "Who Has to Fix a Bronx Sidewalk Under the Sidewalk Law?",
       paragraphs: [
         "In many American cities, the local municipality maintains public sidewalks. However, under New York City Administrative Code § 7-210 (often called the 'Sidewalk Law'), real property owners carry the legal and financial duty to keep the abutting sidewalk in reasonably safe condition.",
-        "This mandate applies across all five boroughs, but understanding how it affects <a href=\"/services/concrete-services/sidewalk-repair\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">sidewalk repair in the Bronx</a> requires distinguishing property classifications. Under the law, commercial properties, apartment houses, mixed-use buildings and any property the owner does not live in carry full tort liability. If a pedestrian trips and suffers an injury outside your building, ownership is directly liable in civil court.",
-        "For owner-occupied houses of up to three families that are used only as residences, the city retains personal injury liability. However, this liability exemption does NOT protect homeowners from receiving an official <a href=\"/services/concrete-services\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">nyc dot sidewalk violation</a> requiring concrete restoration."
+        "This mandate applies across all five boroughs, but understanding how it affects <a href=\"/services/concrete-services/sidewalk-repair\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">sidewalk repair NYC</a> jobs in the Bronx requires distinguishing property classifications. Under the law, commercial properties, apartment houses, mixed-use buildings and any property the owner does not live in carry full tort liability. If a pedestrian trips and suffers an injury outside your building, ownership is directly liable in civil court.",
+        "For owner-occupied houses of up to three families that are used only as residences, the city retains personal injury liability. However, this liability exemption does NOT protect homeowners from receiving an official DOT sidewalk violation requiring concrete restoration, which our <a href=\"/services/concrete-services/sidewalk-violation-removal\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">sidewalk violation removal NYC</a> page covers."
       ],
       callout: {
         type: "code",
@@ -107,7 +107,7 @@ export const sidewalkRepairBronxPost: BlogPost = {
       title: "How DOT Violations and Repair Orders Work",
       paragraphs: [
         "The New York City Department of Transportation (DOT) routinely inspects public walkways in response to community complaints, 311 calls, and neighborhood resurfacing projects. If an inspector identifies structural defects, the DOT issues an official Notice of Violation to the property owner.",
-        "When an <a href=\"/services/concrete-services\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">nyc dot sidewalk violation in the Bronx</a> is issued, it is recorded in the city's public registry. The notice provides a 75-day window for the property owner to hire a private licensed <a href=\"/services/concrete-services\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">sidewalk contractor in the Bronx</a> to complete the repairs.",
+        "When a DOT sidewalk violation in the Bronx is issued, it is recorded in the city's public registry. The notice provides a 75-day window for the property owner to hire a private licensed <a href=\"/services/concrete-services\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">concrete contractor</a> to complete the repairs.",
         "If ownership fails to act within the 75-day period, the DOT reserves the right to dispatch a city-contracted construction firm to replace the sidewalk. The Department of Finance then bills the property owner for the construction costs, engineering fees, and administrative charges, placing a municipal lien on the property if unpaid."
       ]
     },

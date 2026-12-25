@@ -2,23 +2,23 @@ import { BlogPost } from "../blogsData";
 
 export const parapetWallRepairNycPost: BlogPost = {
   slug: "parapet-wall-repair-nyc-guide",
-  title: "Parapet Wall Repair and Restoration in NYC",
-  seoTitle: "Parapet Wall Repair NYC: Signs, Rules & Hiring a Contractor",
+  title: "Parapet Wall Warning Signs in NYC: Coping, Flashing, Leaks and Code Rules",
+  seoTitle: "Parapet Wall Warning Signs in NYC: Coping, Leaks & Codes",
   metaDescription:
-    "Parapet wall repair in NYC: warning signs, coping and flashing fixes, inspection basics, typical costs and how to hire a contractor.",
+    "Parapet wall warning signs in NYC: leaning walls, cracked coping and roof-edge leaks, the inspection rules, cost drivers and how repairs are chosen.",
   publishDate: "2026-10-25",
-  editDate: "2026-12-23",
+  editDate: "2026-12-26",
   formattedDate: "October 25, 2026",
-  formattedEditDate: "December 23, 2026",
+  formattedEditDate: "December 26, 2026",
   readTime: "12 min read",
   category: "Parapets & Masonry Safety",
   categorySlug: "facade-restoration",
-  primaryKeyword: "parapet wall contractors nyc",
+  primaryKeyword: "parapet wall warning signs",
   supportingKeywords: [
-    "parapet restoration",
-    "parapet inspections the bronx ny",
-    "parapet repair",
-    "parapet wall repair queens ny",
+    "leaning parapet wall",
+    "cracked parapet coping",
+    "parapet leak",
+    "parapet observation nyc",
     "parapet coping repair",
     "brick parapet repair",
     "parapet flashing"
@@ -26,7 +26,7 @@ export const parapetWallRepairNycPost: BlogPost = {
   featuredImage: "/assets/parapetwallmega.webp",
   imageAlt: "Parapet wall rebuilding and coping stone flashing restoration on NYC building roof",
   excerpt:
-    "Engaging licensed parapet wall contractors nyc protects buildings from devastating water intrusion, leaning brick hazards, cracked coping stones, and failure to comply with NYC Department of Buildings annual parapet observation and FISP facade inspection mandates.",
+    "Parapet wall warning signs, such as leaning brick, cracked coping stones and leaks at the roof edge, show up long before a wall fails. Here is what each sign means, which NYC parapet observation and FISP rules apply, and how repairs are chosen.",
   author: {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
@@ -95,7 +95,7 @@ export const parapetWallRepairNycPost: BlogPost = {
       paragraphs: [
         "A parapet wall is the upward extension of an exterior wall that projects past the roof plane. Architecturally, parapets provide essential fall protection for rooftop maintenance crews, serve as an urban fire barrier between adjacent attached buildings, and create clean sightlines for decorative roof cornices.",
         "However, parapets are the most structurally vulnerable element of a building envelope. Unlike standard exterior walls that are sheltered and heated from the interior, parapet walls are exposed to the elements on three distinct surfaces: the street-facing exterior, the back interior roof face, and the top coping surface.",
-        "Parapets take the full force of seasonal temperature swings, freeze-thaw cycles and rooftop wind, so their mortar joints wear out well ahead of the wall below. That is why timely <a href=\"/services/masonry-work/parapet-wall\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">parapet repair in the Bronx</a> and across the city matters so much for the safety of the building envelope."
+        "Parapets take the full force of seasonal temperature swings, freeze-thaw cycles and rooftop wind, so their mortar joints wear out well ahead of the wall below. That is why timely <a href=\"/services/masonry-work/parapet-wall\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">parapet wall repair NYC</a> work, in the Bronx and across the city, matters so much for the safety of the building envelope."
       ],
       callout: {
         type: "warning",
@@ -131,7 +131,7 @@ export const parapetWallRepairNycPost: BlogPost = {
       id: "repair-methods",
       title: "Repair Methods: Repointing, Rebuilding, Coping, and Bracing",
       paragraphs: [
-        "Professional <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">parapet wall contractors in NYC</a> deploy specialized remediation protocols based on structural severity:",
+        "Masons who handle <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">facade restoration</a> choose the parapet repair by structural severity:",
         "1. Precision Joint Repointing: Cutting out decaying mortar to a depth of 3/4 inch and tuckpointing with breathable Type N lime mortar, part of our <a href=\"/services/masonry-work/brick-grinding-pointing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">brick grinding and pointing</a> work.",
         "2. Coping Stone Resealing & Flashing: Removing loose coping caps, installing a continuous elastomeric peel-and-stick waterproofing membrane across the top brick course, resetting coping stones with stainless steel anchor pins, and sealing joints with polyurethane sealant.",
         "3. Complete Teardown & Reconstruction: Dismantling unstable brick courses down to sound roof-deck level, installing stainless steel reinforcement ties, and rebuilding double-wythe masonry walls tied into structural framing.",

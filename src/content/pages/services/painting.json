@@ -1,7 +1,7 @@
 {
   "hub": true,
   "path": "/services/painting",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "seoTitle": "Painting Contractor NYC | Interior, Apartment, Plaster",
   "metaDescription": "NYC painting contractor for apartments, homes and buildings: surface prep, plaster repair, interior and exterior painting. Written estimate.",
   "h1": "Painting Contractor in NYC",
@@ -83,6 +83,19 @@
         },
         {
           "text": "Fire escapes on walk-ups and mid-rise buildings."
+        }
+      ]
+    },
+    {
+      "h2": "Residential painting for houses and apartments",
+      "paragraphs": [
+        "Residential painting in the city splits into two kinds of job. In apartments, the work fits around furniture, neighbors and building rules: set work hours, booked elevators, protected hallways, and often a managing agent asking for proof of insurance before the crew arrives. Most apartment walls are plaster, so prep means crack repair and skim coats more than taping drywall seams.",
+        "Houses tend to run wider: several floors, tall stair halls, and trim, doors and windows outside as well as in. Older houses usually have lead paint somewhere, so prep there follows lead-safe rules. For both, we settle colors, sheen levels and the order of rooms before starting, and we move furniture and cover floors ourselves, so each room is usable again as soon as the crew finishes it."
+      ],
+      "links": [
+        {
+          "text": "Apartment painting",
+          "href": "/services/painting/apartment-painting"
         }
       ]
     },

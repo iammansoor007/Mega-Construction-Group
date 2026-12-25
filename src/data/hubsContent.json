@@ -36,7 +36,7 @@
       },
       {
         "id": "roof-leakage-repair",
-        "title": "Roof Leakage Repair",
+        "title": "Roof Repair and Leaks",
         "href": "/services/roofing-services/roof-leakage-repair",
         "description": "Diagnostic evaluation and patching of punctures, open seams, and damaged base flashings."
       },
@@ -114,10 +114,24 @@
         ]
       },
       {
-        "h2": "Roofing across NYC's building types: brownstones, walk-ups and detached homes",
+        "h2": "Residential roofing for NYC houses and walk-ups",
         "paragraphs": [
           "Most of the city's older housing has flat or nearly flat roofs hidden behind parapets: Brooklyn and Harlem brownstones, Bronx and Upper Manhattan walk-ups, and the attached two-family houses common across Queens. On these buildings, many leaks begin where the roof meets the masonry, at coping stones, parapet joints and through-wall flashing, so a roofer who also understands brick work saves you from chasing the same leak twice. Detached and semi-detached homes on Staten Island and in eastern Queens neighborhoods like Bayside and Douglaston usually have pitched shingle roofs, where valleys, step flashing, chimneys and attic ventilation drive most problems.",
           "Permits depend on the scope. A full tear-off and replacement often needs a DOB permit, while like-for-like repairs usually do not; torch-applied roofing requires an FDNY Certificate of Fitness holder on site. In landmarked historic districts, roofing changes visible from the street may need Landmarks Preservation Commission approval. Check current rules for your building before signing a contract."
+        ],
+        "links": [
+          {
+            "text": "Shingle roofing",
+            "href": "/services/roofing-services/shingle-roofing"
+          },
+          {
+            "text": "Flat roofing",
+            "href": "/services/roofing-services/flat-roofing"
+          },
+          {
+            "text": "Roof repair",
+            "href": "/services/roofing-services/roof-leakage-repair"
+          }
         ]
       },
       {
@@ -213,9 +227,9 @@
       },
       {
         "id": "waterproofing",
-        "title": "Waterproofing",
+        "title": "Masonry Waterproofing",
         "href": "/services/masonry-work/waterproofing",
-        "description": "Application of penetrating siloxane sealers and elastomeric coatings."
+        "description": "Repointing, breathable siloxane repellents and flashing repairs that keep water out of brick and stone walls."
       },
       {
         "id": "reconstruction-rebuilds",
@@ -324,6 +338,26 @@
         ]
       },
       {
+        "h2": "Masonry restoration for NYC facades",
+        "paragraphs": [
+          "Masonry restoration differs from routine repair: the aim is to return the wall to how it was built, not only to stop a leak. On NYC rowhouses and pre-war apartment houses that usually means cutting out hard portland cement patches left by earlier repairs, repointing with a lime-based mortar that matches the old joints in color, profile and strength, and replacing spalled brick or stone with units that match in size and texture. Brownstone and limestone are often rebuilt in place with tinted patching mortar carved to the old profile rather than replaced. Cornices, belt courses and window surrounds get the same care, because they throw water clear of the wall below. In historic districts, visible exterior changes need sign-off from the Landmarks Preservation Commission first, so samples and scope are planned around that review."
+        ],
+        "links": [
+          {
+            "text": "Limestone restoration",
+            "href": "/services/masonry-work/limestone-restoration"
+          },
+          {
+            "text": "Landmark facade restoration",
+            "href": "/services/masonry-work/landmark-facade-restoration"
+          },
+          {
+            "text": "Lime mortar restoration",
+            "href": "/services/masonry-work/lime-mortar-restoration"
+          }
+        ]
+      },
+      {
         "h2": "Parapet wall contractors in NYC: the annual observation rule",
         "paragraphs": [
           "A parapet is the short wall that runs above the roof line, and it takes weather from both sides. It is often the first part of a building to crack, lean or lose its coping. Under a newer city rule, an owner whose parapet borders a sidewalk or street generally has to get it looked at once a year and file away the findings; some properties, including many freestanding single- and two-unit homes, are exempt. If the observation finds an unsafe condition, the owner must protect the public and make the repair.",
@@ -331,7 +365,7 @@
         ]
       },
       {
-        "h2": "Pointing, replacement or rebuild: choosing the right repair",
+        "h2": "Masonry repair: pointing, replacement or rebuild",
         "paragraphs": [
           "If the bricks are sound and the joints are open or crumbling, the wall needs pointing. If individual bricks are cracked, spalled or soft, those bricks are cut out and replaced with matching units. If a section of wall has bulged, separated from the wall behind it, or moved with the lintel below, pointing will not hold it; that section is taken down and rebuilt, tied back to the backup wall with new anchors where the design calls for them.",
           "Mortar matters as much as brick. Older New York brick is softer than modern brick, and a mortar that is too hard traps water and forces the brick face to spall. On older walls we match the mortar to the brick, usually with a lime-based mix, and match the joint profile and color to the existing work."
@@ -398,14 +432,14 @@
   "concrete-services": {
     "id": "concrete-services",
     "title": "Concrete Services",
-    "intro": "Concrete infrastructure across residential and commercial properties in New York City supports continuous pedestrian traffic, vehicular parking, and building foundation stability. Sidewalk flags, curbs, driveway aprons, structural footings, and backyard slabs must endure seasonal freezing temperatures, ground movement, de-icing salts, and tree root displacement. Concrete construction requires thorough ground excavation, compacted aggregate base preparation, reinforcement placement using rebar or welded wire mesh, and transit-mix pouring meeting specified compressive strengths. Surface finishing techniques such as light broom texturing provide traction and skid resistance while expansion joint tooling controls shrinkage cracking during curing. Regular maintenance includes cutting away uneven trip hazards, removing broken slabs, resetting curb lines, and resolving municipal sidewalk violation notices. Quality installation practices ensure exterior concrete surfaces remain level, drain water away from building foundations, and withstand daily urban traffic across all five boroughs throughout seasonal weather extremes, supporting dependable pedestrian transit and residential access across every residential and commercial borough.",
+    "intro": "Concrete infrastructure across residential and commercial properties in New York City supports continuous pedestrian traffic, vehicular parking, and building foundation stability. Sidewalk flags, curbs, driveway aprons, structural footings, and backyard slabs must endure seasonal freezing temperatures, ground movement, de-icing salts, and tree root displacement. Good work from a concrete contractor in NYC starts with thorough ground excavation, compacted aggregate base preparation, reinforcement placement using rebar or welded wire mesh, and transit-mix pouring meeting specified compressive strengths. Surface finishing techniques such as light broom texturing provide traction and skid resistance while expansion joint tooling controls shrinkage cracking during curing. Regular maintenance includes cutting away uneven trip hazards, removing broken slabs, resetting curb lines, and resolving municipal sidewalk violation notices. Quality installation practices ensure exterior concrete surfaces remain level, drain water away from building foundations, and withstand daily urban traffic across all five boroughs throughout seasonal weather extremes, supporting dependable pedestrian transit and residential access across every residential and commercial borough.",
     "labels": {
       "marquee": "Sidewalks • Driveways • DOT violations • DOB violations • Foundations • Backyard slabs",
       "overviewBadge": "Sidewalks to foundations",
-      "overviewHeading": "Sidewalk, Driveway and Foundation Concrete in NYC",
+      "overviewHeading": "Concrete Contractor in NYC for Sidewalks, Driveways and Foundations",
       "directoryHeading": "Concrete and violation services",
       "specializationsBadge": "Concrete services",
-      "specializationsIntro": "Sidewalk, driveway, violation and foundation work, with separate pages for repairs, full replacements and clearing city notices.",
+      "specializationsIntro": "Sidewalk, driveway, violation and foundation work from one concrete contractor, with separate pages for repairs, full replacements and clearing city notices.",
       "cardBadge": "Concrete",
       "faqBadge": "Concrete owners ask",
       "ctaTitle": "Sidewalk Notice or Cracked Concrete?",
@@ -440,7 +474,7 @@
         "id": "dot-violation-removal",
         "title": "DOT Violation Removal",
         "href": "/services/concrete-services/dot-violation-removal",
-        "description": "Remediation of municipal pedestrian hazard notices through permitted concrete sidewalk flag replacement and curb restoration."
+        "description": "Reading the DOT notice and defect codes, permits, the reinspection request and getting the sidewalk violation dismissed on city records."
       },
       {
         "id": "dob-violation-removal",
@@ -491,7 +525,7 @@
         ]
       },
       {
-        "h2": "Choosing the right concrete service for your property",
+        "h2": "Choosing a concrete contractor in NYC for the right job",
         "list": [
           {
             "label": "A few cracked or raised flags.",
@@ -513,12 +547,15 @@
             "label": "Driveway, patio or yard slab.",
             "text": "Driveway replacement and backyard concrete are private-lot work where slope, drainage and base preparation matter most."
           }
+        ],
+        "paragraphs": [
+          "Before a concrete contractor prices anything, they should tell you which of these jobs you actually have, because a surface patch over a slab with a failed base will crack again by the next winter."
         ]
       },
       {
         "h2": "How NYC weather and street trees damage concrete",
         "paragraphs": [
-          "Concrete in the city takes a beating from three sources. Freeze-thaw cycles push water into small cracks, freeze it, and widen them each winter. De-icing salt causes surface scaling, where the top layer flakes away, especially on concrete that was over-troweled or poured without air entrainment. Street trees, common on blocks across Brooklyn, Queens and the Bronx, lift flags as their roots grow. Work that affects a street tree, including root pruning, generally needs a permit from NYC Parks, so a contractor should plan around the tree rather than cutting roots without approval. Good base compaction, proper joints and sealing every few years address the first two; the third needs coordination."
+          "Concrete in the city takes a beating from three sources. Freeze-thaw cycles push water into small cracks, freeze it, and widen them each winter. De-icing salt causes surface scaling, where the top layer flakes away, especially on concrete that was over-troweled or poured without air entrainment. Street trees, common on blocks across Brooklyn, Queens and the Bronx, lift flags as their roots grow. Work that affects a street tree, including root pruning, generally needs a permit from NYC Parks, so a concrete contractor should plan around the tree rather than cutting roots without approval. Good base compaction, proper joints and sealing every few years address the first two; the third needs coordination."
         ]
       }
     ]
@@ -955,7 +992,7 @@
       },
       {
         "id": "emergency-24-7",
-        "title": "24/7 Emergency Contractor",
+        "title": "Emergency Building Repairs 24/7",
         "href": "/services/emergency-service/emergency-24-7",
         "description": "Round-the-clock calls for shoring, boarding up openings, tarping roofs and taking down loose facade pieces, then the lasting repair."
       }

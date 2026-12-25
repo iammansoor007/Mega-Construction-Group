@@ -3,33 +3,32 @@ import { a } from "./_shared";
 
 export const foundationRepairNycPost: BlogPost = {
   slug: "structural-foundation-repair-new-york",
-  title: "Structural Foundation Repair in New York: Signs, Underpinning and Costs",
-  seoTitle: "Structural Foundation Repair New York: Cracks & Underpinning",
+  title: "Structural Foundation Cracks in New York: Settlement, Underpinning and Costs",
+  seoTitle: "Structural Foundation Cracks in New York: Underpinning Guide",
   metaDescription:
-    "Structural foundation repair in New York: which cracks matter, when underpinning or deep foundation work is needed, DOB permits and cost drivers.",
+    "Structural foundation cracks in New York: which ones matter, when underpinning or deep foundation work is needed, DOB permits and cost drivers.",
   publishDate: "2026-10-16",
-  editDate: "2026-12-23",
+  editDate: "2026-12-26",
   formattedDate: "October 16, 2026",
-  formattedEditDate: "December 23, 2026",
+  formattedEditDate: "December 26, 2026",
   readTime: "15 min read",
   category: "Structural Engineering & Foundations",
   categorySlug: "concrete-services",
-  primaryKeyword: "structural foundation repair new york",
+  primaryKeyword: "structural foundation cracks",
   supportingKeywords: [
-    "foundation repair new york",
     "concrete underpinning new york",
     "underpinning foundation new york",
     "deep foundation contractor in new york",
     "deep foundation companies in new york",
-    "foundation repair brooklyn",
-    "foundation repair contractors brooklyn",
+    "foundation settlement new york",
+    "differential foundation settlement",
     "foundation crack repair",
     "basement wall repair"
   ],
   featuredImage: "/assets/stock/blog-structural-foundation-repair-new-york.jpg",
   imageAlt: "Structural foundation repair, underpinning pit excavation, and basement wall reinforcement in New York",
   excerpt:
-    "Structural foundation repair in New York starts with a licensed engineer deciding whether a crack or sag is old and stable or still moving, and then fixing the cause with crack injection, wall reinforcement, underpinning or deep foundation work. Most structural repairs in NYC need PE-stamped drawings and a DOB permit. Here are the warning signs, the repair methods, how underpinning works next to other buildings, and what drives the cost.",
+    "Fixing structural foundation cracks in New York starts with a licensed engineer deciding whether a crack or sag is old and stable or still moving, and then fixing the cause with crack injection, wall reinforcement, underpinning or deep foundation work. Most structural repairs in NYC need PE-stamped drawings and a DOB permit. Here are the warning signs, the repair methods, how underpinning works next to other buildings, and what drives the cost.",
   author: {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
@@ -88,9 +87,9 @@ export const foundationRepairNycPost: BlogPost = {
     { id: "concrete-underpinning-new-york", title: "5. Concrete Underpinning in New York: How It Is Done" },
     { id: "deep-foundation-work", title: "6. Deep Foundation Work: Piles, Micropiles and Helical Piers" },
     { id: "permits-pe-stamped-plans", title: "7. DOB Permits, Special Inspections and Neighbor Protection" },
-    { id: "cost-drivers-timelines", title: "8. Foundation Repair Cost Drivers and Timelines" },
-    { id: "brooklyn-bronx-queens", title: "9. Foundation Repair in Brooklyn, the Bronx and Queens" },
-    { id: "choosing-foundation-contractor", title: "10. How to Choose a Foundation Repair Contractor in New York" },
+    { id: "cost-drivers-timelines", title: "8. Underpinning and Foundation Work: Cost Drivers and Timelines" },
+    { id: "brooklyn-bronx-queens", title: "9. Foundation Problems in Brooklyn, the Bronx and Queens" },
+    { id: "choosing-foundation-contractor", title: "10. How to Choose a Foundation Contractor in New York" },
     { id: "waterproofing-after-repair", title: "11. Waterproofing After Structural Repair" },
     { id: "faqs", title: "12. Frequently Asked Questions" }
   ],
@@ -99,7 +98,7 @@ export const foundationRepairNycPost: BlogPost = {
       id: "warning-signs-settlement",
       title: "Warning Signs: Cracks, Sloping Floors and Sticking Doors",
       paragraphs: [
-        `If you are looking for ${a("/services/concrete-services/foundation-work", "structural foundation repair in New York")}, the first job is telling a structural problem from a cosmetic one. Structural foundation repair is needed when the foundation is moving or can no longer carry the building, and the signs usually show up in more than one place at once.`,
+        `Before anyone prices ${a("/services/concrete-services/foundation-work", "foundation repair NYC")} work on your building, the first job is telling a structural problem from a cosmetic one. Structural foundation repair is needed when the foundation is moving or can no longer carry the building, and the signs usually show up in more than one place at once.`,
         "Look for diagonal stair-step cracks in brick or block, horizontal cracks partway up a basement wall, walls bowing inward, doors and windows that start sticking, gaps opening between the floor and the baseboard, and floors you can see slope. One of these alone may be old and harmless. Several together, or a crack that keeps getting wider, is a reason to call an engineer.",
         "Thin vertical hairline cracks in poured concrete are usually shrinkage from curing and are common. A horizontal crack, a crack wider than about 1/4 inch, or a crack where one side has shifted past the other needs a professional look."
       ],
@@ -197,10 +196,10 @@ export const foundationRepairNycPost: BlogPost = {
     },
     {
       id: "cost-drivers-timelines",
-      title: "Foundation Repair Cost Drivers and Timelines",
+      title: "Underpinning and Foundation Work: Cost Drivers and Timelines",
       paragraphs: [
         "Foundation repair costs in NYC swing widely because so much depends on access, depth, soil and how much of the basement has to be torn out and put back. The biggest cost drivers: how many underpinning pits or piles, how deep they go, whether the basement can be reached by machine or everything goes in and out by hand, neighbor protection and monitoring, engineering and permit costs, and restoring finishes afterward.",
-        "The ranges below are broad planning figures, not quotes. Get an engineer's scope and itemized prices for your building."
+        `The ranges below are broad planning figures, not quotes. Get an engineer's scope and itemized prices for your building; our ${a("/services/concrete-services/foundation-work", "foundation repair NYC")} page explains how we price from one.`
       ],
       table: {
         headers: ["Foundation Repair Method", "Defect Remedied", "Broad Planning Range", "Typical Duration"],
@@ -215,7 +214,7 @@ export const foundationRepairNycPost: BlogPost = {
     },
     {
       id: "brooklyn-bronx-queens",
-      title: "Foundation Repair in Brooklyn, the Bronx and Queens",
+      title: "Foundation Problems in Brooklyn, the Bronx and Queens",
       paragraphs: [
         `Brooklyn: Brownstones and brick rowhouses share party walls, so almost any foundation repair in Brooklyn affects a neighbor. Basement lowering for rental or family space is common, and so are rubble stone foundation walls with washed-out mortar. Expect neighbor notices and monitoring on most underpinning jobs. Brownstone fronts with cracks often have a masonry problem as much as a foundation one; see ${a("/blog/why-brownstone-crumbles", "why brownstone crumbles")}.`,
         `The Bronx: Older walk-ups, frame houses and semi-attached homes with stone or block foundations. Water is the usual driver, from failed drains, roof leaders dumping at the wall and basement seepage. Pair structural work with ${a("/blog/water-damage-restoration-bronx", "water damage restoration in the Bronx")} if the basement has already flooded.`,
@@ -225,9 +224,9 @@ export const foundationRepairNycPost: BlogPost = {
     },
     {
       id: "choosing-foundation-contractor",
-      title: "How to Choose a Foundation Repair Contractor in New York",
+      title: "How to Choose a Foundation Contractor in New York",
       paragraphs: [
-        "A good foundation repair contractor in New York will want to see an engineer's report, or will tell you to get one, before quoting structural work. Be careful with anyone who prices underpinning or wall bracing at the door without one.",
+        `A contractor worth hiring for ${a("/services/concrete-services/foundation-work", "foundation repair NYC")} jobs will want to see an engineer's report, or will tell you to get one, before quoting structural work. Be careful with anyone who prices underpinning or wall bracing at the door without one.`,
         "Ask these questions before you sign:"
       ],
       listItems: [

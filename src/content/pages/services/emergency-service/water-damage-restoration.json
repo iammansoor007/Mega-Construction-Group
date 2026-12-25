@@ -1,13 +1,13 @@
 {
   "path": "/services/emergency-service/water-damage-restoration",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "parent": {
     "name": "Emergency Services",
     "href": "/services/emergency-service"
   },
-  "seoTitle": "Water Damage Repair NYC | Leaks, Floods, Rebuilds",
-  "metaDescription": "Water damage repair in NYC: stopping the source, removing wet materials and rebuilding walls, ceilings and floors after leaks and floods.",
-  "h1": "Water Damage Repair in NYC",
+  "seoTitle": "Water Damage Restoration NYC | Source Repair and Rebuild",
+  "metaDescription": "Water damage restoration in NYC: stopping the source, removing wet materials and rebuilding walls, ceilings and floors after leaks and floods.",
+  "h1": "Water Damage Restoration in NYC: Source Repair and Rebuild",
   "primaryKeyword": "water damage restoration nyc",
   "intro": "Water damage is fixed in the right order: stop the source, dry out, remove what cannot be saved, then rebuild. We handle the source repair and the rebuild.",
   "blocks": [
@@ -182,9 +182,19 @@
       ]
     },
     {
-      "h2": "Ceilings after a leak",
+      "h2": "Ceiling leak repair after water damage",
       "paragraphs": [
         "Wet plaster ceilings sag and can fall. If one is bulging, stay out from under it. We open it to let the water out and take down loose material, then repair once everything is dry."
+      ],
+      "links": [
+        {
+          "text": "Drywall repair",
+          "href": "/services/painting/drywall"
+        },
+        {
+          "text": "Roof leak repair",
+          "href": "/services/roofing-services/roof-leakage-repair"
+        }
       ]
     },
     {

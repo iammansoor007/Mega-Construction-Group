@@ -4,15 +4,15 @@
     "href": "/services/violations"
   },
   "path": "/services/violations/local-law-11",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-26",
   "seoTitle": "Local Law 11 Contractor NYC | FISP Facade Repairs",
-  "metaDescription": "Local Law 11 (FISP) facade repairs in NYC: we carry out the repairs your QEWI report requires, from SWARMP items to unsafe conditions.",
-  "h1": "Local Law 11 Facade Repairs in NYC",
+  "metaDescription": "Local Law 11 contractor in NYC: we carry out the FISP facade repairs your QEWI report requires, from SWARMP items to unsafe conditions.",
+  "h1": "Local Law 11 Contractor in NYC: FISP Facade Repairs",
   "primaryKeyword": "local law 11 contractor nyc",
   "intro": "Under the Facade Inspection Safety Program (FISP), buildings taller than six stories must have their exterior walls inspected periodically by a QEWI. FISP has run on five-year cycles; Local Law 49 of 2025 lets DOB set a 6- to 12-year inspection interval by rule from October 1, 2026, so check DOB for your building's current cycle. We are the contractor that carries out the repairs the inspection report calls for.",
   "blocks": [
     {
-      "h2": "Who does what",
+      "h2": "Facade inspection (FISP): who inspects, who repairs",
       "paragraphs": [
         "The inspection and report are done by a Qualified Exterior Wall Inspector (QEWI), a licensed architect or engineer. The contractor carries out the repairs the QEWI specifies, and the QEWI confirms them."
       ],
@@ -81,9 +81,28 @@
       ]
     },
     {
-      "h2": "SWARMP versus unsafe",
+      "h2": "SWARMP repairs vs unsafe conditions",
       "paragraphs": [
         "A SWARMP condition must be repaired before the next inspection, and the QEWI will check it then. An unsafe condition requires immediate public protection, usually a sidewalk shed, notice to DOB and repair, followed by an amended report. Owners who let SWARMP conditions slide often find them reclassified as unsafe next cycle."
+      ],
+      "links": [
+        {
+          "text": "Emergency building repairs",
+          "href": "/services/emergency-service/emergency-24-7"
+        }
+      ]
+    },
+    {
+      "h2": "Facade violations and failure-to-maintain notices",
+      "paragraphs": [
+        "A building can be cited for its facade between FISP cycles too. DOB writes failure-to-maintain violations when an inspector finds loose masonry, cracked lintels, damaged fire escapes or missing pieces of the exterior wall, often after a complaint to 311. A late FISP report, or an unsafe condition left without public protection, brings its own violations and penalties.",
+        "A paid penalty leaves a facade violation open. DOB dismisses it only after the repair is made and a correction is filed. We handle the repair, carried out to the QEWI's or engineer's scope and documented with dated photographs for the filing. The architect or engineer then certifies the work, and the closing paperwork can run through our violation removal service."
+      ],
+      "links": [
+        {
+          "text": "DOB violation removal",
+          "href": "/services/concrete-services/dob-violation-removal"
+        }
       ]
     },
     {
@@ -269,6 +288,10 @@
     {
       "question": "What happens with an unsafe condition?",
       "answer": "Public protection goes up immediately and the condition must be repaired."
+    },
+    {
+      "question": "What does SWARMP mean on my FISP report?",
+      "answer": "It stands for Safe With A Repair and Maintenance Program. The condition is not unsafe today, but it has to be repaired before the next inspection cycle, and if it is left alone the QEWI can reclassify it as unsafe."
     },
     {
       "question": "Can repairs be done before the inspection?",

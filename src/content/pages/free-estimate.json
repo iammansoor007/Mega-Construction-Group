@@ -1,10 +1,10 @@
 {
   "path": "/free-estimate",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "seoTitle": "Free Estimate NYC Contractor | Roofing, Masonry, Violations",
-  "metaDescription": "Request a free written estimate from an NYC general contractor for roofing, masonry, sidewalks, waterproofing, renovation or violation repairs.",
-  "h1": "Request a Free Written Estimate",
-  "primaryKeyword": "roofing estimate nyc",
+  "metaDescription": "Request a free estimate in NYC for roofing, masonry, sidewalks, waterproofing, renovation or violation repairs: written and itemized.",
+  "h1": "Free Estimate in NYC: Request a Written Price for Your Job",
+  "primaryKeyword": "free estimate nyc",
   "intro": "Tell us what you need and where. We review it, visit if the job needs it, and send a written, itemized estimate.",
   "blocks": [
     {
@@ -55,6 +55,32 @@
         },
         {
           "text": "What is not included, so there are no surprises."
+        }
+      ]
+    },
+    {
+      "h2": "Free roof estimates: what we inspect on a roof visit",
+      "paragraphs": [
+        "A free roof estimate is done on the roof, not from the street. On a flat roof we walk the whole surface and check the membrane seams, the base flashing along each parapet, the coping stones above it, the drains and scuppers, and every pipe, vent, skylight and bulkhead that passes through. Soft spots underfoot get extra attention, because soaked insulation beneath the roofing can turn a repair into a replacement. On pitched roofs we look at the shingles or slate, valleys, chimney and wall flashing, and the gutters.",
+        "Inside, we check the ceilings of the highest floor and the area around the roof hatch for water marks. The estimate comes with our photos, a plain note on whether a repair makes sense or the roof is nearing replacement, and a separate price for each option. If we need a bulkhead key or access over a neighbor's roof, tell us when you book."
+      ],
+      "links": [
+        {
+          "text": "Roofing services",
+          "href": "/services/roofing-services"
+        }
+      ]
+    },
+    {
+      "h2": "Renovation estimates: what we need (plans, board rules, photos)",
+      "paragraphs": [
+        "A renovation estimate is only as accurate as what we are given to price. For a kitchen, bathroom or whole apartment, send a floor plan if you have one, even a broker's sketch, and photos of each room taken from a corner so the walls, floor and ceiling all show. If an architect has drawn the job, the drawings and the finish schedule let us price the actual fixtures and tile instead of guessing.",
+        "Co-op and condo owners should also send the building's alteration agreement or renovation rules. Work hours, insurance certificates, deposits and whether kitchens and baths may move all change cost and timing. Tell us what stays, what goes and which choices are already made. Anything still undecided is listed as an allowance with a stated amount, so you can set our number beside other bids line by line."
+      ],
+      "links": [
+        {
+          "text": "Home renovation",
+          "href": "/services/home-renovation"
         }
       ]
     },

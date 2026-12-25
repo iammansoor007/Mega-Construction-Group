@@ -1,13 +1,13 @@
 {
   "path": "/services/masonry-work/decks",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "parent": {
     "name": "Masonry",
     "href": "/services/masonry-work"
   },
   "seoTitle": "Deck Builder NYC | Wood and Composite Decks",
-  "metaDescription": "Deck building in NYC: wood and composite backyard decks with railings and stairs, permits checked first. Written estimate.",
-  "h1": "Deck Building in NYC",
+  "metaDescription": "Deck builder in NYC: wood and composite backyard decks with railings, stairs and footings, permits checked first. Written estimate.",
+  "h1": "Deck Builder in NYC: Wood and Composite Decks",
   "primaryKeyword": "deck builder nyc",
   "intro": "We build wood and composite decks for NYC backyards, with railings, stairs and footings sized for the job.",
   "blocks": [
@@ -58,7 +58,7 @@
       ]
     },
     {
-      "h2": "Building a new deck",
+      "h2": "Deck construction step by step",
       "steps": [
         {
           "text": "Survey the yard and confirm permit and zoning needs."

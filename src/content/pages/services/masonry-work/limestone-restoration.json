@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/limestone-restoration",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "parent": {
     "name": "Masonry",
     "href": "/services/masonry-work"
@@ -103,6 +103,13 @@
       "paragraphs": [
         "On most rowhouses and tenements the limestone is trim, not the whole front: window sills and lintels, door surrounds, belt courses between floors, and sometimes a rusticated base at the stoop or ground floor. Larger prewar apartment houses and institutional buildings may be faced in it from sidewalk to cornice.",
         "Trim pieces take the worst weather. A sill catches every rain that runs down the glass above it. A lintel spans an opening, so if the steel or iron behind it rusts, the expanding rust can crack the stone from the inside. That is why the same building can have sound limestone walls and badly broken sills."
+      ]
+    },
+    {
+      "h2": "Window sill repair: limestone and brownstone sills",
+      "paragraphs": [
+        "Window sills take more water than any other stone on the front, so they are often the first piece to crack, spall or tip back toward the window. A sill repair starts with the slope: a sill that pitches toward the glass sends water into the frame and the wall below it.",
+        "Small spalls and broken edges are rebuilt with a restoration mortar tinted to the stone. A sill that is cracked through, loose on its bed or broken where its ends sit in the brick is usually taken out, and a new limestone piece or a cast stone unit colored to match goes in. On brownstone fronts the same choice applies, with new brownstone or a cast unit in place of limestone. Last, the joint between the sill and the window frame is resealed and the mortar bed under the sill is repointed, so water cannot run back into the wall."
       ]
     },
     {

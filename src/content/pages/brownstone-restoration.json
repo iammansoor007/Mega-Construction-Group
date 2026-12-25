@@ -1,9 +1,9 @@
 {
   "path": "/brownstone-restoration",
-  "lastUpdated": "2026-12-24",
-  "seoTitle": "Brownstone Restoration NYC | Historic Facades and Stoops",
-  "metaDescription": "Brownstone restoration in NYC: facade patching and full refacing, stoops, lintels, sills and cornices, matched to your block. Written estimate.",
-  "h1": "Brownstone Restoration in NYC",
+  "lastUpdated": "2026-12-26",
+  "seoTitle": "Brownstone Restoration & Refacing NYC | Facades and Stoops",
+  "metaDescription": "Brownstone restoration and refacing in NYC: facade repair, full refacing, stoops, lintels, sills and cornices, matched to your block. Written estimate.",
+  "h1": "Brownstone Restoration and Refacing in NYC",
   "primaryKeyword": "brownstone restoration nyc",
   "intro": "Brownstone is soft for a building stone, and after a century or more of rain and freeze-thaw it flakes, cracks and loses its carved detail. We restore brownstone facades, stoops, lintels, sills and cornices, from small patches to full refacing, and match color and tooling to the houses around you.",
   "blocks": [
@@ -58,6 +58,13 @@
       ]
     },
     {
+      "h2": "Townhouse and rowhouse facade restoration (brick and limestone fronts)",
+      "paragraphs": [
+        "Not every house on a brownstone block is brownstone. Plenty of townhouses in brownstone Brooklyn and upper Manhattan have red or tan brick fronts with limestone or brownstone trim, and some rows mix all three on one street. Townhouse restoration follows the same order we use on brownstone: sound the front, trace the water to its source, then choose between spot repairs and wider work.",
+        "The methods change with the material. A brick front usually needs repointing in a mix softer than the brick itself, spalled units swapped for matching or salvaged brick, and fresh sealant around the window frames. Limestone trim is patched with a mortar made for limestone, or cut out and pieced in with a Dutchman where a section has broken through. Each material on the front gets its own price, which shows what the brick, the trim and the stoop each add."
+      ]
+    },
+    {
       "h2": "Does your block need Landmarks approval?",
       "paragraphs": [
         "A large share of the brownstone rows in Brooklyn and Manhattan are inside designated historic districts. On those blocks the Landmarks Preservation Commission signs off on facade and stoop repairs before work begins, and it expects the mortar color, texture and detailing to fit the block."
@@ -83,7 +90,7 @@
       ]
     },
     {
-      "h2": "Signs a brownstone facade needs work",
+      "h2": "Brownstone facade repair: spalling, crumbling and flaking stone",
       "list": [
         {
           "text": "Stone flaking off in sheets or crumbling to sand at the bottom of the wall."
@@ -115,6 +122,12 @@
       "h2": "Stoops",
       "paragraphs": [
         "The stoop takes the most abuse: salt, shovels and constant foot traffic. Treads crack, risers spall and cheek walls separate from the house. Depending on condition we patch, reface or rebuild with new brownstone or cast stone, and reset the iron railings in proper grout. In landmark districts the stoop's shape and material are part of the LPC review."
+      ],
+      "links": [
+        {
+          "text": "Stoop repair",
+          "href": "/services/masonry-work/steps-repair-construction"
+        }
       ]
     },
     {
@@ -145,7 +158,7 @@
           "href": "/blog/why-brownstone-crumbles"
         },
         {
-          "text": "Patch or reface?",
+          "text": "Brownstone refacing: patch or reface?",
           "href": "/blog/brownstone-patch-vs-reface"
         },
         {

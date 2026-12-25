@@ -2,31 +2,30 @@ import { BlogPost } from "../blogsData";
 
 export const brickPointingCostNycPost: BlogPost = {
   slug: "brick-pointing-cost-nyc",
-  title: "Brick Pointing Cost in NYC: Tuckpointing vs Repointing",
-  seoTitle: "Brick Pointing Cost NYC: Tuckpointing vs Repointing",
+  title: "Cost of Brick Pointing in NYC: Price Factors, Tuckpointing vs Repointing and Quotes",
+  seoTitle: "Cost of Brick Pointing in NYC: Tuckpointing vs Repointing",
   metaDescription:
-    "What does brick pointing cost in NYC? Compare tuckpointing and repointing, cost factors, brownstone care, lifespan and how to compare quotes.",
+    "What is the cost of brick pointing in NYC? Price factors, tuckpointing vs repointing, brownstone mortar, lifespan and how to compare quotes.",
   publishDate: "2026-10-15",
-  editDate: "2026-12-23",
+  editDate: "2026-12-26",
   formattedDate: "October 15, 2026",
-  formattedEditDate: "December 23, 2026",
+  formattedEditDate: "December 26, 2026",
   readTime: "11 min read",
   category: "Masonry & Brick Restoration",
   categorySlug: "masonry-work",
-  primaryKeyword: "brick pointing cost nyc",
+  primaryKeyword: "cost of brick pointing in nyc",
   supportingKeywords: [
     "tuckpointing cost",
     "repointing brownstone",
-    "masonry contractor new york",
+    "brick pointing cost nyc",
     "mortar repair",
-    "brick pointing bronx",
-    "chimney repair bronx",
-    "brick repair bronx"
+    "repointing cost",
+    "brick pointing price"
   ],
   featuredImage: "/assets/stock/blog-brick-pointing-cost-nyc.jpg",
   imageAlt: "Master mason executing precision brick pointing and mortar joint raking in NYC",
   excerpt:
-    "Understanding brick pointing cost nyc requires comparing true repointing versus cosmetic tuckpointing, analyzing scaffolding and access expenses, and selecting vapor-permeable lime mortars matched to historic New York brownstone and pre-war brick facades.",
+    "Understanding the cost of brick pointing in NYC requires comparing true repointing versus cosmetic tuckpointing, analyzing scaffolding and access expenses, and selecting vapor-permeable lime mortars matched to historic New York brownstone and pre-war brick facades.",
   author: {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
@@ -94,7 +93,7 @@ export const brickPointingCostNycPost: BlogPost = {
       paragraphs: [
         "In masonry construction, mortar serves as the flexible cushion between rigid clay bricks or cut stones. Mortar is designed to be the sacrificial component of the building envelope—it naturally absorbs building movement and weathers away slowly over decades to protect the brick itself from fracturing.",
         "Over time, exposure to New York’s harsh freeze-thaw winters, wind-driven acid rain, and vibrational stress erodes mortar. Water penetrates into microscopic hairline cracks; when it freezes, it expands by approximately 9%, fracturing the mortar bonds. Once joints recede more than 1/4 inch, water flows directly into the interior masonry core.",
-        "Restoring these joints through professional <a href=\"/services/masonry-work/brick-grinding-pointing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">brick pointing in the Bronx</a> stops moisture migration and stabilizes the entire structural wall."
+        "Restoring these joints stops moisture migration and stabilizes the entire structural wall; our <a href=\"/services/masonry-work/brick-grinding-pointing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">brick pointing NYC</a> page explains how we match the mortar."
       ]
     },
     {
@@ -110,7 +109,7 @@ export const brickPointingCostNycPost: BlogPost = {
       id: "cost-factors-height-access",
       title: "Cost Factors: Height, Access, Mortar Matching, and Scaffolding",
       paragraphs: [
-        "When estimating <a href=\"/services/masonry-work\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">brick pointing cost in NYC</a>, several critical variables influence the final price:",
+        "When estimating brick pointing cost in NYC, several critical variables influence the final price, as they do across all <a href=\"/services/masonry-work\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">masonry work</a>:",
         "1. Height and Access Equipment: Working on a 2-story Bronx townhouse using pipe scaffolding costs far less than rigging suspended swing-stage scaffolding on an 8-story pre-war apartment building along Grand Concourse.",
         "2. Joint Preparation Method: Modern NYC dust-control regulations require vacuums attached to mechanical diamond-blade grinders to prevent silica dust clouds, increasing labor equipment costs.",
         "3. Scaffolding and Sidewalk Shed Permits: In NYC, erecting sidewalk protection can easily add $10,000 to $30,000 to total project mobilization costs.",
@@ -145,7 +144,7 @@ export const brickPointingCostNycPost: BlogPost = {
       title: "How Long Pointing Lasts and Maintenance Lifecycles",
       paragraphs: [
         "A professionally executed repointing job using properly matched lime mortar and sound joint tooling lasts between 25 and 40 years. In contrast, substandard 'smear pointing'—where a contractor smears thin mortar over failed joints with a trowel without raking back 3/4 inch—fails within 2 to 5 years.",
-        "To maximize longevity, property owners should inspect mortar joints annually, maintain sound waterproof flashing on companion roofs and companion <a href=\"/services/masonry-work/parapet-wall\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">parapet repairs in the Bronx</a>, and keep companion <a href=\"/services/masonry-work/chimney-caps-rebuilds\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">chimney repair in the Bronx</a> in sound order."
+        "To maximize longevity, property owners should inspect mortar joints annually, maintain sound waterproof flashing on companion roofs and companion <a href=\"/services/masonry-work/parapet-wall\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">parapet repairs in the Bronx</a>, and keep companion <a href=\"/services/masonry-work/chimney-caps-rebuilds\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">chimney rebuilds and caps</a> in sound order."
       ]
     },
     {

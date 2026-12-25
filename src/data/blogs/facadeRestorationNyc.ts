@@ -2,32 +2,30 @@ import { BlogPost } from "../blogsData";
 
 export const facadeRestorationNycPost: BlogPost = {
   slug: "facade-restoration-nyc-guide",
-  title: "Facade Restoration in NYC: Process, Costs and Local Law 11",
-  seoTitle: "Facade Restoration NYC: Costs, Process & Compliance",
+  title: "Facade Restoration Costs and Process in NYC: Steps, Pricing and Local Law 11",
+  seoTitle: "Facade Restoration Costs & Process in NYC: Owner's Guide",
   metaDescription:
-    "Facade restoration in NYC explained: warning signs, repair steps, cost factors, Local Law 11 compliance and choosing a masonry contractor.",
+    "Facade restoration costs and process in NYC: warning signs, repair steps, what drives the price, Local Law 11 compliance and choosing a masonry contractor.",
   publishDate: "2026-10-17",
-  editDate: "2026-12-23",
+  editDate: "2026-12-26",
   formattedDate: "October 17, 2026",
-  formattedEditDate: "December 23, 2026",
+  formattedEditDate: "December 26, 2026",
   readTime: "12 min read",
   category: "Exterior Envelope & Facades",
   categorySlug: "facade-restoration",
-  primaryKeyword: "facade restoration nyc",
+  primaryKeyword: "facade restoration costs",
   supportingKeywords: [
-    "building facade repair",
+    "facade restoration cost",
+    "facade restoration process",
+    "facade repair cost nyc",
     "brownstone facade restoration",
-    "facade repair nyc",
     "exterior wall repair",
-    "facade contractor",
-    "masonry restoration",
-    "brick pointing bronx",
-    "parapet repair bronx"
+    "masonry restoration"
   ],
   featuredImage: "/assets/facaderestoreation.jpg",
   imageAlt: "Historic brownstone and brick facade restoration in NYC with suspended pipe scaffolding",
   excerpt:
-    "Planning a facade restoration nyc project requires understanding building envelope degradation, Landmark Preservation Commission (LPC) mandates, Local Law 11 FISP safety compliance, and historic masonry replication across brick, brownstone, and terra cotta structures.",
+    "Planning facade restoration costs in NYC requires understanding building envelope degradation, Landmark Preservation Commission (LPC) mandates, Local Law 11 FISP safety compliance, and historic masonry replication across brick, brownstone, and terra cotta structures.",
   author: {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
@@ -95,7 +93,7 @@ export const facadeRestorationNycPost: BlogPost = {
       paragraphs: [
         "Freeze-thaw cycles, wind-driven rain carrying acidic pollutants, and constant vibration from subways and traffic wear down NYC building exteriors year after year. Spotting the early signs matters, because the alternative is falling debris over the sidewalk or damage that reaches the structure.",
         "Key warning signs include: spalling brick (where the fired exterior face flakes or pops off), crumbling mortar joints that powder under thumb pressure, diagonal step-cracking along mortar lines, outward bulging or bowing of brick wythes, and rust bleeding around window headers. If unaddressed, moisture penetrates behind the facade, rotting structural wood joists and corroding embedded steel frames.",
-        "In the Bronx and Brooklyn, calling a qualified <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">facade contractor in NYC</a> at the first sign of efflorescence (white mineral salt deposits) can head off costly emergency repairs."
+        "In the Bronx and Brooklyn, having a mason look at the wall at the first sign of efflorescence (white mineral salt deposits) can head off costly emergency repairs; our <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">facade restoration NYC</a> page explains how we inspect."
       ],
       callout: {
         type: "warning",
@@ -178,7 +176,7 @@ export const facadeRestorationNycPost: BlogPost = {
       title: "Choosing a Masonry Contractor in NYC",
       paragraphs: [
         "Restoring historic masonry is an art form backed by structural engineering. Engaging an unqualified contractor risks irreversible damage to irreplaceable brick and stone.",
-        "Before hiring an exterior contractor, check three things: a current General Contractor registration with NYC DOB, 'Action Over' insurance that covers scaffold work, and real experience with <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">Local Law 11 compliance in Brooklyn</a> and the Bronx. Our masons follow historic preservation standards and pair them with current weatherproofing methods."
+        "Before hiring an exterior contractor, check three things: a current General Contractor registration with NYC DOB, 'Action Over' insurance that covers scaffold work, and real experience with <a href=\"/services/masonry-work/facade-restoration\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">facade restoration NYC</a> projects under Local Law 11 in Brooklyn and the Bronx. Our masons follow historic preservation standards and pair them with current weatherproofing methods."
       ]
     }
   ],

@@ -2,33 +2,31 @@ import { BlogPost } from "../blogsData";
 
 export const flatRoofRepairNycPost: BlogPost = {
   slug: "flat-roof-repair-nyc-guide",
-  title: "Flat Roof Repair in NYC: When to Patch and When to Replace",
-  seoTitle: "Flat Roof Repair NYC: Repair vs Replace, Costs & Causes",
+  title: "Flat Roof: Patch or Replace? An NYC Guide to Leaks, Repairs and Costs",
+  seoTitle: "Flat Roof: Patch or Replace? NYC Leak and Cost Guide",
   metaDescription:
-    "Flat roof leaking in NYC? Find the usual failure points, when a repair is enough, when to replace, and how to pick a flat roof repair contractor.",
+    "Flat roof patch or replace? The usual NYC failure points, when a repair is enough, when to replace, and what drives the cost.",
   publishDate: "2026-10-25",
-  editDate: "2026-12-23",
+  editDate: "2026-12-26",
   formattedDate: "October 25, 2026",
-  formattedEditDate: "December 23, 2026",
+  formattedEditDate: "December 26, 2026",
   readTime: "12 min read",
   category: "Flat Roofing & Waterproofing",
   categorySlug: "roofing-services",
-  primaryKeyword: "flat roof repair nyc",
+  primaryKeyword: "flat roof patch or replace",
   supportingKeywords: [
-    "flat roof contractor",
-    "flat roofing contractors",
-    "flat roof replacement bronx",
-    "flat roof repair manhattan",
-    "flat roof installers",
-    "flat roofers",
-    "residential flat roofing",
-    "flat roofing bronx",
-    "flat roof installation nyc"
+    "flat roof repair vs replacement",
+    "repair or replace flat roof",
+    "flat roof replacement cost nyc",
+    "flat roof seam repair",
+    "ponding water flat roof",
+    "flat roof coating vs replacement",
+    "flat roof recover vs tear-off"
   ],
   featuredImage: "/assets/flatroofingmega.jpg",
   imageAlt: "Commercial and residential flat roof repair and membrane seam sealing in NYC",
   excerpt:
-    "Managing flat roof repair nyc requires identifying root causes such as standing ponding water, open membrane seams, failed parapet flashing, and mechanical penetrations, while knowing when localized patching suffices versus when full membrane replacement is required.",
+    "Deciding whether to patch or replace a flat roof in NYC starts with identifying root causes such as standing ponding water, open membrane seams, failed parapet flashing, and mechanical penetrations, while knowing when localized patching suffices versus when full membrane replacement is required.",
   author: {
     name: "Mega Contracting NY Group",
     role: "Licensed NYC General Contractor",
@@ -95,7 +93,7 @@ export const flatRoofRepairNycPost: BlogPost = {
       id: "why-flat-roofs-leak",
       title: "Why Flat Roofs Leak: Ponding, Seams, Flashing, and Penetrations",
       paragraphs: [
-        "In New York City, low-slope and flat roofs protect hundreds of thousands of residential brownstones, pre-war apartment buildings, and commercial facilities. However, managing <a href=\"/services/roofing-services/flat-roofing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">flat roof repair in NYC</a> requires recognizing that water does not rapidly shed as it does on pitched shingle roofs.",
+        "In New York City, low-slope and flat roofs protect hundreds of thousands of residential brownstones, pre-war apartment buildings, and commercial facilities. However, good <a href=\"/services/roofing-services/flat-roofing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">flat roof repair NYC</a> work starts with recognizing that water does not rapidly shed as it does on pitched shingle roofs. For a list of the usual leak points, see <a href=\"/blog/flat-roof-leak-causes\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">why flat roofs leak</a>.",
         "The most prevalent cause of failure is ponding water. When low-slope roofs lack sufficient positive pitch (1/4 inch per foot), water collects in stagnant pools. Standing water degrades asphalt adhesives, accelerates single-ply membrane oxidation, and finds minor vulnerabilities in aged seams.",
         "Other frequent failure points include perimeter parapet wall termination bars, failed pitch pockets surrounding HVAC refrigerant lines, and clogged roof internal drains where backed-up water forces its way under membrane flashings."
       ],

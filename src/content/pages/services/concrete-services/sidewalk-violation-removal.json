@@ -1,9 +1,9 @@
 {
   "path": "/services/concrete-services/sidewalk-violation-removal",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "seoTitle": "Sidewalk Violation Removal NYC | DOT Permits Handled",
-  "metaDescription": "Got a DOT sidewalk violation? We replace the flagged sidewalk under a DOT permit so the re-inspection can clear it. All five boroughs.",
-  "h1": "Sidewalk Violation Removal in NYC",
+  "metaDescription": "Sidewalk violation removal in NYC: we replace the flagged sidewalk under a DOT permit so the re-inspection can clear it. All five boroughs.",
+  "h1": "Sidewalk Violation Removal in NYC for DOT Sidewalk Violations",
   "primaryKeyword": "sidewalk violation removal nyc",
   "intro": "A DOT sidewalk violation means a City inspector found defects on the sidewalk next to your property, and the repair is yours to make. We replace the marked sections to DOT specifications under a DOT permit so the violation can be cleared on re-inspection. The price moves with how many flags are marked, tree roots and curb work.",
   "blocks": [
@@ -42,7 +42,9 @@
     {
       "h2": "NYC sidewalk repair permit",
       "paragraphs": [
-        "Sidewalk repair needs a DOT permit. The fee is $70 per 300 linear feet of sidewalk."
+        "Sidewalk repair needs a DOT permit. The fee is $70 per 300 linear feet of sidewalk.",
+        "The permit must be issued before any old concrete comes out, and it is issued for this address and this stretch of walk. Once you approve the estimate, our office files it using the flags marked on your violation sketch, so the permitted area matches what DOT cited. Keep the permit number with your notice. The dismissal inspector checks that the work was done under a permit for the property, and a buyer's attorney may ask for it if you sell or refinance while the notice is still open.",
+        "A sidewalk permit covers the sidewalk itself. If the job also reaches a curb, a driveway apron, a vault or a cellar door, those parts can need their own approval or extra paperwork, and we sort that out before the pour is scheduled. Where a City street tree sits in the frontage, NYC Parks sets separate conditions for work near the roots."
       ]
     },
     {
@@ -50,6 +52,12 @@
       "paragraphs": [
         "If roots from a City street tree lifted your sidewalk, check before you pay for anything. The City does not issue violations for City-tree damage at one- to three-family homes, and NYC Parks runs a Trees & Sidewalks program that repairs root damage, worst locations first.",
         "Sidewalk vaults and cellar doors are structural, so they are inspected before the job is priced."
+      ],
+      "links": [
+        {
+          "text": "Cellar doors and sidewalk vaults",
+          "href": "/services/sidewalk/cellar-doors-vaults"
+        }
       ]
     },
     {
@@ -148,6 +156,12 @@
           "label": "Permit on record.",
           "text": "The work has to match a DOT permit issued for this address."
         }
+      ],
+      "links": [
+        {
+          "text": "Sidewalk violation dismissal guide",
+          "href": "/blog/nyc-sidewalk-violation-guide"
+        }
       ]
     },
     {
@@ -166,6 +180,10 @@
     {
       "question": "How long do I have to fix a sidewalk violation?",
       "answer": "The City can step in if the repair is not made within 75 days of the notice. Leave time for the estimate, the permit and the pour."
+    },
+    {
+      "question": "Do I need a DOT permit to fix my sidewalk?",
+      "answer": "Yes. Sidewalk repair in NYC needs a DOT permit before work starts, and the violation is only dismissed when the repair was made under a permit for your address. We file it as part of the job and show the permit fee in the estimate."
     },
     {
       "question": "How do I get the violation dismissed?",
@@ -216,6 +234,7 @@
   ],
   "checkBeforePublishing": [
     "Owner responsibility, no fine, 75 days, lien after 90 days, County Clerk filing, expedited program paused, City-tree rule, $70 permit fee: NYC DOT sidewalk page and NYC311 KA-01506.",
-    "Pending Int. 195 of 2026 (penalties up to $5,000): if enacted, rewrite the fine FAQ."
+    "Pending Int. 195 of 2026 (penalties up to $5,000): if enacted, rewrite the fine FAQ.",
+    "Permit section and FAQ 'Do I need a DOT permit to fix my sidewalk?': confirm against the current NYC DOT sidewalk permit page before publishing."
   ]
 }

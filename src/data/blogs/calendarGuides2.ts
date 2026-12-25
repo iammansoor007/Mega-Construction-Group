@@ -9,10 +9,11 @@ const toc = (ids: [string, string][]) => [...ids.map(([id, t], i) => ({ id, titl
 // Week 44
 export const roofRepairVsReplacePost: BlogPost = {
   ...base, category: "Roofing", categorySlug: "roofing-services",
+  editDate: "2026-12-26", formattedEditDate: "December 26, 2026",
   slug: "roof-repair-vs-replacement",
   title: "Roof Repair or Replacement? How to Decide in NYC",
   seoTitle: "Roof Repair or Replacement? How to Decide in NYC",
-  metaDescription: "Should you repair or replace your NYC roof? Age, leak pattern, wet insulation, number of layers and code rules: a plain guide to making the call.",
+  metaDescription: "Roof repair or replace? For an NYC roof, age, leak pattern, wet insulation, number of layers and code rules: a plain guide to making the call.",
   readTime: "8 min read", primaryKeyword: "roof repair or replace",
   supportingKeywords: ["when to replace a roof", "roof repair vs replacement nyc", "flat roof replace or repair", "roof replacement permit nyc"],
   featuredImage: "/assets/megashingleroof5.jpg", imageAlt: "Shingle roof on an NYC house being assessed for repair or replacement",
@@ -61,7 +62,7 @@ export const roofRepairVsReplacePost: BlogPost = {
       "Emergency repairs happen year-round, but many roofing materials have minimum installation temperatures. Adhesives, sealants and some membranes will not bond properly in the cold, and torch-applied modified bitumen should not go down on a wet or frozen deck. Snow and ice also hide drains and seams, so a winter inspection can miss things.",
       `A sensible winter plan is often a temporary repair to stop the water, then a proper assessment and, if needed, replacement once the weather allows. If a leak shows up in January, get it made watertight first. See ${a("/services/roofing-services/emergency-roof-repair", "emergency roof repair")}.`,
     ] },
-    { id: "deciding", title: "Making the Call", paragraphs: [`Ask the roofer to show photos of the problem areas and explain why they recommend repair or replacement. A good contractor will tell you when a repair is enough. For flat-roof systems, compare ${a("/blog/tpo-vs-epdm-vs-torch-down", "TPO, EPDM and torch-down")}.`] },
+    { id: "deciding", title: "Making the Call", paragraphs: [`Ask the roofer to show photos of the problem areas and explain why they recommend repair or replacement. A good contractor will tell you when a repair is enough. Our ${a("/services/roofing-services/roof-leakage-repair", "roof repair NYC")} and ${a("/services/roofing-services/roof-replacement", "roof replacement NYC")} pages explain how we assess and price each path. For flat-roof systems, compare ${a("/blog/tpo-vs-epdm-vs-torch-down", "TPO, EPDM and torch-down")}.`] },
   ],
   faqs: [
     { question: "How long does a roof last in NYC?", answer: "It varies by system, installation and maintenance; ask your roofer about your specific roof." },
@@ -155,11 +156,12 @@ export const flatRoofLeakCausesPost: BlogPost = {
 // Week 46
 export const parapetRepairVsRebuildPost: BlogPost = {
   ...base, category: "Masonry", categorySlug: "masonry-work",
+  editDate: "2026-12-26", formattedEditDate: "December 26, 2026",
   slug: "parapet-repair-vs-rebuild",
   title: "Parapet Wall: Repair or Rebuild? An NYC Owner's Guide",
   seoTitle: "Parapet Wall: Repair or Rebuild? An NYC Owner's Guide",
-  metaDescription: "Repoint, re-cope or rebuild? How to tell what your NYC parapet needs, what the parapet observation rules mean, and why leaning parapets are urgent.",
-  readTime: "7 min read", primaryKeyword: "repair or rebuild parapet",
+  metaDescription: "Parapet wall repair or rebuild? How to tell what your NYC parapet needs, what the parapet observation rules mean, and why leaning parapets are urgent.",
+  readTime: "7 min read", primaryKeyword: "parapet wall repair or rebuild",
   supportingKeywords: ["parapet rebuild nyc", "parapet wall repair", "parapet inspection nyc", "leaning parapet"],
   featuredImage: "/assets/concrete-masonry.jpg", imageAlt: "Masonry parapet wall repair",
   excerpt: "Some parapets need new mortar and copings; others need to come down and be rebuilt. Here is how to tell the difference.",
@@ -172,7 +174,7 @@ export const parapetRepairVsRebuildPost: BlogPost = {
   ctaBox: { badge: "Parapets", title: "Worried About Your Parapet?", description: "We inspect it and tell you whether it needs repair or rebuilding.", buttonText: "Book a Parapet Inspection", buttonHref: "/services/violations/parapet-inspection" },
   tableOfContents: toc([["repair", "When Repair Is Enough"], ["rebuild", "When to Rebuild"], ["signs", "Repair or Rebuild: Reading the Signs"], ["why-fail", "Why NYC Parapets Fail"], ["building-types", "Brownstones, Rowhouses and Walk-Ups"], ["waiting", "Is It Safe to Wait?"], ["rules", "NYC Parapet Rules"], ["process", "What a Rebuild Involves"], ["questions", "Questions to Ask Your Contractor"]]),
   contentSections: [
-    { id: "repair", title: "When Repair Is Enough", paragraphs: [`If the wall is plumb and solid, repointing open joints, replacing loose bricks, resetting or replacing copings and renewing the roof-side flashing usually solves the problem. See ${a("/services/masonry-work/brick-grinding-pointing", "brick pointing")}.`] },
+    { id: "repair", title: "When Repair Is Enough", paragraphs: [`If the wall is plumb and solid, repointing open joints, replacing loose bricks, resetting or replacing copings and renewing the roof-side flashing usually solves the problem. See ${a("/services/masonry-work/brick-grinding-pointing", "brick pointing")} and ${a("/services/masonry-work/parapet-wall", "parapet wall repair NYC")}.`] },
     { id: "rebuild", title: "When to Rebuild", paragraphs: ["Leaning or bowing walls, cracks running through the wall, bricks that move by hand, and rusted steel or failed ties inside the wall usually mean the parapet should be taken down and rebuilt, sometimes with new anchors or reinforcement designed by an engineer."] },
     { id: "signs", title: "How Do You Tell If a Parapet Needs Repair or Rebuild?", paragraphs: [
       "The quickest way to sort a parapet repair or rebuild decision is to separate surface problems from movement problems. Surface problems, such as worn joints and a few damaged bricks, sit in a wall that is still standing straight. Movement problems mean the wall itself has shifted. Here is what common conditions usually point to:",
@@ -195,7 +197,7 @@ export const parapetRepairVsRebuildPost: BlogPost = {
     ] },
     { id: "waiting", title: "Is It Safe to Wait on Parapet Repair?", paragraphs: [
       "Repair on a parapet that is still sound is a small job, but waiting changes the job. Open joints let water into the wall, saturated brick spalls in the next freeze, and loose copings slide and can fall. A parapet that only needed pointing can turn into a partial rebuild after a few winters.",
-      `If you find bricks on the roof, mortar chips on the sidewalk, or a coping that moves underfoot, get it inspected promptly. If it faces the street, ask whether the sidewalk below needs protection right away. A DOB inspector who sees an unsafe parapet can issue a violation. See ${a("/blog/parapet-wall-repair-nyc-guide", "the parapet wall repair guide")}.`,
+      `If you find bricks on the roof, mortar chips on the sidewalk, or a coping that moves underfoot, get it inspected promptly. If it faces the street, ask whether the sidewalk below needs protection right away. A DOB inspector who sees an unsafe parapet can issue a violation. See ${a("/blog/parapet-wall-repair-nyc-guide", "the parapet warning signs guide")}.`,
     ] },
     { id: "rules", title: "NYC Parapet Rules", paragraphs: [`Under NYC rules, owners of many buildings must have any parapet that fronts a street, sidewalk or other public way looked at periodically, and repaired if it is found unsafe. Taller buildings are also covered by FISP. See ${a("/blog/local-law-11-nyc-fisp-guide", "Local Law 11")}. Check the current DOB rule for your building.`] },
     { id: "process", title: "What a Rebuild Involves", paragraphs: ["Sidewalk protection where needed, careful demolition, new masonry with proper flashing and through-wall drainage, new copings, and reconnecting the roof flashing. Some rebuilds need a DOB permit."] },

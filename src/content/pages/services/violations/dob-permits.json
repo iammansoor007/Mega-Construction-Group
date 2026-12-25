@@ -1,20 +1,20 @@
 {
   "path": "/services/violations/dob-permits",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "parent": {
     "name": "Violations",
     "href": "/services/violations"
   },
   "seoTitle": "DOB Permit Services NYC | Permits for Your Project",
-  "metaDescription": "Help with NYC DOB permits for repairs and renovations: what your job needs, who files it, and work carried out under the permit.",
-  "h1": "DOB Permits for Your Project in NYC",
+  "metaDescription": "DOB permit services in NYC for repairs and renovations: what your job needs, who files it, and the work carried out under the permit.",
+  "h1": "DOB Permit Services in NYC",
   "primaryKeyword": "dob permit services",
   "intro": "Knowing which permit a job needs, and who must file it, avoids violations later. We tell you what your project needs and carry out the work under the permit with your architect or engineer.",
   "blocks": [
     {
       "h2": "Who files",
       "paragraphs": [
-        "Many permits are filed by a registered architect or engineer; some are pulled by licensed or registered contractors. An expediter can manage filings."
+        "We are the contractor, not the filer of record for most jobs. Plans and most permit applications are filed in DOB NOW by the project's architect or engineer, called the registered design professional in DOB terms, and an expediter often handles the filings on their behalf. Some permits, such as certain plumbing and electrical work, are pulled by the licensed trade doing that work. Our part is to say what the job will likely need and then build to the approved plans."
       ],
       "links": [
         {

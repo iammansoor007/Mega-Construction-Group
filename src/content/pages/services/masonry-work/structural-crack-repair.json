@@ -1,14 +1,14 @@
 {
   "path": "/services/masonry-work/structural-crack-repair",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "parent": {
     "name": "Masonry",
     "href": "/services/masonry-work"
   },
-  "seoTitle": "Masonry Crack Repair NYC | Brick Wall Cracks Fixed",
-  "metaDescription": "Cracked brick or block walls in NYC: we find the cause, then stitch, rebuild or repoint so the crack stays closed. Engineer involved when needed.",
-  "h1": "Masonry Wall Crack Repair in NYC",
-  "primaryKeyword": "brick wall crack repair nyc",
+  "seoTitle": "Brick Wall Repair NYC | Masonry Crack Repair",
+  "metaDescription": "Brick wall repair in NYC for cracked, bulging and leaning walls: we find the cause, then stitch, tie, rebuild or repoint. Engineer involved when needed.",
+  "h1": "Brick Wall Repair in NYC: Cracked, Bulging and Leaning Walls",
+  "primaryKeyword": "brick wall repair nyc",
   "intro": "Masonry crack repair means working out why a brick, stone or block wall cracked, fixing that cause, then closing the crack with stitching, rebuilding or repointing so it does not reopen.",
   "blocks": [
     {
@@ -79,6 +79,19 @@
       "paragraphs": [
         "In attached houses, the front and rear walls often crack where they meet the party walls, because the front wall has pulled away slightly over a century. The giveaway is a vertical crack in the corner of a front room, plaster separating where the side wall meets the front, or a gap at the window trim. Repair usually means ties drilled through the front wall into the floor joists or party wall, with the outside holes repointed so they disappear. Bulges in the front of a brownstone or brick rowhouse need careful measuring; small long-standing ones may be stable, while recent movement calls for an engineer before anyone opens the wall.",
         "Cellar walls in Queens and Staten Island houses crack for a different reason: soil and water pressure. Horizontal cracks with inward lean need an engineered fix such as bracing, anchors or a rebuilt wall, plus drainage outside, so the pressure is reduced as well as resisted."
+      ]
+    },
+    {
+      "h2": "Brick wall repair: bulging, leaning and rear walls",
+      "paragraphs": [
+        "Brick wall repair covers more than cracks. A bulging wall has usually lost its grip on the floor framing or on the inner layers of brick, often after years of water soaking in from open mortar joints or a failed parapet. A wall that leans can point to a failing footing, or to a rear wall that was never properly tied to the house.",
+        "Rear walls of rowhouses get less attention than the fronts and tend to be in poorer condition. They face yards that hold water, carry old extensions and fire escapes, and go decades without pointing. We measure how far a wall is out of plumb and check whether that is changing, and an engineer designs the fix when it is still moving. Repairs range from helical ties and rebuilding a section brick by brick to dismantling and relaying the entire rear wall."
+      ],
+      "links": [
+        {
+          "text": "Structural repairs",
+          "href": "/services/home-renovation/structural-repairs"
+        }
       ]
     },
     {

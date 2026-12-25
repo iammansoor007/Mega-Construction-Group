@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/chimney-relining",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "parent": {
     "name": "Masonry",
     "href": "/services/masonry-work"
@@ -232,7 +232,7 @@
   ],
   "related": [
     {
-      "text": "Chimney repair",
+      "text": "Chimney rebuilds and caps",
       "href": "/services/masonry-work/chimney-caps-rebuilds"
     },
     {
