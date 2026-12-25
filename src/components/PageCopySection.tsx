@@ -47,7 +47,7 @@ export function TrustBar({ estimateHref = "/contact", light = false }: { estimat
           <ShieldCheck className={`h-4 w-4 ${light ? "text-green-400" : "text-emerald-600"}`} aria-hidden /> {license}
         </span>
       )}
-      <HeroCredentials light={light} showLicense={false} />
+      <HeroCredentials light={light} licenses={business.dcwpLicense ? "gc" : "none"} />
     </div>
   );
 }

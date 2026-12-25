@@ -3,12 +3,9 @@
 import { useRef, useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import {
-  motion,
-  useScroll,
-  useTransform,
-  AnimatePresence
-} from "framer-motion";
+import { motion } from "framer-motion";
+import { ShieldCheck, Clock } from "lucide-react";
+import logo from "../assets/Mega-Contracting-Logo-small.webp";
 import completeData from "@/data/completeData.json";
 import { business } from "@/config/business";
 
@@ -30,6 +27,11 @@ const Icons = {
       <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
       <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
       <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+    </svg>
+  ),
+  Facebook: () => (
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
     </svg>
   ),
   Mail: () => (
@@ -72,65 +74,17 @@ const iconMap = {
   Instagram: Icons.Instagram
 };
 
-const NewsletterForm = () => {
-  const [email, setEmail] = useState('');
-  const [isFocused, setIsFocused] = useState(false);
-  const [isSubscribed, setIsSubscribed] = useState(false);
-
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    if (email) {
-      setIsSubscribed(true);
-      setEmail('');
-      setTimeout(() => setIsSubscribed(false), 3000);
-    }
-  };
-
-  return (
-    <div className="relative">
-      <form onSubmit={handleSubmit} className="relative group">
-        <div className={`
-          relative flex items-center bg-[#111] border-2 transition-all duration-300
-          ${isFocused ? 'border-primary shadow-[0_0_20px_rgba(195,5,5,0.1)]' : 'border-white/10'}
-        `}>
-          <input
-            type="email"
-            placeholder="Structural Insights Email"
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            onFocus={() => setIsFocused(true)}
-            onBlur={() => setIsFocused(false)}
-            className="w-full bg-transparent px-3 sm:px-5 py-3 sm:py-3.5 text-xs sm:text-sm text-white placeholder:text-white/30 focus:outline-none"
-            required
-          />
-          <button
-            type="submit"
-            className="px-4 sm:px-6 py-3 sm:py-4 bg-primary text-white text-[10px] sm:text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-primary transition-all duration-300"
-          >
-            Join
-          </button>
-        </div>
-      </form>
-      <AnimatePresence>
-        {isSubscribed && (
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0 }}
-            className="absolute -bottom-8 left-0 text-[10px] text-primary font-bold uppercase tracking-tighter"
-          >
-            Transmission Successful
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </div>
-  );
-};
-
 const Footer = () => {
   const sectionRef = useRef(null);
   const [isClient, setIsClient] = useState(false);
-  const { company, quickLinks, bottom, services, contact, certifications } = completeData.footer;
+  const { bottom, services } = completeData.footer;
+  const isAudience = (l) => /^For /.test(l.label) || l.href === "/services/commercial";
+  const serviceLinks = services.main.filter((l) => !isAudience(l) && l.href !== "/free-estimate");
+  const audienceLinks = services.main.filter((l) => isAudience(l));
+  const licenses = [
+    ...(business.dcwpLicense ? [{ number: `DCWP License #${business.dcwpLicense}`, label: "NYC Home Improvement Contractor" }] : []),
+    ...business.licenseLines.map((l) => ({ number: l.number, label: l.label })),
+  ];
 
   useEffect(() => {
     setIsClient(true);
@@ -173,123 +127,90 @@ const Footer = () => {
       </div>
 
       <div className="max-w-7xl mx-auto px-4 xs:px-5 md:px-8 relative z-10">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 xs:gap-10 md:gap-12 py-8 xs:py-12 md:py-24">
+        {/* Main footer grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 md:gap-12 py-12 md:py-20">
 
-          {/* Column 1: Identity */}
-          <div className="space-y-6 xs:space-y-8">
-            <div className="flex items-center gap-3 xs:gap-4">
-              <div className="w-10 h-10 xs:w-12 xs:h-12 md:w-16 md:h-16 bg-primary flex items-center justify-center flex-shrink-0">
-                <span className="text-white font-bold text-lg md:text-2xl">MC</span>
-              </div>
-              <div>
-                <h2 className="text-base xs:text-lg md:text-xl font-bold tracking-tighter uppercase leading-none">{business.name}</h2>
-                <div className="h-1 w-10 xs:w-12 bg-primary mt-2" />
-              </div>
-            </div>
-            <p className="text-gray-400 text-sm leading-relaxed font-medium">
+          {/* Column 1: Identity + credentials */}
+          <div className="sm:col-span-2 lg:col-span-3 space-y-6">
+            <Link href="/" className="inline-flex items-center gap-4" aria-label={`${business.name} home`}>
+              <Image src={logo} alt={`${business.name} logo`} width={64} height={64} className="h-14 w-14 md:h-16 md:w-16 object-contain" />
+              <span>
+                <span className="block text-lg md:text-xl font-bold tracking-tighter uppercase leading-tight">{business.name}</span>
+                <span className="block h-1 w-12 bg-primary mt-2" />
+              </span>
+            </Link>
+            <p className="text-gray-400 text-sm leading-relaxed max-w-md">
               Family-owned general contractor based in the Bronx. Roofing, masonry, facades, sidewalks, waterproofing, renovation and violation repairs for houses and buildings across New York City.
             </p>
-            <div className="flex gap-4">
+            <ul className="space-y-2.5">
+              {licenses.map((l) => (
+                <li key={l.number} className="flex items-start gap-3 text-sm">
+                  <ShieldCheck className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" aria-hidden />
+                  <span>
+                    <span className="block font-bold text-white">{l.number}</span>
+                    <span className="block text-xs text-gray-500">{l.label}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <div className="flex gap-3">
               {[
                 { platform: "LinkedIn", icon: Icons.Linkedin, href: business.social.linkedin },
                 { platform: "Instagram", icon: Icons.Instagram, href: business.social.instagram },
-                { platform: "Facebook", icon: Icons.Linkedin, href: business.social.facebook },
+                { platform: "Facebook", icon: Icons.Facebook, href: business.social.facebook },
               ].map((social) => {
                 const Icon = social.icon;
                 return (
-                  <Link key={social.platform} href={social.href} className="p-3 bg-white/5 border border-white/10 hover:bg-primary transition-all duration-300 text-white/50 hover:text-white smooth-gpu">
+                  <a key={social.platform} href={social.href} target="_blank" rel="noopener noreferrer" aria-label={social.platform} className="p-3 bg-white/5 border border-white/10 hover:bg-primary transition-all duration-300 text-white/60 hover:text-white">
                     <Icon />
-                  </Link>
+                  </a>
                 );
               })}
             </div>
           </div>
 
-          {/* Column 2: Services */}
-          <div className="space-y-8">
+          {/* Column 2: Services (two columns on wide screens) */}
+          <div className="lg:col-span-4 space-y-6">
             <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary border-l-4 border-primary pl-4">
               {services.title}
             </h4>
-            <div className="grid gap-3">
-              {services.main.map((item) => (
-                <Link key={item.label} href={item.href} className="text-sm text-gray-400 hover:text-white transition-colors flex items-center gap-2 group text-stable">
-                  <span className="w-1.5 h-1.5 bg-primary group-hover:w-3 transition-all duration-300" />
-                  {item.label}
-                </Link>
+            <ul className="grid grid-cols-2 gap-x-6 gap-y-3">
+              {serviceLinks.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} className="text-sm text-gray-400 hover:text-white transition-colors flex items-center gap-2 group">
+                    <span className="w-1.5 h-1.5 bg-primary flex-shrink-0 group-hover:w-3 transition-all duration-300" />
+                    {item.label}
+                  </Link>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
 
-          {/* Column 3: Contact */}
-          <div className="space-y-8">
+          {/* Column 3: Who we work for + company */}
+          <div className="lg:col-span-2 space-y-6">
             <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary border-l-4 border-primary pl-4">
-              Direct Contact
+              Who We Serve
             </h4>
-            <div className="space-y-5">
-              <a href={`tel:${business.phoneE164}`} className="flex items-center gap-4 group">
-                <div className="w-10 h-10 bg-white/5 flex items-center justify-center group-hover:bg-primary transition-all">
-                  <Icons.Phone />
-                </div>
-                <span className="text-sm font-bold">{business.phone}</span>
-              </a>
-              <a href={`mailto:${business.email}`} className="flex items-center gap-4 group">
-                <div className="w-10 h-10 bg-white/5 flex items-center justify-center group-hover:bg-primary transition-all">
-                  <Icons.Mail />
-                </div>
-                <span className="text-sm font-bold">{business.email}</span>
-              </a>
-              <a
-                href="https://share.google/cQGmz8WB5ogZiDLnE"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-4 group"
-              >
-                <div className="w-10 h-10 bg-white/5 flex items-center justify-center group-hover:bg-primary transition-all">
-                  <Icons.Location />
-                </div>
-                <span className="text-xs text-gray-400 group-hover:text-white font-medium leading-relaxed transition-colors">{business.address.formatted}</span>
-              </a>
-            </div>
-          </div>
-
-          {/* Column 4: Newsletter & Trust */}
-          <div className="space-y-8">
-            <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary border-l-4 border-primary pl-4">
-              Accreditations
-            </h4>
-            <div className="grid grid-cols-2 gap-2">
-              {[
-                { title: "Licensed & Insured", label: "NYC General Contractor" },
-                ...(business.licenseLines.length > 0 ? [{ title: business.licenseLines[0].number, label: "NYC DOB License" }] : []),
-                { title: "Family-Owned", label: "NYC Trades Craftsman" },
-                ...(business.insuranceStatement ? [{ title: business.insuranceStatement, label: "Full Insurance" }] : [{ title: "Insured", label: "Insurance Coverage" }]),
-              ].map((cert, i) => (
-                <div key={i} className="p-1.5 xs:p-2 sm:p-3 bg-white/5 border border-white/10 text-center">
-                  <span className="text-[8px] xs:text-[9px] sm:text-[10px] font-bold block text-white/80">{cert.title}</span>
-                  <span className="text-[6px] xs:text-[7px] sm:text-[8px] text-primary uppercase tracking-tighter mt-0.5 xs:mt-1 block">{cert.label}</span>
-                </div>
+            <ul className="space-y-3">
+              {audienceLinks.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} className="text-sm text-gray-400 hover:text-white transition-colors">
+                    {item.label.replace(/^For /, "")}
+                  </Link>
+                </li>
               ))}
-            </div>
-            <div className="pt-2 sm:pt-4">
-              <NewsletterForm />
-            </div>
-          </div>
-
-        </div>
-
-        {/* Company & Service Area links (plain crawlable links to hub pages) */}
-        <nav aria-label="Company and service areas" className="pb-10 md:pb-12 grid gap-6 sm:grid-cols-2">
-          <div>
-            <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary border-l-4 border-primary pl-4 mb-4">
+            </ul>
+            <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary border-l-4 border-primary pl-4 pt-2">
               Company
             </h4>
-            <ul className="flex flex-wrap gap-x-6 gap-y-2">
+            <ul className="space-y-3">
               {[
                 { label: "About Us", href: "/about" },
                 { label: "All Services", href: "/services" },
                 { label: "Licenses", href: "/licenses" },
+                { label: "Projects", href: "/projects" },
+                { label: "Guides", href: "/blog" },
                 { label: "FAQ", href: "/faq" },
-                { label: "Contact", href: "/contact" },
               ].map((link) => (
                 <li key={link.href}>
                   <Link href={link.href} className="text-sm text-gray-400 hover:text-white transition-colors">
@@ -299,8 +220,44 @@ const Footer = () => {
               ))}
             </ul>
           </div>
-          <div>
-            <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary border-l-4 border-primary pl-4 mb-4">
+
+          {/* Column 4: Contact */}
+          <div className="sm:col-span-2 lg:col-span-3 space-y-6">
+            <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary border-l-4 border-primary pl-4">
+              Contact
+            </h4>
+            <div className="space-y-4">
+              <a href={`tel:${business.phoneE164}`} className="flex items-center gap-3 group">
+                <span className="w-10 h-10 bg-white/5 flex items-center justify-center flex-shrink-0 group-hover:bg-primary transition-all"><Icons.Phone /></span>
+                <span className="text-sm font-bold">{business.phone}</span>
+              </a>
+              <a href={`mailto:${business.email}`} className="flex items-center gap-3 group">
+                <span className="w-10 h-10 bg-white/5 flex items-center justify-center flex-shrink-0 group-hover:bg-primary transition-all"><Icons.Mail /></span>
+                <span className="text-sm font-bold break-words">{business.email}</span>
+              </a>
+              <a href="https://share.google/cQGmz8WB5ogZiDLnE" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 group">
+                <span className="w-10 h-10 bg-white/5 flex items-center justify-center flex-shrink-0 group-hover:bg-primary transition-all"><Icons.Location /></span>
+                <span className="text-sm text-gray-300 group-hover:text-white leading-relaxed transition-colors">
+                  {business.address.street}<br />{business.address.city}, {business.address.state} {business.address.zip}
+                </span>
+              </a>
+              <div className="flex items-start gap-3">
+                <span className="w-10 h-10 bg-white/5 flex items-center justify-center flex-shrink-0"><Clock className="h-[18px] w-[18px]" aria-hidden /></span>
+                <span className="text-sm text-gray-300 leading-relaxed">
+                  Mon – Sat: 8am – 7pm{business.emergency247 && <><br /><span className="text-primary font-bold">Emergency: 24/7</span></>}
+                </span>
+              </div>
+            </div>
+            <Link href="/free-estimate" className="inline-flex items-center justify-center gap-2 w-full px-5 py-3.5 bg-primary hover:bg-white hover:text-primary text-white text-xs font-bold uppercase tracking-widest transition-all duration-300 min-h-[44px]">
+              Free Estimate <Icons.ArrowRight />
+            </Link>
+          </div>
+        </div>
+
+        {/* Service areas (plain crawlable links to borough hubs) */}
+        <nav aria-label="Service areas" className="pb-10 md:pb-12 border-t border-white/5 pt-8">
+          <div className="flex flex-col md:flex-row md:items-center gap-4 md:gap-8">
+            <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-primary border-l-4 border-primary pl-4 flex-shrink-0">
               Service Areas
             </h4>
             <ul className="flex flex-wrap gap-x-6 gap-y-2">
@@ -321,7 +278,6 @@ const Footer = () => {
             </ul>
           </div>
         </nav>
-
         {/* Dynamic Legacy Marquee (Grounded) */}
         <div className="py-12 border-y border-white/5 bg-[#080808] group/marquee">
           <motion.div

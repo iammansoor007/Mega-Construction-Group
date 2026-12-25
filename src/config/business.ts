@@ -64,7 +64,7 @@ export const business: BusinessConfig = {
   founderStatement: null,
   insuranceStatement: null,
   warrantyStatement: null,
-  dcwpLicense: null, // owner to supply DCWP license number
+  dcwpLicense: "2120128-DCWP", // NYC DCWP Home Improvement Contractor license (owner-supplied doc, expires 2027-02-28)
   licenseLines: [
     {
       label: "NYC Department of Buildings General Contractor",
