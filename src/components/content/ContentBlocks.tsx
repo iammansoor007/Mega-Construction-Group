@@ -10,6 +10,9 @@ import { ContentLinks } from "./ContentLinks";
 import { Reveal } from "./motion";
 import { pad2 } from "./utils";
 
+/** Word badges for long-form sections, matching SectionHeader badges elsewhere ("Portfolio", "Our Proven Process"). */
+export const SECTION_BADGES = ["Overview", "The Work", "What to Expect", "Good to Know", "Details", "Planning"];
+
 export type ContentItem = { label?: string; text: string };
 
 /** One long-form block. Compatible with PageCopy `CopyBlock` and services.json / hubsContent.json `sections`. */
@@ -186,16 +189,19 @@ export function ContentBlockSection({
   tone = "white",
   order = "paragraphs-first",
   numbered = true,
+  badgeText,
 }: {
   block: ContentBlock;
   index?: number;
   tone?: ContentTone;
   order?: "paragraphs-first" | "structured-first";
   numbered?: boolean;
+  /** Word badge (like SectionHeader's); replaces the 01/02 number when set. */
+  badgeText?: string;
 }) {
   const dark = tone === "dark";
   const structured = !!(block.list?.length || block.steps?.length || block.table);
-  const badge = numbered ? <span aria-hidden>{pad2(index + 1)}</span> : undefined;
+  const badge = badgeText ? badgeText : numbered ? <span aria-hidden>{pad2(index + 1)}</span> : undefined;
 
   const paragraphs = block.paragraphs?.length ? (
     <div className="max-w-3xl">
@@ -264,8 +270,11 @@ export function ContentBlocks({
   startIndex = 0,
   darkEvery = 5,
   numbered = true,
+  badges,
 }: {
   blocks: ContentBlock[];
+  /** Word badges by position (cycled); used instead of numbers when given. */
+  badges?: string[];
   /** Where paragraphs sit relative to list/steps/table inside a block (keeps each source's reading order). */
   order?: "paragraphs-first" | "structured-first";
   /** Offset for the white/gray/dark alternation, so blocks can continue the rhythm of surrounding sections. */
@@ -283,6 +292,7 @@ export function ContentBlocks({
           tone={toneFor(i + startIndex, darkEvery)}
           order={order}
           numbered={numbered}
+          badgeText={badges?.length ? badges[i % badges.length] : undefined}
         />
       ))}
     </>

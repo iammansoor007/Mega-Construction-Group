@@ -4,7 +4,7 @@ import { business } from "@/config/business";
 import { pageImages } from "@/data/pageImages";
 import type { PageCopy } from "@/data/pageCopy";
 import { ContentHero, type Crumb } from "@/components/content/ContentHero";
-import { ContentBlocks } from "@/components/content/ContentBlocks";
+import { ContentBlocks, SECTION_BADGES } from "@/components/content/ContentBlocks";
 import { ContentSection } from "@/components/content/ContentSection";
 import { ContentFAQ } from "@/components/content/ContentFAQ";
 import { ContentRelated } from "@/components/content/ContentRelated";
@@ -105,7 +105,7 @@ export default function PageCopySection({
         </ContentSection>
       )}
 
-      <ContentBlocks blocks={copy.blocks} order="structured-first" startIndex={showHeader ? 0 : 1} />
+      <ContentBlocks blocks={copy.blocks} order="structured-first" startIndex={showHeader ? 0 : 1} badges={SECTION_BADGES} />
 
       {copy.faqs.length > 0 && <ContentFAQ faqs={copy.faqs} title="FAQs" estimateHref={estimateHref} />}
 

@@ -26,7 +26,7 @@ import { business } from "@/config/business";
 import { HeroCredentials } from "@/components/content/HeroCredentials";
 import { getPageCopy } from "@/data/pageCopy";
 import PageCopySection from "@/components/PageCopySection";
-import { ContentBlocks } from "@/components/content/ContentBlocks";
+import { ContentBlocks, SECTION_BADGES } from "@/components/content/ContentBlocks";
 import type { DetailData } from "@/lib/copyToDetail";
 import { useState, useRef, useEffect, memo } from "react";
 import { useInView } from "framer-motion";
@@ -80,7 +80,7 @@ function redTail(text: string) {
 export function DetailSections({ sections, startIndex = 0 }: { sections: DetailSection[]; startIndex?: number }) {
   return (
     <article className="text-left">
-      <ContentBlocks blocks={sections} order="paragraphs-first" startIndex={startIndex} />
+      <ContentBlocks blocks={sections} order="paragraphs-first" startIndex={startIndex} badges={SECTION_BADGES} />
     </article>
   );
 }
