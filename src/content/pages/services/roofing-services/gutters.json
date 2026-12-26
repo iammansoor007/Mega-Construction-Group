@@ -1,6 +1,6 @@
 {
   "path": "/services/roofing-services/gutters",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "parent": {
     "name": "Roofing",
     "href": "/services/roofing-services"
@@ -58,10 +58,26 @@
       ]
     },
     {
-      "h2": "Aluminum, copper or galvanized",
+      "h2": "Gutter installation materials: aluminum, copper or galvanized",
       "paragraphs": [
         "Aluminum is what most Queens and Staten Island houses get: light, rustproof, and formed seamless on site in long runs. Copper costs more, lasts decades and fits brownstones and historic frame houses. Galvanized steel still hangs on many older buildings and rusts out at the joints.",
         "Size and leader count should match the roof area feeding them. Attached houses often share one continuous eave with the neighbor, so a new run is planned around where your section meets theirs."
+      ]
+    },
+    {
+      "h2": "Gutter installation in the Bronx, Queens and Staten Island",
+      "paragraphs": [
+        "Hung gutters are most common on the houses of three boroughs. In the Bronx, the waterfront blocks of Throgs Neck, Edgewater Park and Country Club take wind off Long Island Sound, so new gutters there get hangers spaced closer together and leaders strapped tight to the wall. Inland, around Van Nest and Pelham Gardens, older frame houses often hide box gutters inside the roof edge, and those are relined or rebuilt rather than swapped for a hung gutter. Queens row and semi-attached houses often split one eave between owners, so any new run follows the lot line and the shared leader. On Staten Island, detached houses under mature trees fill gutters fast, which makes leader size and cleanout access worth planning at installation."
+      ],
+      "links": [
+        {
+          "text": "Roofing in the Bronx",
+          "href": "/services/roofing-services/roofing-bronx"
+        },
+        {
+          "text": "Throgs Neck",
+          "href": "/locations/bronx/throgs-neck"
+        }
       ]
     },
     {

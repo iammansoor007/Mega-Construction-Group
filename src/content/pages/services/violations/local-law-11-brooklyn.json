@@ -1,6 +1,6 @@
 {
   "path": "/services/violations/local-law-11-brooklyn",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-26",
   "borough": "brooklyn",
   "parent": {
     "name": "Violations",
@@ -157,6 +157,10 @@
     {
       "text": "All services in Brooklyn",
       "href": "/locations/brooklyn"
+    },
+    {
+      "text": "Cornice repair",
+      "href": "/services/masonry-work/cornice-repair"
     }
   ],
   "checkBeforePublishing": [

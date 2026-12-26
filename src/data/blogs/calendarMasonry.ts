@@ -442,6 +442,7 @@ export const whenToRepointBrickPost: BlogPost = {
 export const whyIsMyWallLeakingPost: BlogPost = {
   ...base,
   category: "Waterproofing",
+  editDate: "2026-12-26", formattedEditDate: "December 26, 2026",
   slug: "why-is-my-wall-leaking",
   title: "Why Is My Wall Leaking? Finding the Source in NYC",
   seoTitle: "Why Is My Wall Leaking? Finding the Source in NYC",
@@ -483,6 +484,7 @@ export const whyIsMyWallLeakingPost: BlogPost = {
       `Parapets and copings: cracked caps and open joints at the roofline. See ${a("/blog/parapet-wall-repair-nyc-guide", "parapet wall repair")}.`,
       `Roof flashing: where the roof meets the wall. See ${a("/blog/flat-roof-repair-nyc-guide", "flat roof repair")}.`,
       "Cracked stucco or brownstone that lets water behind the surface.",
+      `Terrace planters: built-in planters above a room that let water past a failed liner into the wall below. See ${a("/services/waterproofing/terrace-balcony-waterproofing", "planter waterproofing")}.`,
     ] },
     { id: "clues", title: "Clues From When It Leaks", paragraphs: [], table: { headers: ["When it leaks", "Likely source"], rows: [
       ["Only in wind-driven rain", "Facade: mortar, windows, lintels"],

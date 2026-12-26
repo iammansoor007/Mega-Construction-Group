@@ -114,6 +114,38 @@
         ]
       },
       {
+        "h2": "Roofing contractor in every borough",
+        "paragraphs": [
+          "The Bronx is home base. From 3044 Radcliff Avenue it is a short drive to the walk-ups along the Grand Concourse, the elevator buildings near Mosholu Parkway and the attached houses of Morris Park and Throgs Neck.",
+          "In Brooklyn, most jobs are flat roofs behind parapets on brownstones and rowhouses, with stair bulkheads, skylights and decks to flash around.",
+          "Queens has long rows of attached two-family homes sharing one flat roof, plus detached shingle houses in Bayside and Fresh Meadows.",
+          "Manhattan work centers on prewar walk-ups and co-op buildings in Harlem and Upper Manhattan, where board rules and access shape the schedule.",
+          "Staten Island leans toward pitched shingle roofs over detached homes, plus a share of flat roofs on newer attached rows and small commercial buildings."
+        ],
+        "links": [
+          {
+            "text": "Roofing contractor in the Bronx",
+            "href": "/services/roofing-services/roofing-bronx"
+          },
+          {
+            "text": "Roofing contractor in Brooklyn",
+            "href": "/services/roofing-services/roofing-brooklyn"
+          },
+          {
+            "text": "Roofing contractor in Queens",
+            "href": "/services/roofing-services/roofing-queens"
+          },
+          {
+            "text": "Roofing contractor in Manhattan",
+            "href": "/services/roofing-services/roofing-manhattan"
+          },
+          {
+            "text": "Roofing contractor in Staten Island",
+            "href": "/services/roofing-services/roofing-staten-island"
+          }
+        ]
+      },
+      {
         "h2": "Residential roofing for NYC houses and walk-ups",
         "paragraphs": [
           "Most of the city's older housing has flat or nearly flat roofs hidden behind parapets: Brooklyn and Harlem brownstones, Bronx and Upper Manhattan walk-ups, and the attached two-family houses common across Queens. On these buildings, many leaks begin where the roof meets the masonry, at coping stones, parapet joints and through-wall flashing, so a roofer who also understands brick work saves you from chasing the same leak twice. Detached and semi-detached homes on Staten Island and in eastern Queens neighborhoods like Bayside and Douglaston usually have pitched shingle roofs, where valleys, step flashing, chimneys and attic ventilation drive most problems.",
@@ -334,6 +366,10 @@
           {
             "text": "Local Law 11 repairs",
             "href": "/services/emergency-service/safety-assessment"
+          },
+          {
+            "text": "Facade restoration",
+            "href": "/services/masonry-work/facade-restoration"
           }
         ]
       },
@@ -362,6 +398,16 @@
         "paragraphs": [
           "A parapet is the short wall that runs above the roof line, and it takes weather from both sides. It is often the first part of a building to crack, lean or lose its coping. Under a newer city rule, an owner whose parapet borders a sidewalk or street generally has to get it looked at once a year and file away the findings; some properties, including many freestanding single- and two-unit homes, are exempt. If the observation finds an unsafe condition, the owner must protect the public and make the repair.",
           "Parapet repairs range from repointing and resetting coping to rebuilding the top courses or the whole wall with new through-wall flashing. A leaning parapet should be looked at quickly; we can install protection, take down loose sections and rebuild."
+        ],
+        "links": [
+          {
+            "text": "Parapet wall repair",
+            "href": "/services/masonry-work/parapet-wall"
+          },
+          {
+            "text": "Parapet inspection",
+            "href": "/services/violations/parapet-inspection"
+          }
         ]
       },
       {
@@ -378,7 +424,7 @@
         ]
       },
       {
-        "h2": "Choosing a masonry contractor near you in NYC",
+        "h2": "Masonry contractors in the Bronx, Brooklyn, Queens, Manhattan and Staten Island",
         "list": [
           {
             "label": "Ask for a written scope",
@@ -402,16 +448,16 @@
           }
         ],
         "paragraphs": [
-          "We work on rowhouses, apartment buildings, churches and storefronts in Manhattan, Brooklyn, Queens, the Bronx and Staten Island. Borough pages are listed below."
+          "We are based at 3044 Radcliff Avenue in the Bronx, close to Morris Park, Williamsbridge and Pelham Parkway, and we work on rowhouses, apartment buildings, churches and storefronts in all five boroughs. Borough pages are listed below, starting with the Bronx."
         ],
         "links": [
           {
-            "text": "Masonry in Brooklyn",
-            "href": "/services/masonry-work/masonry-brooklyn"
-          },
-          {
             "text": "Masonry in the Bronx",
             "href": "/services/masonry-work/masonry-bronx"
+          },
+          {
+            "text": "Masonry in Brooklyn",
+            "href": "/services/masonry-work/masonry-brooklyn"
           },
           {
             "text": "Masonry in Queens",
@@ -756,11 +802,15 @@
         ]
       },
       {
-        "h2": "Which stucco system fits your building?",
+        "h2": "Three-coat, one-coat or EIFS: which stucco system fits your NYC building?",
         "list": [
           {
             "label": "Three-coat Portland cement stucco:",
             "text": "hard and non-combustible, suited to masonry and to framed walls with proper lath. The usual choice when repairs have to match older walls."
+          },
+          {
+            "label": "One-coat stucco:",
+            "text": "a fiber-reinforced cement base applied in a single thicker pass over lath, then a finish coat. It goes on faster over framed walls and additions, but it is a proprietary system, so the maker's lath, thickness and curing details have to be followed exactly."
           },
           {
             "label": "EIFS:",
@@ -773,6 +823,24 @@
           {
             "label": "Parging:",
             "text": "a thin cement coat over foundation block or brick. It is not a full stucco system and should not be relied on as waterproofing."
+          }
+        ],
+        "links": [
+          {
+            "text": "EIFS vs stucco",
+            "href": "/blog/stucco-vs-eifs"
+          }
+        ]
+      },
+      {
+        "h2": "Fog coat vs paint on stucco",
+        "paragraphs": [
+          "A fog coat is a thin cementitious color coat, sprayed or brushed over existing cement stucco. It evens out patchy color after repairs, stays vapor-open, and becomes part of the wall rather than a film on top, but it hides no cracks and only bonds to unpainted stucco. Paint is the other route. A breathable masonry acrylic changes the color and still lets vapor out; an elastomeric coating bridges hairline cracks and sheds rain on weather-facing walls, though over damp stucco it can hold water in and peel. On NYC buildings the choice usually comes down to one question: has the wall been painted before? If it has, the next finish is paint. If it has not, a fog coat keeps that option open."
+        ],
+        "links": [
+          {
+            "text": "Stucco painting",
+            "href": "/services/stucco/stucco-painting"
           }
         ]
       },
@@ -802,6 +870,34 @@
           },
           {
             "text": "Who files any permits, and who supplies sidewalk protection if it is needed?"
+          }
+        ]
+      },
+      {
+        "h2": "Stucco by borough",
+        "paragraphs": [
+          "Stucco work changes from borough to borough because the buildings do. In the Bronx it is often the refaced fronts and bulkhead walls of two-family houses and walk-ups near our Radcliff Avenue office. Brooklyn has stucco rear walls on rowhouses and EIFS on newer infill buildings in neighborhoods like Bushwick and Williamsburg. Queens has stucco and parging on the sides of attached houses, where the wall faces a narrow driveway and is hard to reach. Manhattan jobs are more likely to be bulkheads, rear yards and lightwells on prewar buildings, usually with scaffold or shed permits. Staten Island has the most full-house stucco, on freestanding homes and parged foundations. Each borough page below covers the local details."
+        ],
+        "links": [
+          {
+            "text": "Stucco contractor Bronx",
+            "href": "/services/stucco/stucco-bronx"
+          },
+          {
+            "text": "Stucco contractor Brooklyn",
+            "href": "/services/stucco/stucco-brooklyn"
+          },
+          {
+            "text": "Stucco contractor Queens",
+            "href": "/services/stucco/stucco-queens"
+          },
+          {
+            "text": "Stucco contractor Manhattan",
+            "href": "/services/stucco/stucco-manhattan"
+          },
+          {
+            "text": "Stucco contractor Staten Island",
+            "href": "/services/stucco/stucco-staten-island"
           }
         ]
       }
@@ -1073,6 +1169,12 @@
           {
             "label": "Storefronts and mixed-use buildings:",
             "text": "vehicle strikes, broken glazing and damaged roll-down gates."
+          }
+        ],
+        "links": [
+          {
+            "text": "Emergency roof repair",
+            "href": "/services/roofing-services/emergency-roof-repair"
           }
         ]
       },

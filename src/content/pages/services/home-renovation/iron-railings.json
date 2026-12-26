@@ -1,11 +1,11 @@
 {
   "path": "/services/home-renovation/iron-railings",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "parent": {
     "name": "Home Renovation",
     "href": "/services/home-renovation"
   },
-  "seoTitle": "Iron Railings NYC | Stoop, Stair and Roof Railings",
+  "seoTitle": "Iron Railings NYC | Wrought Iron Stoop & Stair Railings",
   "metaDescription": "Iron and steel railings in NYC: stoop, stair, roof and balcony railings fabricated, installed, repaired and painted, set solidly into masonry.",
   "h1": "Iron Railings in NYC",
   "primaryKeyword": "iron railings nyc",
@@ -73,6 +73,50 @@
         {
           "text": "Finish paint once the grout has set."
         }
+      ]
+    },
+    {
+      "h2": "Do iron railings need a permit in NYC?",
+      "paragraphs": [
+        "Repairing or repainting an existing railing, or replacing one in kind on a house, is normally ordinary repair with no DOB filing. The picture changes when the work is new or structural: a guard added at a roof edge or terrace, a railing anchored into a slab or parapet that is being rebuilt, or railings that are part of a larger alteration generally go through DOB with an architect's or engineer's drawings. For a landmark, or a building inside a historic district, a new design or a change in material needs LPC approval even when DOB needs no filing. Railings set in the sidewalk area can also involve DOT if the concrete around them comes up. We check which filings your address needs before booking the work."
+      ],
+      "links": [
+        {
+          "text": "Renovation permits in NYC",
+          "href": "/blog/renovation-permits-nyc-dob"
+        }
+      ]
+    },
+    {
+      "h2": "What sets the cost of an iron railing",
+      "list": [
+        {
+          "label": "Repair or new.",
+          "text": "Resetting posts and fixing broken pickets costs less than fabricating a new railing from scratch."
+        },
+        {
+          "label": "Length and run.",
+          "text": "The number of feet, turns and stair transitions changes shop and installation time."
+        },
+        {
+          "label": "Design.",
+          "text": "Plain square pickets are simpler to make than scrolls, cast finials or a matched historic pattern."
+        },
+        {
+          "label": "Material and finish.",
+          "text": "Steel, wrought iron or cast iron, and whether it is galvanized, primed and painted, or powder coated."
+        },
+        {
+          "label": "How the posts are set.",
+          "text": "Core-drilling stone, rebuilding a cracked stoop cheek or pouring new concrete at the base adds work."
+        },
+        {
+          "label": "Approvals and access.",
+          "text": "Landmarks review, sidewalk protection or a roof railing that has to be carried up through the building."
+        }
+      ],
+      "paragraphs": [
+        "No two railing jobs price out alike. The written estimate breaks the work down by these items, so two quotes can be compared line by line."
       ]
     },
     {

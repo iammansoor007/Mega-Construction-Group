@@ -1,6 +1,6 @@
 {
   "path": "/services/sidewalk/sidewalk-bronx",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-26",
   "borough": "bronx",
   "parent": {
     "name": "Sidewalk",
@@ -36,6 +36,12 @@
       "h2": "Cellar doors, vault covers and gratings",
       "paragraphs": [
         "Older apartment buildings and corner stores often have steel cellar doors set into the sidewalk, used for deliveries and oil service. A door frame that sits proud of the concrete, or a hinge plate that has rusted through, is a tripping edge an inspector will notice. Those doors stay in place, but the concrete around them has to come up to the frame cleanly, and a damaged frame should be repaired before new concrete is placed against it."
+      ],
+      "links": [
+        {
+          "text": "Sidewalk vault repair",
+          "href": "/services/sidewalk/cellar-doors-vaults"
+        }
       ]
     },
     {

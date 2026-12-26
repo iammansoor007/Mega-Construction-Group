@@ -1,27 +1,40 @@
 {
   "path": "/services/violations/ecb-oath-violations",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "parent": {
     "name": "Violations",
     "href": "/services/violations"
   },
-  "seoTitle": "ECB Violation Removal NYC | OATH Summons Corrections",
+  "seoTitle": "ECB Violation Removal NYC | Correct & Certify OATH Summonses",
   "metaDescription": "ECB / OATH violation removal in NYC: we correct the condition and document it for your Certificate of Correction in DOB NOW: Safety.",
   "h1": "ECB (OATH) Violation Removal in NYC",
   "primaryKeyword": "ecb violation removal",
   "intro": "ECB violations are now OATH summonses. Paying the penalty does not close them; the condition must be corrected and certified. We do the correction and document it.",
   "blocks": [
     {
-      "h2": "How it closes",
+      "h2": "How ECB violation removal works: correct, certify, close",
       "steps": [
         {
-          "text": "Correct the cited condition, with a permit if needed."
+          "label": "Correct",
+          "text": "fix the cited condition, under a work permit where the repair needs one."
         },
         {
-          "text": "Document it with dated photos and records."
+          "label": "Certify",
+          "text": "submit a Certificate of Correction in DOB NOW: Safety, with dated photos, invoices and any required sign-offs attached."
         },
         {
-          "text": "File a Certificate of Correction through DOB NOW: Safety."
+          "label": "Close",
+          "text": "DOB reviews and accepts the certification. Paying the OATH penalty settles the money side only; DOB keeps the violation open until it accepts the certification."
+        }
+      ],
+      "links": [
+        {
+          "text": "Certificate of Correction in DOB NOW",
+          "href": "/blog/certificate-of-correction-dob-now"
+        },
+        {
+          "text": "DOB vs ECB / OATH violations",
+          "href": "/blog/dob-vs-ecb-oath-violations"
         }
       ]
     },
@@ -74,6 +87,18 @@
         },
         {
           "text": "Provide documents to file the Certificate of Correction."
+        }
+      ]
+    },
+    {
+      "h2": "A licensed contractor does the correction, not just the paperwork",
+      "paragraphs": [
+        "Some violation services file paperwork and leave the repair to someone else. We do the physical correction ourselves, such as rebuilding a cited parapet, replacing a noncompliant door or installing a missing guard. Our licenses, GC #NYC-2005-8942 and DCWP #2120128-DCWP, mean the company that fixes the condition can also take out any work permit it requires and assemble proof of the finished job to support the Certificate of Correction. Where a correction needs an engineer's or architect's sign-off, or a licensed plumber or electrician, we bring them in and keep the paperwork in one file. That avoids the common gap where the filing is ready but the work behind it is not."
+      ],
+      "links": [
+        {
+          "text": "Contractor vs expediter vs engineer",
+          "href": "/blog/contractor-vs-expediter-vs-engineer"
         }
       ]
     },

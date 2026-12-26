@@ -5,9 +5,9 @@
     "name": "Sidewalk",
     "href": "/services/sidewalk"
   },
-  "seoTitle": "Cellar Door Replacement NYC | Sidewalk Vaults",
-  "metaDescription": "Sidewalk cellar door replacement and vault repairs in NYC: steel doors, frames, hinges and the structure beneath the sidewalk, with permits handled.",
-  "h1": "Cellar Door Replacement and Sidewalk Vaults in NYC",
+  "seoTitle": "Sidewalk Vault Repair NYC | Cellar Door Replacement",
+  "metaDescription": "Sidewalk vault repair and cellar door replacement in NYC: vault roof slabs, steel doors, frames and hinges, with DOT and DOB permits handled.",
+  "h1": "Sidewalk Vault Repair and Cellar Door Replacement in NYC",
   "primaryKeyword": "cellar door replacement nyc",
   "intro": "Sidewalk cellar doors and vaults are structural parts of the walk. We replace doors and frames and repair the vault structure under the sidewalk.",
   "blocks": [
@@ -23,6 +23,13 @@
         {
           "text": "Vault roof and beam repairs, with an engineer where needed."
         }
+      ]
+    },
+    {
+      "h2": "Sidewalk vault repair: when the vault roof is the problem",
+      "paragraphs": [
+        "A vault's roof is the sidewalk itself, carried on steel beams or brick arches. Water leaking through cracked concrete rusts those beams, and rust from the underside drips onto the cellar floor or flakes off as scale. If the steel has lost section, the sidewalk overhead is weaker than it looks.",
+        "We open up the cellar ceiling to see the supports before giving a price on anything beyond surface repairs. Structural vault work may need an engineer and a DOB filing as well as the DOT side. In some cases owners choose to fill the vault or reduce its size instead of rebuilding it."
       ]
     },
     {
@@ -143,13 +150,6 @@
       ]
     },
     {
-      "h2": "Sidewalk vault repair: when the vault roof is the problem",
-      "paragraphs": [
-        "A vault's roof is the sidewalk itself, carried on steel beams or brick arches. Water leaking through cracked concrete rusts those beams, and rust from the underside drips onto the cellar floor or flakes off as scale. If the steel has lost section, the sidewalk overhead is weaker than it looks.",
-        "We open up the cellar ceiling to see the supports before giving a price on anything beyond surface repairs. Structural vault work may need an engineer and a DOB filing as well as the DOT side. In some cases owners choose to fill the vault or reduce its size instead of rebuilding it."
-      ]
-    },
-    {
       "h2": "Keeping a hatch safe day to day",
       "paragraphs": [
         "Most accidents happen when doors are left open without the safety rails up, or when worn plates get slick. Replacing a door with a fresh slip-resistant surface and checking that hold-open arms lock firmly takes care of the common hazards. Staff who use the doors should know to keep the area guarded whenever the leaves are open and to close them fully when finished."
@@ -197,8 +197,12 @@
   ],
   "faqs": [
     {
-      "question": "Who is responsible for a sidewalk cellar door?",
-      "answer": "Generally the property owner."
+      "question": "Who is responsible for sidewalk vault repair in NYC?",
+      "answer": "Generally the owner of the property the vault serves. The vault under the sidewalk, its roof slab, the sidewalk directly over it and any cellar doors or vault lights set into it are the owner's to keep safe, and DOT notices for defects there are sent to the owner. Leases sometimes pass the cost to a commercial tenant, so check yours."
+    },
+    {
+      "question": "Does sidewalk vault repair need a DOT permit?",
+      "answer": "Usually. Opening or replacing the concrete above a vault is work in the city's right-of-way, so DOT must issue a permit, taken out by a contractor registered with DOT. Structural repairs to the vault itself, such as new beams or a new roof slab, can also need a DOB filing with an engineer's drawings, and some vaults need a revocable consent from the city. We confirm what applies to the property before scheduling."
     },
     {
       "question": "Can a sidewalk cellar door be removed and filled in?",

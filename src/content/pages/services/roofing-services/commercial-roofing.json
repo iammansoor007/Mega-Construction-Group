@@ -12,7 +12,7 @@
   "intro": "Commercial and multifamily roofs in NYC are mostly low-slope roofs with parapets, bulkheads, equipment and drains. We repair, replace and maintain them with the detailing that keeps them watertight.",
   "blocks": [
     {
-      "h2": "Commercial roofing systems we install",
+      "h2": "Commercial roofing systems we install in NYC",
       "paragraphs": [
         "TPO, EPDM and modified bitumen (torch-down), chosen for how the roof is used and what is already there."
       ],
@@ -24,6 +24,18 @@
         {
           "text": "TPO roofing",
           "href": "/services/roofing-services/tpo-roofing"
+        },
+        {
+          "text": "EPDM roofing",
+          "href": "/services/roofing-services/epdm-roofing"
+        },
+        {
+          "text": "Torch-down roofing",
+          "href": "/services/roofing-services/torch-down-roofing"
+        },
+        {
+          "text": "Roof coating",
+          "href": "/services/roofing-services/roof-coating"
         }
       ]
     },
@@ -40,9 +52,25 @@
       ]
     },
     {
-      "h2": "Maintenance",
+      "h2": "Commercial roof maintenance plans for NYC buildings",
       "paragraphs": [
         "Regular inspections, drain cleaning and small repairs extend a roof's life and catch problems before tenants report leaks."
+      ]
+    },
+    {
+      "h2": "Commercial roofing from a Bronx-based crew",
+      "paragraphs": [
+        "We are based at 3044 Radcliff Avenue, and many commercial roofs we see sit within a few miles of it. Mixed-use buildings along Morris Park Avenue and White Plains Road carry stores below and apartments above, so a reroof has to keep both dry and open. Low warehouses, garages and auto shops near the Bruckner Expressway and the Hutchinson River have wide, flat roofs with skylights, exhaust fans and long runs of edge metal. Co-ops and rental buildings run by boards and managing agents need written scopes, insurance certificates and notice to residents before work starts. Being nearby keeps return visits for drain checks and punch-list items simple, and one crew can carry surveys, repairs and replacement across an owner's whole portfolio, in this borough or any other."
+      ],
+      "links": [
+        {
+          "text": "Roofing in the Bronx",
+          "href": "/services/roofing-services/roofing-bronx"
+        },
+        {
+          "text": "Property managers",
+          "href": "/property-managers"
+        }
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "hub": true,
   "path": "/services/violations",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "seoTitle": "Violation Removal Services NYC | DOB, ECB, DOT, LL11",
   "metaDescription": "NYC violation removal: we correct the conditions behind DOB, OATH (ECB), sidewalk and Local Law 11 violations and document the work to close the record.",
   "h1": "Violation Removal Services in NYC",
@@ -26,6 +26,10 @@
         {
           "text": "Local Law 11 repairs",
           "href": "/services/violations/local-law-11"
+        },
+        {
+          "text": "ECB violation removal",
+          "href": "/services/violations/ecb-oath-violations"
         }
       ]
     },

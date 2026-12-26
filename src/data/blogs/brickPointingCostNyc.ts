@@ -3,7 +3,7 @@ import { BlogPost } from "../blogsData";
 export const brickPointingCostNycPost: BlogPost = {
   slug: "brick-pointing-cost-nyc",
   title: "Cost of Brick Pointing in NYC: Price Factors, Tuckpointing vs Repointing and Quotes",
-  seoTitle: "Cost of Brick Pointing in NYC: Tuckpointing vs Repointing",
+  seoTitle: "Brick Pointing Cost in NYC: Tuckpointing vs Repointing",
   metaDescription:
     "What is the cost of brick pointing in NYC? Price factors, tuckpointing vs repointing, brownstone mortar, lifespan and how to compare quotes.",
   publishDate: "2026-10-15",

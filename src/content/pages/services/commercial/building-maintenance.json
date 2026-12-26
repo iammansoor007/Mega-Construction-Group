@@ -1,6 +1,6 @@
 {
   "path": "/services/commercial/building-maintenance",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "parent": {
     "name": "Commercial",
     "href": "/services/commercial"
@@ -92,7 +92,7 @@
           "href": "/services/violations/parapet-inspection"
         },
         {
-          "text": "Commercial painting",
+          "text": "Commercial painting NYC",
           "href": "/services/painting/commercial-painting"
         },
         {

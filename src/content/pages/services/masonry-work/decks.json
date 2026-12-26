@@ -5,8 +5,8 @@
     "name": "Masonry",
     "href": "/services/masonry-work"
   },
-  "seoTitle": "Deck Builder NYC | Wood and Composite Decks",
-  "metaDescription": "Deck builder in NYC: wood and composite backyard decks with railings, stairs and footings, permits checked first. Written estimate.",
+  "seoTitle": "Deck Builder & Deck Repair NYC | Wood and Composite Decks",
+  "metaDescription": "Deck builder and deck repair in NYC: wood and composite decks, rotted boards, joists and ledgers, railings, stairs and footings. Written estimate.",
   "h1": "Deck Builder in NYC: Wood and Composite Decks",
   "primaryKeyword": "deck builder nyc",
   "intro": "We build wood and composite decks for NYC backyards, with railings, stairs and footings sized for the job.",
@@ -25,13 +25,7 @@
       ]
     },
     {
-      "h2": "Permits",
-      "paragraphs": [
-        "Many decks need a DOB permit, especially raised decks or those attached to the house. We confirm before building."
-      ]
-    },
-    {
-      "h2": "When an old deck needs attention",
+      "h2": "Deck repair in NYC: rotted boards, joists, ledgers and loose railings",
       "list": [
         {
           "text": "Soft boards or ones that flex underfoot."
@@ -48,6 +42,18 @@
         {
           "text": "Rusted joist hangers and nails."
         }
+      ]
+    },
+    {
+      "h2": "Repair or rebuild? How we decide on older decks",
+      "paragraphs": [
+        "We start underneath, not on top. If the joists, beams and posts are solid and the ledger is still tight to the house, the deck is usually worth repairing: replace the soft boards, sister or swap the few bad joists, and reset the railing posts. If the ledger was never flashed and the rim joist or house framing behind it has rotted, or the posts sit on soil and have rotted at the base, the frame is the problem and new boards would sit on a failing structure. In that case a rebuild is the honest answer, with new footings and a properly flashed ledger, as covered in the ledger and railings sections on this page. Railings that move when pushed are fixed or replaced either way."
+      ]
+    },
+    {
+      "h2": "Permits",
+      "paragraphs": [
+        "Many decks need a DOB permit, especially raised decks or those attached to the house. We confirm before building."
       ]
     },
     {
@@ -109,6 +115,26 @@
       "paragraphs": [
         "Most decks we build in the city sit off a parlor-floor or kitchen door on the back of a rowhouse or semi-attached house. The yard is narrow, the neighbors' windows look straight down, and the only way to bring lumber in is often through the basement or along a shared alley. Those facts shape the design as much as the owner's wish list.",
         "A deck at kitchen height also shades the yard under it. Some owners like the covered space for bikes or a grill; others are surprised by how dark and damp it gets. We talk about what happens under the deck, including drainage and whether the ground should be paved or graveled first."
+      ]
+    },
+    {
+      "h2": "Deck repair in the Bronx",
+      "paragraphs": [
+        "Bronx decks face hard weather. In Throgs Neck, close to the water, salt air rusts hangers, nails and railing hardware faster than inland, so repairs there use hot-dip galvanized or stainless fasteners. In Morris Park, decks behind attached houses are often built tight against the neighbor's fence, which makes the posts and footings hard to reach and the ledger the first thing to check. In Riverdale, larger houses on sloped lots have tall decks where posts, bracing and stairs need as much attention as the boards. On older Bronx decks the stair stringers are often the weakest part, since they sit closest to wet ground. In every case we look at the frame first and then price the repair or rebuild in writing."
+      ],
+      "links": [
+        {
+          "text": "Throgs Neck",
+          "href": "/locations/bronx/throgs-neck"
+        },
+        {
+          "text": "Morris Park",
+          "href": "/locations/bronx/morris-park"
+        },
+        {
+          "text": "Riverdale",
+          "href": "/locations/bronx/riverdale"
+        }
       ]
     },
     {

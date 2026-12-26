@@ -1,7 +1,7 @@
 {
   "path": "/services/masonry-work/brick-grinding-pointing",
   "lastUpdated": "2026-12-26",
-  "seoTitle": "Brick Pointing & Tuckpointing NYC | Matched Mortar",
+  "seoTitle": "Brick Pointing & Tuckpointing NYC | Bronx, Queens, Brooklyn",
   "metaDescription": "Brick pointing and tuckpointing in NYC with mortar matched to your building's age, color and joint style. Sample joint before the full job.",
   "h1": "Brick Pointing, Tuckpointing and Repointing in NYC",
   "primaryKeyword": "brick pointing nyc",
@@ -88,6 +88,30 @@
       "h2": "Brick buildings we work on",
       "paragraphs": [
         "Most of the city's walk-ups, rowhouses and prewar apartment buildings are solid brick, often three or four wythes thick, laid in lime-rich mortar. Postwar buildings tend to use harder portland cement mortar and cavity walls with steel ties. The mortar used for repointing has to suit the wall: too hard on old brick and the brick spalls; too soft on a modern wall and it erodes quickly."
+      ]
+    },
+    {
+      "h2": "Brick pointing in the Bronx, Queens, Brooklyn and Manhattan",
+      "paragraphs": [
+        "Our own corner of the city is the northeast Bronx around Radcliff Avenue, where Pelham Parkway, Williamsbridge and Morris Park are lined with brick two-family houses, tenement walk-ups and 1930s elevator buildings. Those walls usually wear out first at parapets, chimney stacks and the weather side. In Queens, attached brick rows in Jackson Heights, Ridgewood and Woodside often show worn joints along the rear and side walls that face open yards. Brooklyn brick is mostly rowhouse and tenement work in Bushwick, Bedford-Stuyvesant and Sunset Park, where hard cement patches from past repairs come out before new lime-rich mortar goes in. In Manhattan, prewar walk-ups in Harlem and Washington Heights add scaffold or shed filings to the job. Staten Island work is quoted the same way."
+      ],
+      "links": [
+        {
+          "text": "Brick pointing in the Bronx",
+          "href": "/services/masonry-work/brick-pointing-bronx"
+        },
+        {
+          "text": "Brick pointing in Queens",
+          "href": "/services/masonry-work/brick-pointing-queens"
+        },
+        {
+          "text": "Brick pointing in Brooklyn",
+          "href": "/services/masonry-work/brick-pointing-brooklyn"
+        },
+        {
+          "text": "Brick pointing in Manhattan",
+          "href": "/services/masonry-work/brick-pointing-manhattan"
+        }
       ]
     },
     {

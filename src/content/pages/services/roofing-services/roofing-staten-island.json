@@ -1,6 +1,6 @@
 {
   "path": "/services/roofing-services/roofing-staten-island",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-26",
   "borough": "staten-island",
   "parent": {
     "name": "Roofing",
@@ -103,6 +103,10 @@
         {
           "text": "Queens",
           "href": "/services/roofing-services/roofing-queens"
+        },
+        {
+          "text": "Roofing contractor NYC",
+          "href": "/services/roofing-services"
         }
       ]
     }

@@ -330,6 +330,64 @@
         "heroHighlight": "Flat roof installation and repair for NYC rowhouses, apartment buildings and commercial roofs: TPO, EPDM and modified bitumen, with the parapets, drains and flashing done right.",
         "sections": [
           {
+            "h2": "Flat roof repair in NYC: where flat roofs leak",
+            "list": [
+              {
+                "label": "Parapet base flashing",
+                "text": "that has pulled away or cracked, and parapet masonry that lets water into the wall behind the flashing."
+              },
+              {
+                "label": "Drains and scuppers",
+                "text": "that are clogged, have loose clamping rings, or sit higher than the roof around them."
+              },
+              {
+                "label": "Bulkhead doors and skylights,",
+                "text": "where curbs are too low or the flashing has failed."
+              },
+              {
+                "label": "Open seams and blisters",
+                "text": "in older membranes, often where foot traffic is heavy."
+              },
+              {
+                "label": "Penetrations:",
+                "text": "vent pipes, HVAC curbs, satellite mounts and old abandoned equipment bolted through the roof."
+              },
+              {
+                "label": "The party-wall seam where your roof meets next door",
+                "text": "on attached buildings."
+              }
+            ],
+            "paragraphs": [
+              "A good repair finds the actual entry point, which is often not directly above the stain inside. We trace it, fix the cause and tell you whether the rest of the roof has years left or is close to replacement."
+            ],
+            "links": [
+              {
+                "text": "Roof leak repair",
+                "href": "/services/roofing-services/roof-leakage-repair"
+              },
+              {
+                "text": "Roof flashing repair",
+                "href": "/services/roofing-services/roof-flashing-repair"
+              },
+              {
+                "text": "Emergency roof repair",
+                "href": "/services/roofing-services/emergency-roof-repair"
+              }
+            ]
+          },
+          {
+            "h2": "Flat roofs we repair in the Bronx and the other boroughs",
+            "paragraphs": [
+              "Bronx flat roofs fall mostly into two groups. Attached row houses in Van Nest, Morris Park and Castle Hill have small roofs, often draining to a single drain or a scupper and leader, with a seam along each party wall where one owner's roof meets the next. Concourse and Bedford Park walk-ups have bigger roofs with stair bulkheads, stairwell skylights and parapets on every side, and two or three old layers are common. On row houses, repairs usually mean resealing the party-wall seam, clearing and reflashing the drain and cutting out blisters. On walk-ups the work is more often parapet base flashing, cracked bulkhead walls and loose drain clamping rings. The other four boroughs have the same roof types in different proportions, and they are repaired the same way."
+            ],
+            "links": [
+              {
+                "text": "Flat roof repair in the Bronx",
+                "href": "/services/roofing-services/roofing-bronx"
+              }
+            ]
+          },
+          {
             "h2": "Flat roof systems we install, and where each fits",
             "list": [
               {
@@ -380,52 +438,6 @@
             ]
           },
           {
-            "h2": "Flat roof repair: where NYC flat roofs leak",
-            "list": [
-              {
-                "label": "Parapet base flashing",
-                "text": "that has pulled away or cracked, and parapet masonry that lets water into the wall behind the flashing."
-              },
-              {
-                "label": "Drains and scuppers",
-                "text": "that are clogged, have loose clamping rings, or sit higher than the roof around them."
-              },
-              {
-                "label": "Bulkhead doors and skylights,",
-                "text": "where curbs are too low or the flashing has failed."
-              },
-              {
-                "label": "Open seams and blisters",
-                "text": "in older membranes, often where foot traffic is heavy."
-              },
-              {
-                "label": "Penetrations:",
-                "text": "vent pipes, HVAC curbs, satellite mounts and old abandoned equipment bolted through the roof."
-              },
-              {
-                "label": "The party-wall seam where your roof meets next door",
-                "text": "on attached buildings."
-              }
-            ],
-            "paragraphs": [
-              "A good repair finds the actual entry point, which is often not directly above the stain inside. We trace it, fix the cause and tell you whether the rest of the roof has years left or is close to replacement."
-            ],
-            "links": [
-              {
-                "text": "Roof leak repair",
-                "href": "/services/roofing-services/roof-leakage-repair"
-              },
-              {
-                "text": "Roof flashing repair",
-                "href": "/services/roofing-services/roof-flashing-repair"
-              },
-              {
-                "text": "Emergency roof repair",
-                "href": "/services/roofing-services/emergency-roof-repair"
-              }
-            ]
-          },
-          {
             "h2": "Ponding water and drainage",
             "paragraphs": [
               "Water that sits on a flat roof long after rain has stopped is called ponding. It adds weight, collects dirt, and wears out membranes and seams faster than a roof that drains. It usually comes from a deck that has sagged, drains set too high, or a roof with no real slope. The fix is part of the roof: tapered insulation, crickets between drains and walls, and resetting drains at the low points. A coating or patch over ponding water does not solve it."
@@ -455,7 +467,7 @@
                 "href": "/services/roofing-services/roof-inspection"
               },
               {
-                "text": "Roof replacement",
+                "text": "Flat roof replacement",
                 "href": "/services/roofing-services/roof-replacement"
               },
               {
@@ -739,6 +751,14 @@
               {
                 "text": "Roof replacement",
                 "href": "/services/roofing-services/roof-replacement"
+              },
+              {
+                "text": "Roof flashing repair",
+                "href": "/services/roofing-services/roof-flashing-repair"
+              },
+              {
+                "text": "Skylight repair",
+                "href": "/services/roofing-services/skylights"
               }
             ]
           },
@@ -771,6 +791,18 @@
             ]
           },
           {
+            "h2": "Leaking roof repair in the Bronx and across NYC",
+            "paragraphs": [
+              "Leaking roof work in the borough starts close to our Radcliff Avenue office. In Morris Park and Williamsbridge, attached frame and brick houses tend to leak at box gutters set into the eave and at the party-wall seam they share with a neighbor. Around Pelham Parkway, walk-ups and elevator houses of five and six stories leak more often at stair bulkheads, skylight curbs and base flashing at the foot of each parapet. In Riverdale, larger houses with slate or steep shingle roofs leak at valleys, at chimney flashing and at dormer cheeks. Prewar apartment roofs anywhere in the borough also carry vent stacks, dead antenna brackets and dish mounts screwed through the membrane, and each is a possible entry point. Elsewhere in the city the method does not change: find where water gets in, rebuild that detail, then water-test it."
+            ],
+            "links": [
+              {
+                "text": "Roof leak repair in the Bronx",
+                "href": "/services/roofing-services/roofing-bronx"
+              }
+            ]
+          },
+          {
             "h2": "Is it a roof leak, a wall leak or condensation?",
             "paragraphs": [
               "Some calls for roof leak repair turn out not to be roof problems at all. Water that appears only during wind-driven rain from one direction often points to the facade: open brick joints, a failed window head or a cracked lintel. Moisture that shows up on cold, dry winter days with no rain is often condensation from warm indoor air hitting a cold, poorly insulated roof deck or an unvented attic. A dripping ceiling a day or two after snow can be ice backing up at a gutter. Telling us when the water appears, and in what weather, narrows the search more than any single tool."
@@ -780,6 +812,40 @@
             "h2": "What to do while you wait for a roof leak repair",
             "paragraphs": [
               "Move belongings and electronics away from the wet area and put a bucket under the drip. If a ceiling is bulging with water, a small hole at the lowest point drains it in a controlled way and can keep the whole ceiling from coming down; stand clear and protect the floor. Turn off any light fixture that is getting wet at the breaker. Take dated photos of the ceiling and, if you can safely see it, the roof. Do not go onto a wet or icy roof, and do not try to seal a drain or parapet with a tube of caulk in the rain, since it will not bond and it hides the evidence of where the water got in."
+            ],
+            "links": [
+              {
+                "text": "Emergency roof repair",
+                "href": "/services/roofing-services/emergency-roof-repair"
+              }
+            ]
+          },
+          {
+            "h2": "Roof repair by borough",
+            "paragraphs": [
+              "Each borough has its own mix of roofs, and the borough pages below go into the local details. Brooklyn and Manhattan repairs are mostly flat roofs on brownstones, rowhouses and prewar walk-ups, usually behind parapets, with skylights and decks to work around. Queens has attached two-family houses that share one long flat roof, so a patch on your section has to tie cleanly into the neighbor's membrane. Staten Island has more sloped shingle roofs on freestanding houses, where wind-lifted tabs, open valleys and step flashing at side walls are the usual culprits. The Bronx has all of these, plus large walk-up and elevator building roofs. In every borough the repair is priced in writing once the actual entry point has been found."
+            ],
+            "links": [
+              {
+                "text": "Roof repair in the Bronx",
+                "href": "/services/roofing-services/roofing-bronx"
+              },
+              {
+                "text": "Roof repair in Brooklyn",
+                "href": "/services/roofing-services/roofing-brooklyn"
+              },
+              {
+                "text": "Roof repair in Queens",
+                "href": "/services/roofing-services/roofing-queens"
+              },
+              {
+                "text": "Roof repair in Manhattan",
+                "href": "/services/roofing-services/roofing-manhattan"
+              },
+              {
+                "text": "Roof repair in Staten Island",
+                "href": "/services/roofing-services/roofing-staten-island"
+              }
             ]
           }
         ]
@@ -965,7 +1031,7 @@
           {
             "h2": "Flat roof replacement in NYC: tear-off, insulation and new membrane",
             "paragraphs": [
-              "On most city rowhouses and walk-ups, flat roof replacement means stripping everything down to the deck. Code allows only a limited number of roof layers, and plenty of older roofs have already reached it, with wet insulation trapped between the layers. Once the deck is open, rotted planks or sheathing are replaced and the drains and scuppers are checked. New insulation goes down next, tapered to push water toward the drain, and on a reroof the city's energy code generally requires insulation to meet current levels. The new membrane then runs up the parapets and is flashed at every curb, pipe and bulkhead. We strip and close the roof in stages, and each day's opening is covered and watertight before the crew leaves."
+              "On most city rowhouses and walk-ups, flat roof replacement means stripping everything down to the deck. Code allows only a limited number of roof layers, and plenty of older roofs have already reached it, with wet insulation trapped between the layers. Once the deck is open, rotted planks or sheathing are replaced and the drains and scuppers are checked. New insulation goes down next, tapered to push water toward the drain, and on a reroof the city's energy code generally requires insulation to meet current levels. The new membrane then runs up the parapets and is flashed at every curb, pipe and bulkhead. We strip and close the roof in stages, and each day's opening is covered and watertight before the crew leaves. The new membrane is usually TPO, EPDM or a torch-applied mod-bit, picked for roof traffic, sun exposure and how it must lap onto the roofs next door."
             ],
             "links": [
               {
@@ -975,6 +1041,14 @@
               {
                 "text": "TPO roofing",
                 "href": "/services/roofing-services/tpo-roofing"
+              },
+              {
+                "text": "EPDM roofing",
+                "href": "/services/roofing-services/epdm-roofing"
+              },
+              {
+                "text": "Torch-down roofing",
+                "href": "/services/roofing-services/torch-down-roofing"
               }
             ]
           },
@@ -1054,9 +1128,31 @@
             ]
           },
           {
-            "h2": "Roof replacement in the Bronx and across NYC",
+            "h2": "Roof replacement by borough",
             "paragraphs": [
               "In the Bronx we see a lot of flat roofs on attached two- and three-family houses and on pre-war walk-ups, often with several old layers, clogged drains and parapets that need pointing. Brooklyn and Manhattan rowhouses add skylights, bulkheads and roof decks. Queens and Staten Island have more pitched shingle roofs on detached houses. The approach is the same in each case: find out what is under the roof, fix the deck and the details, and install a system that suits the building and its drainage."
+            ],
+            "links": [
+              {
+                "text": "Roof replacement in the Bronx",
+                "href": "/services/roofing-services/roofing-bronx"
+              },
+              {
+                "text": "Roof replacement in Brooklyn",
+                "href": "/services/roofing-services/roofing-brooklyn"
+              },
+              {
+                "text": "Roof replacement in Queens",
+                "href": "/services/roofing-services/roofing-queens"
+              },
+              {
+                "text": "Roof replacement in Manhattan",
+                "href": "/services/roofing-services/roofing-manhattan"
+              },
+              {
+                "text": "Roof replacement in Staten Island",
+                "href": "/services/roofing-services/roofing-staten-island"
+              }
             ]
           },
           {
@@ -2458,6 +2554,12 @@
               {
                 "label": "Sidewalk work.",
                 "text": "If the job opens or blocks the public sidewalk, separate DOT permits may apply on top of any DOB filing."
+              }
+            ],
+            "links": [
+              {
+                "text": "Iron railings",
+                "href": "/services/home-renovation/iron-railings"
               }
             ]
           },

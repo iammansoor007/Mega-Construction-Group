@@ -568,7 +568,7 @@ export const blogsData: Record<string, BlogPost> = {
   "nyc-roof-replacement-dob-code-local-law-97-guide": {
     slug: "nyc-roof-replacement-dob-code-local-law-97-guide",
     title: "Roof Replacement Permits in NYC: DOB Filings, Energy Code and Local Law 97",
-    seoTitle: "Roof Replacement Permits NYC: DOB, Cost & Local Law 97",
+    seoTitle: "DOB Permits & Local Law 97 for a New Roof in NYC",
     metaDescription: "Roof replacement permits in NYC: when DOB filing applies, how many layers code allows, insulation and cool-roof rules, TPO vs EPDM, cost and LL97.",
     publishDate: "2026-10-12",
     editDate: "2026-12-26",
@@ -749,7 +749,7 @@ export const blogsData: Record<string, BlogPost> = {
         id: "borough-notes",
         title: "9. Roof Replacement in the Bronx, Brooklyn and Queens",
         paragraphs: [
-          "Bronx: Walk-ups and small apartment buildings with flat roofs, brick parapets and older drains. Roofs here have often been covered over more than once, so tear-offs are common. Our <a href=\"/blog/roof-replacement-bronx-cost-guide\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">Bronx roof replacement cost guide</a> covers local pricing factors, and our <a href=\"/services/roofing-services/roof-replacement\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">roof replacement service</a> page describes the work.",
+          "Bronx: Walk-ups and small apartment buildings with flat roofs, brick parapets and older drains. Roofs here have often been covered over more than once, so tear-offs are common. Our <a href=\"/blog/roof-replacement-bronx-cost-guide\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">Bronx roof replacement cost guide</a> covers local pricing factors, and our <a href=\"/services/roofing-services/roof-replacement\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">roof replacement NYC</a> page describes the work.",
           "Brooklyn: Brownstone and rowhouse roofs are small but have skylights, bulkheads and shared parapets with neighbors. Landmarked blocks may need Landmarks approval if the work is visible from the street.",
           "Queens: A mix of flat-roofed attached houses and pitched shingle roofs. Pitched roofs have their own layer and ventilation rules; see our <a href=\"/services/roofing-services/shingle-roofing\" class=\"text-red-400 hover:text-red-300 font-semibold underline underline-offset-2\">shingle roofing</a> page."
         ]

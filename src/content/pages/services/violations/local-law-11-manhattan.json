@@ -1,6 +1,6 @@
 {
   "path": "/services/violations/local-law-11-manhattan",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-26",
   "borough": "manhattan",
   "parent": {
     "name": "Violations",
@@ -36,6 +36,12 @@
       "paragraphs": [
         "Sheet-metal and stone cornices hang over the sidewalk, which is why they get so much attention in reports. Rusted supports, open seams and loose stone sections can fail. Parapets crack from frost and from roof movement, and coping stones shift. Repairs include rebuilding parapet sections, resetting coping with new flashing, and repairing or, with approvals, replacing cornices.",
         "Some owners ask about removing a cornice instead of repairing it. On non-landmarked buildings that can be an option, though it changes the look of the building and still requires a permitted scope and a finished parapet. On landmarked buildings removal is generally not approved, and replicas in lighter materials are the usual route when the original cannot be saved."
+      ],
+      "links": [
+        {
+          "text": "Cornice repair",
+          "href": "/services/masonry-work/cornice-repair"
+        }
       ]
     },
     {

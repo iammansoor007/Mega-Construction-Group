@@ -1,6 +1,6 @@
 {
   "path": "/property-managers",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "seoTitle": "Contractor for Property Managers NYC | Repairs, Compliance",
   "metaDescription": "An NYC contractor for property managers: facade, roof, sidewalk and violation work with insurance certificates, written scopes and photo reporting.",
   "h1": "A Contractor for NYC Property Managers",
@@ -43,6 +43,10 @@
         {
           "text": "Emergency services",
           "href": "/services/emergency-service"
+        },
+        {
+          "text": "Commercial painting NYC",
+          "href": "/services/painting/commercial-painting"
         }
       ]
     },

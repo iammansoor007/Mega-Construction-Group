@@ -82,6 +82,7 @@ export const roofRepairVsReplacePost: BlogPost = {
 // Week 43
 export const flatRoofLeakCausesPost: BlogPost = {
   ...base, category: "Roofing", categorySlug: "roofing-services",
+  editDate: "2026-12-26", formattedEditDate: "December 26, 2026",
   slug: "flat-roof-leak-causes",
   title: "Why Is My Flat Roof Leaking? Common NYC Causes",
   seoTitle: "Why Is My Flat Roof Leaking? Common NYC Causes",
@@ -105,7 +106,7 @@ export const flatRoofLeakCausesPost: BlogPost = {
     { id: "penetrations", title: "Penetrations and Equipment", paragraphs: ["Vent pipes, HVAC curbs, skylights, hatches, antenna mounts and railings all pierce the roof. Each needs its own flashing, and each is a common leak point, especially after other trades work on the roof."] },
     { id: "find-leak", title: "How Do You Find Where a Flat Roof Is Leaking?", paragraphs: [
       "Start inside. Note exactly where the stain or drip appears, how big it is, and when it happens: every rain, only in heavy storms, only with wind from one direction, or only when snow melts. That pattern narrows the cause more than anything else. A leak that shows up only when rain is blowing sideways often points to a wall, coping or window above the roof line rather than the roof surface itself.",
-      "On the roof, a roofer works outward from the area above the stain, checking flashing, seams, drains and penetrations in that zone first. Water runs along the deck, between layers and beside joists, so the entry point can be several feet away and sometimes on the far side of a beam. Controlled water testing, wetting a single section while someone watches inside, helps when the source is not obvious. On larger roofs, infrared or moisture-meter scans can map wet insulation.",
+      `On the roof, a roofer works outward from the area above the stain, checking flashing, seams, drains and penetrations in that zone first. Water runs along the deck, between layers and beside joists, so the entry point can be several feet away and sometimes on the far side of a beam. Controlled water testing, wetting a single section while someone watches inside, helps when the source is not obvious. On larger roofs, infrared or moisture-meter scans can map wet insulation. Once the entry point is found, ${a("/services/roofing-services/roof-leakage-repair", "roof leak repair")} is about rebuilding that one failed detail properly.`,
     ] },
     { id: "leak-patterns", title: "Flat Roof Leaking After Rain: What the Timing Tells You", paragraphs: [
       "If your flat roof is leaking after rain but not every time, match the pattern to the likely cause before anyone starts cutting into the roof:",
@@ -232,6 +233,7 @@ export const parapetRepairVsRebuildPost: BlogPost = {
 // Week 38
 export const cityVsPrivateSidewalkPost: BlogPost = {
   ...base, category: "Violations & Compliance", categorySlug: "concrete-services",
+  editDate: "2026-12-26", formattedEditDate: "December 26, 2026",
   slug: "city-vs-private-sidewalk-repair",
   title: "City Sidewalk Repair vs a Private Contractor in NYC",
   seoTitle: "City Sidewalk Repair vs a Private Contractor in NYC",
@@ -266,7 +268,7 @@ export const cityVsPrivateSidewalkPost: BlogPost = {
       "You receive the permit and job records needed to ask DOT to dismiss the violation",
     ] },
     { id: "defects", title: "What Sidewalk Defects Does DOT Flag?", paragraphs: [
-      "DOT inspectors look for trip hazards and failed concrete: flags raised or sunk relative to the next flag, wide cracks, broken or missing pieces, sections that have settled over voids, and poor patchwork. Out-of-level hardware can be cited too, including vault covers, cellar doors and curb cuts.",
+      `DOT inspectors look for trip hazards and failed concrete: flags raised or sunk relative to the next flag, wide cracks, broken or missing pieces, sections that have settled over voids, and poor patchwork. Out-of-level hardware can be cited too, including vault covers, cellar doors and curb cuts. Where a vault runs under the frontage, ask whether the concrete is sitting on a failing vault roof before new flags are poured; see ${a("/services/sidewalk/cellar-doors-vaults", "sidewalk vault repair")}.`,
       "The violation usually identifies the specific defects, and that is what you should ask a contractor to price. Replacing the whole frontage is your choice, not a requirement, unless the cited flags cover it. On corner lots, the frontage can run along two streets, so check both sides on the notice before you collect estimates.",
     ] },
     { id: "compare", title: "Side-by-Side", paragraphs: [], table: { headers: ["", "City repair", "Your contractor"], rows: [["Timing", "City schedule", "Your schedule"], ["Price known upfront", "No", "Yes, written estimate"], ["Scope", "City decides", "You agree the scope"], ["Paperwork", "Bill sent to owner", "Permit and documentation from contractor"], ["If unpaid", "Bill can become a lien", "Handled under your contract terms"], ["Matching existing work", "City standard finish", "You can discuss finish, scoring and curb details"]] } },

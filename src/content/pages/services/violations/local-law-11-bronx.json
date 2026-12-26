@@ -1,6 +1,6 @@
 {
   "path": "/services/violations/local-law-11-bronx",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-26",
   "borough": "bronx",
   "parent": {
     "name": "Violations",
@@ -149,6 +149,10 @@
     {
       "text": "All services in the Bronx",
       "href": "/locations/bronx"
+    },
+    {
+      "text": "Cornice repair",
+      "href": "/services/masonry-work/cornice-repair"
     }
   ],
   "checkBeforePublishing": [

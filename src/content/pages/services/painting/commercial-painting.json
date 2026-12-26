@@ -1,6 +1,6 @@
 {
   "path": "/services/painting/commercial-painting",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "parent": {
     "name": "Painting",
     "href": "/services/painting"
@@ -53,6 +53,22 @@
       "h2": "Working around tenants",
       "paragraphs": [
         "Notices go up in advance, wet paint is marked, and one hallway or floor is done at a time so tenants always have a way through. In occupied offices work is often done after hours so the space is dry and ventilated by morning. The building's rules decide elevator use, storage and cleanup."
+      ]
+    },
+    {
+      "h2": "Commercial painting in the Bronx and Upper Manhattan",
+      "paragraphs": [
+        "Our Radcliff Avenue office puts the Bronx and Upper Manhattan closest to hand for commercial painting. Along the Concourse and up in Riverdale, that means lobbies, long corridors and stairwells in elevator buildings, painted floor by floor while residents come and go. On Fordham Road, East Tremont Avenue and Westchester Avenue, it is storefronts, roll-down gates and the offices above them, often painted early or after closing. In Harlem and Inwood, prewar walk-ups and buildings with stores at street level add plaster repair, lead-safe prep on older surfaces and narrow stairwells where scaffolding has to be compact. Each job starts with the building's rules for hours, elevator use and storage."
+      ],
+      "links": [
+        {
+          "text": "Painting in the Bronx",
+          "href": "/services/painting/painting-bronx"
+        },
+        {
+          "text": "Harlem",
+          "href": "/locations/manhattan/harlem"
+        }
       ]
     },
     {
@@ -165,6 +181,10 @@
     {
       "question": "Can you work nights or weekends?",
       "answer": "Where the building allows it."
+    },
+    {
+      "question": "Can you paint lobbies and hallways after hours?",
+      "answer": "Yes, where the building's rules allow it. Lobbies and corridors can be painted in the evening or overnight so surfaces are dry and aired out before the morning rush. Wet areas are marked, work moves floor by floor, and low-odor coatings help when residents are home. Elevator use, noise limits and storage are set by the building and agreed before the schedule is fixed."
     },
     {
       "question": "How often should apartment hallways be painted?",

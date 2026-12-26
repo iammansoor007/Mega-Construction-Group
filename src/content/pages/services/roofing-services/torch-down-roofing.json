@@ -1,6 +1,6 @@
 {
   "path": "/services/roofing-services/torch-down-roofing",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "parent": {
     "name": "Roofing",
     "href": "/services/roofing-services"
@@ -144,6 +144,12 @@
       "h2": "Torch work near wood and old cornices",
       "paragraphs": [
         "Many Brooklyn and Harlem rowhouses still have wood cornices and wood nailers at the roof edge. Open flame near dry wood that has not seen paint in thirty years needs care. At those edges we often switch to a self-adhered base or cold-applied method and torch only in the open field."
+      ],
+      "links": [
+        {
+          "text": "Cornice repair",
+          "href": "/services/masonry-work/cornice-repair"
+        }
       ]
     }
   ],

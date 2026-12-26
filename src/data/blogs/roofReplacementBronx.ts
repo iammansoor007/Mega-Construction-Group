@@ -3,7 +3,7 @@ import { BlogPost } from "../blogsData";
 export const roofReplacementBronxPost: BlogPost = {
   slug: "roof-replacement-bronx-cost-guide",
   title: "Roof Replacement Cost in the Bronx: Shingles, Timelines and What to Expect",
-  seoTitle: "Roof Replacement Cost in the Bronx: Shingles & Timeline",
+  seoTitle: "Bronx Roof Replacement Cost: Shingles & Timeline",
   metaDescription:
     "Roof replacement cost in the Bronx: shingle options, what moves the price, permits, timelines and how to compare roofers.",
   publishDate: "2026-10-25",

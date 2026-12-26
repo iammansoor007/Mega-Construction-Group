@@ -1,6 +1,6 @@
 {
   "path": "/services/roofing-services/roofing-queens",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-26",
   "borough": "queens",
   "parent": {
     "name": "Roofing",
@@ -118,6 +118,10 @@
         {
           "text": "Manhattan",
           "href": "/services/roofing-services/roofing-manhattan"
+        },
+        {
+          "text": "Roofing contractor NYC",
+          "href": "/services/roofing-services"
         }
       ]
     }

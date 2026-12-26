@@ -1,6 +1,6 @@
 {
   "path": "/services/masonry-work/cornice-repair",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "parent": {
     "name": "Masonry",
     "href": "/services/masonry-work"
@@ -37,6 +37,22 @@
         {
           "text": "Local Law 11 repairs",
           "href": "/services/violations/local-law-11"
+        }
+      ]
+    },
+    {
+      "h2": "Cornice repair and Local Law 11 / FISP reports",
+      "paragraphs": [
+        "On any building over six stories, the cornice gets close attention in each FISP cycle, because it hangs over the sidewalk. The QEWI's report gives the facade a rating of Safe, SWARMP or Unsafe; cornice items often drive it: rusted outriggers, open seams in sheet metal, loose stone modillions, failed anchors. An Unsafe cornice means a shed goes up at once and permitted repairs follow. A SWARMP item must be corrected ahead of the next cycle. We follow the QEWI's scope, open the cornice where it calls for that, and photograph supports and anchors so the QEWI can sign off and file. Shorter buildings fall outside FISP, but the same cornice failures can still lead to DOB violations."
+      ],
+      "links": [
+        {
+          "text": "Local Law 11 repairs",
+          "href": "/services/violations/local-law-11"
+        },
+        {
+          "text": "Local Law 11 and FISP guide",
+          "href": "/blog/local-law-11-nyc-fisp-guide"
         }
       ]
     },
@@ -231,6 +247,14 @@
     {
       "question": "Can birds be kept out after repair?",
       "answer": "Yes. Sealing openings and adding discreet screening at gaps where the cornice meets the wall usually stops nesting without changing the look."
+    },
+    {
+      "question": "Do cornice repairs need a DOB permit in NYC?",
+      "answer": "That turns on what the work involves. Securing, patching and painting an existing cornice is often ordinary repair. Removing or replacing a cornice, structural work on its supports, or items called out in a FISP report generally go through DOB. A shed or pipe scaffold over the sidewalk needs its own permit, and on landmarked buildings visible changes need LPC approval. Confirm with DOB for your building."
+    },
+    {
+      "question": "Can a damaged cornice lead to a violation?",
+      "answer": "Yes. A loose or deteriorated cornice can draw a DOB violation for failing to maintain the exterior, and on FISP buildings a cornice rated Unsafe brings a required shed and repairs on a deadline. If a piece falls, DOB can inspect quickly and order the area made safe."
     }
   ],
   "related": [

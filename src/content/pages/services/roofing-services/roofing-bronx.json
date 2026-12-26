@@ -1,6 +1,6 @@
 {
   "path": "/services/roofing-services/roofing-bronx",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-26",
   "borough": "bronx",
   "parent": {
     "name": "Roofing",
@@ -123,6 +123,10 @@
         {
           "text": "Brooklyn",
           "href": "/services/roofing-services/roofing-brooklyn"
+        },
+        {
+          "text": "Roofing contractor NYC",
+          "href": "/services/roofing-services"
         }
       ]
     }
@@ -179,7 +183,7 @@
       "href": "/services/roofing-services/flat-roofing"
     },
     {
-      "text": "Roof leak repair",
+      "text": "Roof leak repair in the Bronx",
       "href": "/services/roofing-services/roof-leakage-repair"
     },
     {

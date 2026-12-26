@@ -85,7 +85,7 @@ export const nycSidewalkViolationGuidePost: BlogPost = {
     ] },
     { id: "why-sidewalks-fail", title: "Why Do NYC Sidewalks Crack, Sink and Lift?", paragraphs: [
       "Knowing why your flags failed tells you whether the new ones will last. Freeze-thaw is the big one: water gets into hairline cracks and joints, freezes, expands and pries the concrete apart a little more every winter. Rock salt speeds this up by driving more freeze-thaw cycles at the surface, which is why salted walks in front of stores and walk-ups often show flaking and scaling long before they crack through.",
-      "Other causes are easy to spot on a walk-around. Flags that tilt toward the curb often sit over soil that washed out or settled after utility work. Flags at a driveway or curb cut crack under vehicle weight if they were poured at sidewalk thickness. Flags next to a downspout that dumps onto the walk sink as the water softens the base. Root lifting near a tree pit pushes flags up in a ridge.",
+      `Other causes are easy to spot on a walk-around. Flags that tilt toward the curb often sit over soil that washed out or settled after utility work. Flags at a driveway or curb cut crack under vehicle weight if they were poured at sidewalk thickness. Flags next to a downspout that dumps onto the walk sink as the water softens the base. Root lifting near a tree pit pushes flags up in a ridge. If the defect is over a vault, the repair may involve the vault roof below the sidewalk, which is more than a flag replacement; see ${a("/services/sidewalk/cellar-doors-vaults", "sidewalk vault repair")}.`,
       "Ask your contractor what caused each marked flag. If the base is soft, the crew should excavate and recompact it before the pour, or the new concrete will settle the same way. Through the first winter, spread sand or a de-icer whose label says it is safe on new concrete instead of rock salt.",
     ] },
     { id: "trip-liability", title: "Who Is Liable if Someone Trips on My Sidewalk?", paragraphs: [
@@ -355,6 +355,7 @@ export const certificateOfCorrectionPost: BlogPost = {
 // Week 26
 export const nycViolationLookupPost: BlogPost = {
   ...base,
+  editDate: "2026-12-26", formattedEditDate: "December 26, 2026",
   slug: "nyc-violation-lookup",
   title: "How to Look Up Violations on an NYC Building",
   seoTitle: "How to Look Up Violations on an NYC Building",
@@ -438,7 +439,7 @@ export const nycViolationLookupPost: BlogPost = {
       "A dated screenshot or PDF of the record as you found it.",
     ] },
     { id: "next-steps", title: "What to Do With an Open Violation", paragraphs: [
-      `Work out whether it is a DOB violation or an OATH summons, correct the condition, and file proof. Each step is laid out in ${a("/blog/how-to-remove-a-dob-violation", "our violation removal walkthrough")}. If a sale is coming up, read ${a("/blog/selling-with-open-violations-nyc", "what open violations mean when you sell")}.`,
+      `Work out whether it is a DOB violation or an OATH summons, correct the condition, and file proof. Each step is laid out in ${a("/blog/how-to-remove-a-dob-violation", "our violation removal walkthrough")}. If a sale is coming up, read ${a("/blog/selling-with-open-violations-nyc", "what open violations mean when you sell")}. For an OATH summons, the repair and the certification are both part of ${a("/services/violations/ecb-oath-violations", "ECB violation removal")}.`,
     ] },
   ],
   faqs: [
@@ -555,6 +556,7 @@ export const contractorVsExpediterPost: BlogPost = {
 // Week 29
 export const sellingWithViolationsPost: BlogPost = {
   ...base,
+  editDate: "2026-12-26", formattedEditDate: "December 26, 2026",
   slug: "selling-with-open-violations-nyc",
   title: "Can You Sell a House in NYC With Open Violations?",
   seoTitle: "Can You Sell a House in NYC With Open Violations?",
@@ -614,7 +616,7 @@ export const sellingWithViolationsPost: BlogPost = {
       "1. Correct and certify before listing. Usually the cleanest and cheapest route.",
       "2. Disclose and negotiate. Agree a credit or escrow holdback with the buyer.",
       "3. Sell as-is. Expect a lower price and fewer financed buyers.",
-      `The correction itself is covered in ${a("/blog/how-to-remove-a-dob-violation", "our DOB violation removal steps")}.`,
+      `The correction itself is covered in ${a("/blog/how-to-remove-a-dob-violation", "our DOB violation removal steps")}. Open OATH summonses usually need the condition fixed and certified before closing; see ${a("/services/violations/ecb-oath-violations", "ECB violation removal")}.`,
     ] },
     { id: "when-to-start", title: "How Early Should You Start Clearing Violations Before a Sale?", paragraphs: [
       "As soon as selling is on the table, before you pick a broker. A cited repair, a Certificate of Correction and DOB's review can take weeks. Legalizing unpermitted work, with plans, permits, inspections and sign-offs, can take months. Neither runs on the timeline of a contract signed last week.",

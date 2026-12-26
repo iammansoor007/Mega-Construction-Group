@@ -91,6 +91,38 @@
       ]
     },
     {
+      "h2": "Apartment renovation in the Bronx, Queens and Upper Manhattan",
+      "paragraphs": [
+        "Much of the city's apartment stock sits outside the Manhattan core, and those buildings have their own rules. In Riverdale, postwar co-op towers along the Hudson ask for board packages, freight elevator bookings and stamped drawings before a kitchen or bath comes out. Around Morris Park, apartments in small walk-ups and two-family houses are often rentals, where the landlord's scope, permits and tenant schedule drive the job. In Bayside and Flushing, garden apartment co-ops have tight alteration agreements, shared walls and limited work hours. In Harlem, brownstone floor-throughs and prewar rentals bring plaster walls, old wiring and uneven floors. Upper West Side co-ops in prewar buildings often limit summer work and send plans to the building's architect."
+      ],
+      "links": [
+        {
+          "text": "Riverdale",
+          "href": "/locations/bronx/riverdale"
+        },
+        {
+          "text": "Morris Park",
+          "href": "/locations/bronx/morris-park"
+        },
+        {
+          "text": "Bayside",
+          "href": "/locations/queens/bayside"
+        },
+        {
+          "text": "Flushing",
+          "href": "/locations/queens/flushing"
+        },
+        {
+          "text": "Harlem",
+          "href": "/locations/manhattan/harlem"
+        },
+        {
+          "text": "Upper West Side",
+          "href": "/locations/manhattan/upper-west-side"
+        }
+      ]
+    },
+    {
       "h2": "Living with the work",
       "paragraphs": [
         "A bathroom or kitchen can often be done while you live in the apartment, with temporary arrangements. A full renovation usually means moving out. Dust walls and daily cleanup keep the rest of the building happy."
@@ -135,7 +167,7 @@
       ]
     },
     {
-      "h2": "What co-op and condo buildings usually require before you start",
+      "h2": "Co-op and condo apartment renovation approvals in NYC",
       "list": [
         {
           "label": "Insurance certificates",
@@ -156,6 +188,20 @@
         {
           "label": "Schedule",
           "text": "Work hours, freight elevator bookings and a timeline."
+        }
+      ],
+      "links": [
+        {
+          "text": "Contractor vs expediter vs engineer",
+          "href": "/blog/contractor-vs-expediter-vs-engineer"
+        },
+        {
+          "text": "Renovation permits in NYC",
+          "href": "/blog/renovation-permits-nyc-dob"
+        },
+        {
+          "text": "How to check a contractor license",
+          "href": "/blog/how-to-check-a-contractor-license-nyc"
         }
       ]
     },
@@ -233,8 +279,8 @@
       "answer": "Often, but many buildings restrict wet areas over living spaces below."
     },
     {
-      "question": "Do I need an architect?",
-      "answer": "For work needing permits, usually."
+      "question": "Do I need an architect for an apartment renovation in NYC?",
+      "answer": "Often, but not always. Work that needs DOB plans, such as moving or removing walls, moving the kitchen or a bathroom, or changing the layout, needs drawings signed and filed by a licensed design professional (an RA or PE). Some smaller plumbing and electrical jobs can be filed by the licensed plumber or electrician instead. Plenty of boards also ask for stamped drawings for their own review, even when DOB does not. A contractor builds the work and coordinates the trades, but cannot sign DOB plans. Cosmetic work like paint, new floors or swapping cabinets without moving them rarely needs an architect, though the alteration agreement has the final word."
     },
     {
       "question": "Can we live there during work?",
