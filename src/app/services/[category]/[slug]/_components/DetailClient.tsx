@@ -27,6 +27,7 @@ import { HeroCredentials } from "@/components/content/HeroCredentials";
 import { getPageCopy } from "@/data/pageCopy";
 import PageCopySection from "@/components/PageCopySection";
 import { ContentBlocks } from "@/components/content/ContentBlocks";
+import type { DetailData } from "@/lib/copyToDetail";
 import { useState, useRef, useEffect, memo } from "react";
 import { useInView } from "framer-motion";
 
@@ -62,8 +63,18 @@ export type DetailSection = {
   h2: string;
   paragraphs?: string[];
   list?: { label?: string; text: string }[];
+  table?: { headers: string[]; rows: string[][] };
   links?: { text: string; href: string }[];
 };
+
+/** "How We Work" -> "How <span red>We Work</span>": last word(s) in red, like the legacy headings. */
+function redTail(text: string) {
+  const esc = text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const words = esc.split(" ");
+  if (words.length < 2) return `<span class='text-red-600'>${esc}</span>`;
+  const tail = words.length > 3 ? 2 : 1;
+  return `${words.slice(0, -tail).join(" ")} <span class='text-red-600'>${words.slice(-tail).join(" ")}</span>`;
+}
 
 /** Long-form sections in the site's style (alternating bands, icon cards, pill links). All text is server-rendered. */
 export function DetailSections({ sections, startIndex = 0 }: { sections: DetailSection[]; startIndex?: number }) {
@@ -74,11 +85,12 @@ export function DetailSections({ sections, startIndex = 0 }: { sections: DetailS
   );
 }
 
-export default function DetailClient({ categoryId, slug, related }: { categoryId: string; slug: string; related: ServicePageRelated }) {
-  const copy = getPageCopy(`/services/${categoryId}/${slug}`);
-  const service = resolveCategory(categoryId);
-  const subCategory = resolveSubcategory(service, slug);
-  const seo = getServiceDetailSeo(categoryId, slug);
+export default function DetailClient({ categoryId, slug, related, data }: { categoryId: string; slug: string; related: ServicePageRelated; data?: DetailData }) {
+  // `data` = a strategy page converted by copyToDetail; its copy is already in the sections below.
+  const copy = data ? undefined : getPageCopy(`/services/${categoryId}/${slug}`);
+  const service = data ? data.service : resolveCategory(categoryId);
+  const subCategory = data ? data.subCategory : resolveSubcategory(service, slug);
+  const seo = data ? data.seo : getServiceDetailSeo(categoryId, slug);
 
   // Enforce data-driven defaults if missing with real existing assets
   const fallbackGallery = [
@@ -322,13 +334,13 @@ export default function DetailClient({ categoryId, slug, related }: { categoryId
       </section>
 
       {/* HOW WE WORK (PHASES) */}
-      {subCategory.process && (
+      {subCategory.process && subCategory.process.length > 0 && (
         <section className="py-8 md:py-12 bg-white border-t border-gray-100">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <SectionHeader
               badge="Our Proven Process"
-              headline="How <span class='text-red-600'>We Work</span>"
-              description="Six steps, from first site visit to final cleanup. You get a written scope before we start and photos as we go."
+              headline={data?.processHeading ? redTail(data.processHeading) : "How <span class='text-red-600'>We Work</span>"}
+              description={data ? data.processDescription : "Six steps, from first site visit to final cleanup. You get a written scope before we start and photos as we go."}
             />
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -375,12 +387,13 @@ export default function DetailClient({ categoryId, slug, related }: { categoryId
         </section>
       )}
       {/* WHY CHOOSE US */}
+      {subCategory.benefits && subCategory.benefits.length > 0 && (
       <section className="py-8 md:py-12 bg-gray-50/50 border-t border-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             badge="Client Confidence"
-            headline="Why Clients <span class='text-red-600'>Trust Us</span>"
-            description="Licensed integrity, safety mastery, and NYC commercial and residential construction excellence."
+            headline={data?.benefitsHeading ? redTail(data.benefitsHeading) : "Why Clients <span class='text-red-600'>Trust Us</span>"}
+            description={data ? data.benefitsDescription : "Licensed integrity, safety mastery, and NYC commercial and residential construction excellence."}
           />
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -412,6 +425,7 @@ export default function DetailClient({ categoryId, slug, related }: { categoryId
           </div>
         </div>
       </section>
+      )}
 
       {/* FAQ SECTION */}
       {subCategory.faqs && (

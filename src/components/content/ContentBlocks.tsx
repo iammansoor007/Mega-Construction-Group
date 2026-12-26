@@ -52,7 +52,9 @@ function Paragraphs({ items, dark, lead = true }: { items: string[]; dark: boole
 
 export function ContentList({ items, dark = false }: { items: ContentItem[]; dark?: boolean }) {
   const n = items.length;
-  const cols = n === 1 ? "" : n === 2 || n === 4 ? "sm:grid-cols-2" : "sm:grid-cols-2 lg:grid-cols-3";
+  // Long cards (whole paragraphs) read better two to a row.
+  const long = items.reduce((a, i) => a + i.text.length, 0) / Math.max(n, 1) > 260;
+  const cols = n === 1 ? "" : n === 2 || n === 4 || long ? "sm:grid-cols-2" : "sm:grid-cols-2 lg:grid-cols-3";
   return (
     <ul className={`grid grid-cols-1 gap-4 sm:gap-5 ${cols}`}>
       {items.map((item, k) => {
