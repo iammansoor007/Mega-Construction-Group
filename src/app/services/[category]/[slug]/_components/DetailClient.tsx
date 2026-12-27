@@ -24,6 +24,7 @@ import MarqueeSection from "@/components/MarqueeSection";
 import SectionHeader from "@/components/SectionHeader";
 import { business } from "@/config/business";
 import { HeroCredentials } from "@/components/content/HeroCredentials";
+import { galleryEntry, uniqueGallery } from "@/data/serviceGallery";
 import { getPageCopy } from "@/data/pageCopy";
 import PageCopySection from "@/components/PageCopySection";
 import { ContentBlocks, SECTION_BADGES } from "@/components/content/ContentBlocks";
@@ -92,16 +93,16 @@ export default function DetailClient({ categoryId, slug, related, data }: { cate
   const subCategory = data ? data.subCategory : resolveSubcategory(service, slug);
   const seo = data ? data.seo : getServiceDetailSeo(categoryId, slug);
 
-  // Enforce data-driven defaults if missing with real existing assets
-  const fallbackGallery = [
-    subCategory.image,
-    service.secondaryImage || service.image || "/assets/megaroofingreal.jpeg",
-    service.image || "/assets/portfolio-1.jpg"
-  ].filter(Boolean) as string[];
-
-  const galleryImages = (subCategory.galleryImages && subCategory.galleryImages.length > 0)
-    ? subCategory.galleryImages
-    : fallbackGallery;
+  // Main photo first, then this page's own gallery photos; a photo never repeats inside one gallery.
+  const extra = galleryEntry(`/services/${categoryId}/${slug}`);
+  const mainImage = extra?.hero || subCategory.image;
+  const galleryImages = uniqueGallery(
+    mainImage,
+    extra?.photos,
+    subCategory.galleryImages,
+    service.secondaryImage,
+    service.image,
+  );
 
   const portfolioAvatars = subCategory.portfolioAvatars || [
     "/android-chrome-192x192.png",
@@ -130,7 +131,7 @@ export default function DetailClient({ categoryId, slug, related, data }: { cate
       <section className="relative min-h-[55vh] flex items-center overflow-hidden pt-36 pb-20 bg-gray-950">
         <div className="absolute inset-0 select-none grayscale opacity-40 z-0">
           <Image
-            src={subCategory.image || "/placeholder.svg"}
+            src={mainImage || "/placeholder.svg"}
             alt={`${seo.h1} - construction work on NYC site`}
             fill
             priority
@@ -255,7 +256,7 @@ export default function DetailClient({ categoryId, slug, related, data }: { cate
             >
               <div className="relative w-full h-full min-h-[320px] lg:min-h-full overflow-hidden rounded-[24px] md:rounded-[32px] shadow-2xl border border-gray-100 group">
                 <Image
-                  src={subCategory.image || "/placeholder.svg"}
+                  src={mainImage || "/placeholder.svg"}
                   alt={`${subCategory.title} field installation and construction execution`}
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -293,7 +294,7 @@ export default function DetailClient({ categoryId, slug, related, data }: { cate
               className="lg:col-span-8 relative aspect-[4/3] sm:aspect-[16/9] overflow-hidden border border-gray-250 group rounded-2xl"
             >
               <Image
-                src={galleryImages[0] || subCategory.image || "/placeholder.svg"}
+                src={galleryImages[0] || "/placeholder.svg"}
                 alt={`${subCategory.title} completed project example`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 66vw"
