@@ -89,11 +89,20 @@ function groupIntoSections(
 
   for (let g = 0; g * size < content.length; g++) {
     const chunk = content.slice(g * size, (g + 1) * size);
-    const [head, ...others] = chunk;
+    // The section heading comes from the first block that has paragraphs, so every card below it is a labeled block.
+    const headAt = Math.max(0, chunk.findIndex((c) => c.b.paragraphs?.length));
+    const head = chunk[headAt];
+    const others = chunk.filter((_, k) => k !== headAt);
     const section: DetailSectionData = { h2: head.b.h2 };
     if (head.b.paragraphs?.length) section.paragraphs = [...head.b.paragraphs];
     const headItems = head.b.list || head.b.steps;
-    const list: { label?: string; text: string }[] = headItems ? [...headItems] : [];
+    const hasCards = others.some((o) => o.b.paragraphs?.length || o.b.list?.length || o.b.steps?.length);
+    const list: { label?: string; text: string }[] = [];
+    if (headItems?.length) {
+      // Next to labeled cards, the heading block's own short items read as one paragraph (same words) so card styles don't mix.
+      if (hasCards) section.paragraphs = [...(section.paragraphs || []), headItems.map((i) => (i.label ? `${i.label}: ${i.text}` : i.text)).join(" ")];
+      else list.push(...headItems);
+    }
     if (head.b.table) section.table = head.b.table;
     const links: { text: string; href: string }[] = [...(head.b.links || [])];
     for (const o of others) {
