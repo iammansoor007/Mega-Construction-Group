@@ -193,7 +193,8 @@ const formatChecked = (iso: string) =>
  * images stay; copy blocks become the long-form sections; both FAQ lists are kept.
  */
 export function mergeCopyIntoLegacy(service: Service, sub: SubCategory & { sections?: DetailSectionData[] }, copy: PageCopy, h1: string): DetailData {
-  const sections = [...(sub.sections || []), ...groupIntoSections(copy.blocks, new Set(), copy.related || [], [])];
+  // Legacy sections and copy blocks together, grouped into the same 4-section pattern.
+  const sections = groupIntoSections([...((sub.sections || []) as CopyBlock[]), ...copy.blocks], new Set(), copy.related || [], []);
   const questions = new Set((sub.faqs || []).map((q) => q.question.trim().toLowerCase()));
   const faqs = [...(sub.faqs || []), ...(copy.faqs || []).filter((q) => !questions.has(q.question.trim().toLowerCase()))];
   const checked = copy.lastChecked ? `<p class="text-xs text-gray-500">Last checked against NYC agency pages: ${formatChecked(copy.lastChecked)}</p>` : "";
@@ -207,4 +208,10 @@ export function mergeCopyIntoLegacy(service: Service, sub: SubCategory & { secti
     },
     seo: { h1 },
   };
+}
+
+/** A legacy page whose services.json `sections` grew past MAX_SECTIONS: same grouping, same words. */
+export function regroupLegacy(service: Service, sub: SubCategory & { sections?: DetailSectionData[] }, h1: string): DetailData | undefined {
+  if (!sub.sections || sub.sections.length <= MAX_SECTIONS) return undefined;
+  return { service, subCategory: { ...sub, sections: groupIntoSections(sub.sections as CopyBlock[], new Set(), [], []) }, seo: { h1 } };
 }

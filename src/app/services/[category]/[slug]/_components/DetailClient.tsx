@@ -340,7 +340,7 @@ export default function DetailClient({ categoryId, slug, related, data }: { cate
             <SectionHeader
               badge="Our Proven Process"
               headline={data?.processHeading ? redTail(data.processHeading) : "How <span class='text-red-600'>We Work</span>"}
-              description={data ? data.processDescription : "Six steps, from first site visit to final cleanup. You get a written scope before we start and photos as we go."}
+              description={data?.processHeading ? data.processDescription : "Six steps, from first site visit to final cleanup. You get a written scope before we start and photos as we go."}
             />
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -393,7 +393,7 @@ export default function DetailClient({ categoryId, slug, related, data }: { cate
           <SectionHeader
             badge="Client Confidence"
             headline={data?.benefitsHeading ? redTail(data.benefitsHeading) : "Why Clients <span class='text-red-600'>Trust Us</span>"}
-            description={data ? data.benefitsDescription : "Licensed integrity, safety mastery, and NYC commercial and residential construction excellence."}
+            description={data?.benefitsHeading ? data.benefitsDescription : "Licensed integrity, safety mastery, and NYC commercial and residential construction excellence."}
           />
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">

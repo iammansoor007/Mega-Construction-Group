@@ -4,7 +4,7 @@ import { getServiceDetailSeo } from "@/data/servicesSeoData";
 import DetailClient from "./_components/DetailClient";
 import { getServicePageRelated } from "./_components/serviceRelated";
 import { copyMetadata } from "@/components/CopyPage";
-import { copyToDetail, mergeCopyIntoLegacy } from "@/lib/copyToDetail";
+import { copyToDetail, mergeCopyIntoLegacy, regroupLegacy } from "@/lib/copyToDetail";
 import { getPageCopy } from "@/data/pageCopy";
 import { hubPages } from "@/data/pageCopyHubs";
 import { business } from "@/config/business";
@@ -71,6 +71,7 @@ export default async function Page({ params }: Props) {
     : getServiceDetailSeo(category, slug);
   const batchCopy = data ? undefined : getPageCopy(`/services/${category}/${slug}`);
   if (!data && legacySub && batchCopy) data = mergeCopyIntoLegacy(service, legacySub, batchCopy, seo.h1);
+  if (!data && legacySub) data = regroupLegacy(service, legacySub, seo.h1);
   const subCategory = data ? data.subCategory : legacySub!;
 
   const schemas: any[] = [
