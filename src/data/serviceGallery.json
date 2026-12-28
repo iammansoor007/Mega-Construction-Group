@@ -1,1 +1,991 @@
-{}
+{
+ "/services/commercial/building-maintenance": {
+  "photos": [
+   "/assets/service-photos/commercial-building-maintenance-1.webp",
+   "/assets/service-photos/commercial-building-maintenance-2.webp"
+  ]
+ },
+ "/services/concrete-services/backyard-concrete": {
+  "photos": [
+   "/assets/service-photos/concrete-services-backyard-concrete-1.webp",
+   "/assets/service-photos/concrete-services-backyard-concrete-2.webp"
+  ]
+ },
+ "/services/concrete-services/dot-violation-removal": {
+  "photos": [
+   "/assets/service-photos/concrete-services-dot-violation-removal-2.webp",
+   "/assets/service-photos/concrete-services-dot-violation-removal-3.webp"
+  ],
+  "hero": "/assets/service-photos/concrete-services-dot-violation-removal-1.webp"
+ },
+ "/services/concrete-services/sidewalk-replacement": {
+  "photos": [
+   "/assets/service-photos/concrete-services-sidewalk-replacement-2.webp",
+   "/assets/service-photos/concrete-services-sidewalk-replacement-3.webp"
+  ],
+  "hero": "/assets/service-photos/concrete-services-sidewalk-replacement-1.webp"
+ },
+ "/services/custom-home-building/luxury-finishes": {
+  "photos": [
+   "/assets/service-photos/custom-home-building-luxury-finishes-1.webp",
+   "/assets/service-photos/custom-home-building-luxury-finishes-2.webp"
+  ]
+ },
+ "/services/emergency-service/emergency-24-7": {
+  "photos": [
+   "/assets/service-photos/emergency-service-emergency-24-7-1.webp",
+   "/assets/service-photos/emergency-service-emergency-24-7-2.webp"
+  ]
+ },
+ "/services/emergency-service/water-damage-restoration": {
+  "photos": [
+   "/assets/service-photos/emergency-service-water-damage-restoration-1.webp",
+   "/assets/service-photos/emergency-service-water-damage-restoration-2.webp"
+  ]
+ },
+ "/services/home-renovation/carpentry": {
+  "photos": [
+   "/assets/service-photos/home-renovation-carpentry-1.webp",
+   "/assets/service-photos/home-renovation-carpentry-2.webp"
+  ]
+ },
+ "/services/home-renovation/garage-repair-renovation": {
+  "photos": [
+   "/assets/service-photos/home-renovation-garage-repair-renovation-1.webp",
+   "/assets/service-photos/home-renovation-garage-repair-renovation-2.webp"
+  ]
+ },
+ "/services/home-renovation/iron-railings": {
+  "photos": [
+   "/assets/service-photos/home-renovation-iron-railings-1.webp",
+   "/assets/service-photos/home-renovation-iron-railings-2.webp"
+  ]
+ },
+ "/services/home-renovation/tile-installation": {
+  "photos": [
+   "/assets/service-photos/home-renovation-tile-installation-1.webp",
+   "/assets/service-photos/home-renovation-tile-installation-2.webp"
+  ]
+ },
+ "/services/masonry-work/brick-pointing-bronx": {
+  "photos": [
+   "/assets/service-photos/masonry-work-brick-pointing-bronx-1.webp",
+   "/assets/service-photos/masonry-work-brick-pointing-bronx-2.webp"
+  ]
+ },
+ "/services/masonry-work/brick-veneer": {
+  "photos": [
+   "/assets/service-photos/masonry-work-brick-veneer-1.webp",
+   "/assets/service-photos/masonry-work-brick-veneer-2.webp"
+  ]
+ },
+ "/services/masonry-work/chimney-relining": {
+  "photos": [
+   "/assets/service-photos/masonry-work-chimney-relining-1.webp",
+   "/assets/service-photos/masonry-work-chimney-relining-2.webp"
+  ]
+ },
+ "/services/masonry-work/cornice-repair": {
+  "photos": [
+   "/assets/service-photos/masonry-work-cornice-repair-1.webp",
+   "/assets/service-photos/masonry-work-cornice-repair-2.webp"
+  ]
+ },
+ "/services/masonry-work/fire-escape-installation": {
+  "photos": [
+   "/assets/service-photos/masonry-work-fire-escape-installation-1.webp",
+   "/assets/service-photos/masonry-work-fire-escape-installation-2.webp"
+  ]
+ },
+ "/services/masonry-work/lime-mortar-restoration": {
+  "photos": [
+   "/assets/service-photos/masonry-work-lime-mortar-restoration-1.webp",
+   "/assets/service-photos/masonry-work-lime-mortar-restoration-2.webp"
+  ]
+ },
+ "/services/masonry-work/masonry-brooklyn": {
+  "photos": [
+   "/assets/service-photos/masonry-work-masonry-brooklyn-1.webp",
+   "/assets/service-photos/masonry-work-masonry-brooklyn-2.webp"
+  ]
+ },
+ "/services/masonry-work/pavers-patios-bronx": {
+  "photos": [
+   "/assets/service-photos/masonry-work-pavers-patios-bronx-1.webp",
+   "/assets/service-photos/masonry-work-pavers-patios-bronx-2.webp"
+  ]
+ },
+ "/services/masonry-work/pergolas": {
+  "photos": [
+   "/assets/service-photos/masonry-work-pergolas-1.webp",
+   "/assets/service-photos/masonry-work-pergolas-2.webp"
+  ]
+ },
+ "/services/masonry-work/structural-crack-repair": {
+  "photos": [
+   "/assets/service-photos/masonry-work-structural-crack-repair-1.webp",
+   "/assets/service-photos/masonry-work-structural-crack-repair-2.webp"
+  ]
+ },
+ "/services/masonry-work/window-caulking": {
+  "photos": [
+   "/assets/service-photos/masonry-work-window-caulking-1.webp",
+   "/assets/service-photos/masonry-work-window-caulking-2.webp"
+  ]
+ },
+ "/services/painting/commercial-painting": {
+  "photos": [
+   "/assets/service-photos/painting-commercial-painting-1.webp",
+   "/assets/service-photos/painting-commercial-painting-2.webp"
+  ]
+ },
+ "/services/painting/painting-bronx": {
+  "photos": [
+   "/assets/service-photos/painting-painting-bronx-1.webp",
+   "/assets/service-photos/painting-painting-bronx-2.webp"
+  ]
+ },
+ "/services/painting/painting-staten-island": {
+  "photos": [
+   "/assets/service-photos/painting-painting-staten-island-1.webp",
+   "/assets/service-photos/painting-painting-staten-island-2.webp"
+  ]
+ },
+ "/services/roofing-services/commercial-roofing": {
+  "photos": [
+   "/assets/service-photos/roofing-services-commercial-roofing-1.webp",
+   "/assets/service-photos/roofing-services-commercial-roofing-2.webp"
+  ]
+ },
+ "/services/roofing-services/roof-coating": {
+  "photos": [
+   "/assets/service-photos/roofing-services-roof-coating-1.webp",
+   "/assets/service-photos/roofing-services-roof-coating-2.webp"
+  ]
+ },
+ "/services/roofing-services/roof-installation": {
+  "photos": [
+   "/assets/service-photos/roofing-services-roof-installation-1.webp",
+   "/assets/service-photos/roofing-services-roof-installation-2.webp"
+  ]
+ },
+ "/services/roofing-services/roofing-bronx": {
+  "photos": [
+   "/assets/service-photos/roofing-services-roofing-bronx-1.webp",
+   "/assets/service-photos/roofing-services-roofing-bronx-2.webp"
+  ]
+ },
+ "/services/roofing-services/roofing-staten-island": {
+  "photos": [
+   "/assets/service-photos/roofing-services-roofing-staten-island-1.webp",
+   "/assets/service-photos/roofing-services-roofing-staten-island-2.webp"
+  ]
+ },
+ "/services/roofing-services/tpo-roofing": {
+  "photos": [
+   "/assets/service-photos/roofing-services-tpo-roofing-1.webp"
+  ]
+ },
+ "/services/sidewalk/sidewalk-bronx": {
+  "photos": [
+   "/assets/service-photos/sidewalk-sidewalk-bronx-1.webp",
+   "/assets/service-photos/sidewalk-sidewalk-bronx-2.webp"
+  ]
+ },
+ "/services/sidewalk/sidewalk-staten-island": {
+  "photos": [
+   "/assets/service-photos/sidewalk-sidewalk-staten-island-1.webp",
+   "/assets/service-photos/sidewalk-sidewalk-staten-island-2.webp"
+  ]
+ },
+ "/services/stucco/stucco-bronx": {
+  "photos": [
+   "/assets/service-photos/stucco-stucco-bronx-1.webp",
+   "/assets/service-photos/stucco-stucco-bronx-2.webp"
+  ]
+ },
+ "/services/stucco/stucco-queens": {
+  "photos": [
+   "/assets/service-photos/stucco-stucco-queens-1.webp",
+   "/assets/service-photos/stucco-stucco-queens-2.webp"
+  ]
+ },
+ "/services/stucco/stucco-waterproofing": {
+  "photos": [
+   "/assets/service-photos/stucco-stucco-waterproofing-1.webp",
+   "/assets/service-photos/stucco-stucco-waterproofing-2.webp"
+  ]
+ },
+ "/services/violations/ecb-oath-violations": {
+  "photos": [
+   "/assets/service-photos/violations-ecb-oath-violations-1.webp",
+   "/assets/service-photos/violations-ecb-oath-violations-2.webp"
+  ]
+ },
+ "/services/violations/local-law-11-bronx": {
+  "photos": [
+   "/assets/service-photos/violations-local-law-11-bronx-1.webp",
+   "/assets/service-photos/violations-local-law-11-bronx-2.webp"
+  ]
+ },
+ "/services/violations/pipe-scaffolding": {
+  "photos": [
+   "/assets/service-photos/violations-pipe-scaffolding-1.webp",
+   "/assets/service-photos/violations-pipe-scaffolding-2.webp"
+  ]
+ },
+ "/services/waterproofing/exterior-wall-waterproofing": {
+  "photos": [
+   "/assets/service-photos/waterproofing-exterior-wall-waterproofing-1.webp",
+   "/assets/service-photos/waterproofing-exterior-wall-waterproofing-2.webp"
+  ]
+ },
+ "/services/commercial/office-renovation": {
+  "photos": [
+   "/assets/service-photos/commercial-office-renovation-1.webp",
+   "/assets/service-photos/commercial-office-renovation-2.webp"
+  ]
+ },
+ "/services/concrete-services/basement-floor": {
+  "photos": [
+   "/assets/service-photos/concrete-services-basement-floor-1.webp",
+   "/assets/service-photos/concrete-services-basement-floor-2.webp"
+  ]
+ },
+ "/services/concrete-services/driveway-replacement": {
+  "photos": [
+   "/assets/service-photos/concrete-services-driveway-replacement-1.webp",
+   "/assets/service-photos/concrete-services-driveway-replacement-2.webp"
+  ]
+ },
+ "/services/concrete-services/sidewalk-violation-removal": {
+  "photos": [
+   "/assets/service-photos/concrete-services-sidewalk-violation-removal-1.webp",
+   "/assets/service-photos/concrete-services-sidewalk-violation-removal-2.webp"
+  ]
+ },
+ "/services/custom-home-building/project-management": {
+  "photos": [
+   "/assets/service-photos/custom-home-building-project-management-1.webp",
+   "/assets/service-photos/custom-home-building-project-management-2.webp"
+  ]
+ },
+ "/services/emergency-service/fire-damage-restoration": {
+  "photos": [
+   "/assets/service-photos/emergency-service-fire-damage-restoration-1.webp",
+   "/assets/service-photos/emergency-service-fire-damage-restoration-2.webp"
+  ]
+ },
+ "/services/home-renovation/apartment-renovation": {
+  "photos": [
+   "/assets/service-photos/home-renovation-apartment-renovation-1.webp",
+   "/assets/service-photos/home-renovation-apartment-renovation-2.webp"
+  ]
+ },
+ "/services/home-renovation/co-op-condo-renovation": {
+  "photos": [
+   "/assets/service-photos/home-renovation-co-op-condo-renovation-1.webp",
+   "/assets/service-photos/home-renovation-co-op-condo-renovation-2.webp"
+  ]
+ },
+ "/services/home-renovation/gut-renovation": {
+  "photos": [
+   "/assets/service-photos/home-renovation-gut-renovation-1.webp",
+   "/assets/service-photos/home-renovation-gut-renovation-2.webp"
+  ]
+ },
+ "/services/home-renovation/kitchen-renovation": {
+  "photos": [
+   "/assets/service-photos/home-renovation-kitchen-renovation-1.webp",
+   "/assets/service-photos/home-renovation-kitchen-renovation-2.webp"
+  ]
+ },
+ "/services/home-renovation/windows": {
+  "photos": [
+   "/assets/service-photos/home-renovation-windows-1.webp",
+   "/assets/service-photos/home-renovation-windows-2.webp"
+  ]
+ },
+ "/services/masonry-work/brick-pointing-brooklyn": {
+  "photos": [
+   "/assets/service-photos/masonry-work-brick-pointing-brooklyn-1.webp",
+   "/assets/service-photos/masonry-work-brick-pointing-brooklyn-2.webp"
+  ]
+ },
+ "/services/masonry-work/brownstone-restoration-brooklyn": {
+  "photos": [
+   "/assets/service-photos/masonry-work-brownstone-restoration-brooklyn-1.webp",
+   "/assets/service-photos/masonry-work-brownstone-restoration-brooklyn-2.webp"
+  ]
+ },
+ "/services/masonry-work/church-restoration": {
+  "photos": [
+   "/assets/service-photos/masonry-work-church-restoration-1.webp",
+   "/assets/service-photos/masonry-work-church-restoration-2.webp"
+  ]
+ },
+ "/services/masonry-work/decks": {
+  "photos": [
+   "/assets/service-photos/masonry-work-decks-1.webp",
+   "/assets/service-photos/masonry-work-decks-2.webp"
+  ]
+ },
+ "/services/masonry-work/fire-escape-painting": {
+  "photos": [
+   "/assets/service-photos/masonry-work-fire-escape-painting-1.webp",
+   "/assets/service-photos/masonry-work-fire-escape-painting-2.webp"
+  ]
+ },
+ "/services/masonry-work/limestone-restoration": {
+  "photos": [
+   "/assets/service-photos/masonry-work-limestone-restoration-1.webp",
+   "/assets/service-photos/masonry-work-limestone-restoration-2.webp"
+  ]
+ },
+ "/services/masonry-work/masonry-manhattan": {
+  "photos": [
+   "/assets/service-photos/masonry-work-masonry-manhattan-1.webp",
+   "/assets/service-photos/masonry-work-masonry-manhattan-2.webp"
+  ]
+ },
+ "/services/masonry-work/pavers-patios-brooklyn": {
+  "photos": [
+   "/assets/service-photos/masonry-work-pavers-patios-brooklyn-1.webp",
+   "/assets/service-photos/masonry-work-pavers-patios-brooklyn-2.webp"
+  ]
+ },
+ "/services/masonry-work/reconstruction-rebuilds": {
+  "photos": [
+   "/assets/service-photos/masonry-work-reconstruction-rebuilds-2.webp",
+   "/assets/service-photos/masonry-work-reconstruction-rebuilds-3.webp"
+  ],
+  "hero": "/assets/service-photos/masonry-work-reconstruction-rebuilds-1.webp"
+ },
+ "/services/masonry-work/terracotta-facade-repair": {
+  "photos": [
+   "/assets/service-photos/masonry-work-terracotta-facade-repair-1.webp",
+   "/assets/service-photos/masonry-work-terracotta-facade-repair-2.webp"
+  ]
+ },
+ "/services/masonry-work/yard-drainage": {
+  "photos": [
+   "/assets/service-photos/masonry-work-yard-drainage-1.webp",
+   "/assets/service-photos/masonry-work-yard-drainage-2.webp"
+  ]
+ },
+ "/services/painting/drywall": {
+  "photos": [
+   "/assets/service-photos/painting-drywall-1.webp",
+   "/assets/service-photos/painting-drywall-2.webp"
+  ]
+ },
+ "/services/painting/painting-brooklyn": {
+  "photos": [
+   "/assets/service-photos/painting-painting-brooklyn-1.webp",
+   "/assets/service-photos/painting-painting-brooklyn-2.webp"
+  ]
+ },
+ "/services/painting/plaster-repair": {
+  "photos": [
+   "/assets/service-photos/painting-plaster-repair-1.webp",
+   "/assets/service-photos/painting-plaster-repair-2.webp"
+  ]
+ },
+ "/services/roofing-services/emergency-roof-repair": {
+  "photos": [
+   "/assets/service-photos/roofing-services-emergency-roof-repair-1.webp",
+   "/assets/service-photos/roofing-services-emergency-roof-repair-2.webp"
+  ]
+ },
+ "/services/roofing-services/roof-deck": {
+  "photos": [
+   "/assets/service-photos/roofing-services-roof-deck-1.webp",
+   "/assets/service-photos/roofing-services-roof-deck-2.webp"
+  ]
+ },
+ "/services/roofing-services/roof-leakage-repair": {
+  "photos": [
+   "/assets/service-photos/roofing-services-roof-leakage-repair-1.webp",
+   "/assets/service-photos/roofing-services-roof-leakage-repair-2.webp"
+  ]
+ },
+ "/services/roofing-services/roofing-brooklyn": {
+  "photos": [
+   "/assets/service-photos/roofing-services-roofing-brooklyn-1.webp",
+   "/assets/service-photos/roofing-services-roofing-brooklyn-2.webp"
+  ]
+ },
+ "/services/roofing-services/skylights": {
+  "photos": [
+   "/assets/service-photos/roofing-services-skylights-1.webp",
+   "/assets/service-photos/roofing-services-skylights-2.webp"
+  ]
+ },
+ "/services/sidewalk/bluestone-sidewalk": {
+  "photos": [
+   "/assets/service-photos/sidewalk-bluestone-sidewalk-1.webp",
+   "/assets/service-photos/sidewalk-bluestone-sidewalk-2.webp"
+  ]
+ },
+ "/services/sidewalk/sidewalk-brooklyn": {
+  "photos": [
+   "/assets/service-photos/sidewalk-sidewalk-brooklyn-1.webp",
+   "/assets/service-photos/sidewalk-sidewalk-brooklyn-2.webp"
+  ]
+ },
+ "/services/stucco/californian-stucco": {
+  "photos": [
+   "/assets/service-photos/stucco-californian-stucco-1.webp",
+   "/assets/service-photos/stucco-californian-stucco-2.webp"
+  ]
+ },
+ "/services/stucco/stucco-brooklyn": {
+  "photos": [
+   "/assets/service-photos/stucco-stucco-brooklyn-1.webp",
+   "/assets/service-photos/stucco-stucco-brooklyn-2.webp"
+  ]
+ },
+ "/services/stucco/stucco-removal-replacement": {
+  "photos": [
+   "/assets/service-photos/stucco-stucco-removal-replacement-1.webp",
+   "/assets/service-photos/stucco-stucco-removal-replacement-2.webp"
+  ]
+ },
+ "/services/stucco/traditional-stucco": {
+  "photos": [
+   "/assets/service-photos/stucco-traditional-stucco-1.webp",
+   "/assets/service-photos/stucco-traditional-stucco-2.webp"
+  ]
+ },
+ "/services/violations/fire-code-violations": {
+  "photos": [
+   "/assets/service-photos/violations-fire-code-violations-1.webp",
+   "/assets/service-photos/violations-fire-code-violations-2.webp"
+  ]
+ },
+ "/services/violations/local-law-11-brooklyn": {
+  "photos": [
+   "/assets/service-photos/violations-local-law-11-brooklyn-1.webp",
+   "/assets/service-photos/violations-local-law-11-brooklyn-2.webp"
+  ]
+ },
+ "/services/violations/rigging": {
+  "photos": [
+   "/assets/service-photos/violations-rigging-1.webp",
+   "/assets/service-photos/violations-rigging-2.webp"
+  ]
+ },
+ "/services/waterproofing/foundation-waterproofing": {
+  "photos": [
+   "/assets/service-photos/waterproofing-foundation-waterproofing-1.webp",
+   "/assets/service-photos/waterproofing-foundation-waterproofing-2.webp"
+  ]
+ },
+ "/services/waterproofing/waterproofing-brooklyn": {
+  "photos": [
+   "/assets/service-photos/waterproofing-waterproofing-brooklyn-1.webp",
+   "/assets/service-photos/waterproofing-waterproofing-brooklyn-2.webp"
+  ]
+ },
+ "/services/commercial/storefront-renovation": {
+  "photos": [
+   "/assets/service-photos/commercial-storefront-renovation-1.webp",
+   "/assets/service-photos/commercial-storefront-renovation-2.webp"
+  ]
+ },
+ "/services/concrete-services/concrete-repair-resurfacing": {
+  "photos": [
+   "/assets/service-photos/concrete-services-concrete-repair-resurfacing-1.webp",
+   "/assets/service-photos/concrete-services-concrete-repair-resurfacing-2.webp"
+  ]
+ },
+ "/services/concrete-services/parking-lot-paving": {
+  "photos": [
+   "/assets/service-photos/concrete-services-parking-lot-paving-1.webp",
+   "/assets/service-photos/concrete-services-parking-lot-paving-2.webp"
+  ]
+ },
+ "/services/concrete-services/stamped-concrete": {
+  "photos": [
+   "/assets/service-photos/concrete-services-stamped-concrete-1.webp",
+   "/assets/service-photos/concrete-services-stamped-concrete-2.webp"
+  ]
+ },
+ "/services/custom-home-building/smart-homes": {
+  "photos": [
+   "/assets/service-photos/custom-home-building-smart-homes-1.webp",
+   "/assets/service-photos/custom-home-building-smart-homes-2.webp"
+  ]
+ },
+ "/services/emergency-service/rapid-deployment": {
+  "photos": [
+   "/assets/service-photos/emergency-service-rapid-deployment-1.webp",
+   "/assets/service-photos/emergency-service-rapid-deployment-2.webp"
+  ]
+ },
+ "/services/home-renovation/basement-renovation": {
+  "photos": [
+   "/assets/service-photos/home-renovation-basement-renovation-1.webp",
+   "/assets/service-photos/home-renovation-basement-renovation-2.webp"
+  ]
+ },
+ "/services/home-renovation/demolition": {
+  "photos": [
+   "/assets/service-photos/home-renovation-demolition-1.webp",
+   "/assets/service-photos/home-renovation-demolition-2.webp"
+  ]
+ },
+ "/services/home-renovation/home-additions": {
+  "photos": [
+   "/assets/service-photos/home-renovation-home-additions-1.webp",
+   "/assets/service-photos/home-renovation-home-additions-2.webp"
+  ]
+ },
+ "/services/home-renovation/siding": {
+  "photos": [
+   "/assets/service-photos/home-renovation-siding-1.webp",
+   "/assets/service-photos/home-renovation-siding-2.webp"
+  ]
+ },
+ "/services/masonry-work/backyard-renovation": {
+  "photos": [
+   "/assets/service-photos/masonry-work-backyard-renovation-1.webp",
+   "/assets/service-photos/masonry-work-backyard-renovation-2.webp"
+  ]
+ },
+ "/services/masonry-work/brick-pointing-manhattan": {
+  "photos": [
+   "/assets/service-photos/masonry-work-brick-pointing-manhattan-1.webp",
+   "/assets/service-photos/masonry-work-brick-pointing-manhattan-2.webp"
+  ]
+ },
+ "/services/masonry-work/brownstone-restoration-manhattan": {
+  "photos": [
+   "/assets/service-photos/masonry-work-brownstone-restoration-manhattan-1.webp",
+   "/assets/service-photos/masonry-work-brownstone-restoration-manhattan-2.webp"
+  ]
+ },
+ "/services/masonry-work/commercial-masonry": {
+  "photos": [
+   "/assets/service-photos/masonry-work-commercial-masonry-1.webp",
+   "/assets/service-photos/masonry-work-commercial-masonry-2.webp"
+  ]
+ },
+ "/services/masonry-work/facade-cleaning": {
+  "photos": [
+   "/assets/service-photos/masonry-work-facade-cleaning-1.webp",
+   "/assets/service-photos/masonry-work-facade-cleaning-2.webp"
+  ]
+ },
+ "/services/masonry-work/fire-escape-repair": {
+  "photos": [
+   "/assets/service-photos/masonry-work-fire-escape-repair-1.webp",
+   "/assets/service-photos/masonry-work-fire-escape-repair-2.webp"
+  ]
+ },
+ "/services/masonry-work/lintel-replacement": {
+  "photos": [
+   "/assets/service-photos/masonry-work-lintel-replacement-1.webp",
+   "/assets/service-photos/masonry-work-lintel-replacement-2.webp"
+  ]
+ },
+ "/services/masonry-work/masonry-queens": {
+  "photos": [
+   "/assets/service-photos/masonry-work-masonry-queens-1.webp",
+   "/assets/service-photos/masonry-work-masonry-queens-2.webp"
+  ]
+ },
+ "/services/masonry-work/pavers-patios-queens": {
+  "photos": [
+   "/assets/service-photos/masonry-work-pavers-patios-queens-1.webp",
+   "/assets/service-photos/masonry-work-pavers-patios-queens-2.webp"
+  ]
+ },
+ "/services/masonry-work/stone-veneer": {
+  "photos": [
+   "/assets/service-photos/masonry-work-stone-veneer-1.webp",
+   "/assets/service-photos/masonry-work-stone-veneer-2.webp"
+  ]
+ },
+ "/services/masonry-work/veneer-pillars": {
+  "photos": [
+   "/assets/service-photos/masonry-work-veneer-pillars-1.webp",
+   "/assets/service-photos/masonry-work-veneer-pillars-2.webp"
+  ]
+ },
+ "/services/painting/apartment-painting": {
+  "photos": [
+   "/assets/service-photos/painting-apartment-painting-1.webp",
+   "/assets/service-photos/painting-apartment-painting-2.webp"
+  ]
+ },
+ "/services/painting/exterior-painting": {
+  "photos": [
+   "/assets/service-photos/painting-exterior-painting-1.webp",
+   "/assets/service-photos/painting-exterior-painting-2.webp"
+  ]
+ },
+ "/services/painting/painting-manhattan": {
+  "photos": [
+   "/assets/service-photos/painting-painting-manhattan-1.webp",
+   "/assets/service-photos/painting-painting-manhattan-2.webp"
+  ]
+ },
+ "/services/painting/power-washing": {
+  "photos": [
+   "/assets/service-photos/painting-power-washing-1.webp",
+   "/assets/service-photos/painting-power-washing-2.webp"
+  ]
+ },
+ "/services/roofing-services/epdm-roofing": {
+  "photos": [
+   "/assets/service-photos/roofing-services-epdm-roofing-1.webp",
+   "/assets/service-photos/roofing-services-epdm-roofing-2.webp"
+  ]
+ },
+ "/services/roofing-services/roof-flashing-repair": {
+  "photos": [
+   "/assets/service-photos/roofing-services-roof-flashing-repair-1.webp",
+   "/assets/service-photos/roofing-services-roof-flashing-repair-2.webp"
+  ]
+ },
+ "/services/roofing-services/roof-replacement": {
+  "photos": [
+   "/assets/service-photos/roofing-services-roof-replacement-1.webp",
+   "/assets/service-photos/roofing-services-roof-replacement-2.webp"
+  ]
+ },
+ "/services/roofing-services/roofing-manhattan": {
+  "photos": [
+   "/assets/service-photos/roofing-services-roofing-manhattan-1.webp",
+   "/assets/service-photos/roofing-services-roofing-manhattan-2.webp"
+  ]
+ },
+ "/services/roofing-services/slate-roof-repair": {
+  "photos": [
+   "/assets/service-photos/roofing-services-slate-roof-repair-1.webp",
+   "/assets/service-photos/roofing-services-slate-roof-repair-2.webp"
+  ]
+ },
+ "/services/sidewalk/cellar-doors-vaults": {
+  "photos": [
+   "/assets/service-photos/sidewalk-cellar-doors-vaults-1.webp",
+   "/assets/service-photos/sidewalk-cellar-doors-vaults-2.webp"
+  ]
+ },
+ "/services/sidewalk/sidewalk-manhattan": {
+  "photos": [
+   "/assets/service-photos/sidewalk-sidewalk-manhattan-1.webp",
+   "/assets/service-photos/sidewalk-sidewalk-manhattan-2.webp"
+  ]
+ },
+ "/services/stucco/color-matching": {
+  "photos": [
+   "/assets/service-photos/stucco-color-matching-1.webp",
+   "/assets/service-photos/stucco-color-matching-2.webp"
+  ]
+ },
+ "/services/stucco/stucco-manhattan": {
+  "photos": [
+   "/assets/service-photos/stucco-stucco-manhattan-1.webp",
+   "/assets/service-photos/stucco-stucco-manhattan-2.webp"
+  ]
+ },
+ "/services/stucco/stucco-repair": {
+  "photos": [
+   "/assets/service-photos/stucco-stucco-repair-1.webp",
+   "/assets/service-photos/stucco-stucco-repair-2.webp"
+  ]
+ },
+ "/services/violations/asbestos-lead-paint": {
+  "photos": [
+   "/assets/service-photos/violations-asbestos-lead-paint-1.webp",
+   "/assets/service-photos/violations-asbestos-lead-paint-2.webp"
+  ]
+ },
+ "/services/violations/hpd-violations": {
+  "photos": [
+   "/assets/service-photos/violations-hpd-violations-1.webp",
+   "/assets/service-photos/violations-hpd-violations-2.webp"
+  ]
+ },
+ "/services/violations/local-law-11-manhattan": {
+  "photos": [
+   "/assets/service-photos/violations-local-law-11-manhattan-1.webp",
+   "/assets/service-photos/violations-local-law-11-manhattan-2.webp"
+  ]
+ },
+ "/services/violations/sidewalk-sheds": {
+  "photos": [
+   "/assets/service-photos/violations-sidewalk-sheds-1.webp",
+   "/assets/service-photos/violations-sidewalk-sheds-2.webp"
+  ]
+ },
+ "/services/waterproofing/leak-detection": {
+  "photos": [
+   "/assets/service-photos/waterproofing-leak-detection-1.webp",
+   "/assets/service-photos/waterproofing-leak-detection-2.webp"
+  ]
+ },
+ "/services/waterproofing/waterproofing-manhattan": {
+  "photos": [
+   "/assets/service-photos/waterproofing-waterproofing-manhattan-1.webp",
+   "/assets/service-photos/waterproofing-waterproofing-manhattan-2.webp"
+  ]
+ },
+ "/services/concrete-services/asphalt-driveway-blacktop": {
+  "photos": [
+   "/assets/service-photos/concrete-services-asphalt-driveway-blacktop-1.webp",
+   "/assets/service-photos/concrete-services-asphalt-driveway-blacktop-2.webp"
+  ]
+ },
+ "/services/concrete-services/dob-violation-removal": {
+  "photos": [
+   "/assets/service-photos/concrete-services-dob-violation-removal-2.webp",
+   "/assets/service-photos/concrete-services-dob-violation-removal-3.webp"
+  ],
+  "hero": "/assets/service-photos/concrete-services-dob-violation-removal-1.webp"
+ },
+ "/services/concrete-services/sidewalk-repair": {
+  "photos": [
+   "/assets/service-photos/concrete-services-sidewalk-repair-1.webp",
+   "/assets/service-photos/concrete-services-sidewalk-repair-2.webp"
+  ]
+ },
+ "/services/custom-home-building/design-build": {
+  "photos": [
+   "/assets/service-photos/custom-home-building-design-build-1.webp",
+   "/assets/service-photos/custom-home-building-design-build-2.webp"
+  ]
+ },
+ "/services/emergency-service/board-up-service": {
+  "photos": [
+   "/assets/service-photos/emergency-service-board-up-service-1.webp",
+   "/assets/service-photos/emergency-service-board-up-service-2.webp"
+  ]
+ },
+ "/services/emergency-service/safety-assessment": {
+  "photos": [
+   "/assets/service-photos/emergency-service-safety-assessment-1.webp",
+   "/assets/service-photos/emergency-service-safety-assessment-2.webp"
+  ]
+ },
+ "/services/home-renovation/brownstone-renovation": {
+  "photos": [
+   "/assets/service-photos/home-renovation-brownstone-renovation-1.webp",
+   "/assets/service-photos/home-renovation-brownstone-renovation-2.webp"
+  ]
+ },
+ "/services/home-renovation/flooring": {
+  "photos": [
+   "/assets/service-photos/home-renovation-flooring-1.webp",
+   "/assets/service-photos/home-renovation-flooring-2.webp"
+  ]
+ },
+ "/services/home-renovation/interior-remodeling": {
+  "photos": [
+   "/assets/service-photos/home-renovation-interior-remodeling-2.webp",
+   "/assets/service-photos/home-renovation-interior-remodeling-3.webp"
+  ],
+  "hero": "/assets/service-photos/home-renovation-interior-remodeling-1.webp"
+ },
+ "/services/home-renovation/structural-repairs": {
+  "photos": [
+   "/assets/service-photos/home-renovation-structural-repairs-1.webp",
+   "/assets/service-photos/home-renovation-structural-repairs-2.webp"
+  ]
+ },
+ "/services/masonry-work/brick-grinding-pointing": {
+  "photos": [
+   "/assets/service-photos/masonry-work-brick-grinding-pointing-1.webp"
+  ]
+ },
+ "/services/masonry-work/brick-pointing-queens": {
+  "photos": [
+   "/assets/service-photos/masonry-work-brick-pointing-queens-1.webp",
+   "/assets/service-photos/masonry-work-brick-pointing-queens-2.webp"
+  ]
+ },
+ "/services/masonry-work/chimney-caps-rebuilds": {
+  "photos": [
+   "/assets/service-photos/masonry-work-chimney-caps-rebuilds-1.webp",
+   "/assets/service-photos/masonry-work-chimney-caps-rebuilds-2.webp"
+  ]
+ },
+ "/services/masonry-work/concrete-block-work": {
+  "photos": [
+   "/assets/service-photos/masonry-work-concrete-block-work-1.webp",
+   "/assets/service-photos/masonry-work-concrete-block-work-2.webp"
+  ]
+ },
+ "/services/masonry-work/fences": {
+  "photos": [
+   "/assets/service-photos/masonry-work-fences-1.webp",
+   "/assets/service-photos/masonry-work-fences-2.webp"
+  ]
+ },
+ "/services/masonry-work/landmark-facade-restoration": {
+  "photos": [
+   "/assets/service-photos/masonry-work-landmark-facade-restoration-1.webp",
+   "/assets/service-photos/masonry-work-landmark-facade-restoration-2.webp"
+  ]
+ },
+ "/services/masonry-work/masonry-bronx": {
+  "photos": [
+   "/assets/service-photos/masonry-work-masonry-bronx-1.webp",
+   "/assets/service-photos/masonry-work-masonry-bronx-2.webp"
+  ]
+ },
+ "/services/masonry-work/masonry-staten-island": {
+  "photos": [
+   "/assets/service-photos/masonry-work-masonry-staten-island-1.webp",
+   "/assets/service-photos/masonry-work-masonry-staten-island-2.webp"
+  ]
+ },
+ "/services/masonry-work/pavers-patios-staten-island": {
+  "photos": [
+   "/assets/service-photos/masonry-work-pavers-patios-staten-island-1.webp",
+   "/assets/service-photos/masonry-work-pavers-patios-staten-island-2.webp"
+  ]
+ },
+ "/services/masonry-work/stone-work": {
+  "photos": [
+   "/assets/service-photos/masonry-work-stone-work-1.webp",
+   "/assets/service-photos/masonry-work-stone-work-2.webp"
+  ]
+ },
+ "/services/masonry-work/waterproofing": {
+  "photos": [
+   "/assets/service-photos/masonry-work-waterproofing-2.webp",
+   "/assets/service-photos/masonry-work-waterproofing-3.webp"
+  ],
+  "hero": "/assets/service-photos/masonry-work-waterproofing-1.webp"
+ },
+ "/services/painting/cabinet-painting": {
+  "photos": [
+   "/assets/service-photos/painting-cabinet-painting-1.webp",
+   "/assets/service-photos/painting-cabinet-painting-2.webp"
+  ]
+ },
+ "/services/painting/interior-painting": {
+  "photos": [
+   "/assets/service-photos/painting-interior-painting-1.webp",
+   "/assets/service-photos/painting-interior-painting-2.webp"
+  ]
+ },
+ "/services/painting/painting-queens": {
+  "photos": [
+   "/assets/service-photos/painting-painting-queens-1.webp",
+   "/assets/service-photos/painting-painting-queens-2.webp"
+  ]
+ },
+ "/services/roofing-services/gutters": {
+  "photos": [
+   "/assets/service-photos/roofing-services-gutters-1.webp",
+   "/assets/service-photos/roofing-services-gutters-2.webp"
+  ]
+ },
+ "/services/roofing-services/roof-inspection": {
+  "photos": [
+   "/assets/service-photos/roofing-services-roof-inspection-1.webp",
+   "/assets/service-photos/roofing-services-roof-inspection-2.webp"
+  ]
+ },
+ "/services/roofing-services/roof-waterproofing": {
+  "photos": [
+   "/assets/service-photos/roofing-services-roof-waterproofing-2.webp",
+   "/assets/service-photos/roofing-services-roof-waterproofing-3.webp"
+  ],
+  "hero": "/assets/service-photos/roofing-services-roof-waterproofing-1.webp"
+ },
+ "/services/roofing-services/roofing-queens": {
+  "photos": [
+   "/assets/service-photos/roofing-services-roofing-queens-1.webp",
+   "/assets/service-photos/roofing-services-roofing-queens-2.webp"
+  ]
+ },
+ "/services/roofing-services/torch-down-roofing": {
+  "photos": [
+   "/assets/service-photos/roofing-services-torch-down-roofing-1.webp",
+   "/assets/service-photos/roofing-services-torch-down-roofing-2.webp"
+  ]
+ },
+ "/services/sidewalk/curb-repair": {
+  "photos": [
+   "/assets/service-photos/sidewalk-curb-repair-1.webp",
+   "/assets/service-photos/sidewalk-curb-repair-2.webp"
+  ]
+ },
+ "/services/sidewalk/sidewalk-queens": {
+  "photos": [
+   "/assets/service-photos/sidewalk-sidewalk-queens-1.webp",
+   "/assets/service-photos/sidewalk-sidewalk-queens-2.webp"
+  ]
+ },
+ "/services/stucco/eifs-systems": {
+  "photos": [
+   "/assets/service-photos/stucco-eifs-systems-1.webp",
+   "/assets/service-photos/stucco-eifs-systems-2.webp"
+  ]
+ },
+ "/services/stucco/stucco-painting": {
+  "photos": [
+   "/assets/service-photos/stucco-stucco-painting-1.webp",
+   "/assets/service-photos/stucco-stucco-painting-2.webp"
+  ]
+ },
+ "/services/stucco/stucco-staten-island": {
+  "photos": [
+   "/assets/service-photos/stucco-stucco-staten-island-1.webp",
+   "/assets/service-photos/stucco-stucco-staten-island-2.webp"
+  ]
+ },
+ "/services/violations/dob-permits": {
+  "photos": [
+   "/assets/service-photos/violations-dob-permits-1.webp",
+   "/assets/service-photos/violations-dob-permits-2.webp"
+  ]
+ },
+ "/services/violations/local-law-11": {
+  "photos": [
+   "/assets/service-photos/violations-local-law-11-1.webp",
+   "/assets/service-photos/violations-local-law-11-2.webp"
+  ]
+ },
+ "/services/violations/parapet-inspection": {
+  "photos": [
+   "/assets/service-photos/violations-parapet-inspection-1.webp",
+   "/assets/service-photos/violations-parapet-inspection-2.webp"
+  ]
+ },
+ "/services/waterproofing/basement-waterproofing": {
+  "photos": [
+   "/assets/service-photos/waterproofing-basement-waterproofing-1.webp",
+   "/assets/service-photos/waterproofing-basement-waterproofing-2.webp"
+  ]
+ },
+ "/services/waterproofing/terrace-balcony-waterproofing": {
+  "photos": [
+   "/assets/service-photos/waterproofing-terrace-balcony-waterproofing-1.webp",
+   "/assets/service-photos/waterproofing-terrace-balcony-waterproofing-2.webp"
+  ]
+ },
+ "/services/waterproofing/waterproofing-queens": {
+  "photos": [
+   "/assets/service-photos/waterproofing-waterproofing-queens-1.webp",
+   "/assets/service-photos/waterproofing-waterproofing-queens-2.webp"
+  ]
+ },
+ "/services/waterproofing/waterproofing-bronx": {
+  "photos": [
+   "/assets/service-photos/waterproofing-waterproofing-bronx-1.webp",
+   "/assets/service-photos/waterproofing-waterproofing-bronx-2.webp"
+  ]
+ },
+ "/services/waterproofing/waterproofing-staten-island": {
+  "photos": [
+   "/assets/service-photos/waterproofing-waterproofing-staten-island-1.webp",
+   "/assets/service-photos/waterproofing-waterproofing-staten-island-2.webp"
+  ]
+ }
+}

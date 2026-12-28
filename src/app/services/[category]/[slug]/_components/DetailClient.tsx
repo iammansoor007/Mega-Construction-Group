@@ -282,7 +282,7 @@ export default function DetailClient({ categoryId, slug, related, data }: { cate
           <SectionHeader
             badge="Portfolio"
             headline="Work <span class='text-red-600'>Gallery</span>"
-            description="Real project examples across NYC."
+            description={extra ? "Examples of the work this service covers." : "Real project examples across NYC."}
           />
 
           <div className="grid lg:grid-cols-12 gap-6 sm:gap-8">
