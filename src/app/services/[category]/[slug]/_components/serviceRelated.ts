@@ -13,6 +13,9 @@
 import { servicesData, type SubCategory } from "@/data/servicesData";
 import { getAllBlogPosts, type BlogPost } from "@/data/blogsData";
 import { getAllProjects, type CaseStudyData } from "@/data/projectsData";
+import { hubPages } from "@/data/pageCopyHubs";
+import { galleryEntry } from "@/data/serviceGallery";
+import { pageImages } from "@/data/pageImages";
 
 export type RelatedServiceCard = { id: string; title: string; image?: string };
 export type RelatedProjectCard = {
@@ -226,19 +229,43 @@ function assignCards(): Assignment {
   return cached;
 }
 
-function relatedServices(categoryId: string, slug: string): RelatedServiceCard[] {
+const MAX_RELATED_SERVICES = 6;
+const ROTATION_PICKS = 3;
+const stripNyc = (s: string) => s.replace(/\s+in NYC\b.*$/i, "").trim();
+
+/** Every service page of a category: legacy subcategories first, then the copy pages under /services/<category>/. */
+function categoryPool(categoryId: string): RelatedServiceCard[] {
   const service = servicesData.find((s) => s.id === categoryId);
-  if (!service) return [];
-  const siblings = service.subcategories.filter((s) => s.id !== slug);
-  const byId = new Map<string, SubCategory>(siblings.map((s) => [s.id, s]));
-  let picked = (RELATED_SERVICES[pageKey(categoryId, slug)] || []).map((id) => byId.get(id)).filter(Boolean) as SubCategory[];
-  if (picked.length === 0) {
-    // Pages added later without a curated list: take the next siblings after this page, wrapping around.
-    const index = service.subcategories.findIndex((s) => s.id === slug);
-    const rotated = [...service.subcategories.slice(index + 1), ...service.subcategories.slice(0, Math.max(index, 0))];
-    picked = rotated.filter((s) => s.id !== slug).slice(0, 3);
+  const pool: RelatedServiceCard[] = (service?.subcategories || []).map((s: SubCategory) => ({ id: s.id, title: s.title, image: s.image }));
+  const seen = new Set(pool.map((p) => p.id));
+  const prefix = `/services/${categoryId}/`;
+  for (const path of Object.keys(hubPages).sort()) {
+    if (!path.startsWith(prefix)) continue;
+    const id = path.slice(prefix.length);
+    if (!id || id.includes("/") || seen.has(id)) continue;
+    seen.add(id);
+    const hp = hubPages[path];
+    pool.push({ id, title: stripNyc(hp.h1), image: galleryEntry(path)?.hero || pageImages[path]?.src || service?.image });
   }
-  return picked.map((s) => ({ id: s.id, title: s.title, image: s.image }));
+  return pool;
+}
+
+function relatedServices(categoryId: string, slug: string): RelatedServiceCard[] {
+  const pool = categoryPool(categoryId);
+  if (pool.length < 2) return [];
+  const byId = new Map(pool.map((p) => [p.id, p]));
+  const index = pool.findIndex((p) => p.id === slug);
+  // The next pages after this one, wrapping around: every page in the category is linked from the pages before it,
+  // so pages added later are never left with only the hub linking to them.
+  const rotated = index >= 0 ? [...pool.slice(index + 1), ...pool.slice(0, index)] : pool.filter((p) => p.id !== slug);
+  const picked: RelatedServiceCard[] = [];
+  const add = (c?: RelatedServiceCard) => {
+    if (c && c.id !== slug && !picked.some((p) => p.id === c.id) && picked.length < MAX_RELATED_SERVICES) picked.push(c);
+  };
+  (RELATED_SERVICES[pageKey(categoryId, slug)] || []).forEach((id) => add(byId.get(id)));
+  rotated.slice(0, ROTATION_PICKS).forEach(add);
+  rotated.forEach(add);
+  return picked;
 }
 
 export function getServicePageRelated(categoryId: string, slug: string): ServicePageRelated {

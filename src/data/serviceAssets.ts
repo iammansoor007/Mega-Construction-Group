@@ -217,11 +217,11 @@ export const serviceAssets = {
   // --- EMERGENCY SUBCATEGORIES ---
   "rapid-deployment": {
     title: "Rapid Deployment",
-    image: "/assets/rapiddevelopement.avif"
+    image: "/assets/service-photos/emergency-service-rapid-deployment-r2.webp"
   },
   "safety-assessment": {
     title: "Safety Assessment",
-    image: "/assets/safetyassesment.jpg"
+    image: "/assets/service-photos/emergency-service-safety-assessment-r1.webp"
   },
   "board-up-service": {
     title: "Board-Up Service",

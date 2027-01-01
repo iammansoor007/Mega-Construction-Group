@@ -11,20 +11,26 @@
    "landing": "https://unsplash.com/photos/building-under-construction-with-scaffolding-VtL0uHyFtss",
    "license": "Unsplash License",
    "creator": "boris misevic"
+  },
+  {
+   "file": "/assets/service-photos/commercial-building-maintenance-r1.webp",
+   "landing": "https://unsplash.com/photos/scaffolding-with-pulley-on-brick-wall-R2OtttEUk78",
+   "license": "Unsplash License",
+   "creator": "Wolf Lieff"
   }
  ],
  "/services/concrete-services/backyard-concrete": [
   {
-   "file": "/assets/service-photos/concrete-services-backyard-concrete-1.webp",
-   "landing": "https://unsplash.com/photos/a-patio-with-a-table-chairs-and-umbrellas-UVtfiTvF_Jk",
+   "file": "/assets/service-photos/concrete-services-backyard-concrete-r1.webp",
+   "landing": "https://unsplash.com/photos/concrete-patio-and-fenced-backyard-3WvOuqnqQ0M",
    "license": "Unsplash License",
-   "creator": "Brian Wangenheim"
+   "creator": "Josh Lemmon"
   },
   {
-   "file": "/assets/service-photos/concrete-services-backyard-concrete-2.webp",
-   "landing": "https://unsplash.com/photos/outdoor-patio-area-with-tables-and-chairs-CeBf9KBtgxg",
+   "file": "/assets/service-photos/concrete-services-backyard-concrete-r2.webp",
+   "landing": "https://unsplash.com/photos/white-concrete-pathway-near-green-field-viewing-body-of-water-uIlqCTi64HU",
    "license": "Unsplash License",
-   "creator": "Leonardo Vargas"
+   "creator": "Arnel Hasanovic"
   }
  ],
  "/services/concrete-services/dot-violation-removal": [
@@ -35,16 +41,16 @@
    "creator": "John Melara"
   },
   {
-   "file": "/assets/service-photos/concrete-services-dot-violation-removal-2.webp",
-   "landing": "https://unsplash.com/photos/sidewalk-beside-road-and-construction-site-FSEyNxGc1ME",
+   "file": "/assets/service-photos/concrete-services-dot-violation-removal-r1.webp",
+   "landing": "https://unsplash.com/photos/seven-people-standing-on-rooftop-s9XDWLJ_LyE",
    "license": "Unsplash License",
-   "creator": "Brad"
+   "creator": "Scott Blake"
   },
   {
-   "file": "/assets/service-photos/concrete-services-dot-violation-removal-3.webp",
-   "landing": "https://unsplash.com/photos/sidewalk-shed-over-city-street-UoexDYsgU18",
+   "file": "/assets/service-photos/concrete-services-dot-violation-removal-r2.webp",
+   "landing": "https://unsplash.com/photos/a-person-walks-on-a-broken-uneven-brick-sidewalk-LA5O8v4bJhw",
    "license": "Unsplash License",
-   "creator": "Maven Cost Segregation"
+   "creator": "Regi Munandar"
   }
  ],
  "/services/concrete-services/sidewalk-replacement": [
@@ -79,6 +85,12 @@
    "landing": "https://unsplash.com/photos/modern-hotel-lobby-with-designer-furniture-and-wood-walls-zSG-kd-L6vw",
    "license": "Unsplash License",
    "creator": "Frames For Your Heart"
+  },
+  {
+   "file": "/assets/service-photos/custom-home-building-luxury-finishes-r1.webp",
+   "landing": "https://unsplash.com/photos/luxurious-modern-living-room-with-large-windows-and-staircase-Ez7fz5mavj0",
+   "license": "Unsplash License",
+   "creator": "Aalo Lens"
   }
  ],
  "/services/emergency-service/emergency-24-7": [
@@ -93,6 +105,12 @@
    "landing": "https://unsplash.com/photos/a-car-parked-in-front-of-a-fire-damaged-house-RafVj10lx48",
    "license": "Unsplash License",
    "creator": "Eric Parenteau"
+  },
+  {
+   "file": "/assets/service-photos/emergency-service-emergency-24-7-r1.webp",
+   "landing": "https://unsplash.com/photos/barber-shop-located-in-ninth-ward-new-orleans-louisiana-damaged-by-hurricane-katrina-in-2005-ha3hueRV3xM",
+   "license": "Unsplash License",
+   "creator": "Library of Congress"
   }
  ],
  "/services/emergency-service/water-damage-restoration": [
@@ -103,10 +121,10 @@
    "creator": "robin mikalsen"
   },
   {
-   "file": "/assets/service-photos/emergency-service-water-damage-restoration-2.webp",
-   "landing": "https://unsplash.com/photos/sunlight-reflects-on-a-flooded-floor-near-a-window-5a5A8SJMgGs",
+   "file": "/assets/service-photos/emergency-service-water-damage-restoration-r1.webp",
+   "landing": "https://unsplash.com/photos/a-spider-on-a-wood-surface-_dRvgM3mlTM",
    "license": "Unsplash License",
-   "creator": "Ranjithkumar Vishal"
+   "creator": "Piotr Łaskawski"
   }
  ],
  "/services/home-renovation/carpentry": [
@@ -131,10 +149,10 @@
    "creator": "GoodLifeConstruction"
   },
   {
-   "file": "/assets/service-photos/home-renovation-garage-repair-renovation-2.webp",
-   "landing": "https://unsplash.com/photos/a-garage-filled-with-lots-of-clutter-and-tools-SP4oH94qOCU",
+   "file": "/assets/service-photos/home-renovation-garage-repair-renovation-r1.webp",
+   "landing": "https://unsplash.com/photos/modern-garage-door-with-wood-panels-and-windows-nTzln3Hf4Fw",
    "license": "Unsplash License",
-   "creator": "Point3D Commercial Imaging Ltd."
+   "creator": "Ryan Waldman"
   }
  ],
  "/services/home-renovation/iron-railings": [
@@ -167,30 +185,36 @@
  ],
  "/services/masonry-work/brick-pointing-bronx": [
   {
-   "file": "/assets/service-photos/masonry-work-brick-pointing-bronx-1.webp",
-   "landing": "https://unsplash.com/photos/brown-and-white-brick-wall-LPgFAfa-eQo",
-   "license": "Unsplash License",
-   "creator": "Waldemar Brandt"
-  },
-  {
    "file": "/assets/service-photos/masonry-work-brick-pointing-bronx-2.webp",
    "landing": "https://unsplash.com/photos/red-brick-wall-during-daytime-2_3JKm2BPNs",
    "license": "Unsplash License",
    "creator": "Hayden Mills"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-brick-pointing-bronx-r1.webp",
+   "landing": "https://unsplash.com/photos/a-brick-wall-being-built-with-a-pair-of-hands-YClFdlDbfOU",
+   "license": "Unsplash License",
+   "creator": "Gowtham AGM"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-brick-pointing-bronx-r2.webp",
+   "landing": "https://unsplash.com/photos/a-man-pointing-at-something-while-standing-on-a-brick-wall-fZWM9wpDmZA",
+   "license": "Unsplash License",
+   "creator": "Gowtham AGM"
   }
  ],
  "/services/masonry-work/brick-veneer": [
-  {
-   "file": "/assets/service-photos/masonry-work-brick-veneer-1.webp",
-   "landing": "https://unsplash.com/photos/brown-brick-wall-rhaS97NhnHg",
-   "license": "Unsplash License",
-   "creator": "Waldemar Brandt"
-  },
   {
    "file": "/assets/service-photos/masonry-work-brick-veneer-2.webp",
    "landing": "https://unsplash.com/photos/brown-and-black-brick-wall-LmGT_iY-ykc",
    "license": "Unsplash License",
    "creator": "Jakob Braun"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-brick-veneer-r1.webp",
+   "landing": "https://unsplash.com/photos/modern-dark-brick-building-facade-with-numerous-windows-and-balconies-A-8akO5mN2E",
+   "license": "Unsplash License",
+   "creator": "Yousef Espanioly"
   }
  ],
  "/services/masonry-work/chimney-relining": [
@@ -201,10 +225,10 @@
    "creator": "Xin"
   },
   {
-   "file": "/assets/service-photos/masonry-work-chimney-relining-2.webp",
-   "landing": "https://unsplash.com/photos/brick-cottage-with-multiple-chimneys-under-blue-sky-G6JBmArsoXU",
+   "file": "/assets/service-photos/masonry-work-chimney-relining-r1.webp",
+   "landing": "https://unsplash.com/photos/man-in-black-jacket-sitting-on-roof-during-daytime-06M6JYNyi30",
    "license": "Unsplash License",
-   "creator": "T"
+   "creator": "Waldemar Brandt"
   }
  ],
  "/services/masonry-work/cornice-repair": [
@@ -215,10 +239,10 @@
    "creator": "Dennis Schmidt"
   },
   {
-   "file": "/assets/service-photos/masonry-work-cornice-repair-2.webp",
-   "landing": "https://unsplash.com/photos/historic-buildings-with-ornate-cornices-NmJWwBxlFug",
+   "file": "/assets/service-photos/masonry-work-cornice-repair-r1.webp",
+   "landing": "https://unsplash.com/photos/architectural-detail-of-a-building-against-blue-sky-uL8uhUj2gMg",
    "license": "Unsplash License",
-   "creator": "Dennis Schmidt"
+   "creator": "Maxim Tolchinskiy"
   }
  ],
  "/services/masonry-work/fire-escape-installation": [
@@ -247,6 +271,12 @@
    "landing": "https://unsplash.com/photos/a-rustic-brick-wall-with-varied-red-and-grey-bricks-TedVAtlndM0",
    "license": "Unsplash License",
    "creator": "Tim Mossholder"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-lime-mortar-restoration-r1.webp",
+   "landing": "https://unsplash.com/photos/red-and-white-brick-wall-nlkl4G19HAM",
+   "license": "Unsplash License",
+   "creator": "Carsten Bleek"
   }
  ],
  "/services/masonry-work/masonry-brooklyn": [
@@ -257,10 +287,16 @@
    "creator": "Francesco Pinto"
   },
   {
-   "file": "/assets/service-photos/masonry-work-masonry-brooklyn-2.webp",
-   "landing": "https://unsplash.com/photos/weathered-brick-wall-with-peeling-paint-taO2fC7sxDU",
+   "file": "/assets/service-photos/masonry-work-masonry-brooklyn-r1.webp",
+   "landing": "https://unsplash.com/photos/a-construction-worker-in-orange-safety-gear-next-to-scaffolding-f9IsBfFTudM",
    "license": "Unsplash License",
-   "creator": "Donnie Rosie"
+   "creator": "Bruno BD"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-masonry-brooklyn-r2.webp",
+   "landing": "https://unsplash.com/photos/construction-worker-laying-stone-pavers-jtW4PNZLZmQ",
+   "license": "Unsplash License",
+   "creator": "Yasima Matsaeva"
   }
  ],
  "/services/masonry-work/pavers-patios-bronx": [
@@ -275,20 +311,26 @@
    "landing": "https://unsplash.com/photos/lounge-chairs-on-stone-patio-bGaG3Cfp2WA",
    "license": "Unsplash License",
    "creator": "Arlind Photography"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-pavers-patios-bronx-r1.webp",
+   "landing": "https://unsplash.com/photos/stone-patio-with-wooden-chairs-iKQzPI3pwV4",
+   "license": "Unsplash License",
+   "creator": "Eli Chamoun"
   }
  ],
  "/services/masonry-work/pergolas": [
   {
-   "file": "/assets/service-photos/masonry-work-pergolas-1.webp",
-   "landing": "https://unsplash.com/photos/wooden-pergola-and-fountain-in-garden-Yh3hnl9GhcU",
+   "file": "/assets/service-photos/masonry-work-pergolas-r1.webp",
+   "landing": "https://unsplash.com/photos/a-wooden-bench-sitting-under-a-wooden-pergoline-mNgxr1qMDxI",
    "license": "Unsplash License",
-   "creator": "Andreas Andreas Conrad"
+   "creator": "Rafael Hoyos Weht"
   },
   {
-   "file": "/assets/service-photos/masonry-work-pergolas-2.webp",
-   "landing": "https://unsplash.com/photos/wooden-pergola-beams-against-blue-sky-Gkll_GArmUY",
+   "file": "/assets/service-photos/masonry-work-pergolas-r2.webp",
+   "landing": "https://unsplash.com/photos/a-wooden-bench-sitting-under-a-pergoline-covered-in-flowers-JmxX571KFX4",
    "license": "Unsplash License",
-   "creator": "Aldo Vukaj"
+   "creator": "Xuan Luo"
   }
  ],
  "/services/masonry-work/structural-crack-repair": [
@@ -299,10 +341,16 @@
    "creator": "Reza Madani"
   },
   {
-   "file": "/assets/service-photos/masonry-work-structural-crack-repair-2.webp",
-   "landing": "https://unsplash.com/photos/a-crack-in-the-side-of-a-white-wall-v01rpdnjTg0",
+   "file": "/assets/service-photos/masonry-work-structural-crack-repair-r2.webp",
+   "landing": "https://unsplash.com/photos/a-brick-wall-next-to-a-body-of-water-XzUGDscp2SU",
    "license": "Unsplash License",
-   "creator": "Lallaoke"
+   "creator": "Belinda Fewings"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-structural-crack-repair-r3.webp",
+   "landing": "https://unsplash.com/photos/white-and-gray-brick-wall-7Kv1Elbagcc",
+   "license": "Unsplash License",
+   "creator": "Mick Haupt"
   }
  ],
  "/services/masonry-work/window-caulking": [
@@ -317,6 +365,12 @@
    "landing": "https://unsplash.com/photos/a-broken-window-FZTRhH1QjnY",
    "license": "Unsplash License",
    "creator": "the blowup"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-window-caulking-r2.webp",
+   "landing": "https://unsplash.com/photos/person-holding-green-and-white-pack-RfkaDKptt-A",
+   "license": "Unsplash License",
+   "creator": "Erik Mclean"
   }
  ],
  "/services/painting/commercial-painting": [
@@ -335,16 +389,22 @@
  ],
  "/services/painting/painting-bronx": [
   {
-   "file": "/assets/service-photos/painting-painting-bronx-1.webp",
-   "landing": "https://unsplash.com/photos/two-men-in-ladder-on-wall-BdsRtr03Wko",
-   "license": "Unsplash License",
-   "creator": "Ricky Singh"
-  },
-  {
    "file": "/assets/service-photos/painting-painting-bronx-2.webp",
    "landing": "https://unsplash.com/photos/brown-paint-brush-on-white-and-red-plaid-textile-RZc39x_CVjw",
    "license": "Unsplash License",
    "creator": "Frank Sobolewski"
+  },
+  {
+   "file": "/assets/service-photos/painting-painting-bronx-r1.webp",
+   "landing": "https://unsplash.com/photos/a-person-standing-on-a-stool-in-front-of-a-painting-t93Ot5keh7Q",
+   "license": "Unsplash License",
+   "creator": "Carlo Pentimalli"
+  },
+  {
+   "file": "/assets/service-photos/painting-painting-bronx-r2.webp",
+   "landing": "https://unsplash.com/photos/blue-porch-with-wicker-furniture-XcVm8mn7NUM",
+   "license": "Unsplash License",
+   "creator": "Francesca Tosolini"
   }
  ],
  "/services/painting/painting-staten-island": [
@@ -377,16 +437,16 @@
  ],
  "/services/roofing-services/roof-coating": [
   {
-   "file": "/assets/service-photos/roofing-services-roof-coating-1.webp",
-   "landing": "https://unsplash.com/photos/dark-grey-roof-tiles-pattern-m_vEaZizd2s",
+   "file": "/assets/service-photos/roofing-services-roof-coating-r1.webp",
+   "landing": "https://unsplash.com/photos/a-toothbrush-in-a-plastic-container-8VH4BXkXCkU",
    "license": "Unsplash License",
-   "creator": "Michael Jasmund"
+   "creator": "Hugo Clément"
   },
   {
-   "file": "/assets/service-photos/roofing-services-roof-coating-2.webp",
-   "landing": "https://unsplash.com/photos/brown-roof-across-blue-sky-oWxYqUeTYhY",
+   "file": "/assets/service-photos/roofing-services-roof-coating-r2.webp",
+   "landing": "https://unsplash.com/photos/white-concrete-building-near-green-trees-during-daytime--3NGkBhc-i0",
    "license": "Unsplash License",
-   "creator": "Verstappen Photography"
+   "creator": "Juliette Contin"
   }
  ],
  "/services/roofing-services/roof-installation": [
@@ -415,6 +475,12 @@
    "landing": "https://unsplash.com/photos/black-and-white-glass-building-Mu9uo42SXEY",
    "license": "Unsplash License",
    "creator": "Ryunosuke Kikuno"
+  },
+  {
+   "file": "/assets/service-photos/roofing-services-roofing-bronx-r2.webp",
+   "landing": "https://unsplash.com/photos/person-installing-window-flashing-on-house-Rh1FunvzXVM",
+   "license": "Unsplash License",
+   "creator": "Matt Adams"
   }
  ],
  "/services/roofing-services/roofing-staten-island": [
@@ -429,6 +495,12 @@
    "landing": "https://unsplash.com/photos/person-removing-shingles-from-roof-GXITWKvgm-k",
    "license": "Unsplash License",
    "creator": "Zohair Mirza"
+  },
+  {
+   "file": "/assets/service-photos/roofing-services-roofing-staten-island-r1.webp",
+   "landing": "https://unsplash.com/photos/a-roof-with-a-triangle-shaped-window-on-top-of-it-TnhkSNZPXd8",
+   "license": "Unsplash License",
+   "creator": "Yucel M"
   }
  ],
  "/services/roofing-services/tpo-roofing": [
@@ -441,30 +513,42 @@
  ],
  "/services/sidewalk/sidewalk-bronx": [
   {
-   "file": "/assets/service-photos/sidewalk-sidewalk-bronx-1.webp",
-   "landing": "https://unsplash.com/photos/a-concrete-sidewalk-runs-through-a-grassy-area-with-trees-SoWmgSOaOYU",
+   "file": "/assets/service-photos/sidewalk-sidewalk-bronx-r2.webp",
+   "landing": "https://unsplash.com/photos/green-grass-field-during-daytime-geHqLBu51lk",
    "license": "Unsplash License",
-   "creator": "SACHIN SANDHU"
+   "creator": "A n v e s h"
   },
   {
-   "file": "/assets/service-photos/sidewalk-sidewalk-bronx-2.webp",
-   "landing": "https://unsplash.com/photos/green-tree-beside-white-concrete-wall-2ITeDDQIQII",
+   "file": "/assets/service-photos/sidewalk-sidewalk-bronx-r3.webp",
+   "landing": "https://unsplash.com/photos/green-grass-on-gray-concrete-pathway-wc5nFKU2uvI",
    "license": "Unsplash License",
-   "creator": "Aubrey Odom"
+   "creator": "Andrew Valdivia"
+  },
+  {
+   "file": "/assets/service-photos/sidewalk-sidewalk-bronx-r4.webp",
+   "landing": "https://unsplash.com/photos/construction-workers-on-city-sidewalk-ZwQLKp0nt9k",
+   "license": "Unsplash License",
+   "creator": "Maven Cost Segregation"
   }
  ],
  "/services/sidewalk/sidewalk-staten-island": [
   {
-   "file": "/assets/service-photos/sidewalk-sidewalk-staten-island-1.webp",
-   "landing": "https://unsplash.com/photos/man-standing-on-the-sidewalk-WGVtYjSaYKg",
+   "file": "/assets/service-photos/sidewalk-sidewalk-staten-island-r2.webp",
+   "landing": "https://unsplash.com/photos/autumn-trees-line-a-sidewalk-next-to-a-street-Wgg-NhQITQY",
    "license": "Unsplash License",
-   "creator": "Nathan Dumlao"
+   "creator": "Veronica Dudarev"
   },
   {
-   "file": "/assets/service-photos/sidewalk-sidewalk-staten-island-2.webp",
-   "landing": "https://unsplash.com/photos/brown-concrete-building-with-pink-flowers-on-the-side-rbZCWm1g_d4",
+   "file": "/assets/service-photos/sidewalk-sidewalk-staten-island-r3.webp",
+   "landing": "https://unsplash.com/photos/a-park-bench-sitting-on-the-side-of-a-sidewalk-3Ig5cvrAb2M",
    "license": "Unsplash License",
-   "creator": "collin williams"
+   "creator": "Joao Viegas"
+  },
+  {
+   "file": "/assets/service-photos/sidewalk-sidewalk-staten-island-r4.webp",
+   "landing": "https://unsplash.com/photos/a-road-with-a-broken-stop-sign-on-the-side-of-it-3sAu-W30Yyc",
+   "license": "Unsplash License",
+   "creator": "Alexey Demidov"
   }
  ],
  "/services/stucco/stucco-bronx": [
@@ -479,6 +563,12 @@
    "landing": "https://unsplash.com/photos/a-close-up-of-a-wall-with-two-different-colors-girTcDbdYkc",
    "license": "Unsplash License",
    "creator": "Judy Beth Morris"
+  },
+  {
+   "file": "/assets/service-photos/stucco-stucco-bronx-r1.webp",
+   "landing": "https://unsplash.com/photos/a-man-standing-next-to-a-building-with-a-hammer-iE-jvY7Mc9U",
+   "license": "Unsplash License",
+   "creator": "Thi Nguyen Duc"
   }
  ],
  "/services/stucco/stucco-queens": [
@@ -489,10 +579,10 @@
    "creator": "Abby Anaday"
   },
   {
-   "file": "/assets/service-photos/stucco-stucco-queens-2.webp",
-   "landing": "https://unsplash.com/photos/gray-concrete-surface-Z7mLgCrXB_o",
+   "file": "/assets/service-photos/stucco-stucco-queens-r1.webp",
+   "landing": "https://unsplash.com/photos/elegant-house-with-tall-cypress-trees-and-a-white-garage-dVifxu2zWD8",
    "license": "Unsplash License",
-   "creator": "Pawel Czerwinski"
+   "creator": "Naturalist Boat"
   }
  ],
  "/services/stucco/stucco-waterproofing": [
@@ -507,20 +597,32 @@
    "landing": "https://unsplash.com/photos/weathered-turquoise-door-set-in-a-crumbling-brick-wall-yCnC8l6n56k",
    "license": "Unsplash License",
    "creator": "Renaldo Kodra"
+  },
+  {
+   "file": "/assets/service-photos/stucco-stucco-waterproofing-r1.webp",
+   "landing": "https://unsplash.com/photos/a-crack-in-the-side-of-a-white-wall-Ul2yzvjfSoI",
+   "license": "Unsplash License",
+   "creator": "Natalie Kinnear"
   }
  ],
  "/services/violations/ecb-oath-violations": [
   {
-   "file": "/assets/service-photos/violations-ecb-oath-violations-1.webp",
-   "landing": "https://unsplash.com/photos/worms-view-photo-of-brown-concrete-building-yuhjpNvG9u0",
+   "file": "/assets/service-photos/violations-ecb-oath-violations-r2.webp",
+   "landing": "https://unsplash.com/photos/man-on-scaffolding-working-on-building-WF6JJTFHHmA",
    "license": "Unsplash License",
-   "creator": "Daryan Shamkhali"
+   "creator": "Emilien Fourgnier"
   },
   {
-   "file": "/assets/service-photos/violations-ecb-oath-violations-2.webp",
-   "landing": "https://unsplash.com/photos/red-and-beige-painted-3-storey-building-iecsDu416PE",
+   "file": "/assets/service-photos/violations-ecb-oath-violations-r3.webp",
+   "landing": "https://unsplash.com/photos/a-man-standing-in-a-room-holding-a-clipboard-8iDaJg7TPz4",
    "license": "Unsplash License",
-   "creator": "Paul Nylund"
+   "creator": "TruckRun"
+  },
+  {
+   "file": "/assets/service-photos/violations-ecb-oath-violations-r4.webp",
+   "landing": "https://unsplash.com/photos/two-men-working-sgYamIzhAhg",
+   "license": "Unsplash License",
+   "creator": "Etienne Girardet"
   }
  ],
  "/services/violations/local-law-11-bronx": [
@@ -535,6 +637,12 @@
    "landing": "https://unsplash.com/photos/a-very-tall-building-with-lots-of-scaffolding-on-it-6NrnN_L8Pvg",
    "license": "Unsplash License",
    "creator": "Karen Barrett"
+  },
+  {
+   "file": "/assets/service-photos/violations-local-law-11-bronx-r1.webp",
+   "landing": "https://unsplash.com/photos/architectural-photography-of-gray-house-P6bOdzRk7TY",
+   "license": "Unsplash License",
+   "creator": "Di"
   }
  ],
  "/services/violations/pipe-scaffolding": [
@@ -553,16 +661,22 @@
  ],
  "/services/waterproofing/exterior-wall-waterproofing": [
   {
-   "file": "/assets/service-photos/waterproofing-exterior-wall-waterproofing-1.webp",
-   "landing": "https://unsplash.com/photos/three-windows-in-concrete-and-brick-wall-pzwSQpQqlww",
+   "file": "/assets/service-photos/waterproofing-exterior-wall-waterproofing-r1.webp",
+   "landing": "https://unsplash.com/photos/man-repairing-ancient-brick-structure-outdoors-lc4oXbyoQ9M",
    "license": "Unsplash License",
-   "creator": "Richard Williams"
+   "creator": "AJOY DAS"
   },
   {
-   "file": "/assets/service-photos/waterproofing-exterior-wall-waterproofing-2.webp",
-   "landing": "https://unsplash.com/photos/red-brick-wall-above-a-stone-foundation-and-green-grass-2kyIAnQgfjI",
+   "file": "/assets/service-photos/waterproofing-exterior-wall-waterproofing-r2.webp",
+   "landing": "https://unsplash.com/photos/a-man-sprays-paint-on-a-cinder-block-wall-zskn0j7SeHM",
    "license": "Unsplash License",
-   "creator": "Wolfgang Weiser"
+   "creator": "Createasea"
+  },
+  {
+   "file": "/assets/service-photos/waterproofing-exterior-wall-waterproofing-r3.webp",
+   "landing": "https://unsplash.com/photos/a-couple-of-men-standing-on-top-of-a-scaffolding-eYifqb3DIDw",
+   "license": "Unsplash License",
+   "creator": "Ray Donnelly"
   }
  ],
  "/services/commercial/office-renovation": [
@@ -581,16 +695,16 @@
  ],
  "/services/concrete-services/basement-floor": [
   {
-   "file": "/assets/service-photos/concrete-services-basement-floor-1.webp",
-   "landing": "https://unsplash.com/photos/a-corner-where-two-white-walls-meet-a-concrete-floor-Vx2wN_ff4Ss",
+   "file": "/assets/service-photos/concrete-services-basement-floor-r2.webp",
+   "landing": "https://unsplash.com/photos/construction-worker-smoothing-wet-concrete-Sh5uyOA-yRM",
    "license": "Unsplash License",
-   "creator": "Julia Taubitz"
+   "creator": "Kasia Derenda"
   },
   {
-   "file": "/assets/service-photos/concrete-services-basement-floor-2.webp",
-   "landing": "https://unsplash.com/photos/gray-and-white-concrete-floor-W1AJ_c1s4KM",
+   "file": "/assets/service-photos/concrete-services-basement-floor-r3.webp",
+   "landing": "https://unsplash.com/photos/a-man-in-an-orange-shirt-is-holding-a-skateboard-KHhGK51NNAA",
    "license": "Unsplash License",
-   "creator": "Enzo Kin"
+   "creator": "Mélyna Côté"
   }
  ],
  "/services/concrete-services/driveway-replacement": [
@@ -615,10 +729,10 @@
    "creator": "Sean Foster"
   },
   {
-   "file": "/assets/service-photos/concrete-services-sidewalk-violation-removal-2.webp",
-   "landing": "https://unsplash.com/photos/a-red-fire-hydrant-sitting-on-the-side-of-a-sidewalk-C91bF00-Sno",
+   "file": "/assets/service-photos/concrete-services-sidewalk-violation-removal-r1.webp",
+   "landing": "https://unsplash.com/photos/caution-sidewalk-repair-sign-at-construction-wS6piovYE5o",
    "license": "Unsplash License",
-   "creator": "Michael Hamments"
+   "creator": "Maven Cost Segregation"
   }
  ],
  "/services/custom-home-building/project-management": [
@@ -629,10 +743,16 @@
    "creator": "Centar MURID"
   },
   {
-   "file": "/assets/service-photos/custom-home-building-project-management-2.webp",
-   "landing": "https://unsplash.com/photos/building-under-construction-with-cranes-against-sky-1-Pdv3lziPc",
+   "file": "/assets/service-photos/custom-home-building-project-management-r1.webp",
+   "landing": "https://unsplash.com/photos/man-in-orange-and-white-striped-polo-shirt-beside-woman-in-black-and-white-floral-dress-df7erzy97sg",
    "license": "Unsplash License",
-   "creator": "Emre Canbazer"
+   "creator": "ThisisEngineering"
+  },
+  {
+   "file": "/assets/service-photos/custom-home-building-project-management-r2.webp",
+   "landing": "https://unsplash.com/photos/construction-workers-review-plans-at-a-job-site-IvEYfb-3B70",
+   "license": "Unsplash License",
+   "creator": "RONNAKORN TRIRAGANON"
   }
  ],
  "/services/emergency-service/fire-damage-restoration": [
@@ -647,6 +767,12 @@
    "landing": "https://unsplash.com/photos/a-house-completely-destroyed-by-fire-8IU4Qzjwvrk",
    "license": "Unsplash License",
    "creator": "Roger Starnes Sr"
+  },
+  {
+   "file": "/assets/service-photos/emergency-service-fire-damage-restoration-r1.webp",
+   "landing": "https://unsplash.com/photos/photo-of-burning-house-near-trees-3GWLv30smng",
+   "license": "Unsplash License",
+   "creator": "Chris Karidis"
   }
  ],
  "/services/home-renovation/apartment-renovation": [
@@ -675,6 +801,12 @@
    "landing": "https://unsplash.com/photos/white-and-brown-wooden-kitchen-cabinet-SikS1z8od-U",
    "license": "Unsplash License",
    "creator": "Blake Woolwine"
+  },
+  {
+   "file": "/assets/service-photos/home-renovation-co-op-condo-renovation-r1.webp",
+   "landing": "https://unsplash.com/photos/a-kitchen-with-a-staircase-U8qDpqbV1YE",
+   "license": "Unsplash License",
+   "creator": "Lotus Design N Print"
   }
  ],
  "/services/home-renovation/gut-renovation": [
@@ -731,6 +863,12 @@
    "landing": "https://unsplash.com/photos/brown-and-white-brick-wall-GwB_sxsG8jc",
    "license": "Unsplash License",
    "creator": "Jarrod Erbe"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-brick-pointing-brooklyn-r1.webp",
+   "landing": "https://unsplash.com/photos/a-person-in-orange-overalls-working-on-a-brick-wall-emialIN6Tyw",
+   "license": "Unsplash License",
+   "creator": "Mugabi Owen"
   }
  ],
  "/services/masonry-work/brownstone-restoration-brooklyn": [
@@ -787,6 +925,12 @@
    "landing": "https://unsplash.com/photos/a-group-of-buildings-with-fire-escapes-on-the-top-of-them-KsRziI0ouYs",
    "license": "Unsplash License",
    "creator": "Janka Jonas"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-fire-escape-painting-r1.webp",
+   "landing": "https://unsplash.com/photos/two-apartment-buildings-with-fire-escapes-and-balconies-RhsEcZMInmw",
+   "license": "Unsplash License",
+   "creator": "Nikita Pishchugin"
   }
  ],
  "/services/masonry-work/limestone-restoration": [
@@ -797,24 +941,30 @@
    "creator": "Dawid Tkocz"
   },
   {
-   "file": "/assets/service-photos/masonry-work-limestone-restoration-2.webp",
-   "landing": "https://unsplash.com/photos/stone-building-facade-with-metal-balcony-5Q1LRl5BnMI",
+   "file": "/assets/service-photos/masonry-work-limestone-restoration-r1.webp",
+   "landing": "https://unsplash.com/photos/limestone-and-brick-masonry-wall-Mi4fn1pTZHg",
    "license": "Unsplash License",
-   "creator": "Dawid Tkocz"
+   "creator": "Luke Merrill"
   }
  ],
  "/services/masonry-work/masonry-manhattan": [
-  {
-   "file": "/assets/service-photos/masonry-work-masonry-manhattan-1.webp",
-   "landing": "https://unsplash.com/photos/brown-brick-wall-xMfp5hVmJVw",
-   "license": "Unsplash License",
-   "creator": "Maddy"
-  },
   {
    "file": "/assets/service-photos/masonry-work-masonry-manhattan-2.webp",
    "landing": "https://unsplash.com/photos/man-in-yellow-t-shirt-and-blue-denim-jeans-climbing-on-brown-concrete-wall-during-daytime-oL3cNYKY3yU",
    "license": "Unsplash License",
    "creator": "Oladipo Adejumo"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-masonry-manhattan-r2.webp",
+   "landing": "https://unsplash.com/photos/metal-scaffolding-on-cobblestone-street-n8J92pUJaBY",
+   "license": "Unsplash License",
+   "creator": "Maven Cost Segregation"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-masonry-manhattan-r3.webp",
+   "landing": "https://unsplash.com/photos/construction-site-with-workers-scaffolding-and-heavy-equipment-9aRd4TT1rJQ",
+   "license": "Unsplash License",
+   "creator": "Isaac Fellows"
   }
  ],
  "/services/masonry-work/pavers-patios-brooklyn": [
@@ -853,16 +1003,16 @@
  ],
  "/services/masonry-work/terracotta-facade-repair": [
   {
-   "file": "/assets/service-photos/masonry-work-terracotta-facade-repair-1.webp",
-   "landing": "https://unsplash.com/photos/ornate-orange-building-facade-with-balconies-against-a-light-sky-z4PzEln39KY",
+   "file": "/assets/service-photos/masonry-work-terracotta-facade-repair-r1.webp",
+   "landing": "https://unsplash.com/photos/low-angle-photography-of-brown-concrete-building--0S0F-pI-9g",
    "license": "Unsplash License",
-   "creator": "Emre ÇOBAN"
+   "creator": "Tim Fraedrich"
   },
   {
-   "file": "/assets/service-photos/masonry-work-terracotta-facade-repair-2.webp",
-   "landing": "https://unsplash.com/photos/german-fountain-in-istanbul-with-marble-facade-o3UPUTIwwqc",
+   "file": "/assets/service-photos/masonry-work-terracotta-facade-repair-r2.webp",
+   "landing": "https://unsplash.com/photos/pile-of-weathered-ornate-terracotta-architectural-fragments-TZKTVMzkyp4",
    "license": "Unsplash License",
-   "creator": "Andreas Andreas Conrad"
+   "creator": "Eric Prouzet"
   }
  ],
  "/services/masonry-work/yard-drainage": [
@@ -877,6 +1027,12 @@
    "landing": "https://unsplash.com/photos/a-water-drainage-pipe-in-a-ditch-bdlLs-3bl7A",
    "license": "Unsplash License",
    "creator": "Lazarus Okuku"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-yard-drainage-r1.webp",
+   "landing": "https://unsplash.com/photos/a-round-drain-cover-reads-drain-7GNNwetwAm4",
+   "license": "Unsplash License",
+   "creator": "Zoshua Colah"
   }
  ],
  "/services/painting/drywall": [
@@ -891,6 +1047,12 @@
    "landing": "https://unsplash.com/photos/interior-construction-with-metal-framing-and-drywall-panels-0Pd_qKGIZ5k",
    "license": "Unsplash License",
    "creator": "Olek Buzunov"
+  },
+  {
+   "file": "/assets/service-photos/painting-drywall-r1.webp",
+   "landing": "https://unsplash.com/photos/a-room-that-has-some-paint-on-the-floor-Fxv9QVauyD0",
+   "license": "Unsplash License",
+   "creator": "Steffen Lemmerzahl"
   }
  ],
  "/services/painting/painting-brooklyn": [
@@ -919,6 +1081,12 @@
    "landing": "https://unsplash.com/photos/weathered-brick-wall-with-plaster-Ny7UDRl2LZY",
    "license": "Unsplash License",
    "creator": "Dave Webb"
+  },
+  {
+   "file": "/assets/service-photos/painting-plaster-repair-r1.webp",
+   "landing": "https://unsplash.com/photos/person-plastering-wall-on-scaffold-xYwjINZYVhM",
+   "license": "Unsplash License",
+   "creator": "Joao"
   }
  ],
  "/services/roofing-services/emergency-roof-repair": [
@@ -953,34 +1121,46 @@
    "landing": "https://unsplash.com/photos/a-modern-rooftop-garden-with-planters-path-and-wooden-pergola-IFKgs02kdQ0",
    "license": "Unsplash License",
    "creator": "HANS-Y"
+  },
+  {
+   "file": "/assets/service-photos/roofing-services-roof-deck-r1.webp",
+   "landing": "https://unsplash.com/photos/rooftop-infinity-pool-with-lounge-chairs-and-city-view-6w5XDQ9_IjY",
+   "license": "Unsplash License",
+   "creator": "Marc Wieland"
   }
  ],
  "/services/roofing-services/roof-leakage-repair": [
-  {
-   "file": "/assets/service-photos/roofing-services-roof-leakage-repair-1.webp",
-   "landing": "https://unsplash.com/photos/the-roof-of-a-building-with-a-sky-in-the-background-P_YfpR9Xqvc",
-   "license": "Unsplash License",
-   "creator": "Christian Harb"
-  },
   {
    "file": "/assets/service-photos/roofing-services-roof-leakage-repair-2.webp",
    "landing": "https://unsplash.com/photos/a-close-up-of-a-roof-with-a-bird-perched-on-top-of-it-9u5r1XbtMJg",
    "license": "Unsplash License",
    "creator": "Hal Gatewood"
+  },
+  {
+   "file": "/assets/service-photos/roofing-services-roof-leakage-repair-r1.webp",
+   "landing": "https://unsplash.com/photos/a-close-up-of-a-rain-gutter-on-a-roof-ZzZouwiQWV0",
+   "license": "Unsplash License",
+   "creator": "Luke Southern"
   }
  ],
  "/services/roofing-services/roofing-brooklyn": [
-  {
-   "file": "/assets/service-photos/roofing-services-roofing-brooklyn-1.webp",
-   "landing": "https://unsplash.com/photos/a-couple-of-men-standing-on-top-of-a-roof-dRXYCE5eQpk",
-   "license": "Unsplash License",
-   "creator": "Compagnons"
-  },
   {
    "file": "/assets/service-photos/roofing-services-roofing-brooklyn-2.webp",
    "landing": "https://unsplash.com/photos/brown-roof-tiles-in-close-up-photography-oPPoyFHG11Q",
    "license": "Unsplash License",
    "creator": "ROCCO STOPPOLONI"
+  },
+  {
+   "file": "/assets/service-photos/roofing-services-roofing-brooklyn-r1.webp",
+   "landing": "https://unsplash.com/photos/apartment-buildings-seen-from-a-rooftop-with-vents-cAkRBSgaAH0",
+   "license": "Unsplash License",
+   "creator": "Muhammet Cengiz"
+  },
+  {
+   "file": "/assets/service-photos/roofing-services-roofing-brooklyn-r3.webp",
+   "landing": "https://unsplash.com/photos/a-man-on-a-roof-working-on-a-roof-G2J41LRaKkE",
+   "license": "Unsplash License",
+   "creator": "Christer Lässman"
   }
  ],
  "/services/roofing-services/skylights": [
@@ -999,16 +1179,22 @@
  ],
  "/services/sidewalk/bluestone-sidewalk": [
   {
-   "file": "/assets/service-photos/sidewalk-bluestone-sidewalk-1.webp",
-   "landing": "https://unsplash.com/photos/stone-sidewalk-with-long-shadows-OjiVf8w6eB8",
+   "file": "/assets/service-photos/sidewalk-bluestone-sidewalk-r1.webp",
+   "landing": "https://unsplash.com/photos/gray-concrete-sidewalk-h2kKYNKlQis",
    "license": "Unsplash License",
-   "creator": "Heng Chiu"
+   "creator": "Teddy Yang"
   },
   {
-   "file": "/assets/service-photos/sidewalk-bluestone-sidewalk-2.webp",
-   "landing": "https://unsplash.com/photos/carved-marble-border-on-stone-floor-AGfjHU6YEJU",
+   "file": "/assets/service-photos/sidewalk-bluestone-sidewalk-r2.webp",
+   "landing": "https://unsplash.com/photos/a-close-up-of-a-sidewalk-yNMwFi1e6-E",
    "license": "Unsplash License",
-   "creator": "Luke Merrill"
+   "creator": "Vladislav Glukhotko"
+  },
+  {
+   "file": "/assets/service-photos/sidewalk-bluestone-sidewalk-r3.webp",
+   "landing": "https://unsplash.com/photos/grey-pavement-bricks-arranged-diagonally-Tma3z3o3rLg",
+   "license": "Unsplash License",
+   "creator": "Hanna Sulphur"
   }
  ],
  "/services/sidewalk/sidewalk-brooklyn": [
@@ -1019,10 +1205,16 @@
    "creator": "Maksym Tymchyk 🇺🇦"
   },
   {
-   "file": "/assets/service-photos/sidewalk-sidewalk-brooklyn-2.webp",
-   "landing": "https://unsplash.com/photos/commuters-bike-parked-on-light-post-UI3zQPG6L_M",
+   "file": "/assets/service-photos/sidewalk-sidewalk-brooklyn-r3.webp",
+   "landing": "https://unsplash.com/photos/man-in-green-and-yellow-safety-vest-and-blue-denim-jeans-standing-on-brown-wooden-pallet-EixJzIdl4bc",
    "license": "Unsplash License",
-   "creator": "Boris Dunand"
+   "creator": "Emma Houghton"
+  },
+  {
+   "file": "/assets/service-photos/sidewalk-sidewalk-brooklyn-r4.webp",
+   "landing": "https://unsplash.com/photos/a-man-using-a-grinder-on-a-piece-of-concrete-t9eQm2y1tn8",
+   "license": "Unsplash License",
+   "creator": "Glenov Brankovic"
   }
  ],
  "/services/stucco/californian-stucco": [
@@ -1047,10 +1239,10 @@
    "creator": "Steve A Johnson"
   },
   {
-   "file": "/assets/service-photos/stucco-stucco-brooklyn-2.webp",
-   "landing": "https://unsplash.com/photos/grey-mottled-plaster-wall-texture-5Xkaq7I1iEk",
+   "file": "/assets/service-photos/stucco-stucco-brooklyn-r1.webp",
+   "landing": "https://unsplash.com/photos/red-window-on-textured-wall-Om0GsL_IRqE",
    "license": "Unsplash License",
-   "creator": "Olga Thelavart"
+   "creator": "Zoinbak"
   }
  ],
  "/services/stucco/stucco-removal-replacement": [
@@ -1065,6 +1257,12 @@
    "landing": "https://unsplash.com/photos/white-and-brown-concrete-wall-50QCy-3VsBk",
    "license": "Unsplash License",
    "creator": "Oleg Stepanov"
+  },
+  {
+   "file": "/assets/service-photos/stucco-stucco-removal-replacement-r1.webp",
+   "landing": "https://unsplash.com/photos/red-painted-wall-hWeEtoU2sTs",
+   "license": "Unsplash License",
+   "creator": "Marcu Ioachim"
   }
  ],
  "/services/stucco/traditional-stucco": [
@@ -1089,10 +1287,10 @@
    "creator": "Evan Marvell"
   },
   {
-   "file": "/assets/service-photos/violations-fire-code-violations-2.webp",
-   "landing": "https://unsplash.com/photos/red-fire-extinguisher-on-green-wall-M0WbGFRTXqU",
+   "file": "/assets/service-photos/violations-fire-code-violations-r1.webp",
+   "landing": "https://unsplash.com/photos/a-red-and-black-battery-OO2bLxR7ri0",
    "license": "Unsplash License",
-   "creator": "Piotr Chrobot"
+   "creator": "Salah Regouane"
   }
  ],
  "/services/violations/local-law-11-brooklyn": [
@@ -1117,10 +1315,10 @@
    "creator": "Etienne Girardet"
   },
   {
-   "file": "/assets/service-photos/violations-rigging-2.webp",
-   "landing": "https://unsplash.com/photos/construction-worker-on-scaffolding-building-a-structure-LdyIb1Vl2-0",
+   "file": "/assets/service-photos/violations-rigging-r1.webp",
+   "landing": "https://unsplash.com/photos/a-red-crane-with-a-blue-sky-Mkwffn85uTE",
    "license": "Unsplash License",
-   "creator": "卡秀 玛"
+   "creator": "Tao Yuan"
   }
  ],
  "/services/waterproofing/foundation-waterproofing": [
@@ -1135,6 +1333,12 @@
    "landing": "https://unsplash.com/photos/a-teal-corner-meets-a-rough-stone-wall-E5ntdNMh3ac",
    "license": "Unsplash License",
    "creator": "Marija Zaric"
+  },
+  {
+   "file": "/assets/service-photos/waterproofing-foundation-waterproofing-r2.webp",
+   "landing": "https://unsplash.com/photos/white-paint-23LtBUw1N5U",
+   "license": "Unsplash License",
+   "creator": "Tim Mossholder"
   }
  ],
  "/services/waterproofing/waterproofing-brooklyn": [
@@ -1145,8 +1349,8 @@
    "creator": "MountainAsh"
   },
   {
-   "file": "/assets/service-photos/waterproofing-waterproofing-brooklyn-2.webp",
-   "landing": "https://unsplash.com/photos/a-bird-is-perched-on-the-corner-of-a-wall-A0Hs0fDli6s",
+   "file": "/assets/service-photos/waterproofing-waterproofing-brooklyn-r1.webp",
+   "landing": "https://unsplash.com/photos/map-LCS7oXArC-A",
    "license": "Unsplash License",
    "creator": "Krakograff Textures"
   }
@@ -1163,6 +1367,12 @@
    "landing": "https://unsplash.com/photos/a-quaint-storefront-with-yellow-and-green-trim-xps0EgdThbI",
    "license": "Unsplash License",
    "creator": "Margo Evardson"
+  },
+  {
+   "file": "/assets/service-photos/commercial-storefront-renovation-r2.webp",
+   "landing": "https://unsplash.com/photos/room-renovation-with-metal-support-poles-biRt6RXejuk",
+   "license": "Unsplash License",
+   "creator": "Stefan Lehner"
   }
  ],
  "/services/concrete-services/concrete-repair-resurfacing": [
@@ -1173,24 +1383,24 @@
    "creator": "Zoshua Colah"
   },
   {
-   "file": "/assets/service-photos/concrete-services-concrete-repair-resurfacing-2.webp",
-   "landing": "https://unsplash.com/photos/a-crack-in-the-concrete-with-a-small-bird-on-it-QQLsyUEmygs",
+   "file": "/assets/service-photos/concrete-services-concrete-repair-resurfacing-r1.webp",
+   "landing": "https://unsplash.com/photos/man-in-blue-denim-jeans-standing-on-gray-concrete-floor-Mai6Jai0UUY",
    "license": "Unsplash License",
-   "creator": "Zoshua Colah"
+   "creator": "Jon Tyson"
   }
  ],
  "/services/concrete-services/parking-lot-paving": [
   {
-   "file": "/assets/service-photos/concrete-services-parking-lot-paving-1.webp",
-   "landing": "https://unsplash.com/photos/aerial-view-of-cars-parked-on-parking-lot-yvfp5YHWGsc",
+   "file": "/assets/service-photos/concrete-services-parking-lot-paving-r2.webp",
+   "landing": "https://unsplash.com/photos/yellow-and-black-heavy-equipment-on-road-during-daytime-_P-hKe5H_o4",
    "license": "Unsplash License",
-   "creator": "John Matychuk"
+   "creator": "Michael Evans"
   },
   {
-   "file": "/assets/service-photos/concrete-services-parking-lot-paving-2.webp",
-   "landing": "https://unsplash.com/photos/aerial-view-of-a-full-parking-lot-with-many-cars-_TPM6Z12Hk4",
+   "file": "/assets/service-photos/concrete-services-parking-lot-paving-r3.webp",
+   "landing": "https://unsplash.com/photos/white-and-red-building-under-white-clouds-during-daytime-dlCJ8D-suEw",
    "license": "Unsplash License",
-   "creator": "Iain"
+   "creator": "Mick Haupt"
   }
  ],
  "/services/concrete-services/stamped-concrete": [
@@ -1205,6 +1415,12 @@
    "landing": "https://unsplash.com/photos/stone-paving-tiles-on-opera-house-3DqyAqRZ8Ow",
    "license": "Unsplash License",
    "creator": "Julia Taubitz"
+  },
+  {
+   "file": "/assets/service-photos/concrete-services-stamped-concrete-r2.webp",
+   "landing": "https://unsplash.com/photos/shadows-cast-on-a-textured-wall-and-patterned-walkway-vFSORc_IEz0",
+   "license": "Unsplash License",
+   "creator": "Evan Marvell"
   }
  ],
  "/services/custom-home-building/smart-homes": [
@@ -1215,24 +1431,36 @@
    "creator": "Sebastian Scholz (Nuki)"
   },
   {
-   "file": "/assets/service-photos/custom-home-building-smart-homes-2.webp",
-   "landing": "https://unsplash.com/photos/modern-living-room-with-fireplace-and-forest-view-fZHP8uq6WhQ",
+   "file": "/assets/service-photos/custom-home-building-smart-homes-r1.webp",
+   "landing": "https://unsplash.com/photos/turned-on-charcoal-google-home-mini-and-smartphone-anapPhJFRhM",
    "license": "Unsplash License",
-   "creator": "Clay Banks"
+   "creator": "BENCE BOROS"
+  },
+  {
+   "file": "/assets/service-photos/custom-home-building-smart-homes-r2.webp",
+   "landing": "https://unsplash.com/photos/hands-holding-a-smartphone-displaying-a-mobile-application-TR6GDzFR0WE",
+   "license": "Unsplash License",
+   "creator": "Aleksandr Lyaptsev"
   }
  ],
  "/services/emergency-service/rapid-deployment": [
   {
-   "file": "/assets/service-photos/emergency-service-rapid-deployment-1.webp",
-   "landing": "https://unsplash.com/photos/construction-worker-on-street-WJg2bynUWOk",
+   "file": "/assets/service-photos/emergency-service-rapid-deployment-r2.webp",
+   "landing": "https://unsplash.com/photos/water-coming-out-from-gray-pipe-91LGCVN5SAI",
    "license": "Unsplash License",
-   "creator": "Nicolas J Leclercq"
+   "creator": "Daan Mooij"
   },
   {
-   "file": "/assets/service-photos/emergency-service-rapid-deployment-2.webp",
-   "landing": "https://unsplash.com/photos/workers-in-a-construction-site-A4xwAcZOAyo",
+   "file": "/assets/service-photos/emergency-service-rapid-deployment-r3.webp",
+   "landing": "https://unsplash.com/photos/brown-and-white-abstract-painting-9FZfYK_5hGM",
    "license": "Unsplash License",
-   "creator": "Acton Crawford"
+   "creator": "Jacob Rudge"
+  },
+  {
+   "file": "/assets/service-photos/emergency-service-rapid-deployment-r4.webp",
+   "landing": "https://unsplash.com/photos/a-door-in-a-room-pX6jLGVmYKM",
+   "license": "Unsplash License",
+   "creator": "e24"
   }
  ],
  "/services/home-renovation/basement-renovation": [
@@ -1259,6 +1487,12 @@
   {
    "file": "/assets/service-photos/home-renovation-demolition-2.webp",
    "landing": "https://unsplash.com/photos/interior-room-undergoing-renovation-with-exposed-walls-and-window-XaBNnChxDCg",
+   "license": "Unsplash License",
+   "creator": "Olek Buzunov"
+  },
+  {
+   "file": "/assets/service-photos/home-renovation-demolition-r1.webp",
+   "landing": "https://unsplash.com/photos/interior-renovation-with-construction-materials-and-supplies-hPfrYoKkxp0",
    "license": "Unsplash License",
    "creator": "Olek Buzunov"
   }
@@ -1299,10 +1533,10 @@
    "creator": "Julia A. Keirns"
   },
   {
-   "file": "/assets/service-photos/masonry-work-backyard-renovation-2.webp",
-   "landing": "https://unsplash.com/photos/a-patio-with-a-couch-and-a-table-in-it-lCmZqcHM-OY",
+   "file": "/assets/service-photos/masonry-work-backyard-renovation-r1.webp",
+   "landing": "https://unsplash.com/photos/stone-path-and-garden-patio-tSHGvi1rk54",
    "license": "Unsplash License",
-   "creator": "Tile Merchant Ireland"
+   "creator": "Jason Gooljar"
   }
  ],
  "/services/masonry-work/brick-pointing-manhattan": [
@@ -1313,10 +1547,16 @@
    "creator": "Gareth David"
   },
   {
-   "file": "/assets/service-photos/masonry-work-brick-pointing-manhattan-2.webp",
-   "landing": "https://unsplash.com/photos/weathered-red-brick-wall-ygJjzjBTjSA",
+   "file": "/assets/service-photos/masonry-work-brick-pointing-manhattan-r1.webp",
+   "landing": "https://unsplash.com/photos/scaffolding-attached-to-a-brick-building-exterior-MSiTritKuN4",
    "license": "Unsplash License",
-   "creator": "Szcze hoo"
+   "creator": "benjamin lehman"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-brick-pointing-manhattan-r2.webp",
+   "landing": "https://unsplash.com/photos/a-close-up-of-a-person-holding-a-large-metal-object-lzwDCagJlQE",
+   "license": "Unsplash License",
+   "creator": "John Crix"
   }
  ],
  "/services/masonry-work/brownstone-restoration-manhattan": [
@@ -1327,10 +1567,10 @@
    "creator": "Rachel Martin"
   },
   {
-   "file": "/assets/service-photos/masonry-work-brownstone-restoration-manhattan-2.webp",
-   "landing": "https://unsplash.com/photos/cobblestone-street-lined-with-historic-brick-buildings-5aSGI7qPx5I",
+   "file": "/assets/service-photos/masonry-work-brownstone-restoration-manhattan-r1.webp",
+   "landing": "https://unsplash.com/photos/stone-steps-with-ornate-city-balusters-1ESO_A8tKhs",
    "license": "Unsplash License",
-   "creator": "Mike Bryant"
+   "creator": "Jon Tyson"
   }
  ],
  "/services/masonry-work/commercial-masonry": [
@@ -1341,10 +1581,16 @@
    "creator": "Divaris Shirichena"
   },
   {
-   "file": "/assets/service-photos/masonry-work-commercial-masonry-2.webp",
-   "landing": "https://unsplash.com/photos/a-stack-of-bricks-sitting-on-top-of-each-other-wASesy3WhK8",
+   "file": "/assets/service-photos/masonry-work-commercial-masonry-r1.webp",
+   "landing": "https://unsplash.com/photos/an-empty-parking-lot-in-front-of-a-large-brick-building-0AHqcWW4-z0",
    "license": "Unsplash License",
-   "creator": "Steve A Johnson"
+   "creator": "Adrian Newell"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-commercial-masonry-r2.webp",
+   "landing": "https://unsplash.com/photos/a-person-on-a-roof-82mn5g4QXAg",
+   "license": "Unsplash License",
+   "creator": "Oleksandr Skochko"
   }
  ],
  "/services/masonry-work/facade-cleaning": [
@@ -1359,6 +1605,12 @@
    "landing": "https://unsplash.com/photos/worker-cleaning-windows-on-a-modern-building-exterior-_yEbjgmV3ww",
    "license": "Unsplash License",
    "creator": "Jimmy Phillips"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-facade-cleaning-r1.webp",
+   "landing": "https://unsplash.com/photos/mens-gray-shirt-2zUjvV0M9dQ",
+   "license": "Unsplash License",
+   "creator": "mkjr_"
   }
  ],
  "/services/masonry-work/fire-escape-repair": [
@@ -1383,24 +1635,24 @@
    "creator": "laura adai"
   },
   {
-   "file": "/assets/service-photos/masonry-work-lintel-replacement-2.webp",
-   "landing": "https://unsplash.com/photos/arched-window-with-decorative-brickwork-zr5VOmJu8BY",
+   "file": "/assets/service-photos/masonry-work-lintel-replacement-r1.webp",
+   "landing": "https://unsplash.com/photos/white-wooden-framed-glass-window-runeRAo9LWE",
    "license": "Unsplash License",
-   "creator": "Peter Wilkinson"
+   "creator": "Michael Marais"
   }
  ],
  "/services/masonry-work/masonry-queens": [
   {
-   "file": "/assets/service-photos/masonry-work-masonry-queens-1.webp",
-   "landing": "https://unsplash.com/photos/brick-wall-NpeFMd8FseU",
+   "file": "/assets/service-photos/masonry-work-masonry-queens-r1.webp",
+   "landing": "https://unsplash.com/photos/brown-wooden-stick-on-brown-wooden-table-FqAyHJpNhJA",
    "license": "Unsplash License",
-   "creator": "Jakob Braun"
+   "creator": "Haneen Krimly"
   },
   {
-   "file": "/assets/service-photos/masonry-work-masonry-queens-2.webp",
-   "landing": "https://unsplash.com/photos/red-brick-wall-during-daytime-UUdnFuDqn1Q",
+   "file": "/assets/service-photos/masonry-work-masonry-queens-r2.webp",
+   "landing": "https://unsplash.com/photos/two-gray-blocks-on-shovel-tXNplGKQeyY",
    "license": "Unsplash License",
-   "creator": "Jason Dent"
+   "creator": "Nel Ranoko"
   }
  ],
  "/services/masonry-work/pavers-patios-queens": [
@@ -1447,30 +1699,30 @@
  ],
  "/services/painting/apartment-painting": [
   {
-   "file": "/assets/service-photos/painting-apartment-painting-1.webp",
-   "landing": "https://unsplash.com/photos/paint-roller-applying-blue-paint-Cl-OpYWFFm0",
+   "file": "/assets/service-photos/painting-apartment-painting-r1.webp",
+   "landing": "https://unsplash.com/photos/a-close-up-of-a-paint-roller-on-a-paint-roller-jo4CWjIw4Wc",
    "license": "Unsplash License",
-   "creator": "Theme Photos"
+   "creator": "Callum Hill"
   },
   {
-   "file": "/assets/service-photos/painting-apartment-painting-2.webp",
-   "landing": "https://unsplash.com/photos/person-painting-wall-with-roller-Azz07JvM-EA",
+   "file": "/assets/service-photos/painting-apartment-painting-r2.webp",
+   "landing": "https://unsplash.com/photos/man-and-woman-painting-wall-d6YyP28-Ycw",
    "license": "Unsplash License",
-   "creator": "Barney Goodman"
+   "creator": "Quilia"
   }
  ],
  "/services/painting/exterior-painting": [
-  {
-   "file": "/assets/service-photos/painting-exterior-painting-1.webp",
-   "landing": "https://unsplash.com/photos/a-weathered-wooden-house-with-a-small-shed-sHbE75PNLkc",
-   "license": "Unsplash License",
-   "creator": "Alan Bowman"
-  },
   {
    "file": "/assets/service-photos/painting-exterior-painting-2.webp",
    "landing": "https://unsplash.com/photos/worker-on-scaffolding-next-to-brick-building-GtckxOyHtgk",
    "license": "Unsplash License",
    "creator": "Ries Bosch"
+  },
+  {
+   "file": "/assets/service-photos/painting-exterior-painting-r1.webp",
+   "landing": "https://unsplash.com/photos/red-paints-on-wooden-frame-during-daytime-lY9DTHYHARo",
+   "license": "Unsplash License",
+   "creator": "Eric Prouzet"
   }
  ],
  "/services/painting/painting-manhattan": [
@@ -1509,10 +1761,16 @@
    "creator": "Simon Hurry"
   },
   {
-   "file": "/assets/service-photos/roofing-services-epdm-roofing-2.webp",
-   "landing": "https://unsplash.com/photos/gray-and-white-concrete-buildings-bIZrEK-Z_cI",
+   "file": "/assets/service-photos/roofing-services-epdm-roofing-r1.webp",
+   "landing": "https://unsplash.com/photos/a-dock-with-trees-in-the-background-3W7b-0KKd7g",
    "license": "Unsplash License",
-   "creator": "Gabe"
+   "creator": "Jone Bart"
+  },
+  {
+   "file": "/assets/service-photos/roofing-services-epdm-roofing-r2.webp",
+   "landing": "https://unsplash.com/photos/a-view-of-a-building-from-the-top-of-a-building-W6QocDKULQc",
+   "license": "Unsplash License",
+   "creator": "Yue WU"
   }
  ],
  "/services/roofing-services/roof-flashing-repair": [
@@ -1531,16 +1789,16 @@
  ],
  "/services/roofing-services/roof-replacement": [
   {
-   "file": "/assets/service-photos/roofing-services-roof-replacement-1.webp",
-   "landing": "https://unsplash.com/photos/two-men-working-on-the-roof-of-a-house-sKiCvM6sPtU",
-   "license": "Unsplash License",
-   "creator": "Immo Wegmann"
-  },
-  {
    "file": "/assets/service-photos/roofing-services-roof-replacement-2.webp",
    "landing": "https://unsplash.com/photos/construction-workers-using-power-drills-on-a-roof-BqscJWwv6bw",
    "license": "Unsplash License",
    "creator": "LXS Photography"
+  },
+  {
+   "file": "/assets/service-photos/roofing-services-roof-replacement-r1.webp",
+   "landing": "https://unsplash.com/photos/group-of-construction-workers-constructing-house-u1rq-htexOY",
+   "license": "Unsplash License",
+   "creator": "Randy Fath"
   }
  ],
  "/services/roofing-services/roofing-manhattan": [
@@ -1551,24 +1809,30 @@
    "creator": "Raze Solar"
   },
   {
-   "file": "/assets/service-photos/roofing-services-roofing-manhattan-2.webp",
-   "landing": "https://unsplash.com/photos/a-city-with-tall-buildings-xvIEtL3R84Q",
+   "file": "/assets/service-photos/roofing-services-roofing-manhattan-r1.webp",
+   "landing": "https://unsplash.com/photos/brown-and-white-concrete-building-during-daytime-ikmTwvM4vdY",
    "license": "Unsplash License",
-   "creator": "Diane Picchiottino"
+   "creator": "Gene Gallin"
+  },
+  {
+   "file": "/assets/service-photos/roofing-services-roofing-manhattan-r3.webp",
+   "landing": "https://unsplash.com/photos/rooftops-of-modern-buildings-in-a-city-Ba_o2rvI5aY",
+   "license": "Unsplash License",
+   "creator": "Toni  Reed"
   }
  ],
  "/services/roofing-services/slate-roof-repair": [
-  {
-   "file": "/assets/service-photos/roofing-services-slate-roof-repair-1.webp",
-   "landing": "https://unsplash.com/photos/white-and-black-concrete-brick-wall-t7XtmgozucU",
-   "license": "Unsplash License",
-   "creator": "josep plans"
-  },
   {
    "file": "/assets/service-photos/roofing-services-slate-roof-repair-2.webp",
    "landing": "https://unsplash.com/photos/gabled-dormer-windows-on-slate-roof-u7F0MrTkjSI",
    "license": "Unsplash License",
    "creator": "Mark Stuckey"
+  },
+  {
+   "file": "/assets/service-photos/roofing-services-slate-roof-repair-r1.webp",
+   "landing": "https://unsplash.com/photos/stone-dormer-windows-with-flower-boxes-opHmwiT6ius",
+   "license": "Unsplash License",
+   "creator": "AndreaPezLab"
   }
  ],
  "/services/sidewalk/cellar-doors-vaults": [
@@ -1583,20 +1847,26 @@
    "landing": "https://unsplash.com/photos/a-rusted-metal-box-sitting-on-top-of-a-pile-of-leaves-JpsWOxgJfv8",
    "license": "Unsplash License",
    "creator": "Kerin Gedge"
+  },
+  {
+   "file": "/assets/service-photos/sidewalk-cellar-doors-vaults-r3.webp",
+   "landing": "https://unsplash.com/photos/brown-wooden-ladder-on-brown-brick-wall-giyfMT6SKXI",
+   "license": "Unsplash License",
+   "creator": "Alex Simpson"
   }
  ],
  "/services/sidewalk/sidewalk-manhattan": [
-  {
-   "file": "/assets/service-photos/sidewalk-sidewalk-manhattan-1.webp",
-   "landing": "https://unsplash.com/photos/a-tree-lined-sidewalk-next-to-a-street-and-houses-OXvGAtU70MY",
-   "license": "Unsplash License",
-   "creator": "Peter Robbins"
-  },
   {
    "file": "/assets/service-photos/sidewalk-sidewalk-manhattan-2.webp",
    "landing": "https://unsplash.com/photos/a-person-walking-down-a-street-DsTc7fKqUOs",
    "license": "Unsplash License",
    "creator": "Fons Heijnsbroek"
+  },
+  {
+   "file": "/assets/service-photos/sidewalk-sidewalk-manhattan-r1.webp",
+   "landing": "https://unsplash.com/photos/concrete-sidewalk-with-hanrahan-company-markings-CZmsw03_1vs",
+   "license": "Unsplash License",
+   "creator": "Steve Sharp"
   }
  ],
  "/services/stucco/color-matching": [
@@ -1615,16 +1885,22 @@
  ],
  "/services/stucco/stucco-manhattan": [
   {
-   "file": "/assets/service-photos/stucco-stucco-manhattan-1.webp",
-   "landing": "https://unsplash.com/photos/brown-concrete-building-with-white-window-G6BlU0ICtzg",
-   "license": "Unsplash License",
-   "creator": "Tim Scalzo"
-  },
-  {
    "file": "/assets/service-photos/stucco-stucco-manhattan-2.webp",
    "landing": "https://unsplash.com/photos/a-stone-wall-with-a-clock-on-it-f_iJ4iHMXmw",
    "license": "Unsplash License",
    "creator": "Joe McDaniel"
+  },
+  {
+   "file": "/assets/service-photos/stucco-stucco-manhattan-r1.webp",
+   "landing": "https://unsplash.com/photos/a-white-wall-with-a-window-and-a-blue-sky-_RilSXF7azY",
+   "license": "Unsplash License",
+   "creator": "Jose Matos"
+  },
+  {
+   "file": "/assets/service-photos/stucco-stucco-manhattan-r2.webp",
+   "landing": "https://unsplash.com/photos/a-man-riding-a-skateboard-past-a-brick-wall-8RjEtubg37I",
+   "license": "Unsplash License",
+   "creator": "Florian Rebmann"
   }
  ],
  "/services/stucco/stucco-repair": [
@@ -1653,20 +1929,32 @@
    "landing": "https://unsplash.com/photos/a-piece-of-blue-paint-with-holes-in-it-hZpHhmaEiy4",
    "license": "Unsplash License",
    "creator": "Michael Hamments"
+  },
+  {
+   "file": "/assets/service-photos/violations-asbestos-lead-paint-r1.webp",
+   "landing": "https://unsplash.com/photos/danger-asbestos-warning-tape-in-a-dark-hazardous-environment-GRC4Mq1_aIM",
+   "license": "Unsplash License",
+   "creator": "Eric Stoynov"
   }
  ],
  "/services/violations/hpd-violations": [
   {
-   "file": "/assets/service-photos/violations-hpd-violations-1.webp",
-   "landing": "https://unsplash.com/photos/a-bunch-of-buildings-that-are-next-to-each-other-RlUhuuXXTNc",
+   "file": "/assets/service-photos/violations-hpd-violations-r1.webp",
+   "landing": "https://unsplash.com/photos/man-in-red-shirt-and-blue-denim-jeans-standing-on-white-wooden-door-4hcTkOw-EKE",
    "license": "Unsplash License",
-   "creator": "Enrique Alarcon"
+   "creator": "Saemi Kim"
   },
   {
-   "file": "/assets/service-photos/violations-hpd-violations-2.webp",
-   "landing": "https://unsplash.com/photos/a-city-with-many-buildings-22g_IfzvabQ",
+   "file": "/assets/service-photos/violations-hpd-violations-r2.webp",
+   "landing": "https://unsplash.com/photos/a-white-wall-with-black-moldy-paint-on-it-1qeTU99G07Q",
    "license": "Unsplash License",
-   "creator": "Diane Picchiottino"
+   "creator": "Hydra 4x"
+  },
+  {
+   "file": "/assets/service-photos/violations-hpd-violations-r3.webp",
+   "landing": "https://unsplash.com/photos/vintage-chandelier-in-crumbling-room-QMWerXI1F9M",
+   "license": "Unsplash License",
+   "creator": "Nastia Petruk"
   }
  ],
  "/services/violations/local-law-11-manhattan": [
@@ -1695,6 +1983,12 @@
    "landing": "https://unsplash.com/photos/sidewalk-scaffolding-with-mailbox-in-new-york-eR6JCmHQWkw",
    "license": "Unsplash License",
    "creator": "Maven Cost Segregation"
+  },
+  {
+   "file": "/assets/service-photos/violations-sidewalk-sheds-r1.webp",
+   "landing": "https://unsplash.com/photos/scaffolded-sidewalk-in-new-york-city-dnB3eIpEg0s",
+   "license": "Unsplash License",
+   "creator": "Maven Cost Segregation"
   }
  ],
  "/services/waterproofing/leak-detection": [
@@ -1709,6 +2003,12 @@
    "landing": "https://unsplash.com/photos/the-ceiling-of-a-run-down-room-with-peeling-paint-aRUdvi4lFC4",
    "license": "Unsplash License",
    "creator": "Vero Eve"
+  },
+  {
+   "file": "/assets/service-photos/waterproofing-leak-detection-r1.webp",
+   "landing": "https://unsplash.com/photos/water-droplets-on-black-surface-Zgb4iA1-O-g",
+   "license": "Unsplash License",
+   "creator": "Francesco Ungaro"
   }
  ],
  "/services/waterproofing/waterproofing-manhattan": [
@@ -1719,10 +2019,16 @@
    "creator": "Ömer Haktan Bulut"
   },
   {
-   "file": "/assets/service-photos/waterproofing-waterproofing-manhattan-2.webp",
-   "landing": "https://unsplash.com/photos/water-droplets-on-a-textured-surface-E4pBeGCXgJE",
+   "file": "/assets/service-photos/waterproofing-waterproofing-manhattan-r1.webp",
+   "landing": "https://unsplash.com/photos/aerial-photography-of-building-MpKDrsAkv2A",
    "license": "Unsplash License",
-   "creator": "GUY GRANDJEAN"
+   "creator": "xin gao"
+  },
+  {
+   "file": "/assets/service-photos/waterproofing-waterproofing-manhattan-r3.webp",
+   "landing": "https://unsplash.com/photos/a-man-in-a-yellow-shirt-is-working-on-a-roof-eFOkg4ZMiBs",
+   "license": "Unsplash License",
+   "creator": "Raze Solar"
   }
  ],
  "/services/concrete-services/asphalt-driveway-blacktop": [
@@ -1737,15 +2043,15 @@
    "landing": "https://unsplash.com/photos/workers-applying-hot-asphalt-with-a-torch-DubvqlTGyXE",
    "license": "Unsplash License",
    "creator": "Judy Beth Morris"
+  },
+  {
+   "file": "/assets/service-photos/concrete-services-asphalt-driveway-blacktop-r1.webp",
+   "landing": "https://unsplash.com/photos/red-road-rollers-and-paver-working-on-new-asphalt-road-jO5PYBWuVIA",
+   "license": "Unsplash License",
+   "creator": "Wolfgang Weiser"
   }
  ],
  "/services/concrete-services/dob-violation-removal": [
-  {
-   "file": "/assets/service-photos/concrete-services-dob-violation-removal-1.webp",
-   "landing": "https://unsplash.com/photos/building-facade-with-scaffolding-against-blue-sky-Og1Fv-F2QSM",
-   "license": "Unsplash License",
-   "creator": "Antoine Pouligny"
-  },
   {
    "file": "/assets/service-photos/concrete-services-dob-violation-removal-2.webp",
    "landing": "https://unsplash.com/photos/metal-scaffolding-on-brick-building-facade-A_0yc7h_9wI",
@@ -1757,6 +2063,12 @@
    "landing": "https://unsplash.com/photos/workers-on-scaffolding-repairing-a-yellow-building-facade-_gHZGYa1xgU",
    "license": "Unsplash License",
    "creator": "Yuriy Vertikov"
+  },
+  {
+   "file": "/assets/service-photos/concrete-services-dob-violation-removal-r1.webp",
+   "landing": "https://unsplash.com/photos/people-sitting-on-a-ladder-during-daytime-fvZYEdBSLkY",
+   "license": "Unsplash License",
+   "creator": "Maxim Tolchinskiy"
   }
  ],
  "/services/concrete-services/sidewalk-repair": [
@@ -1795,24 +2107,30 @@
    "creator": "Annie Spratt"
   },
   {
-   "file": "/assets/service-photos/emergency-service-board-up-service-2.webp",
-   "landing": "https://unsplash.com/photos/abandoned-farmhouse-with-boarded-windows-under-a-cloudy-sky-9bDgp8hVwZg",
+   "file": "/assets/service-photos/emergency-service-board-up-service-r1.webp",
+   "landing": "https://unsplash.com/photos/building-with-boarded-windows-and-scaffolding-jAUSR85HtT4",
    "license": "Unsplash License",
-   "creator": "Roger Starnes Sr"
+   "creator": "kai muro"
   }
  ],
  "/services/emergency-service/safety-assessment": [
-  {
-   "file": "/assets/service-photos/emergency-service-safety-assessment-1.webp",
-   "landing": "https://unsplash.com/photos/construction-worker-inspects-rebar-on-a-building-site-dSjrv4w1g1Q",
-   "license": "Unsplash License",
-   "creator": "Toni  Reed"
-  },
   {
    "file": "/assets/service-photos/emergency-service-safety-assessment-2.webp",
    "landing": "https://unsplash.com/photos/men-pointing-at-construction-site-sNVkn3507Oo",
    "license": "Unsplash License",
    "creator": "Mark Potterton"
+  },
+  {
+   "file": "/assets/service-photos/emergency-service-safety-assessment-r1.webp",
+   "landing": "https://unsplash.com/photos/two-construction-workers-review-plans-on-a-tablet-gyrKtgqMChY",
+   "license": "Unsplash License",
+   "creator": "alan boyce"
+  },
+  {
+   "file": "/assets/service-photos/emergency-service-safety-assessment-r2.webp",
+   "landing": "https://unsplash.com/photos/a-man-on-a-scaffold-working-on-a-building-GipYim2Usjs",
+   "license": "Unsplash License",
+   "creator": "Paul Becker"
   }
  ],
  "/services/home-renovation/brownstone-renovation": [
@@ -1823,10 +2141,10 @@
    "creator": "Steve Strang"
   },
   {
-   "file": "/assets/service-photos/home-renovation-brownstone-renovation-2.webp",
-   "landing": "https://unsplash.com/photos/brownstone-townhouses-with-iron-railings-tHOYEWuIsjQ",
+   "file": "/assets/service-photos/home-renovation-brownstone-renovation-r1.webp",
+   "landing": "https://unsplash.com/photos/interior-with-exposed-brick-columns-and-large-windows-qOiRJTnjP_o",
    "license": "Unsplash License",
-   "creator": "Bee"
+   "creator": "Kai Damm-Jonas"
   }
  ],
  "/services/home-renovation/flooring": [
@@ -1871,10 +2189,10 @@
    "creator": "D R"
   },
   {
-   "file": "/assets/service-photos/home-renovation-structural-repairs-2.webp",
-   "landing": "https://unsplash.com/photos/wooden-beams-form-a-geometric-ceiling-structure-nd1wEGHm_pk",
+   "file": "/assets/service-photos/home-renovation-structural-repairs-r1.webp",
+   "landing": "https://unsplash.com/photos/white-and-brown-wooden-fence-under-blue-sky-during-daytime-RxRDv-9RK6M",
    "license": "Unsplash License",
-   "creator": "ALEJANDRO POHLENZ"
+   "creator": "Brett Jordan"
   }
  ],
  "/services/masonry-work/brick-grinding-pointing": [
@@ -1893,10 +2211,10 @@
    "creator": "Neven Krcmarek"
   },
   {
-   "file": "/assets/service-photos/masonry-work-brick-pointing-queens-2.webp",
-   "landing": "https://unsplash.com/photos/white-brick-wall-4Zaq5xY5M_c",
+   "file": "/assets/service-photos/masonry-work-brick-pointing-queens-r1.webp",
+   "landing": "https://unsplash.com/photos/wall-with-broken-bricks-M3KfixgdCko",
    "license": "Unsplash License",
-   "creator": "Joe Woods"
+   "creator": "H&CO"
   }
  ],
  "/services/masonry-work/chimney-caps-rebuilds": [
@@ -1957,30 +2275,30 @@
  ],
  "/services/masonry-work/masonry-bronx": [
   {
-   "file": "/assets/service-photos/masonry-work-masonry-bronx-1.webp",
-   "landing": "https://unsplash.com/photos/a-person-is-putting-cement-on-a-brick-wall-i6V6diaf71A",
+   "file": "/assets/service-photos/masonry-work-masonry-bronx-r2.webp",
+   "landing": "https://unsplash.com/photos/a-man-is-working-on-a-brick-wall-5mq4aJugRog",
    "license": "Unsplash License",
-   "creator": "Solømen"
+   "creator": "Gowtham AGM"
   },
   {
-   "file": "/assets/service-photos/masonry-work-masonry-bronx-2.webp",
-   "landing": "https://unsplash.com/photos/brown-and-white-brick-wall-GN2IqNRlPXs",
+   "file": "/assets/service-photos/masonry-work-masonry-bronx-r3.webp",
+   "landing": "https://unsplash.com/photos/a-man-in-an-orange-vest-is-working-on-a-concrete-block--SYOWCWxH3Q",
    "license": "Unsplash License",
-   "creator": "Mick Haupt"
+   "creator": "Héctor Emilio Gonzalez"
   }
  ],
  "/services/masonry-work/masonry-staten-island": [
-  {
-   "file": "/assets/service-photos/masonry-work-masonry-staten-island-1.webp",
-   "landing": "https://unsplash.com/photos/brown-brick-wall-M49tCJja8qM",
-   "license": "Unsplash License",
-   "creator": "Pete Willis"
-  },
   {
    "file": "/assets/service-photos/masonry-work-masonry-staten-island-2.webp",
    "landing": "https://unsplash.com/photos/brown-and-white-brick-floor-wII2zC7DZUY",
    "license": "Unsplash License",
    "creator": "Lluvia Morales"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-masonry-staten-island-r1.webp",
+   "landing": "https://unsplash.com/photos/man-piling-bricks-dXMpyLA8E-w",
+   "license": "Unsplash License",
+   "creator": "Alp Ancel"
   }
  ],
  "/services/masonry-work/pavers-patios-staten-island": [
@@ -1991,10 +2309,16 @@
    "creator": "Eizen"
   },
   {
-   "file": "/assets/service-photos/masonry-work-pavers-patios-staten-island-2.webp",
-   "landing": "https://unsplash.com/photos/outdoor-patio-with-stone-wall-and-furniture-omsriVMVd_A",
+   "file": "/assets/service-photos/masonry-work-pavers-patios-staten-island-r1.webp",
+   "landing": "https://unsplash.com/photos/brown-and-gray-brick-pavement-e2MLl-80u4E",
    "license": "Unsplash License",
-   "creator": "T"
+   "creator": "Joe Dudeck"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-pavers-patios-staten-island-r2.webp",
+   "landing": "https://unsplash.com/photos/a-bench-sitting-in-the-middle-of-a-garden-PCEYPtW3vN8",
+   "license": "Unsplash License",
+   "creator": "Emilie"
   }
  ],
  "/services/masonry-work/stone-work": [
@@ -2019,16 +2343,16 @@
    "creator": "Wolfgang Weiser"
   },
   {
-   "file": "/assets/service-photos/masonry-work-waterproofing-2.webp",
-   "landing": "https://unsplash.com/photos/brown-and-gray-brick-wall-0BnukiMgSK4",
+   "file": "/assets/service-photos/masonry-work-waterproofing-r1.webp",
+   "landing": "https://unsplash.com/photos/rain-pours-down-on-a-brick-building-f5SVyom6y4c",
    "license": "Unsplash License",
-   "creator": "David Ballew"
+   "creator": "Valentin Zickner"
   },
   {
-   "file": "/assets/service-photos/masonry-work-waterproofing-3.webp",
-   "landing": "https://unsplash.com/photos/a-textured-white-brick-wall-background-vtFKHIfPBMA",
+   "file": "/assets/service-photos/masonry-work-waterproofing-r2.webp",
+   "landing": "https://unsplash.com/photos/water-cascading-down-a-tiled-wall-Y_aHQgMDV4A",
    "license": "Unsplash License",
-   "creator": "Jon McCallon"
+   "creator": "John Cardamone"
   }
  ],
  "/services/painting/cabinet-painting": [
@@ -2085,6 +2409,12 @@
    "landing": "https://unsplash.com/photos/dirty-gutters-and-roof-against-a-blue-sky-kBc9SXXjezA",
    "license": "Unsplash License",
    "creator": "Aleksi Partanen"
+  },
+  {
+   "file": "/assets/service-photos/roofing-services-gutters-r1.webp",
+   "landing": "https://unsplash.com/photos/a-close-up-view-of-a-metal-gutter-ccJ_tLTYvpE",
+   "license": "Unsplash License",
+   "creator": "Ian Talmacs"
   }
  ],
  "/services/roofing-services/roof-inspection": [
@@ -2095,44 +2425,44 @@
    "creator": "Raze Solar"
   },
   {
-   "file": "/assets/service-photos/roofing-services-roof-inspection-2.webp",
-   "landing": "https://unsplash.com/photos/workers-installing-roof-tiles-on-a-new-building-OnwxQNEbPco",
+   "file": "/assets/service-photos/roofing-services-roof-inspection-r1.webp",
+   "landing": "https://unsplash.com/photos/two-construction-workers-review-plans-on-a-tablet-BNWApafHwgI",
    "license": "Unsplash License",
-   "creator": "Sergej *****"
+   "creator": "alan boyce"
   }
  ],
  "/services/roofing-services/roof-waterproofing": [
   {
-   "file": "/assets/service-photos/roofing-services-roof-waterproofing-1.webp",
-   "landing": "https://unsplash.com/photos/a-white-house-with-a-green-roof-and-a-tree--S4l2EsOQhc",
+   "file": "/assets/service-photos/roofing-services-roof-waterproofing-r1.webp",
+   "landing": "https://unsplash.com/photos/a-man-in-a-white-suit-spraying-water-on-a-roof-MCMWHK-WEZU",
    "license": "Unsplash License",
-   "creator": "Earl Wilcox"
+   "creator": "Ömer Haktan Bulut"
   },
   {
-   "file": "/assets/service-photos/roofing-services-roof-waterproofing-2.webp",
-   "landing": "https://unsplash.com/photos/a-view-of-rooftops-and-buildings-in-a-city-5fu3uC6xYqU",
+   "file": "/assets/service-photos/roofing-services-roof-waterproofing-r2.webp",
+   "landing": "https://unsplash.com/photos/water-droplets-on-black-textile-9LJ7dDMRhWk",
    "license": "Unsplash License",
-   "creator": "Alex Moliski"
+   "creator": "Tobias Rademacher"
   },
   {
-   "file": "/assets/service-photos/roofing-services-roof-waterproofing-3.webp",
-   "landing": "https://unsplash.com/photos/brown-roof-tiles-near-green-trees-during-daytime-aJJEZ98RnpQ",
+   "file": "/assets/service-photos/roofing-services-roof-waterproofing-r3.webp",
+   "landing": "https://unsplash.com/photos/gray-roof-sheets-with-water-8r6USMoL_0s",
    "license": "Unsplash License",
-   "creator": "H&CO"
+   "creator": "Arjun Kapoor"
   }
  ],
  "/services/roofing-services/roofing-queens": [
-  {
-   "file": "/assets/service-photos/roofing-services-roofing-queens-1.webp",
-   "landing": "https://unsplash.com/photos/a-couple-of-people-that-are-on-a-roof-MyBBMM317A4",
-   "license": "Unsplash License",
-   "creator": "Raze Solar"
-  },
   {
    "file": "/assets/service-photos/roofing-services-roofing-queens-2.webp",
    "landing": "https://unsplash.com/photos/person-carrying-shingles-on-roof-4XMHsy4Rvi8",
    "license": "Unsplash License",
    "creator": "Zohair Mirza"
+  },
+  {
+   "file": "/assets/service-photos/roofing-services-roofing-queens-r1.webp",
+   "landing": "https://unsplash.com/photos/two-construction-workers-are-taking-a-break-d4j5hns6sj8",
+   "license": "Unsplash License",
+   "creator": "David Geneugelijk"
   }
  ],
  "/services/roofing-services/torch-down-roofing": [
@@ -2143,24 +2473,30 @@
    "creator": "Compagnons"
   },
   {
-   "file": "/assets/service-photos/roofing-services-torch-down-roofing-2.webp",
-   "landing": "https://unsplash.com/photos/a-close-up-of-a-roof-bXh4X2TjZ4U",
+   "file": "/assets/service-photos/roofing-services-torch-down-roofing-r1.webp",
+   "landing": "https://unsplash.com/photos/red-gas-cylinders-on-a-rooftop-ADMFI4SMw4I",
    "license": "Unsplash License",
-   "creator": "Jametlene Reskp"
+   "creator": "Ries Bosch"
+  },
+  {
+   "file": "/assets/service-photos/roofing-services-torch-down-roofing-r2.webp",
+   "landing": "https://unsplash.com/photos/gray-concrete-wall-during-daytime-pAu8hzAidj4",
+   "license": "Unsplash License",
+   "creator": "Flow Clark"
   }
  ],
  "/services/sidewalk/curb-repair": [
-  {
-   "file": "/assets/service-photos/sidewalk-curb-repair-1.webp",
-   "landing": "https://unsplash.com/photos/a-fallen-orange-traffic-cone-lies-on-the-sidewalk-yG0QMjTmqMw",
-   "license": "Unsplash License",
-   "creator": "Mark Thomas"
-  },
   {
    "file": "/assets/service-photos/sidewalk-curb-repair-2.webp",
    "landing": "https://unsplash.com/photos/brown-metal-rectangular-frame-on-gray-concrete-floor-t3aLpRX8joc",
    "license": "Unsplash License",
    "creator": "Egor Myznik"
+  },
+  {
+   "file": "/assets/service-photos/sidewalk-curb-repair-r1.webp",
+   "landing": "https://unsplash.com/photos/construction-site-before-commercial-buildings-zgvCQYxzcAw",
+   "license": "Unsplash License",
+   "creator": "proudlyswazi"
   }
  ],
  "/services/sidewalk/sidewalk-queens": [
@@ -2185,10 +2521,10 @@
    "creator": "Ben Neale"
   },
   {
-   "file": "/assets/service-photos/stucco-eifs-systems-2.webp",
-   "landing": "https://unsplash.com/photos/modern-building-facade-with-horizontal-metallic-panels-and-windows-A1nZOX8JNgY",
+   "file": "/assets/service-photos/stucco-eifs-systems-r1.webp",
+   "landing": "https://unsplash.com/photos/white-concrete-wall-under-blue-sky-during-daytime-ji6QMoXjXnI",
    "license": "Unsplash License",
-   "creator": "Fer Troulik"
+   "creator": "Nayari Cepeda"
   }
  ],
  "/services/stucco/stucco-painting": [
@@ -2199,10 +2535,10 @@
    "creator": "Andrej Lišakov"
   },
   {
-   "file": "/assets/service-photos/stucco-stucco-painting-2.webp",
-   "landing": "https://unsplash.com/photos/a-vase-filled-with-red-flowers-next-to-a-wall-QDTdReu064I",
+   "file": "/assets/service-photos/stucco-stucco-painting-r1.webp",
+   "landing": "https://unsplash.com/photos/person-in-orange-workwear-painting-a-building-wall-msYoCkSB0-w",
    "license": "Unsplash License",
-   "creator": "Ben Chobot"
+   "creator": "Margo Evardson"
   }
  ],
  "/services/stucco/stucco-staten-island": [
@@ -2217,6 +2553,12 @@
    "landing": "https://unsplash.com/photos/white-and-brown-concrete-wall-PuWc60CJjS0",
    "license": "Unsplash License",
    "creator": "Will Barrow"
+  },
+  {
+   "file": "/assets/service-photos/stucco-stucco-staten-island-r2.webp",
+   "landing": "https://unsplash.com/photos/red-bricks-with-rough-grey-plaster-18nKD_G0dEE",
+   "license": "Unsplash License",
+   "creator": "olga safronova"
   }
  ],
  "/services/violations/dob-permits": [
@@ -2269,10 +2611,10 @@
    "creator": "Josh Lemmon"
   },
   {
-   "file": "/assets/service-photos/waterproofing-basement-waterproofing-2.webp",
-   "landing": "https://unsplash.com/photos/an-empty-room-with-a-door-and-a-green-light-M1HryLlzPbA",
+   "file": "/assets/service-photos/waterproofing-basement-waterproofing-r1.webp",
+   "landing": "https://unsplash.com/photos/man-in-yellow-shirt-and-black-pants-standing-on-gray-concrete-floor-W32ZoreSE0Y",
    "license": "Unsplash License",
-   "creator": "Jakub Żerdzicki"
+   "creator": "Fons Heijnsbroek"
   }
  ],
  "/services/waterproofing/terrace-balcony-waterproofing": [
@@ -2283,10 +2625,10 @@
    "creator": "Budi Puspa Wijaya"
   },
   {
-   "file": "/assets/service-photos/waterproofing-terrace-balcony-waterproofing-2.webp",
-   "landing": "https://unsplash.com/photos/balcony-overlooking-a-city-and-golf-course-nAQmBTv6JWo",
+   "file": "/assets/service-photos/waterproofing-terrace-balcony-waterproofing-r1.webp",
+   "landing": "https://unsplash.com/photos/workers-painting-a-large-industrial-floor-white-4yCaHDEfgfk",
    "license": "Unsplash License",
-   "creator": "Aalo Lens"
+   "creator": "Craftsman Concrete Floors"
   }
  ],
  "/services/waterproofing/waterproofing-queens": [
@@ -2297,10 +2639,16 @@
    "creator": "Ricardo Gomez Angel"
   },
   {
-   "file": "/assets/service-photos/waterproofing-waterproofing-queens-2.webp",
-   "landing": "https://unsplash.com/photos/brown-wooden-door-near-white-wall-u_khkgVDmxA",
+   "file": "/assets/service-photos/waterproofing-waterproofing-queens-r1.webp",
+   "landing": "https://unsplash.com/photos/a-man-in-a-white-coverall-spraying-water-on-a-brick-wall-qEfQao31Rpw",
    "license": "Unsplash License",
-   "creator": "Real Twin Photos"
+   "creator": "Ömer Haktan Bulut"
+  },
+  {
+   "file": "/assets/service-photos/waterproofing-waterproofing-queens-r2.webp",
+   "landing": "https://unsplash.com/photos/a-man-in-white-coveralls-painting-a-wall-with-blue-paint-h2tPZnGUpo4",
+   "license": "Unsplash License",
+   "creator": "Ömer Haktan Bulut"
   }
  ],
  "/services/waterproofing/waterproofing-bronx": [
@@ -2325,10 +2673,280 @@
    "creator": "Scott Blake"
   },
   {
-   "file": "/assets/service-photos/waterproofing-waterproofing-staten-island-2.webp",
-   "landing": "https://unsplash.com/photos/a-man-standing-next-to-a-building-under-construction-2neu4IMFwB8",
+   "file": "/assets/service-photos/waterproofing-waterproofing-staten-island-r2.webp",
+   "landing": "https://unsplash.com/photos/a-person-with-a-mop-and-a-can-of-paint-WA3ULmGKT84",
    "license": "Unsplash License",
-   "creator": "d c"
+   "creator": "Mahboba Rezayi"
+  },
+  {
+   "file": "/assets/service-photos/waterproofing-waterproofing-staten-island-r3.webp",
+   "landing": "https://unsplash.com/photos/raindrops-on-wooden-wall-frame-y_V_eqOw7Go",
+   "license": "Unsplash License",
+   "creator": "PJ Wallace"
+  }
+ ],
+ "/services/masonry-work/patios": [
+  {
+   "file": "/assets/service-photos/masonry-work-patios-r2.webp",
+   "landing": "https://unsplash.com/photos/a-fire-pit-with-a-couple-people-sitting-at-a-table-with-a-fire-KMsTHDWgVr4",
+   "license": "Unsplash License",
+   "creator": "Meg Jenson"
+  },
+  {
+   "file": "/assets/service-photos/masonry-work-patios-r3.webp",
+   "landing": "https://unsplash.com/photos/a-patio-with-a-table-and-chairs-and-potted-plants-Tl6GTvZUHog",
+   "license": "Unsplash License",
+   "creator": "Manuel Torres Garcia"
+  }
+ ],
+ "/services/home-renovation/bathroom-renovation": [
+  {
+   "file": "/assets/service-photos/home-renovation-bathroom-renovation-r1.webp",
+   "landing": "https://unsplash.com/photos/a-bathroom-with-two-sinks-a-toilet-and-a-shower-ckdoA-tv9uw",
+   "license": "Unsplash License",
+   "creator": "Clay Banks"
+  },
+  {
+   "file": "/assets/service-photos/home-renovation-bathroom-renovation-r2.webp",
+   "landing": "https://unsplash.com/photos/a-bathroom-with-a-shower-toilet-and-sink-a5t48en12Ek",
+   "license": "Unsplash License",
+   "creator": "Suzanne Rushton"
+  }
+ ],
+ "/services/masonry-work/retaining-walls": [
+  {
+   "file": "/assets/service-photos/masonry-work-retaining-walls-r2.webp",
+   "landing": "https://unsplash.com/photos/stone-wall-with-plants-in-the-foreground-f7poIvVWtfg",
+   "license": "Unsplash License",
+   "creator": "Sergej *****"
+  }
+ ],
+ "/services/masonry-work/brick-replacement": [
+  {
+   "file": "/assets/service-photos/masonry-work-brick-replacement-r2.webp",
+   "landing": "https://unsplash.com/photos/a-brick-wall-with-a-hammer-sticking-out-of-it-l4oHydBk6iw",
+   "license": "Unsplash License",
+   "creator": "Georgi Zvezdov"
+  }
+ ],
+ "/services/painting/wallpaper-installation": [
+  {
+   "file": "/assets/service-photos/painting-wallpaper-installation-r3.webp",
+   "landing": "https://unsplash.com/photos/vintage-patterned-wallpaper-with-a-wooden-frame-FgLQnLS3dFw",
+   "license": "Unsplash License",
+   "creator": "Dario Bertolino"
+  },
+  {
+   "file": "/assets/service-photos/painting-wallpaper-installation-r1.webp",
+   "landing": "https://unsplash.com/photos/brown-and-beige-floral-wall-oeGFTHsXPw4",
+   "license": "Unsplash License",
+   "creator": "Lauren Forando"
+  },
+  {
+   "file": "/assets/service-photos/painting-wallpaper-installation-r2.webp",
+   "landing": "https://unsplash.com/photos/a-bed-room-with-a-neatly-made-bed-and-a-painting-on-the-wall-VWFv6Ipq6M4",
+   "license": "Unsplash License",
+   "creator": "Piotr Rogalski"
+  }
+ ],
+ "/services/pavers-patios": [
+  {
+   "file": "/assets/service-photos/pavers-patios-r1.webp",
+   "landing": "https://unsplash.com/photos/a-man-kneeling-down-next-to-a-pile-of-blocks-5A8OxWpqLTo",
+   "license": "Unsplash License",
+   "creator": "sq lim"
+  }
+ ],
+ "/locations/brooklyn/canarsie-flatlands-marine-park": [
+  {
+   "file": "/assets/service-photos/locations-brooklyn-canarsie-flatlands-marine-park-r1.webp",
+   "landing": "https://unsplash.com/photos/colorful-townhouses-line-a-street-with-parked-cars-kMrhCnrbIFQ",
+   "license": "Unsplash License",
+   "creator": "Zoshua Colah"
+  }
+ ],
+ "/locations/brooklyn/bay-ridge": [
+  {
+   "file": "/assets/service-photos/locations-brooklyn-bay-ridge-r1.webp",
+   "landing": "https://unsplash.com/photos/a-row-of-multi-family-houses-in-a-residential-area-yfmkBgAQpzQ",
+   "license": "Unsplash License",
+   "creator": "Sam Balye"
+  }
+ ],
+ "/locations/brooklyn/sheepshead-bay": [
+  {
+   "file": "/assets/service-photos/locations-brooklyn-sheepshead-bay-r1.webp",
+   "landing": "https://unsplash.com/photos/red-sedan-parked-outside-building-ovK2zyH-bSI",
+   "license": "Unsplash License",
+   "creator": "Christie Kim"
+  }
+ ],
+ "/locations/brooklyn/bedford-stuyvesant": [
+  {
+   "file": "/assets/service-photos/locations-brooklyn-bedford-stuyvesant-r1.webp",
+   "landing": "https://unsplash.com/photos/brownstone-townhouses-on-residential-street-iEQaORm3gmg",
+   "license": "Unsplash License",
+   "creator": "Maven Cost Segregation"
+  }
+ ],
+ "/locations/brooklyn/bushwick": [
+  {
+   "file": "/assets/service-photos/locations-brooklyn-bushwick-r1.webp",
+   "landing": "https://unsplash.com/photos/brown-painted-building-PlIA9qZZx54",
+   "license": "Unsplash License",
+   "creator": "Anthony"
+  }
+ ],
+ "/locations/brooklyn": [
+  {
+   "file": "/assets/service-photos/locations-brooklyn-r1.webp",
+   "landing": "https://unsplash.com/photos/a-row-of-browns-browns-browns-browns-browns-browns-browns-browns-browns-browns-browns-browns-browns-YbZtSVlbWTM",
+   "license": "Unsplash License",
+   "creator": "Santeri"
+  }
+ ],
+ "/locations/queens/queens-village": [
+  {
+   "file": "/assets/service-photos/locations-queens-queens-village-r1.webp",
+   "landing": "https://unsplash.com/photos/a-charming-tudor-style-home-with-a-beautiful-yard-VcWqA204WWY",
+   "license": "Unsplash License",
+   "creator": "Avi Werde"
+  }
+ ],
+ "/locations/queens/howard-beach-south-ozone-park": [
+  {
+   "file": "/assets/service-photos/locations-queens-howard-beach-south-ozone-park-r1.webp",
+   "landing": "https://unsplash.com/photos/a-tree-with-pink-flowers-in-front-of-a-house-vBpItaeBZOw",
+   "license": "Unsplash License",
+   "creator": "Hanyang Zhang"
+  }
+ ],
+ "/locations/queens/ridgewood": [
+  {
+   "file": "/assets/service-photos/locations-queens-ridgewood-r1.webp",
+   "landing": "https://unsplash.com/photos/multicolored-concrete-building-during-daytime-5udBKkXTUK8",
+   "license": "Unsplash License",
+   "creator": "Avi Werde"
+  }
+ ],
+ "/locations/staten-island/south-beach-willowbrook": [
+  {
+   "file": "/assets/service-photos/locations-staten-island-south-beach-willowbrook-r1.webp",
+   "landing": "https://unsplash.com/photos/a-row-of-houses-with-a-fountain-in-front-of-them-UjL7q8brIxo",
+   "license": "Unsplash License",
+   "creator": "Documerica"
+  }
+ ],
+ "/locations/manhattan": [
+  {
+   "file": "/assets/service-photos/locations-manhattan-r1.webp",
+   "landing": "https://unsplash.com/photos/scaffolding-on-brick-building-in-new-york-P-Z7p4GyZX0",
+   "license": "Unsplash License",
+   "creator": "Maven Cost Segregation"
+  }
+ ],
+ "/locations/manhattan/upper-west-side": [
+  {
+   "file": "/assets/service-photos/locations-manhattan-upper-west-side-r1.webp",
+   "landing": "https://unsplash.com/photos/brown-concrete-building-during-daytime-vSZsL-T5Uqo",
+   "license": "Unsplash License",
+   "creator": "Salomé Guruli"
+  }
+ ],
+ "/locations/bronx/riverdale": [
+  {
+   "file": "/assets/service-photos/locations-bronx-riverdale-r1.webp",
+   "landing": "https://unsplash.com/photos/brown-and-gray-concrete-house-surrounded-by-green-trees-during-daytime-SiRLWc8UE5Q",
+   "license": "Unsplash License",
+   "creator": "Olga Subach"
+  }
+ ],
+ "/locations/bronx/throgs-neck": [
+  {
+   "file": "/assets/service-photos/locations-bronx-throgs-neck-r1.webp",
+   "landing": "https://unsplash.com/photos/black-car-parked-beside-brown-house-eSpObbPNn_8",
+   "license": "Unsplash License",
+   "creator": "Saahil Khatkhate"
+  }
+ ],
+ "/locations/queens/fresh-meadows": [
+  {
+   "file": "/assets/service-photos/locations-queens-fresh-meadows-r1.webp",
+   "landing": "https://unsplash.com/photos/a-street-lined-with-trees-with-pink-flowers-fApfCybGtIg",
+   "license": "Unsplash License",
+   "creator": "Hanyang Zhang"
+  }
+ ],
+ "/locations/queens/flushing": [
+  {
+   "file": "/assets/service-photos/locations-queens-flushing-r1.webp",
+   "landing": "https://unsplash.com/photos/white-concrete-building-under-blue-sky-during-daytime-yk0SCJDlMf4",
+   "license": "Unsplash License",
+   "creator": "ziphaus"
+  }
+ ],
+ "/locations/bronx/williamsbridge-baychester": [
+  {
+   "file": "/assets/service-photos/locations-bronx-williamsbridge-baychester-r2.webp",
+   "landing": "https://unsplash.com/photos/brick-and-white-buildings-in-new-york-FGYvhQrZTOo",
+   "license": "Unsplash License",
+   "creator": "Maven Cost Segregation"
+  }
+ ],
+ "/locations/bronx/morris-park": [
+  {
+   "file": "/assets/service-photos/locations-bronx-morris-park-r1.webp",
+   "landing": "https://unsplash.com/photos/brown-brick-building-with-us-flag-on-top-lacu9bV15Sk",
+   "license": "Unsplash License",
+   "creator": "Tim Hüfner"
+  }
+ ],
+ "/locations/bronx": [
+  {
+   "file": "/assets/service-photos/locations-bronx-r1.webp",
+   "landing": "https://unsplash.com/photos/a-tall-brick-building-with-lots-of-windows-uqfqjkIHGdU",
+   "license": "Unsplash License",
+   "creator": "Chandler Hilken"
+  }
+ ],
+ "/locations/queens/bayside": [
+  {
+   "file": "/assets/service-photos/locations-queens-bayside-r1.webp",
+   "landing": "https://unsplash.com/photos/three-person-climbing-on-ladder-Iy3OdKaszJs",
+   "license": "Unsplash License",
+   "creator": "Jens Behrmann"
+  }
+ ],
+ "/locations/queens/jamaica": [
+  {
+   "file": "/assets/service-photos/locations-queens-jamaica-r1.webp",
+   "landing": "https://unsplash.com/photos/white-wooden-house-near-green-grass-field-during-daytime-Mb_r0CIDFh8",
+   "license": "Unsplash License",
+   "creator": "Gennifer Miller"
+  }
+ ],
+ "/locations/queens": [
+  {
+   "file": "/assets/service-photos/locations-queens-r1.webp",
+   "landing": "https://unsplash.com/photos/man-in-black-jacket-and-pants-standing-beside-white-car-during-daytime-XrVZNFhq1C8",
+   "license": "Unsplash License",
+   "creator": "Barthelemy de Mazenod"
+  }
+ ],
+ "/locations/staten-island/st-george-stapleton": [
+  {
+   "file": "/assets/service-photos/locations-staten-island-st-george-stapleton-r1.webp",
+   "landing": "https://unsplash.com/photos/a-brick-building-with-scaffolding-on-the-side-of-it-v7SSzVL3fxo",
+   "license": "Unsplash License",
+   "creator": "Marek Studzinski"
+  }
+ ],
+ "/locations/staten-island": [
+  {
+   "file": "/assets/service-photos/locations-staten-island-r1.webp",
+   "landing": "https://unsplash.com/photos/workers-installing-shingles-on-a-steep-roof-bquoYvs3KtQ",
+   "license": "Unsplash License",
+   "creator": "Sergej *****"
   }
  ]
 }

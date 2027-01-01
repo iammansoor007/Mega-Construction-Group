@@ -285,7 +285,7 @@ export const locationsData: Record<string, BoroughData> = {
         button: "Book the Visit"
       }
     },
-    image: "/assets/stock/loc-bronx.jpg"
+    image: "/assets/service-photos/locations-bronx-r1.webp"
   },
 
   "brooklyn": {
@@ -484,7 +484,7 @@ export const locationsData: Record<string, BoroughData> = {
         button: "Start My Estimate"
       }
     },
-    image: "/assets/stock/loc-brooklyn.jpg"
+    image: "/assets/service-photos/locations-brooklyn-r1.webp"
   },
 
   "manhattan": {
@@ -680,7 +680,7 @@ export const locationsData: Record<string, BoroughData> = {
         button: "Request a Walkthrough"
       }
     },
-    image: "/assets/stock/loc-manhattan.jpg"
+    image: "/assets/service-photos/locations-manhattan-r1.webp"
   },
 
   "queens": {
@@ -877,7 +877,7 @@ export const locationsData: Record<string, BoroughData> = {
         button: "Schedule My Visit"
       }
     },
-    image: "/assets/stock/loc-queens.jpg"
+    image: "/assets/service-photos/locations-queens-r1.webp"
   },
 
   "staten-island": {
@@ -1066,6 +1066,6 @@ export const locationsData: Record<string, BoroughData> = {
         button: "Ask for a Quote"
       }
     },
-    image: "/assets/stock/loc-staten-island.jpg"
+    image: "/assets/service-photos/locations-staten-island-r1.webp"
   }
 };
