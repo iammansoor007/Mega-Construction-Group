@@ -91,6 +91,7 @@ import { renovationPermitsNycPost } from "./blogs/renovationPermitsNyc";
 import { basementRenovationNycPost } from "./blogs/basementRenovationNyc";
 import { caulkingContractorsNycPost } from "./blogs/caulkingContractorsNyc";
 import { fireEscapePaintingNycPost } from "./blogs/fireEscapePaintingNyc";
+import { roofSnowRemovalPost } from "./blogs/roofSnowRemoval";
 import { nycSidewalkViolationGuidePost, howToRemoveDobViolationPost, certificateOfCorrectionPost, nycViolationLookupPost, contractorVsExpediterPost, sellingWithViolationsPost, checkContractorLicensePost } from "./blogs/calendarViolations";
 import { stuccoVsEifsPost, whyBrownstoneCrumblesPost, brownstonePatchVsRefacePost, whenToRepointBrickPost, whyIsMyWallLeakingPost } from "./blogs/calendarMasonry";
 import { tpoVsEpdmPost, treeRootSidewalkPost, paversVsConcretePost } from "./blogs/calendarExterior";
@@ -106,6 +107,7 @@ const calendarPosts: BlogPost[] = [
 
 export const blogsData: Record<string, BlogPost> = {
   ...Object.fromEntries(calendarPosts.map((p) => [p.slug, p])),
+  [roofSnowRemovalPost.slug]: roofSnowRemovalPost,
   [roofReplacementBronxPost.slug]: roofReplacementBronxPost,
   [flatRoofRepairNycPost.slug]: flatRoofRepairNycPost,
   [concreteContractorBronxPost.slug]: concreteContractorBronxPost,

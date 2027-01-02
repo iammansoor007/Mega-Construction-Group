@@ -80,8 +80,8 @@ export const servicesSeoMap: Record<string, ServiceSeoEntry> = {
     category: "roofing-services",
     subCategorySlug: "roof-replacement",
     primaryKeyword: "roof replacement nyc",
-    seoTitle: "Roof Replacement NYC | Flat Roof & Pitched Roof Replacement",
-    metaDescription: "Roof replacement in NYC and the Bronx: flat roof tear-off, new insulation and membrane, or a new shingle roof on a pitched house, with permits handled.",
+    seoTitle: "Roof Replacement NYC | Flat Roof Replacement & Shingle Roofs",
+    metaDescription: "Roof replacement and flat roof replacement in NYC and the Bronx: tear-off, new insulation and membrane, or a new shingle roof on a pitched house, with permits handled.",
     h1: "Roof Replacement in NYC and the Bronx",
   },
   "/services/roofing-services/roof-installation": {
