@@ -183,7 +183,7 @@ export const servicesSeoMap: Record<string, ServiceSeoEntry> = {
     primaryKeyword: "lintel repair bronx ny",
     seoTitle: "Lintel Repair Bronx NY | Masonry and Brick Lintels",
     metaDescription: "Expert lintel repair and replacement in the Bronx NY. Steel, concrete and brick lintels. Prevent structural damage. Free quote!",
-    h1: "Lintel Repair and Replacement Services in the Bronx NY",
+    h1: "Lintel Replacement and Repair in NYC and the Bronx",
   },
   "/services/masonry-work/parapet-wall": {
     path: "/services/masonry-work/parapet-wall",
